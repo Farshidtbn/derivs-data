@@ -1,0 +1,92 @@
+# مسیر در ریپو: .github/workflows/data.yml   (فایل اصلی؛ همهٔ کارها از اینجا اجرا می‌شود)
+name: derivs-data
+
+on:
+  schedule:
+    - cron: "23 3,15 * * *"     # روزی دو بار: mode = daily
+    - cron: "41 5,17 * * *"     # روزی دو بار: mode = bgeometrics (هر بار ~۴۷ دقیقه؛ سقف رایگان ۱۵ درخواست در روز)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "daily | all | coinalyze | vision | binance | coinmetrics | kote | bgeometrics | ccdata | coinglass | liq | webprobe | report"
+        default: "daily"
+      url:
+        description: "فقط برای webprobe: آدرس صفحهٔ چارت"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: derivs-data
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: pick mode
+        id: m
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          INPUT_MODE: ${{ github.event.inputs.mode }}
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ]; then M="$INPUT_MODE"
+          elif [ "$SCHEDULE" = "41 5,17 * * *" ]; then M="bgeometrics"
+          else M="daily"; fi
+          echo "mode=$M" >> "$GITHUB_OUTPUT"
+          echo "mode = $M"
+
+      - run: pip install requests websockets
+
+      - name: install playwright (فقط برای webprobe)
+        if: steps.m.outputs.mode == 'webprobe'
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+
+      - name: run
+        env:
+          MODE: ${{ steps.m.outputs.mode }}
+          URL: ${{ github.event.inputs.url }}
+          # --- کلیدها فقط از Secrets (هر کدام را نداشتید، همان مرحله خودکار رد می‌شود) ---
+          COINALYZE_API_KEY: ${{ secrets.COINALYZE_API_KEY }}
+          KOTE_API_KEY: ${{ secrets.KOTE_API_KEY }}
+          CCDATA_API_KEY: ${{ secrets.CCDATA_API_KEY }}
+          COINGLASS_API_KEY: ${{ secrets.COINGLASS_API_KEY }}
+          PROXY_LIST_URL: ${{ secrets.PROXY_LIST_URL }}
+          # --- تنظیمات (قابل‌ویرایش) ---
+          COINALYZE_SYMBOLS: "BTCUSDT_PERP.A,ETHUSDT_PERP.A"   # یا "auto" = همهٔ USDT-پرپ‌های Binance (تا ۵۰ تا)
+          COINALYZE_MAX_SYMBOLS: "50"
+          BINANCE_SYMBOLS: "BTCUSDT,ETHUSDT"
+          VISION_START: "2020-01-01"
+          CM_ASSETS: "btc,eth"
+          LIQ_DURATION: "20400"
+        run: |
+          if [ "$MODE" = "webprobe" ]; then python collector.py webprobe "$URL"
+          else python collector.py "$MODE"; fi
+
+      - name: health report
+        if: always() && steps.m.outputs.mode != 'webprobe'
+        run: python collector.py report
+
+      - name: commit data
+        if: always()
+        run: |
+          git config user.name "data-bot"
+          git config user.email "data-bot@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "data $(date -u +%F_%H%M)"
+          for i in 1 2 3; do
+            git pull --rebase && git push && break
+            sleep 5
+          done
