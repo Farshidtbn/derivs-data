@@ -1,0 +1,19 @@
+# مسیر در ریپو: .github/workflows/tv-test.yml
+# تست یک‌بارهٔ tvdatafeed روی سرور GitHub (برای اینکه ببینیم IP گیتهاب بلاک می‌شود یا نه)
+# و اینکه ردیف آخر کندل ۱ دقیقه «در حال تشکیل» است یا «بسته». فقط دستی اجرا می‌شود (~۷ دقیقه).
+name: tv-1m-test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --upgrade --no-cache-dir git+https://github.com/rongardF/tvdatafeed.git requests
+      - run: python tv_1m_test.py
