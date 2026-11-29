@@ -1,26 +1,26 @@
 {
- "generated_utc": "2026-11-29 01:43",
+ "generated_utc": "2026-11-29 12:35",
  "datasets": [
   {
    "path": "bgeometrics/btc-liquidations-1d/1d",
    "rows": 237,
    "first": "2026-03-01 00:00",
    "last": "2026-11-27 00:00",
-   "age_hours": 49.7,
+   "age_hours": 60.6,
    "gaps": 2,
    "missing_points": 35,
    "first_gaps": [
     "2026-04-23 00:00",
     "2026-04-27 00:00"
    ],
-   "status": "GAPS"
+   "status": "STALE"
   },
   {
    "path": "bgeometrics/btc-ohlc/1d",
    "rows": 1461,
    "first": "2022-11-29 00:00",
    "last": "2026-11-28 00:00",
-   "age_hours": 25.7,
+   "age_hours": 36.6,
    "gaps": 0,
    "missing_points": 0,
    "first_gaps": [],
@@ -31,7 +31,7 @@
    "rows": 1429,
    "first": "2022-11-29 00:00",
    "last": "2026-11-28 00:00",
-   "age_hours": 25.7,
+   "age_hours": 36.6,
    "gaps": 18,
    "missing_points": 32,
    "first_gaps": [
@@ -46,7 +46,7 @@
    "rows": 4214,
    "first": "2022-11-29 00:00",
    "last": "2026-11-21 16:00",
-   "age_hours": 177.7,
+   "age_hours": 188.6,
    "gaps": 11,
    "missing_points": 13,
    "first_gaps": [
@@ -61,7 +61,7 @@
    "rows": 1455,
    "first": "2022-11-29 00:00",
    "last": "2026-11-22 00:00",
-   "age_hours": 169.7,
+   "age_hours": 180.6,
    "gaps": 0,
    "missing_points": 0,
    "first_gaps": [],
@@ -72,7 +72,7 @@
    "rows": 1455,
    "first": "2022-11-29 00:00",
    "last": "2026-11-22 00:00",
-   "age_hours": 169.7,
+   "age_hours": 180.6,
    "gaps": 0,
    "missing_points": 0,
    "first_gaps": [],
@@ -83,7 +83,7 @@
    "rows": 1444,
    "first": "2022-11-29 00:00",
    "last": "2026-11-25 00:00",
-   "age_hours": 97.7,
+   "age_hours": 108.6,
    "gaps": 13,
    "missing_points": 14,
    "first_gaps": [
@@ -92,6 +92,1473 @@
     "2024-05-31 00:00"
    ],
    "status": "STALE"
+  },
+  {
+   "path": "binance_vision/fundingRate/BTCUSDT/8h",
+   "rows": 7488,
+   "first": "2020-01-01 00:00",
+   "last": "2026-10-31 16:00",
+   "age_hours": 692.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "STALE"
+  },
+  {
+   "path": "binance_vision/fundingRate/ETHUSDT/8h",
+   "rows": 7488,
+   "first": "2020-01-01 00:00",
+   "last": "2026-10-31 16:00",
+   "age_hours": 692.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "STALE"
+  },
+  {
+   "path": "binance_vision/metrics/BTCUSDT/5m",
+   "rows": 159627,
+   "first": "2020-09-01 00:00",
+   "last": "2022-03-10 23:55",
+   "age_hours": 41388.7,
+   "gaps": 152,
+   "missing_points": 501,
+   "first_gaps": [
+    "2020-09-27 11:10",
+    "2020-10-22 03:45",
+    "2020-11-15 03:10"
+   ],
+   "status": "STALE"
+  },
+  {
+   "path": "binance_vision/metrics/ETHUSDT/5m",
+   "rows": 28793,
+   "first": "2021-12-01 00:00",
+   "last": "2022-03-10 23:55",
+   "age_hours": 41388.7,
+   "gaps": 6,
+   "missing_points": 7,
+   "first_gaps": [
+    "2021-12-04 04:55",
+    "2021-12-04 05:20",
+    "2021-12-15 19:00"
+   ],
+   "status": "STALE"
+  },
+  {
+   "path": "coinalyze/funding-rate/BTCUSDT_PERP.A/12hour",
+   "rows": 2000,
+   "first": "2024-03-05 00:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/BTCUSDT_PERP.A/15min",
+   "rows": 2000,
+   "first": "2026-11-08 16:30",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/BTCUSDT_PERP.A/1hour",
+   "rows": 2000,
+   "first": "2026-09-07 05:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/BTCUSDT_PERP.A/1min",
+   "rows": 2000,
+   "first": "2026-11-28 02:56",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/BTCUSDT_PERP.A/2hour",
+   "rows": 2000,
+   "first": "2026-06-15 22:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/BTCUSDT_PERP.A/30min",
+   "rows": 2000,
+   "first": "2026-10-18 20:30",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/BTCUSDT_PERP.A/4hour",
+   "rows": 2000,
+   "first": "2025-12-31 08:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/BTCUSDT_PERP.A/5min",
+   "rows": 2000,
+   "first": "2026-11-22 13:40",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/BTCUSDT_PERP.A/6hour",
+   "rows": 2000,
+   "first": "2025-07-17 18:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/BTCUSDT_PERP.A/daily",
+   "rows": 2505,
+   "first": "2020-01-21 00:00",
+   "last": "2026-11-29 00:00",
+   "age_hours": 12.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/ETHUSDT_PERP.A/12hour",
+   "rows": 2000,
+   "first": "2024-03-05 00:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/ETHUSDT_PERP.A/15min",
+   "rows": 2000,
+   "first": "2026-11-08 16:30",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/ETHUSDT_PERP.A/1hour",
+   "rows": 2000,
+   "first": "2026-09-07 05:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/ETHUSDT_PERP.A/1min",
+   "rows": 2000,
+   "first": "2026-11-28 02:56",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/ETHUSDT_PERP.A/2hour",
+   "rows": 2000,
+   "first": "2026-06-15 22:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/ETHUSDT_PERP.A/30min",
+   "rows": 2000,
+   "first": "2026-10-18 20:30",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/ETHUSDT_PERP.A/4hour",
+   "rows": 2000,
+   "first": "2025-12-31 08:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/ETHUSDT_PERP.A/5min",
+   "rows": 2000,
+   "first": "2026-11-22 13:40",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/ETHUSDT_PERP.A/6hour",
+   "rows": 2000,
+   "first": "2025-07-17 18:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/funding-rate/ETHUSDT_PERP.A/daily",
+   "rows": 2505,
+   "first": "2020-01-21 00:00",
+   "last": "2026-11-29 00:00",
+   "age_hours": 12.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/liquidation/BTCUSDT_PERP.A/12hour",
+   "rows": 1503,
+   "first": "2024-11-08 00:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 1,
+   "missing_points": 1,
+   "first_gaps": [
+    "2026-04-23 12:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/liquidation/BTCUSDT_PERP.A/15min",
+   "rows": 1876,
+   "first": "2026-11-08 16:30",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 101,
+   "missing_points": 124,
+   "first_gaps": [
+    "2026-11-08 18:30",
+    "2026-11-08 19:30",
+    "2026-11-09 03:15"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/liquidation/BTCUSDT_PERP.A/1hour",
+   "rows": 1605,
+   "first": "2026-09-23 07:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 8,
+   "missing_points": 9,
+   "first_gaps": [
+    "2026-10-03 22:00",
+    "2026-10-04 00:00",
+    "2026-10-10 10:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/liquidation/BTCUSDT_PERP.A/1min",
+   "rows": 349,
+   "first": "2026-11-28 02:57",
+   "last": "2026-11-29 12:09",
+   "age_hours": 0.4,
+   "gaps": 222,
+   "missing_points": 1644,
+   "first_gaps": [
+    "2026-11-28 02:57",
+    "2026-11-28 03:05",
+    "2026-11-28 03:12"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/liquidation/BTCUSDT_PERP.A/2hour",
+   "rows": 1526,
+   "first": "2026-07-25 08:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 1,
+   "missing_points": 1,
+   "first_gaps": [
+    "2026-10-17 06:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/liquidation/BTCUSDT_PERP.A/30min",
+   "rows": 1775,
+   "first": "2026-10-21 22:30",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 62,
+   "missing_points": 77,
+   "first_gaps": [
+    "2026-10-21 23:00",
+    "2026-10-22 01:00",
+    "2026-10-22 04:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/liquidation/BTCUSDT_PERP.A/4hour",
+   "rows": 1505,
+   "first": "2026-03-23 04:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 1,
+   "missing_points": 4,
+   "first_gaps": [
+    "2026-04-23 16:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/liquidation/BTCUSDT_PERP.A/5min",
+   "rows": 1331,
+   "first": "2026-11-22 13:40",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 355,
+   "missing_points": 669,
+   "first_gaps": [
+    "2026-11-22 13:55",
+    "2026-11-22 14:15",
+    "2026-11-22 14:25"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/liquidation/BTCUSDT_PERP.A/6hour",
+   "rows": 1504,
+   "first": "2025-11-18 00:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 1,
+   "missing_points": 3,
+   "first_gaps": [
+    "2026-04-23 12:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/liquidation/BTCUSDT_PERP.A/daily",
+   "rows": 1502,
+   "first": "2022-10-20 00:00",
+   "last": "2026-11-29 00:00",
+   "age_hours": 12.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/liquidation/ETHUSDT_PERP.A/12hour",
+   "rows": 1503,
+   "first": "2024-11-08 00:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 1,
+   "missing_points": 1,
+   "first_gaps": [
+    "2026-04-23 12:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/liquidation/ETHUSDT_PERP.A/15min",
+   "rows": 1865,
+   "first": "2026-11-08 16:45",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 105,
+   "missing_points": 133,
+   "first_gaps": [
+    "2026-11-08 17:00",
+    "2026-11-08 18:15",
+    "2026-11-08 20:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/liquidation/ETHUSDT_PERP.A/1hour",
+   "rows": 1591,
+   "first": "2026-09-24 01:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 5,
+   "missing_points": 5,
+   "first_gaps": [
+    "2026-10-03 04:00",
+    "2026-10-10 20:00",
+    "2026-10-10 22:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/liquidation/ETHUSDT_PERP.A/1min",
+   "rows": 371,
+   "first": "2026-11-28 02:56",
+   "last": "2026-11-29 12:14",
+   "age_hours": 0.4,
+   "gaps": 236,
+   "missing_points": 1628,
+   "first_gaps": [
+    "2026-11-28 02:56",
+    "2026-11-28 03:15",
+    "2026-11-28 03:21"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/liquidation/ETHUSDT_PERP.A/2hour",
+   "rows": 1520,
+   "first": "2026-07-25 20:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 1,
+   "missing_points": 1,
+   "first_gaps": [
+    "2026-08-16 10:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/liquidation/ETHUSDT_PERP.A/30min",
+   "rows": 1737,
+   "first": "2026-10-23 01:30",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 52,
+   "missing_points": 61,
+   "first_gaps": [
+    "2026-10-23 02:30",
+    "2026-10-23 03:30",
+    "2026-10-23 06:30"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/liquidation/ETHUSDT_PERP.A/4hour",
+   "rows": 1506,
+   "first": "2026-03-23 00:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 1,
+   "missing_points": 4,
+   "first_gaps": [
+    "2026-04-23 16:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/liquidation/ETHUSDT_PERP.A/5min",
+   "rows": 1319,
+   "first": "2026-11-22 13:45",
+   "last": "2026-11-29 12:10",
+   "age_hours": 0.4,
+   "gaps": 364,
+   "missing_points": 679,
+   "first_gaps": [
+    "2026-11-22 14:10",
+    "2026-11-22 14:30",
+    "2026-11-22 15:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/liquidation/ETHUSDT_PERP.A/6hour",
+   "rows": 1504,
+   "first": "2025-11-18 00:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 1,
+   "missing_points": 3,
+   "first_gaps": [
+    "2026-04-23 12:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/liquidation/ETHUSDT_PERP.A/daily",
+   "rows": 1502,
+   "first": "2022-10-20 00:00",
+   "last": "2026-11-29 00:00",
+   "age_hours": 12.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/long-short-ratio/BTCUSDT_PERP.A/12hour",
+   "rows": 2000,
+   "first": "2024-03-05 00:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/long-short-ratio/BTCUSDT_PERP.A/15min",
+   "rows": 2000,
+   "first": "2026-11-08 16:30",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/long-short-ratio/BTCUSDT_PERP.A/1hour",
+   "rows": 2000,
+   "first": "2026-09-07 05:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/long-short-ratio/BTCUSDT_PERP.A/2hour",
+   "rows": 2000,
+   "first": "2026-06-15 22:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/long-short-ratio/BTCUSDT_PERP.A/30min",
+   "rows": 2000,
+   "first": "2026-10-18 20:30",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/long-short-ratio/BTCUSDT_PERP.A/4hour",
+   "rows": 2000,
+   "first": "2025-12-31 08:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/long-short-ratio/BTCUSDT_PERP.A/5min",
+   "rows": 1988,
+   "first": "2026-11-22 13:40",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 12,
+   "missing_points": 12,
+   "first_gaps": [
+    "2026-11-22 20:00",
+    "2026-11-23 10:00",
+    "2026-11-23 23:25"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/long-short-ratio/BTCUSDT_PERP.A/6hour",
+   "rows": 2000,
+   "first": "2025-07-17 18:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/long-short-ratio/BTCUSDT_PERP.A/daily",
+   "rows": 2366,
+   "first": "2020-05-31 00:00",
+   "last": "2026-11-29 00:00",
+   "age_hours": 12.6,
+   "gaps": 5,
+   "missing_points": 8,
+   "first_gaps": [
+    "2021-02-19 00:00",
+    "2022-04-02 00:00",
+    "2022-04-05 00:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/long-short-ratio/ETHUSDT_PERP.A/12hour",
+   "rows": 2000,
+   "first": "2024-03-05 00:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/long-short-ratio/ETHUSDT_PERP.A/15min",
+   "rows": 2000,
+   "first": "2026-11-08 16:30",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/long-short-ratio/ETHUSDT_PERP.A/1hour",
+   "rows": 2000,
+   "first": "2026-09-07 05:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/long-short-ratio/ETHUSDT_PERP.A/2hour",
+   "rows": 2000,
+   "first": "2026-06-15 22:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/long-short-ratio/ETHUSDT_PERP.A/30min",
+   "rows": 2000,
+   "first": "2026-10-18 20:30",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/long-short-ratio/ETHUSDT_PERP.A/4hour",
+   "rows": 2000,
+   "first": "2025-12-31 08:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/long-short-ratio/ETHUSDT_PERP.A/5min",
+   "rows": 1987,
+   "first": "2026-11-22 13:40",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 13,
+   "missing_points": 13,
+   "first_gaps": [
+    "2026-11-22 15:45",
+    "2026-11-23 05:45",
+    "2026-11-23 19:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/long-short-ratio/ETHUSDT_PERP.A/6hour",
+   "rows": 2000,
+   "first": "2025-07-17 18:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/long-short-ratio/ETHUSDT_PERP.A/daily",
+   "rows": 2366,
+   "first": "2020-05-31 00:00",
+   "last": "2026-11-29 00:00",
+   "age_hours": 12.6,
+   "gaps": 5,
+   "missing_points": 8,
+   "first_gaps": [
+    "2021-02-19 00:00",
+    "2022-04-02 00:00",
+    "2022-04-05 00:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/ohlcv/BTCUSDT_PERP.A/12hour",
+   "rows": 2000,
+   "first": "2024-03-05 00:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/BTCUSDT_PERP.A/15min",
+   "rows": 2000,
+   "first": "2026-11-08 16:30",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/BTCUSDT_PERP.A/1hour",
+   "rows": 2000,
+   "first": "2026-09-07 05:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/BTCUSDT_PERP.A/1min",
+   "rows": 2000,
+   "first": "2026-11-28 02:56",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/BTCUSDT_PERP.A/2hour",
+   "rows": 2000,
+   "first": "2026-06-15 22:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/BTCUSDT_PERP.A/30min",
+   "rows": 2000,
+   "first": "2026-10-18 20:30",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/BTCUSDT_PERP.A/4hour",
+   "rows": 2000,
+   "first": "2025-12-31 08:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/BTCUSDT_PERP.A/5min",
+   "rows": 2000,
+   "first": "2026-11-22 13:40",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/BTCUSDT_PERP.A/6hour",
+   "rows": 2000,
+   "first": "2025-07-17 18:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/BTCUSDT_PERP.A/daily",
+   "rows": 2636,
+   "first": "2019-09-12 00:00",
+   "last": "2026-11-29 00:00",
+   "age_hours": 12.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/ETHUSDT_PERP.A/12hour",
+   "rows": 2000,
+   "first": "2024-03-05 00:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/ETHUSDT_PERP.A/15min",
+   "rows": 2000,
+   "first": "2026-11-08 16:30",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/ETHUSDT_PERP.A/1hour",
+   "rows": 2000,
+   "first": "2026-09-07 05:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/ETHUSDT_PERP.A/1min",
+   "rows": 2000,
+   "first": "2026-11-28 02:56",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/ETHUSDT_PERP.A/2hour",
+   "rows": 2000,
+   "first": "2026-06-15 22:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/ETHUSDT_PERP.A/30min",
+   "rows": 2000,
+   "first": "2026-10-18 20:30",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/ETHUSDT_PERP.A/4hour",
+   "rows": 2000,
+   "first": "2025-12-31 08:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/ETHUSDT_PERP.A/5min",
+   "rows": 2000,
+   "first": "2026-11-22 13:40",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/ETHUSDT_PERP.A/6hour",
+   "rows": 2000,
+   "first": "2025-07-17 18:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/ohlcv/ETHUSDT_PERP.A/daily",
+   "rows": 2537,
+   "first": "2019-12-20 00:00",
+   "last": "2026-11-29 00:00",
+   "age_hours": 12.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/BTCUSDT_PERP.A/12hour",
+   "rows": 1503,
+   "first": "2024-11-08 12:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/BTCUSDT_PERP.A/15min",
+   "rows": 1551,
+   "first": "2026-11-13 08:45",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/BTCUSDT_PERP.A/1hour",
+   "rows": 1514,
+   "first": "2026-09-27 11:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/BTCUSDT_PERP.A/1min",
+   "rows": 2000,
+   "first": "2026-11-28 02:56",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/BTCUSDT_PERP.A/2hour",
+   "rows": 1508,
+   "first": "2026-07-26 22:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/BTCUSDT_PERP.A/30min",
+   "rows": 1526,
+   "first": "2026-10-28 17:30",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/BTCUSDT_PERP.A/4hour",
+   "rows": 1505,
+   "first": "2026-03-23 20:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/BTCUSDT_PERP.A/5min",
+   "rows": 1649,
+   "first": "2026-11-23 18:55",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/BTCUSDT_PERP.A/6hour",
+   "rows": 1504,
+   "first": "2025-11-18 18:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/BTCUSDT_PERP.A/daily",
+   "rows": 1502,
+   "first": "2022-10-20 00:00",
+   "last": "2026-11-29 00:00",
+   "age_hours": 12.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/ETHUSDT_PERP.A/12hour",
+   "rows": 1503,
+   "first": "2024-11-08 12:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/ETHUSDT_PERP.A/15min",
+   "rows": 1551,
+   "first": "2026-11-13 08:45",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/ETHUSDT_PERP.A/1hour",
+   "rows": 1514,
+   "first": "2026-09-27 11:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/ETHUSDT_PERP.A/1min",
+   "rows": 2000,
+   "first": "2026-11-28 02:56",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/ETHUSDT_PERP.A/2hour",
+   "rows": 1508,
+   "first": "2026-07-26 22:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/ETHUSDT_PERP.A/30min",
+   "rows": 1526,
+   "first": "2026-10-28 17:30",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/ETHUSDT_PERP.A/4hour",
+   "rows": 1505,
+   "first": "2026-03-23 20:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/ETHUSDT_PERP.A/5min",
+   "rows": 1649,
+   "first": "2026-11-23 18:55",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/ETHUSDT_PERP.A/6hour",
+   "rows": 1504,
+   "first": "2025-11-18 18:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/open-interest/ETHUSDT_PERP.A/daily",
+   "rows": 1502,
+   "first": "2022-10-20 00:00",
+   "last": "2026-11-29 00:00",
+   "age_hours": 12.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/BTCUSDT_PERP.A/12hour",
+   "rows": 1999,
+   "first": "2024-03-05 00:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 1,
+   "missing_points": 1,
+   "first_gaps": [
+    "2026-04-23 12:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/BTCUSDT_PERP.A/15min",
+   "rows": 2000,
+   "first": "2026-11-08 16:30",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/BTCUSDT_PERP.A/1hour",
+   "rows": 2000,
+   "first": "2026-09-07 05:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/BTCUSDT_PERP.A/1min",
+   "rows": 2000,
+   "first": "2026-11-28 02:56",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/BTCUSDT_PERP.A/2hour",
+   "rows": 2000,
+   "first": "2026-06-15 22:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/BTCUSDT_PERP.A/30min",
+   "rows": 2000,
+   "first": "2026-10-18 20:30",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/BTCUSDT_PERP.A/4hour",
+   "rows": 1996,
+   "first": "2025-12-31 08:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 1,
+   "missing_points": 4,
+   "first_gaps": [
+    "2026-04-23 16:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/BTCUSDT_PERP.A/5min",
+   "rows": 2000,
+   "first": "2026-11-22 13:40",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/BTCUSDT_PERP.A/6hour",
+   "rows": 1997,
+   "first": "2025-07-17 18:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 1,
+   "missing_points": 3,
+   "first_gaps": [
+    "2026-04-23 12:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/BTCUSDT_PERP.A/daily",
+   "rows": 2229,
+   "first": "2020-10-23 00:00",
+   "last": "2026-11-29 00:00",
+   "age_hours": 12.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/ETHUSDT_PERP.A/12hour",
+   "rows": 1999,
+   "first": "2024-03-05 00:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 1,
+   "missing_points": 1,
+   "first_gaps": [
+    "2026-04-23 12:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/ETHUSDT_PERP.A/15min",
+   "rows": 2000,
+   "first": "2026-11-08 16:30",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/ETHUSDT_PERP.A/1hour",
+   "rows": 2000,
+   "first": "2026-09-07 05:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/ETHUSDT_PERP.A/1min",
+   "rows": 2000,
+   "first": "2026-11-28 02:56",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/ETHUSDT_PERP.A/2hour",
+   "rows": 2000,
+   "first": "2026-06-15 22:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/ETHUSDT_PERP.A/30min",
+   "rows": 2000,
+   "first": "2026-10-18 20:30",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/ETHUSDT_PERP.A/4hour",
+   "rows": 1996,
+   "first": "2025-12-31 08:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 1,
+   "missing_points": 4,
+   "first_gaps": [
+    "2026-04-23 16:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/ETHUSDT_PERP.A/5min",
+   "rows": 2000,
+   "first": "2026-11-22 13:40",
+   "last": "2026-11-29 12:15",
+   "age_hours": 0.3,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/ETHUSDT_PERP.A/6hour",
+   "rows": 1997,
+   "first": "2025-07-17 18:00",
+   "last": "2026-11-29 12:00",
+   "age_hours": 0.6,
+   "gaps": 1,
+   "missing_points": 3,
+   "first_gaps": [
+    "2026-04-23 12:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "coinalyze/predicted-funding-rate/ETHUSDT_PERP.A/daily",
+   "rows": 2229,
+   "first": "2020-10-23 00:00",
+   "last": "2026-11-29 00:00",
+   "age_hours": 12.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinmetrics/asset-metrics/btc/1d",
+   "rows": 6540,
+   "first": "2009-01-03 00:00",
+   "last": "2026-11-29 00:00",
+   "age_hours": 12.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "coinmetrics/asset-metrics/eth/1d",
+   "rows": 4141,
+   "first": "2015-07-30 00:00",
+   "last": "2026-11-29 00:00",
+   "age_hours": 12.6,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "probe/github/runs",
+   "rows": 2,
+   "first": "2026-11-29 00:35",
+   "last": "2026-11-29 03:49",
+   "age_hours": 8.8,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
   }
  ]
 }
