@@ -1,0 +1,97 @@
+{
+ "generated_utc": "2026-11-29 01:43",
+ "datasets": [
+  {
+   "path": "bgeometrics/btc-liquidations-1d/1d",
+   "rows": 237,
+   "first": "2026-03-01 00:00",
+   "last": "2026-11-27 00:00",
+   "age_hours": 49.7,
+   "gaps": 2,
+   "missing_points": 35,
+   "first_gaps": [
+    "2026-04-23 00:00",
+    "2026-04-27 00:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "bgeometrics/btc-ohlc/1d",
+   "rows": 1461,
+   "first": "2022-11-29 00:00",
+   "last": "2026-11-28 00:00",
+   "age_hours": 25.7,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "OK"
+  },
+  {
+   "path": "bgeometrics/fear-greed/1d",
+   "rows": 1429,
+   "first": "2022-11-29 00:00",
+   "last": "2026-11-28 00:00",
+   "age_hours": 25.7,
+   "gaps": 18,
+   "missing_points": 32,
+   "first_gaps": [
+    "2023-01-07 00:00",
+    "2023-03-10 00:00",
+    "2023-03-25 00:00"
+   ],
+   "status": "GAPS"
+  },
+  {
+   "path": "bgeometrics/funding-rate/1d",
+   "rows": 4214,
+   "first": "2022-11-29 00:00",
+   "last": "2026-11-21 16:00",
+   "age_hours": 177.7,
+   "gaps": 11,
+   "missing_points": 13,
+   "first_gaps": [
+    "2026-08-16 16:00",
+    "2026-08-30 08:00",
+    "2026-09-07 08:00"
+   ],
+   "status": "STALE"
+  },
+  {
+   "path": "bgeometrics/mvrv-zscore/1d",
+   "rows": 1455,
+   "first": "2022-11-29 00:00",
+   "last": "2026-11-22 00:00",
+   "age_hours": 169.7,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "STALE"
+  },
+  {
+   "path": "bgeometrics/mvrv/1d",
+   "rows": 1455,
+   "first": "2022-11-29 00:00",
+   "last": "2026-11-22 00:00",
+   "age_hours": 169.7,
+   "gaps": 0,
+   "missing_points": 0,
+   "first_gaps": [],
+   "status": "STALE"
+  },
+  {
+   "path": "bgeometrics/open-interest-futures/1d",
+   "rows": 1444,
+   "first": "2022-11-29 00:00",
+   "last": "2026-11-25 00:00",
+   "age_hours": 97.7,
+   "gaps": 13,
+   "missing_points": 14,
+   "first_gaps": [
+    "2024-05-11 00:00",
+    "2024-05-14 00:00",
+    "2024-05-31 00:00"
+   ],
+   "status": "STALE"
+  }
+ ]
+}
