@@ -14,6 +14,12 @@ collector.py  --  یک فایل یکپارچه برای جمع‌آوری داد
   ccdata             کندل اسپات CoinDesk Data / CryptoCompare (کلید رایگان)
   coinglass          Coinglass API رسمی و پولی (کلید لازم)
   kote               آنچین بیت‌کوین از Kote Charts (کلید رایگان؛ جریان صرافی/نهنگ، روزانه و ۵ دقیقه‌ای ۳۰ روز اخیر)
+  fred               ماکرو/M2 از FRED (کلید رایگان) — جایگزین رایگان M2 پولی BGeometrics
+  cryptoquant        دادهٔ بازار روزانه (فاندینگ/OI/لیکویدیشن/Taker) از CryptoQuant پلن Basic رایگان (۳۰ روز تاریخچه)
+  dune               خواندن نتیجهٔ Query های Dune (دستی؛ DUNE_API_KEY و DUNE_QUERY_IDS)
+  bigquery           آمار ساعتی بلوک‌های بیت‌کوین از BigQuery (GCP_SA_JSON)
+  webchart <URL>     استخراج عدد چارت‌های ECharts یک صفحهٔ وب (Playwright)
+  retry              فقط منبع‌های دارای حفرهٔ باز (data/_gaps.json) را دوباره امتحان می‌کند
   report             گزارش سلامت دادهٔ ذخیره‌شده (تعداد ردیف، آخرین زمان، حفره‌ها)
   probe              آزمون اینکه از سرور GitHub کدام سایت/صرافی در دسترس است (برای اجرای زمان‌بندی‌شده)
   probe-report       خلاصهٔ نتیجهٔ probe به تفکیک ساعت UTC
@@ -75,6 +81,43 @@ def save_state(st):
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(st, f, indent=1, sort_keys=True)
     os.replace(tmp, STATE_PATH)
+
+
+
+GAPS_PATH = os.path.join(DATA_DIR, "_gaps.json")
+
+
+def gap_load():
+    try:
+        with open(GAPS_PATH, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def _gap_save(g):
+    os.makedirs(DATA_DIR, exist_ok=True)
+    tmp = GAPS_PATH + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(g, f, indent=1, sort_keys=True, ensure_ascii=False)
+    os.replace(tmp, GAPS_PATH)
+
+
+def gap_add(source, key, detail=""):
+    """ثبت «حفره»: دریافت این دیتاست در این اجرا شکست خورد؛ اجرای retry دوباره تلاش می‌کند."""
+    g = gap_load()
+    now = datetime.now(UTC).strftime("%Y-%m-%d %H:%M")
+    e = g.get(key) or {"source": source, "first_seen": now, "attempts": 0}
+    e.update(source=source, last_seen=now, attempts=e.get("attempts", 0) + 1, detail=str(detail)[:200])
+    g[key] = e
+    _gap_save(g)
+
+
+def gap_ok(key):
+    g = gap_load()
+    if key in g:
+        del g[key]
+        _gap_save(g)
 
 
 def month_key(ms):
@@ -193,7 +236,7 @@ def _drop_proxy(px):
         _POOL.remove(px)
 
 
-def http_get(url, params=None, headers=None, tries=5, timeout=40):
+def http_get(url, params=None, headers=None, tries=6, timeout=40):
     h = dict(UA)
     h.update(headers or {})
     r = None
@@ -205,7 +248,7 @@ def http_get(url, params=None, headers=None, tries=5, timeout=40):
         except requests.RequestException as e:
             log("network error:", e)
             _drop_proxy(px)
-            time.sleep(3 * (i + 1))
+            time.sleep(min(5 * 2 ** i, 60))
             continue
         if r.status_code in (451, 403) and "binance.com" in url:
             if px:
@@ -221,7 +264,7 @@ def http_get(url, params=None, headers=None, tries=5, timeout=40):
             time.sleep(min(max(wait, 5), 300))
             continue
         if r.status_code >= 500:
-            time.sleep(3 * (i + 1))
+            time.sleep(min(5 * 2 ** i, 60))
             continue
         return r
     return r
@@ -307,7 +350,8 @@ def coinalyze(_argv=None):
                 else:
                     start = now - 2000 * sec
                 span = 1500 * sec
-                got, t0 = [], start
+                got, t0, failed = [], start, False
+                gkey = "coinalyze:%s:%s:%s" % (ep, sym, iv)
                 while t0 < now:
                     t1 = min(t0 + span, now)
                     params = {"symbols": sym, "interval": iv, "from": t0, "to": t1}
@@ -317,6 +361,8 @@ def coinalyze(_argv=None):
                     time.sleep(1.6)  # سقف ۴۰ درخواست در دقیقه
                     if r.status_code != 200:
                         log("FAIL", ep, sym, iv, r.status_code, r.text[:160])
+                        failed = True
+                        gap_add("coinalyze", gkey, "HTTP %s %s" % (r.status_code, r.text[:100]))
                         break
                     for item in r.json():
                         for h in item.get("history", []):
@@ -325,6 +371,8 @@ def coinalyze(_argv=None):
                             got.append(h)
                     t0 = t1
                 n = append_rows(base, got)
+                if not failed:
+                    gap_ok(gkey)
                 total += n
                 if n:
                     log("coinalyze", ep, sym, iv, "+%d" % n)
@@ -406,10 +454,13 @@ def vision(_argv=None):
                     break  # فایل دیروز هنوز آپلود نشده؛ بعداً دوباره
             else:
                 log("vision metrics HTTP", r.status_code, url)
+                gap_add("vision", "vision:" + sym, "HTTP %s %s" % (r.status_code, cur))
                 break
             cur += timedelta(days=1)
             st[key] = cur.isoformat()
             time.sleep(0.15)
+        if "vision:" + sym in gap_load() and n_req and cur > end - timedelta(days=1):
+            gap_ok("vision:" + sym)
         log("vision metrics", sym, "requests=%d new_rows=%d next=%s" % (n_req, added, st.get(key)))
         save_state(st)
         # --- fundingRate ماهانه ---
@@ -470,6 +521,7 @@ def binance(_argv=None):
                                       "startTime": start, "endTime": end})
                         if r.status_code != 200:
                             log("FAIL", ds, sym, p, r.status_code, r.text[:160])
+                            gap_add("binance", "binance:%s:%s:%s" % (ds, sym, p), "HTTP %s" % r.status_code)
                             break
                         rows = r.json()
                         for d in rows:
@@ -488,6 +540,7 @@ def binance(_argv=None):
                 r = safe_get(FAPI + "/fapi/v1/fundingRate", {"symbol": sym, "startTime": start, "limit": 1000})
                 if r.status_code != 200:
                     log("FAIL fundingRate", sym, r.status_code, r.text[:160])
+                    gap_add("binance", "binance:fundingRate:" + sym, "HTTP %s" % r.status_code)
                     break
                 rows = r.json()
                 if not rows:
@@ -502,6 +555,7 @@ def binance(_argv=None):
             log("binance fundingRate", sym, "+%d" % added)
     except Blocked as e:
         log("BLOCKED:", e)
+        gap_add("binance", "binance:blocked", str(e))
         log("راه‌حل: اجرای این مرحله روی VPS/کامپیوتر خودتان یا self-hosted runner، یا استفاده از حالت vision/coinalyze")
 
 
@@ -637,6 +691,7 @@ def coinmetrics(_argv=None):
                 time.sleep(0.7)  # سقف: ۱۰ درخواست در ۶ ثانیه برای هر IP
                 if r.status_code != 200:
                     log("FAIL coinmetrics", asset, r.status_code, r.text[:160])
+                    gap_add("coinmetrics", "coinmetrics:" + asset, "HTTP %s" % r.status_code)
                     break
                 j = r.json()
                 for row in j.get("data", []):
@@ -696,6 +751,7 @@ def bgeometrics(_argv=None):
             break
         if r.status_code != 200:
             log("FAIL bgeometrics", ep, r.status_code, r.text[:160])
+            gap_add("bgeometrics", "bgeometrics:" + ep, "HTTP %s" % r.status_code)
         else:
             rows = []
             for d in r.json():
@@ -795,6 +851,7 @@ def coinglass(_argv=None):
                 time.sleep(2.2)  # پلن Hobbyist: ۳۰ درخواست در دقیقه
                 if r.status_code != 200:
                     log("FAIL coinglass", sym, iv, r.status_code, r.text[:160])
+                    gap_add("coinglass", "coinglass:%s:%s" % (sym, iv), "HTTP %s" % r.status_code)
                     break
                 j = r.json()
                 if str(j.get("code")) != "0":
@@ -852,7 +909,10 @@ def report(_argv=None):
                     if len(first_gaps) < 3:
                         first_gaps.append(fmt_ms(a))
         age_h = (now_ms - ts[-1]) / 3600000.0
-        status = "STALE" if age_h > stale_h else ("GAPS" if gaps else "OK")
+        top = os.path.relpath(root, DATA_DIR).split(os.sep)[0]
+        limit_h = {"bgeometrics": 24 * 10, "fred": 24 * 45, "dune": 1e9, "web": 1e9, "probe": 1e9,
+                   "binance_ws": 24 * 3}.get(top, stale_h)
+        status = "STALE" if age_h > limit_h else ("GAPS" if gaps else "OK")
         out.append({"path": os.path.relpath(root, DATA_DIR), "rows": len(ts), "first": fmt_ms(ts[0]),
                     "last": fmt_ms(ts[-1]), "age_hours": round(age_h, 1), "gaps": gaps,
                     "missing_points": missing, "first_gaps": first_gaps, "status": status})
@@ -868,10 +928,17 @@ def report(_argv=None):
     print("\ndatasets: %d | OK: %d | GAPS: %d | STALE: %d" % (
         len(out), sum(o["status"] == "OK" for o in out), sum(o["status"] == "GAPS" for o in out),
         sum(o["status"] == "STALE" for o in out)))
+    gaps = gap_load()
+    gtxt = ""
+    if gaps:
+        gtxt = "\n\nopen gaps (%d):\n" % len(gaps) + "\n".join(
+            "- %s | attempts=%s | first=%s | last=%s | %s" % (k, v.get("attempts"), v.get("first_seen"), v.get("last_seen"), v.get("detail"))
+            for k, v in sorted(gaps.items()))
+        print(gtxt)
     sp = os.environ.get("GITHUB_STEP_SUMMARY")
     if sp:
         with open(sp, "a", encoding="utf-8") as f:
-            f.write("## Data report (UTC %s)\n\n%s\n" % (fmt_ms(now_ms), text))
+            f.write("## Data report (UTC %s)\n\n%s\n%s\n" % (fmt_ms(now_ms), text, gtxt))
 
 
 
@@ -921,7 +988,9 @@ def kote(_argv=None):
     code, cat = _kote_get("/api/v1/public/charts", key)
     if code != 200:
         log("FAIL kote catalog", code, cat)
+        gap_add("kote", "kote:catalog", "HTTP %s" % code)
         return
+    gap_ok("kote:catalog")
     os.makedirs(os.path.join(DATA_DIR, "kote"), exist_ok=True)
     with open(os.path.join(DATA_DIR, "kote", "_catalog.json"), "w", encoding="utf-8") as f:
         json.dump(cat, f)
@@ -950,7 +1019,9 @@ def kote(_argv=None):
             time.sleep(0.4)  # سقف: ۳ درخواست در ثانیه
             if code != 200:
                 log("FAIL kote", cid, gran, code, j)
+                gap_add("kote", "kote:%s:%s" % (cid, gran), "HTTP %s" % code)
                 continue
+            gap_ok("kote:%s:%s" % (cid, gran))
             rows = []
             for d in (j.get("series") or []) if isinstance(j, dict) else []:
                 if not isinstance(d, dict) or d.get("partial") or "t" not in d:
@@ -1102,6 +1173,239 @@ def webprobe(argv):
             f.write("## webprobe\n\n```\n%s\n```\n" % text)
 
 
+
+# --------------------------------------------------------------- FRED (M2 و ماکرو، رایگان)
+FRED = "https://api.stlouisfed.org/fred/series/observations"
+
+
+def fred(_argv=None):
+    key = os.environ.get("FRED_API_KEY")
+    if not key:
+        log("FRED_API_KEY تنظیم نشده؛ fred رد شد (کلید رایگان: https://fred.stlouisfed.org/docs/api/api_key.html)")
+        return
+    for sid in env_list("FRED_SERIES", "M2SL,WM2NS,WALCL"):
+        base = os.path.join(DATA_DIR, "fred", sid, "obs")
+        lt = last_ts(base)
+        params = {"series_id": sid, "api_key": key, "file_type": "json"}
+        if lt:
+            params["observation_start"] = (datetime.fromtimestamp(lt / 1000, UTC) - timedelta(days=7)).strftime("%Y-%m-%d")
+        r = safe_get(FRED, params)
+        time.sleep(0.6)
+        if r.status_code != 200:
+            log("FAIL fred", sid, r.status_code, r.text[:120])
+            gap_add("fred", "fred:" + sid, "HTTP %s" % r.status_code)
+            continue
+        rows = []
+        for o in r.json().get("observations", []):
+            try:
+                rows.append({"t": any_to_ms(o["date"]), "value": float(o["value"])})
+            except (ValueError, KeyError):
+                continue  # "." = مقدار ناموجود
+        n = append_rows(base, rows)
+        gap_ok("fred:" + sid)
+        log("fred", sid, "+%d" % n)
+
+
+# ------------------------------------------------------- CryptoQuant (پلن Basic رایگان)
+CQ = "https://api.cryptoquant.com"
+
+
+def cryptoquant(_argv=None):
+    key = os.environ.get("CQ_API_KEY")
+    if not key:
+        log("CQ_API_KEY تنظیم نشده؛ cryptoquant رد شد")
+        return
+    assets = env_list("CQ_ASSETS", "btc,eth")
+    metrics = env_list("CQ_METRICS", "market-data/funding-rates,market-data/liquidations,market-data/open-interest,"
+                       "market-data/taker-buy-sell-stats,market-data/price-ohlcv")
+    exchanges = env_list("CQ_EXCHANGES", "binance,bybit,okx")
+    for asset in assets:
+        for m in metrics:
+            needs_ex = not m.endswith(("price-ohlcv", "capitalization"))
+            for ex in (exchanges if needs_ex else [None]):
+                params = {"window": "day", "limit": 100}
+                if ex:
+                    params["exchange"] = ex
+                gkey = "cryptoquant:%s:%s:%s" % (asset, m, ex)
+                r = safe_get("%s/v1/%s/%s" % (CQ, asset, m), params, {"Authorization": "Bearer " + key})
+                time.sleep(6.5)  # سقف Basic: ۱۰ درخواست در دقیقه
+                if r.status_code != 200:
+                    log("FAIL cryptoquant", asset, m, ex, r.status_code, r.text[:120])
+                    gap_add("cryptoquant", gkey, "HTTP %s" % r.status_code)
+                    continue
+                data = ((r.json().get("result") or {}).get("data")) or []
+                rows = []
+                for d in data:
+                    tk = next((k for k in ("datetime", "date", "start_time", "time") if k in d), None)
+                    if tk:
+                        d = dict(d)
+                        try:
+                            d["t"] = any_to_ms(d[tk])
+                            rows.append(d)
+                        except Exception:
+                            pass
+                base = os.path.join(DATA_DIR, "cryptoquant", asset, m.replace("/", "_"), ex or "all", "day")
+                n = append_rows(base, rows)
+                gap_ok(gkey)
+                if n:
+                    log("cryptoquant", asset, m, ex, "+%d" % n)
+
+
+# ---------------------------------------------------------------------- Dune (دستی)
+def dune(_argv=None):
+    key = os.environ.get("DUNE_API_KEY")
+    qids = env_list("DUNE_QUERY_IDS", "")
+    if not key or not qids:
+        log("DUNE_API_KEY و DUNE_QUERY_IDS لازم است؛ dune رد شد")
+        return
+    for qid in qids:
+        offset, rows_all = 0, []
+        while True:
+            r = safe_get("https://api.dune.com/api/v1/query/%s/results" % qid,
+                         {"limit": 1000, "offset": offset}, {"X-Dune-API-Key": key})
+            if r.status_code != 200:
+                log("FAIL dune", qid, r.status_code, r.text[:160])
+                gap_add("dune", "dune:" + qid, "HTTP %s" % r.status_code)
+                break
+            j = r.json()
+            rows = (j.get("result") or {}).get("rows") or []
+            rows_all += rows
+            nxt = j.get("next_offset")
+            if nxt is None or not rows:
+                gap_ok("dune:" + qid)
+                break
+            offset = nxt
+        stamp = int(time.time() * 1000)
+        base = os.path.join(DATA_DIR, "dune", qid, "snapshot")
+        n = append_rows(base, [{"t": stamp, "row": r_} for r_ in rows_all], dedupe=False)
+        log("dune", qid, "+%d rows (snapshot)" % n)
+
+
+# ----------------------------------------------------- Google BigQuery (دادهٔ عمومی بلاک‌چین)
+BQ_SQL = """
+SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(timestamp, HOUR)) AS t, COUNT(*) AS blocks,
+       SUM(transaction_count) AS tx_count, SUM(size) AS bytes
+FROM `bigquery-public-data.crypto_bitcoin.blocks`
+WHERE timestamp >= TIMESTAMP_MILLIS(@since) AND timestamp < TIMESTAMP_TRUNC(CURRENT_TIMESTAMP(), HOUR)
+GROUP BY t ORDER BY t
+"""
+
+
+def bigquery(_argv=None):
+    sa = os.environ.get("GCP_SA_JSON")
+    if not sa:
+        log("GCP_SA_JSON (کلید Service Account) تنظیم نشده؛ bigquery رد شد")
+        return
+    try:
+        from google.cloud import bigquery as bq
+        from google.oauth2 import service_account
+    except ImportError:
+        log("pip install google-cloud-bigquery")
+        return
+    creds = service_account.Credentials.from_service_account_info(json.loads(sa))
+    client = bq.Client(credentials=creds, project=creds.project_id)
+    base = os.path.join(DATA_DIR, "bigquery", "crypto_bitcoin_blocks", "1h")
+    lt = last_ts(base)
+    cfg = bq.QueryJobConfig(query_parameters=[bq.ScalarQueryParameter("since", "INT64", lt + 3600000 if lt else 0)])
+    try:
+        rows = [dict(r) for r in client.query(os.environ.get("BQ_SQL") or BQ_SQL, job_config=cfg).result()]
+    except Exception as e:
+        log("FAIL bigquery", repr(e)[:200])
+        gap_add("bigquery", "bigquery:blocks", repr(e))
+        return
+    for r in rows:
+        r["t"] = int(r["t"])
+    n = append_rows(base, rows)
+    gap_ok("bigquery:blocks")
+    log("bigquery +%d" % n)
+
+
+# --------------------------------- خواندن عددهای چارت ECharts از یک صفحهٔ وب (webchart)
+WEBCHART_JS = """() => {
+  if (!window.echarts) return {error: 'echarts not found', highcharts: typeof window.Highcharts !== 'undefined'};
+  const out = [], seen = new Set();
+  document.querySelectorAll('div,canvas').forEach(el => { try {
+    const inst = window.echarts.getInstanceByDom(el);
+    if (inst && !seen.has(inst)) { seen.add(inst); const o = inst.getOption();
+      out.push({title: (o.title && o.title[0] && o.title[0].text) || '',
+                x: (o.xAxis && o.xAxis[0] && o.xAxis[0].data) || null,
+                series: (o.series || []).map(s => ({name: s.name || '', type: s.type || '', data: s.data || []}))}); }
+  } catch (e) {} });
+  return {charts: out};
+}"""
+
+
+def _slug(s):
+    import re
+    return re.sub(r"[^A-Za-z0-9._-]+", "_", str(s)).strip("_")[:60] or "x"
+
+
+def webchart(argv):
+    if not argv:
+        print("usage: python collector.py webchart <URL>")
+        return
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        log("pip install playwright && playwright install --with-deps chromium")
+        return
+    url = argv[0]
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        pg = b.new_page(viewport={"width": 1400, "height": 900})
+        pg.goto(url, wait_until="networkidle", timeout=90000)
+        pg.wait_for_timeout(10000)
+        info = pg.evaluate(WEBCHART_JS)
+        b.close()
+    if not isinstance(info, dict) or "charts" not in info:
+        log("webchart:", info)
+        return
+    site = _slug(url.split("://", 1)[-1])
+    total = 0
+    for ci, ch in enumerate(info["charts"]):
+        xs = ch.get("x")
+        for s in ch.get("series", []):
+            rows = []
+            for i, d in enumerate(s.get("data", [])):
+                if isinstance(d, dict) and "value" in d:
+                    d = d["value"]
+                try:
+                    if isinstance(d, (list, tuple)) and len(d) >= 2:
+                        t, v = any_to_ms(d[0]), d[1:] if len(d) > 2 else d[1]
+                    elif xs and i < len(xs):
+                        t, v = any_to_ms(xs[i]), d
+                    else:
+                        continue
+                except Exception:
+                    continue
+                rows.append({"t": t, "v": v})
+            base = os.path.join(DATA_DIR, "web", site, "c%d_%s" % (ci, _slug(ch.get("title"))), _slug(s.get("name") or s.get("type")))
+            n = append_rows(base, rows)
+            total += n
+            log("webchart", site, ci, s.get("name"), "points=%d new=%d" % (len(rows), n))
+    if total == 0:  # چیزی قابل‌خواندن نبود؛ نمونهٔ خام را برای بررسی نگه دار
+        os.makedirs(os.path.join(DATA_DIR, "web", site), exist_ok=True)
+        raw = os.path.join(DATA_DIR, "web", site, "raw_%s.json" % datetime.now(UTC).strftime("%Y%m%d_%H%M"))
+        with open(raw, "w", encoding="utf-8") as f:
+            json.dump(info, f)
+        log("webchart: نقطهٔ قابل‌تفسیر پیدا نشد؛ نمونهٔ خام ذخیره شد:", raw)
+
+
+# --------------------------------------------------------------------- retry
+def retry(_argv=None):
+    """فقط منبع‌هایی را دوباره اجرا می‌کند که در data/_gaps.json حفرهٔ باز دارند."""
+    g = gap_load()
+    srcs = sorted({v.get("source") for v in g.values()})
+    if not srcs:
+        log("retry: حفرهٔ بازی وجود ندارد")
+        return
+    log("retry: %d حفرهٔ باز، منبع‌ها: %s" % (len(g), ", ".join(srcs)))
+    fns = {"coinalyze": coinalyze, "vision": vision, "binance": binance, "coinmetrics": coinmetrics, "kote": kote,
+           "bgeometrics": bgeometrics, "ccdata": ccdata, "coinglass": coinglass, "fred": fred,
+           "cryptoquant": cryptoquant, "dune": dune, "bigquery": bigquery}
+    _run_list([fns[s] for s in srcs if s in fns] + [report])
+
+
 # ----------------------------------------------------------------------- main
 def _run_list(fns):
     for fn in fns:
@@ -1113,17 +1417,18 @@ def _run_list(fns):
 
 def run_daily(_argv=None):
     """مراحل روزانه (سریع): coinalyze + vision + binance + coinmetrics + kote + گزارش."""
-    _run_list((coinalyze, vision, binance, coinmetrics, kote, ccdata, report))
+    _run_list((coinalyze, vision, binance, coinmetrics, kote, fred, cryptoquant, ccdata, bigquery, report))
 
 
 def run_all(_argv=None):
-    _run_list((coinalyze, vision, binance, coinmetrics, kote, bgeometrics, ccdata, report))
+    _run_list((coinalyze, vision, binance, coinmetrics, kote, bgeometrics, fred, cryptoquant, ccdata, bigquery, report))
 
 
 MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision": vision,
          "binance": binance, "liq": liq, "coinmetrics": coinmetrics, "bgeometrics": bgeometrics,
          "ccdata": ccdata, "coinglass": coinglass, "kote": kote, "report": report,
-         "probe": probe, "probe-report": probe_report, "webprobe": webprobe,
+         "probe": probe, "probe-report": probe_report, "webprobe": webprobe, "webchart": webchart,
+         "fred": fred, "cryptoquant": cryptoquant, "dune": dune, "bigquery": bigquery, "retry": retry,
          "daily": run_daily, "all": run_all}
 
 if __name__ == "__main__":
