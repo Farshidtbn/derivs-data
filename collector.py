@@ -14,6 +14,8 @@ collector.py  --  یک فایل یکپارچه برای جمع‌آوری داد
   ccdata             کندل اسپات CoinDesk Data / CryptoCompare (کلید رایگان)
   coinglass          Coinglass API رسمی و پولی (کلید لازم)
   kote               آنچین بیت‌کوین از Kote Charts (کلید رایگان؛ جریان صرافی/نهنگ، روزانه و ۵ دقیقه‌ای ۳۰ روز اخیر)
+  mempool            دادهٔ هر بلوک بیت‌کوین (کارمزد، اندازه، تراکنش، استخر) از mempool.space + عکس لحظه‌ای mempool
+  defillama          Stablecoin و TVL زنجیره‌ها از DefiLlama (رایگان، بدون کلید)
   fred               ماکرو/M2 از FRED (کلید رایگان) — جایگزین رایگان M2 پولی BGeometrics
   cryptoquant        دادهٔ بازار روزانه (فاندینگ/OI/لیکویدیشن/Taker) از CryptoQuant پلن Basic رایگان (۳۰ روز تاریخچه)
   dune               خواندن نتیجهٔ Query های Dune (دستی؛ DUNE_API_KEY و DUNE_QUERY_IDS)
@@ -41,7 +43,9 @@ collector.py  --  یک فایل یکپارچه برای جمع‌آوری داد
   CCDATA_API_KEY, CC_MARKET=binance, CC_INSTRUMENTS="BTC-USDT,ETH-USDT", CC_UNITS="days,hours,minutes"
   COINGLASS_API_KEY, COINGLASS_SYMBOLS="BTC,ETH", COINGLASS_INTERVALS="4h,6h,8h,12h,1d", COINGLASS_EXCHANGES="Binance,OKX,Bybit"
   LIQ_DURATION (ثانیه؛ 0 = بی‌نهایت), LIQ_SYMBOLS
-  PROXY_URL / PROXY_LIST (با کاما) / PROXY_LIST_URL (فایل متنی، هر خط یک پروکسی): فقط برای fapi/fstream Binance؛ سالم‌ها خودکار آزموده می‌شوند   REPORT_STALE_HOURS=60   DATA_DIR=data
+  پروکسی (فقط برای fapi/fstream Binance؛ اول مستقیم، اگر ۴۵۱/۴۰۳ شد خودکار از فهرست‌های عمومی پروکسی می‌آزماید):
+    PROXY_URL / PROXY_LIST / PROXY_LIST_URL (اختیاری؛ فهرست خودتان)، PROXY_FALLBACK=0 (خاموش)، PROXY_ALWAYS=1
+  MEMPOOL_START_HEIGHT=630000 (≈ می ۲۰۲۰)، MEMPOOL_MAX_CALLS=1500   DL_CHAINS="Ethereum,Solana,Tron,BSC,Arbitrum,Base"   REPORT_STALE_HOURS=60   DATA_DIR=data
 
 نیازمندی‌ها: pip install requests websockets
 """
@@ -177,22 +181,31 @@ class Blocked(Exception):
 
 PROXY = os.environ.get("PROXY_URL", "").strip()
 PROXY_HOSTS = env_list("PROXY_HOSTS", "fapi.binance.com,fstream.binance.com")
-_POOL = None  # None = هنوز ساخته نشده
+PROXY_FALLBACK = os.environ.get("PROXY_FALLBACK", "1") != "0"   # اگر Binance مستقیم بلاک بود، پروکسی را امتحان کن
+PROXY_ALWAYS = os.environ.get("PROXY_ALWAYS", "0") == "1"       # از همان اول فقط با پروکسی
+DEFAULT_PROXY_LISTS = [
+    "https://cdn.jsdelivr.net/gh/proxyscrape/free-proxy-list@main/proxies/protocols/http/data.txt",
+    "https://cdn.jsdelivr.net/gh/proxifly/free-proxy-list@main/proxies/protocols/http/data.txt",
+]
+_POOL = None      # None = هنوز ساخته نشده
+_USE_PROXY = False  # بعد از اولین ۴۵۱/۴۰۳ روشن می‌شود
 
 
 def _build_pool():
     """پروکسی‌های خودتان (PROXY_URL / PROXY_LIST / PROXY_LIST_URL) را می‌آزماید و فقط سالم‌ها را نگه می‌دارد."""
     cands = [PROXY] if PROXY else []
     cands += env_list("PROXY_LIST", "")
-    purl = os.environ.get("PROXY_LIST_URL", "").strip()
-    if purl:
+    urls = env_list("PROXY_LIST_URL", "")
+    if not cands and not urls and os.environ.get("PROXY_DEFAULT", "1") != "0":
+        urls = list(DEFAULT_PROXY_LISTS)
+    for purl in urls:
         try:
             for ln in requests.get(purl, timeout=30, headers=UA).text.splitlines():
                 ln = ln.strip()
                 if ln and not ln.startswith("#"):
                     cands.append(ln)
         except Exception as e:
-            log("PROXY_LIST_URL error:", e)
+            log("proxy list error:", purl, e)
     cands = [c if "://" in c else "http://" + c for c in cands]
     seen, uniq = set(), []
     for c in cands:
@@ -201,7 +214,7 @@ def _build_pool():
             uniq.append(c)
     first, rest = uniq[:1], uniq[1:]
     random.shuffle(rest)
-    uniq = (first + rest)[:int(os.environ.get("PROXY_TEST_MAX", "80"))]
+    uniq = (first + rest)[:int(os.environ.get("PROXY_TEST_MAX", "400"))]
 
     def test(p):
         try:
@@ -214,7 +227,7 @@ def _build_pool():
             pass
         return None
 
-    with ThreadPoolExecutor(20) as ex:
+    with ThreadPoolExecutor(50) as ex:
         ok = [p for p in ex.map(test, uniq) if p]
     log("proxy pool: %d/%d usable" % (len(ok), len(uniq)))
     return ok[:int(os.environ.get("PROXY_KEEP", "10"))]
@@ -224,7 +237,7 @@ def _proxy_for(url):
     global _POOL
     if not any(h in url for h in PROXY_HOSTS):
         return None
-    if not (PROXY or os.environ.get("PROXY_LIST") or os.environ.get("PROXY_LIST_URL")):
+    if not (_USE_PROXY or PROXY_ALWAYS):
         return None
     if _POOL is None:
         _POOL = _build_pool()
@@ -237,6 +250,7 @@ def _drop_proxy(px):
 
 
 def http_get(url, params=None, headers=None, tries=6, timeout=40):
+    global _USE_PROXY
     h = dict(UA)
     h.update(headers or {})
     r = None
@@ -253,6 +267,10 @@ def http_get(url, params=None, headers=None, tries=6, timeout=40):
         if r.status_code in (451, 403) and "binance.com" in url:
             if px:
                 _drop_proxy(px)
+                continue
+            if PROXY_FALLBACK and not _USE_PROXY:
+                _USE_PROXY = True
+                log("Binance مستقیم بلاک است (HTTP %s)؛ تلاش با پروکسی..." % r.status_code)
                 continue
             raise Blocked("HTTP %s from %s (احتمالاً IP آمریکا/محدودیت منطقه‌ای)" % (r.status_code, url))
         if r.status_code in (418, 429):
@@ -560,6 +578,20 @@ def binance(_argv=None):
 
 
 # --------------------------------------------------- لیکویدیشن زنده (WebSocket)
+def _ws_kwargs(url):
+    px = _proxy_for(url)
+    if not px:
+        return {}
+    try:
+        import websockets
+        if int(websockets.__version__.split(".")[0]) >= 15:
+            return {"proxy": px}  # برای SOCKS: pip install python-socks
+    except Exception:
+        pass
+    log("برای پروکسی وب‌سوکت: pip install -U websockets (نسخهٔ 15 به بالا)")
+    return {}
+
+
 async def _liq_main(duration):
     try:
         import websockets
@@ -568,16 +600,7 @@ async def _liq_main(duration):
         return
     syms = set(s.upper() for s in env_list("LIQ_SYMBOLS", ""))
     url = "wss://fstream.binance.com/ws/!forceOrder@arr"
-    wskw = {}
-    px = _proxy_for(url)
-    if px:
-        try:
-            if int(websockets.__version__.split(".")[0]) >= 15:
-                wskw["proxy"] = px  # برای SOCKS: pip install python-socks
-            else:
-                log("برای پروکسی وب‌سوکت: pip install -U websockets (نسخهٔ 15 به بالا)")
-        except Exception:
-            pass
+    global _USE_PROXY
     deadline = time.time() + duration if duration > 0 else None
     base = os.path.join(DATA_DIR, "binance_ws", "liquidations", "ALL", "event")
     buf, last_flush, backoff, total = [], time.time(), 2, 0
@@ -591,7 +614,7 @@ async def _liq_main(duration):
     try:
         while deadline is None or time.time() < deadline:
             try:
-                async with websockets.connect(url, ping_interval=20, ping_timeout=20, **wskw) as ws:
+                async with websockets.connect(url, ping_interval=20, ping_timeout=20, **_ws_kwargs(url)) as ws:
                     log("liq websocket connected")
                     backoff = 2
                     while deadline is None or time.time() < deadline:
@@ -616,6 +639,9 @@ async def _liq_main(duration):
                             last_flush = time.time()
             except Exception as e:
                 flush()
+                if ("451" in repr(e) or "403" in repr(e)) and PROXY_FALLBACK and not _USE_PROXY:
+                    _USE_PROXY = True
+                    log("وب‌سوکت مستقیم بلاک است؛ تلاش با پروکسی...")
                 log("liq error:", repr(e), "-> reconnect in", backoff, "s")
                 await asyncio.sleep(backoff)
                 backoff = min(backoff * 2, 60)
@@ -1402,8 +1428,103 @@ def retry(_argv=None):
     log("retry: %d حفرهٔ باز، منبع‌ها: %s" % (len(g), ", ".join(srcs)))
     fns = {"coinalyze": coinalyze, "vision": vision, "binance": binance, "coinmetrics": coinmetrics, "kote": kote,
            "bgeometrics": bgeometrics, "ccdata": ccdata, "coinglass": coinglass, "fred": fred,
-           "cryptoquant": cryptoquant, "dune": dune, "bigquery": bigquery}
+           "cryptoquant": cryptoquant, "dune": dune, "bigquery": bigquery, "defillama": defillama, "mempool": mempool}
     _run_list([fns[s] for s in srcs if s in fns] + [report])
+
+
+
+# ------------------------------------------------- mempool.space (دادهٔ هر بلوک بیت‌کوین)
+MP = "https://mempool.space/api"
+
+
+def mempool(_argv=None):
+    st = load_state()
+    max_calls = int(os.environ.get("MEMPOOL_MAX_CALLS", "1500"))
+    r = safe_get(MP + "/blocks/tip/height")
+    if r.status_code != 200:
+        log("FAIL mempool tip", r.status_code, r.text[:120])
+        gap_add("mempool", "mempool:tip", "HTTP %s" % r.status_code)
+        return
+    safe_tip = int(r.text.strip()) - 6  # بلوک‌های خیلی تازه ممکن است reorg شوند
+    cur = int(st.get("mempool_next_height", os.environ.get("MEMPOOL_START_HEIGHT", "630000")))
+    base = os.path.join(DATA_DIR, "mempool", "blocks", "BTC", "block")
+    calls = added = 0
+    ok = True
+    while cur <= safe_tip and calls < max_calls:
+        top = min(cur + 14, safe_tip)
+        r = safe_get("%s/v1/blocks/%d" % (MP, top))
+        calls += 1
+        time.sleep(1.0)
+        if r.status_code != 200:
+            log("FAIL mempool blocks", top, r.status_code, r.text[:120])
+            gap_add("mempool", "mempool:blocks", "HTTP %s at height %d" % (r.status_code, top))
+            ok = False
+            break
+        blocks = [b for b in r.json() if isinstance(b, dict) and b.get("height", -1) >= cur]
+        if not blocks:
+            break
+        rows = []
+        for b in blocks:
+            ex = b.get("extras") or {}
+            rows.append({"t": int(b["timestamp"]) * 1000, "height": b["height"], "tx_count": b.get("tx_count"),
+                         "size": b.get("size"), "weight": b.get("weight"), "difficulty": b.get("difficulty"),
+                         "total_fees": ex.get("totalFees"), "median_fee": ex.get("medianFee"),
+                         "avg_fee": ex.get("avgFee"), "avg_fee_rate": ex.get("avgFeeRate"),
+                         "reward": ex.get("reward"), "total_inputs": ex.get("totalInputs"),
+                         "total_outputs": ex.get("totalOutputs"), "pool": (ex.get("pool") or {}).get("slug")})
+        added += append_rows(base, rows, dedupe=False)
+        cur = max(b["height"] for b in blocks) + 1
+        st["mempool_next_height"] = cur
+        if calls % 20 == 0:
+            save_state(st)
+    save_state(st)
+    if ok:
+        gap_ok("mempool:blocks")
+        gap_ok("mempool:tip")
+    log("mempool blocks +%d, next height %d, tip %d, calls %d" % (added, cur, safe_tip + 6, calls))
+    # عکس لحظه‌ای از mempool و کارمزد پیشنهادی
+    r1, r2 = safe_get(MP + "/mempool"), safe_get(MP + "/v1/fees/recommended")
+    if r1.status_code == 200:
+        snap = {"t": int(time.time() * 1000), "count": r1.json().get("count"), "vsize": r1.json().get("vsize"),
+                "total_fee": r1.json().get("total_fee"), "fees": r2.json() if r2.status_code == 200 else None}
+        append_rows(os.path.join(DATA_DIR, "mempool", "snapshot", "BTC", "snap"), [snap], dedupe=False)
+
+
+# -------------------------------------------------------------- DefiLlama (رایگان، بدون کلید)
+def defillama(_argv=None):
+    chains = env_list("DL_CHAINS", "Ethereum,Solana,Tron,BSC,Arbitrum,Base")
+    sets = [("stablecoins_total", "https://stablecoins.llama.fi/stablecoincharts/all"),
+            ("tvl_all", "https://api.llama.fi/v2/historicalChainTvl")]
+    sets += [("tvl_" + c, "https://api.llama.fi/v2/historicalChainTvl/" + c) for c in chains]
+    for name, url in sets:
+        r = safe_get(url)
+        time.sleep(0.6)
+        if r.status_code != 200:
+            log("FAIL defillama", name, r.status_code, r.text[:120])
+            gap_add("defillama", "defillama:" + name, "HTTP %s" % r.status_code)
+            continue
+        rows = []
+        for d in r.json():
+            if isinstance(d, dict) and "date" in d:
+                d = dict(d)
+                try:
+                    d["t"] = int(float(d["date"])) * 1000
+                    rows.append(d)
+                except ValueError:
+                    pass
+        n = append_rows(os.path.join(DATA_DIR, "defillama", name, "1d"), rows)
+        gap_ok("defillama:" + name)
+        log("defillama", name, "+%d" % n)
+
+
+def probe_count(_argv=None):
+    base = os.path.join(DATA_DIR, "probe", "github", "runs")
+    n = 0
+    if os.path.isdir(base):
+        for fn in os.listdir(base):
+            with open(os.path.join(base, fn), encoding="utf-8") as f:
+                n += sum(1 for x in f if x.strip())
+    print(n)
 
 
 # ----------------------------------------------------------------------- main
@@ -1417,11 +1538,11 @@ def _run_list(fns):
 
 def run_daily(_argv=None):
     """مراحل روزانه (سریع): coinalyze + vision + binance + coinmetrics + kote + گزارش."""
-    _run_list((coinalyze, vision, binance, coinmetrics, kote, fred, cryptoquant, ccdata, bigquery, report))
+    _run_list((coinalyze, vision, binance, coinmetrics, kote, fred, cryptoquant, defillama, mempool, ccdata, bigquery, report))
 
 
 def run_all(_argv=None):
-    _run_list((coinalyze, vision, binance, coinmetrics, kote, bgeometrics, fred, cryptoquant, ccdata, bigquery, report))
+    _run_list((coinalyze, vision, binance, coinmetrics, kote, bgeometrics, fred, cryptoquant, defillama, mempool, ccdata, bigquery, report))
 
 
 MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision": vision,
@@ -1429,6 +1550,7 @@ MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision
          "ccdata": ccdata, "coinglass": coinglass, "kote": kote, "report": report,
          "probe": probe, "probe-report": probe_report, "webprobe": webprobe, "webchart": webchart,
          "fred": fred, "cryptoquant": cryptoquant, "dune": dune, "bigquery": bigquery, "retry": retry,
+         "mempool": mempool, "defillama": defillama, "probe-count": probe_count,
          "daily": run_daily, "all": run_all}
 
 if __name__ == "__main__":
