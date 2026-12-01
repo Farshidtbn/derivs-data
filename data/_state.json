@@ -1,7 +1,7 @@
 {
  "bg_cursor": 28,
- "vision_funding:BTCUSDT": "2026-11-01",
- "vision_funding:ETHUSDT": "2026-11-01",
- "vision_metrics:BTCUSDT": "2026-07-28",
- "vision_metrics:ETHUSDT": "2026-07-28"
+ "vision_funding:BTCUSDT": "2026-12-01",
+ "vision_funding:ETHUSDT": "2026-12-01",
+ "vision_metrics:BTCUSDT": "2026-11-30",
+ "vision_metrics:ETHUSDT": "2026-11-30"
 }
