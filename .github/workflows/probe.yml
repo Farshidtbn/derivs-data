@@ -9,6 +9,8 @@ on:
 
 permissions:
   contents: write
+  issues: write
+  actions: write
 
 concurrency:
   group: probe
@@ -37,3 +39,15 @@ jobs:
             git pull --rebase && git push && break
             sleep 5
           done
+
+      - name: finish after 48h (issue + disable)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          N=$(python collector.py probe-count)
+          echo "probe rows = $N"
+          if [ "$N" -ge 96 ]; then
+            python collector.py probe-report > probe_report.md
+            gh issue create --title "Probe report (48h) — Binance از GitHub" --body-file probe_report.md || true
+            gh workflow disable probe.yml || true
+          fi
