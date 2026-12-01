@@ -2,13 +2,17 @@
 name: derivs-data
 
 on:
+  push:
+    paths:
+      - "run-mode.txt"          # از گوشی: این فایل را ویرایش و Commit کنید تا اجرا شود
   schedule:
     - cron: "23 3,15 * * *"     # روزی دو بار: mode = daily
     - cron: "41 5,17 * * *"     # روزی دو بار: mode = bgeometrics (هر بار ~۴۷ دقیقه؛ سقف رایگان ۱۵ درخواست در روز)
+    - cron: "13 */3 * * *"      # هر ۳ ساعت: mode = retry (فقط اگر حفرهٔ باز باشد کاری می‌کند)
   workflow_dispatch:
     inputs:
       mode:
-        description: "daily | all | coinalyze | vision | binance | coinmetrics | kote | bgeometrics | ccdata | coinglass | liq | webprobe | report"
+        description: "daily | all | retry | coinalyze | vision | binance | coinmetrics | kote | bgeometrics | fred | cryptoquant | ccdata | coinglass | dune | bigquery | liq | webprobe | webchart | report"
         default: "daily"
       url:
         description: "فقط برای webprobe: آدرس صفحهٔ چارت"
@@ -16,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: derivs-data
@@ -38,17 +43,24 @@ jobs:
           EVENT: ${{ github.event_name }}
           SCHEDULE: ${{ github.event.schedule }}
           INPUT_MODE: ${{ github.event.inputs.mode }}
+          INPUT_URL: ${{ github.event.inputs.url }}
         run: |
+          U="$INPUT_URL"
           if [ "$EVENT" = "workflow_dispatch" ]; then M="$INPUT_MODE"
+          elif [ "$EVENT" = "push" ]; then
+            M=$(sed -n 1p run-mode.txt | tr -d '\r ')
+            U=$(sed -n 2p run-mode.txt | tr -d '\r ')
           elif [ "$SCHEDULE" = "41 5,17 * * *" ]; then M="bgeometrics"
+          elif [ "$SCHEDULE" = "13 */3 * * *" ]; then M="retry"
           else M="daily"; fi
           echo "mode=$M" >> "$GITHUB_OUTPUT"
-          echo "mode = $M"
+          echo "url=$U" >> "$GITHUB_OUTPUT"
+          echo "mode = $M  url = $U"
 
-      - run: pip install requests websockets
+      - run: pip install -U requests websockets python-socks google-cloud-bigquery
 
-      - name: install playwright (فقط برای webprobe)
-        if: steps.m.outputs.mode == 'webprobe'
+      - name: install playwright (فقط برای webprobe/webchart)
+        if: steps.m.outputs.mode == 'webprobe' || steps.m.outputs.mode == 'webchart'
         run: |
           pip install playwright
           playwright install --with-deps chromium
@@ -56,11 +68,16 @@ jobs:
       - name: run
         env:
           MODE: ${{ steps.m.outputs.mode }}
-          URL: ${{ github.event.inputs.url }}
+          URL: ${{ steps.m.outputs.url }}
           # --- کلیدها فقط از Secrets (هر کدام را نداشتید، همان مرحله خودکار رد می‌شود) ---
           COINALYZE_API_KEY: ${{ secrets.COINALYZE_API_KEY }}
           KOTE_API_KEY: ${{ secrets.KOTE_API_KEY }}
           CCDATA_API_KEY: ${{ secrets.CCDATA_API_KEY }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          CQ_API_KEY: ${{ secrets.CQ_API_KEY }}
+          DUNE_API_KEY: ${{ secrets.DUNE_API_KEY }}
+          DUNE_QUERY_IDS: ${{ secrets.DUNE_QUERY_IDS }}
+          GCP_SA_JSON: ${{ secrets.GCP_SA_JSON }}
           COINGLASS_API_KEY: ${{ secrets.COINGLASS_API_KEY }}
           PROXY_LIST_URL: ${{ secrets.PROXY_LIST_URL }}
           # --- تنظیمات (قابل‌ویرایش) ---
@@ -71,12 +88,22 @@ jobs:
           CM_ASSETS: "btc,eth"
           LIQ_DURATION: "20400"
         run: |
-          if [ "$MODE" = "webprobe" ]; then python collector.py webprobe "$URL"
+          if [ "$MODE" = "webprobe" ] || [ "$MODE" = "webchart" ]; then python collector.py "$MODE" "$URL"
           else python collector.py "$MODE"; fi
 
       - name: health report
-        if: always() && steps.m.outputs.mode != 'webprobe'
+        if: always() && steps.m.outputs.mode != 'webprobe' && steps.m.outputs.mode != 'webchart'
         run: python collector.py report
+
+      - name: weekly report issue (دوشنبه‌ها؛ برای شما اعلان GitHub می‌آید)
+        if: always() && github.event_name == 'schedule' && steps.m.outputs.mode == 'daily'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(date -u +%u)" = "1" ] && [ "$(date -u +%H)" -lt 12 ]; then
+            python collector.py report | head -c 60000 > weekly_report.md
+            gh issue create --title "Weekly data report $(date -u +%F)" --body-file weekly_report.md || true
+          fi
 
       - name: commit data
         if: always()
