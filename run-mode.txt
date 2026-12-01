@@ -1,1 +1,2 @@
-coinalyze
+webchart
+https://www.coinglass.com/LongShortRatio
