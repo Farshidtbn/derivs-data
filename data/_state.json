@@ -1,7 +1,8 @@
 {
  "bg_cursor": 35,
+ "mempool_next_height": 652500,
  "vision_funding:BTCUSDT": "2026-12-01",
  "vision_funding:ETHUSDT": "2026-12-01",
- "vision_metrics:BTCUSDT": "2026-11-30",
- "vision_metrics:ETHUSDT": "2026-11-30"
+ "vision_metrics:BTCUSDT": "2026-12-02",
+ "vision_metrics:ETHUSDT": "2026-12-02"
 }
