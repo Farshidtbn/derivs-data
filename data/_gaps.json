@@ -1,4 +1,11 @@
 {
+ "bgeometrics:difficulty-BTC": {
+  "attempts": 1,
+  "detail": "HTTP 404",
+  "first_seen": "2026-12-03 19:42",
+  "last_seen": "2026-12-03 19:42",
+  "source": "bgeometrics"
+ },
  "binance:blocked": {
   "attempts": 5,
   "detail": "HTTP 451 from https://fapi.binance.com/futures/data/topLongShortAccountRatio (احتمالاً IP آمریکا/محدودیت منطقه‌ای)",
