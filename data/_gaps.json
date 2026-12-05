@@ -7,10 +7,10 @@
   "source": "bgeometrics"
  },
  "binance:blocked": {
-  "attempts": 9,
-  "detail": "HTTP 451 from https://fapi.binance.com/futures/data/globalLongShortAccountRatio (احتمالاً IP آمریکا/محدودیت منطقه‌ای)",
+  "attempts": 10,
+  "detail": "HTTP 451 from https://fapi.binance.com/futures/data/takerlongshortRatio (احتمالاً IP آمریکا/محدودیت منطقه‌ای)",
   "first_seen": "2026-12-01 06:11",
-  "last_seen": "2026-12-04 22:50",
+  "last_seen": "2026-12-05 12:57",
   "source": "binance"
  },
  "binance:globalLongShortAccountRatio:BTCUSDT:5m": {
