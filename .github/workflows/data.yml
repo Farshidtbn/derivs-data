@@ -81,8 +81,8 @@ jobs:
           COINGLASS_API_KEY: ${{ secrets.COINGLASS_API_KEY }}
           PROXY_LIST_URL: ${{ secrets.PROXY_LIST_URL }}
           # --- تنظیمات (قابل‌ویرایش) ---
-          COINALYZE_SYMBOLS: "BTCUSDT_PERP.A,ETHUSDT_PERP.A"   # یا "auto" = همهٔ USDT-پرپ‌های Binance (تا ۵۰ تا)
-          COINALYZE_MAX_SYMBOLS: "50"
+          COINALYZE_SYMBOLS: "auto"   # یا "auto" = همهٔ USDT-پرپ‌های Binance (تا ۵۰ تا)
+          COINALYZE_MAX_SYMBOLS: "20"
           BINANCE_SYMBOLS: "BTCUSDT,ETHUSDT"
           VISION_START: "2020-01-01"
           CM_ASSETS: "btc,eth"
