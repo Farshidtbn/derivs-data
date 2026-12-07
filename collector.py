@@ -21,6 +21,7 @@ collector.py  --  یک فایل یکپارچه برای جمع‌آوری داد
   dune               خواندن نتیجهٔ Query های Dune (دستی؛ DUNE_API_KEY و DUNE_QUERY_IDS)
   bigquery           آمار ساعتی بلوک‌های بیت‌کوین از BigQuery (GCP_SA_JSON)
   webchart <URL>     استخراج عدد چارت‌های ECharts یک صفحهٔ وب (Playwright)
+  tvdemo <SYM> <EXCH> <TF>   نمونهٔ دریافت کندل بستهٔ TradingView با تلاش مجدد خودکار (تابع tv_closed_candles برای ربات)
   retry              فقط منبع‌های دارای حفرهٔ باز (data/_gaps.json) را دوباره امتحان می‌کند
   report             گزارش سلامت دادهٔ ذخیره‌شده (تعداد ردیف، آخرین زمان، حفره‌ها)
   probe              آزمون اینکه از سرور GitHub کدام سایت/صرافی در دسترس است (برای اجرای زمان‌بندی‌شده)
@@ -926,6 +927,9 @@ def report(_argv=None):
             continue
         ts.sort()
         step = STEP_MS.get(os.path.basename(root))
+        rel = os.path.relpath(root, DATA_DIR)
+        if "liquidation" in rel or rel.startswith(("binance_ws", "web", "mempool", "dune", "probe")):
+            step = None  # دادهٔ پراکنده (بدون رویداد = بدون ردیف)؛ «حفره» معنی ندارد
         gaps, missing, first_gaps = 0, 0, []
         if step:
             for a, b in zip(ts, ts[1:]):
@@ -938,6 +942,8 @@ def report(_argv=None):
         top = os.path.relpath(root, DATA_DIR).split(os.sep)[0]
         limit_h = {"bgeometrics": 24 * 10, "fred": 24 * 45, "dune": 1e9, "web": 1e9, "probe": 1e9,
                    "binance_ws": 24 * 3}.get(top, stale_h)
+        if "fundingRate" in rel and top == "binance_vision":
+            limit_h = 24 * 45  # فایل ماهانه است و بعد از پایان ماه منتشر می‌شود
         status = "STALE" if age_h > limit_h else ("GAPS" if gaps else "OK")
         out.append({"path": os.path.relpath(root, DATA_DIR), "rows": len(ts), "first": fmt_ms(ts[0]),
                     "last": fmt_ms(ts[-1]), "age_hours": round(age_h, 1), "gaps": gaps,
@@ -945,6 +951,18 @@ def report(_argv=None):
     os.makedirs(DATA_DIR, exist_ok=True)
     with open(os.path.join(DATA_DIR, "_report.json"), "w", encoding="utf-8") as f:
         json.dump({"generated_utc": fmt_ms(now_ms), "datasets": out}, f, indent=1)
+    # --- خلاصهٔ هر منبع (اول بخوانید) ---
+    by = {}
+    for o in out:
+        s = by.setdefault(o["path"].split(os.sep)[0], {"n": 0, "OK": 0, "GAPS": 0, "STALE": 0, "rows": 0, "age": 1e9})
+        s["n"] += 1
+        s[o["status"]] += 1
+        s["rows"] += o["rows"]
+        s["age"] = min(s["age"], o["age_hours"])
+    sumlines = ["| source | datasets | rows | OK | GAPS | STALE | newest row age (h) |", "|---|---|---|---|---|---|---|"]
+    for k, s in sorted(by.items()):
+        sumlines.append("| %s | %d | %d | %d | %d | %d | %s |" % (k, s["n"], s["rows"], s["OK"], s["GAPS"], s["STALE"], round(s["age"], 1)))
+    print("\n".join(sumlines) + "\n")
     lines = ["| dataset | rows | first | last (UTC) | age h | gaps | status |", "|---|---|---|---|---|---|---|"]
     for o in out:
         lines.append("| %s | %d | %s | %s | %s | %d (%d pts) | %s |" % (
@@ -964,7 +982,8 @@ def report(_argv=None):
     sp = os.environ.get("GITHUB_STEP_SUMMARY")
     if sp:
         with open(sp, "a", encoding="utf-8") as f:
-            f.write("## Data report (UTC %s)\n\n%s\n%s\n" % (fmt_ms(now_ms), text, gtxt))
+            f.write("## Data report (UTC %s)\n\n### Sources\n\n%s\n%s\n\n### All datasets\n\n%s\n" % (
+                fmt_ms(now_ms), "\n".join(sumlines), gtxt, text))
 
 
 
@@ -1518,13 +1537,68 @@ def defillama(_argv=None):
 
 
 def probe_count(_argv=None):
+    """تعداد نتیجه‌ها. چون GitHub اجرای زمان‌بندی‌شده را کم می‌کند، اگر حداقل ۶ نتیجه در بازهٔ ≥۴۸ ساعت
+    جمع شده باشد عدد ۹۶ برمی‌گرداند تا probe.yml همان‌جا گزارش را بسازد و خودش را غیرفعال کند."""
     base = os.path.join(DATA_DIR, "probe", "github", "runs")
-    n = 0
+    ts = []
     if os.path.isdir(base):
         for fn in os.listdir(base):
             with open(os.path.join(base, fn), encoding="utf-8") as f:
-                n += sum(1 for x in f if x.strip())
+                for x in f:
+                    if x.strip():
+                        try:
+                            ts.append(int(json.loads(x)["t"]))
+                        except Exception:
+                            pass
+    n = len(ts)
+    if n >= 6 and (max(ts) - min(ts)) >= 48 * 3600 * 1000:
+        n = max(n, 96)
     print(n)
+
+
+
+# ------------------------------------------------- TradingView (tvdatafeed): دریافت کندل‌های بسته با تلاش مجدد
+_TV_INTERVALS = {"1m": "in_1_minute", "3m": "in_3_minute", "5m": "in_5_minute", "15m": "in_15_minute",
+                 "30m": "in_30_minute", "45m": "in_45_minute", "1h": "in_1_hour", "2h": "in_2_hour",
+                 "3h": "in_3_hour", "4h": "in_4_hour", "1d": "in_daily", "1w": "in_weekly", "1M": "in_monthly"}
+
+
+def tv_closed_candles(symbol, exchange, interval="1m", n_bars=300, retries=4, tv=None, to_utc=True):
+    """
+    کندل‌های «بسته‌شده» را از tvdatafeed برمی‌گرداند (DataFrame) و خودکار:
+      - اگر اتصال قطع شد یا خروجی خالی/None بود، تا `retries` بار با فاصلهٔ ۲،۴،۸،... ثانیه دوباره تلاش می‌کند
+        و بین تلاش‌ها اتصال را از نو می‌سازد؛
+      - ردیف آخر (کندل در حال تشکیل) را حذف می‌کند؛
+      - اگر to_utc=True ساعت ردیف‌ها را از ساعت محلی دستگاه به UTC تبدیل می‌کند (tvdatafeed زمان محلی می‌دهد).
+    مثال:  df = tv_closed_candles("BTCUSDT", "BINANCE", "15m", 500)
+    """
+    from tvDatafeed import TvDatafeed, Interval
+    iv = getattr(Interval, _TV_INTERVALS[interval])
+    last_err = None
+    for i in range(retries):
+        try:
+            tv = tv or TvDatafeed()
+            df = tv.get_hist(symbol=symbol, exchange=exchange, interval=iv, n_bars=n_bars + 1)
+            if df is not None and len(df) > 1 and df.index.is_monotonic_increasing:
+                df = df.iloc[:-1]
+                if to_utc:
+                    off = datetime.now().astimezone().utcoffset()
+                    df = df.copy()
+                    df.index = df.index - off
+                return df
+            last_err = "empty or invalid result"
+        except Exception as e:  # noqa
+            last_err = repr(e)
+        log("tvdatafeed attempt %d/%d failed: %s" % (i + 1, retries, last_err))
+        tv = None  # اتصال جدید
+        time.sleep(min(2 ** (i + 1), 30))
+    raise RuntimeError("tvdatafeed failed after %d attempts: %s" % (retries, last_err))
+
+
+def tvdemo(argv):
+    """python collector.py tvdemo BTCUSDT BINANCE 15m   (نیاز: pip install tvdatafeed از گیت‌هاب rongardF)"""
+    sym, exch, iv = (argv + ["BTCUSDT", "BINANCE", "15m"][len(argv):])[:3]
+    print(tv_closed_candles(sym, exch, iv, 10).tail(5))
 
 
 # ----------------------------------------------------------------------- main
@@ -1550,7 +1624,7 @@ MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision
          "ccdata": ccdata, "coinglass": coinglass, "kote": kote, "report": report,
          "probe": probe, "probe-report": probe_report, "webprobe": webprobe, "webchart": webchart,
          "fred": fred, "cryptoquant": cryptoquant, "dune": dune, "bigquery": bigquery, "retry": retry,
-         "mempool": mempool, "defillama": defillama, "probe-count": probe_count,
+         "mempool": mempool, "defillama": defillama, "probe-count": probe_count, "tvdemo": tvdemo,
          "daily": run_daily, "all": run_all}
 
 if __name__ == "__main__":
