@@ -1,9 +1,9 @@
 {
  "bgeometrics:delta-cap": {
-  "attempts": 1,
+  "attempts": 2,
   "detail": "HTTP 500",
   "first_seen": "2026-12-05 19:22",
-  "last_seen": "2026-12-05 19:22",
+  "last_seen": "2026-12-08 08:05",
   "source": "bgeometrics"
  },
  "bgeometrics:difficulty-BTC": {
