@@ -17,3 +17,6 @@
 {"symbol":"ETHUSDT","fundingTime":1796544000000,"fundingRate":"0.00008471","markPrice":"1401.23000000","rateType":"Regular","t":1796544000000}
 {"symbol":"ETHUSDT","fundingTime":1796572800001,"fundingRate":"0.00000519","markPrice":"1435.92307752","rateType":"Regular","t":1796572800001}
 {"symbol":"ETHUSDT","fundingTime":1796601600000,"fundingRate":"0.00001202","markPrice":"1431.58972093","rateType":"Regular","t":1796601600000}
+{"symbol":"ETHUSDT","fundingTime":1796630400000,"fundingRate":"-0.00001317","markPrice":"1488.81793023","rateType":"Regular","t":1796630400000}
+{"symbol":"ETHUSDT","fundingTime":1796659200002,"fundingRate":"-0.00003710","markPrice":"1472.25000000","rateType":"Regular","t":1796659200002}
+{"symbol":"ETHUSDT","fundingTime":1796688000000,"fundingRate":"-0.00000550","markPrice":"1442.44724806","rateType":"Regular","t":1796688000000}
