@@ -20,7 +20,7 @@ collector.py  --  یک فایل یکپارچه برای جمع‌آوری داد
   cryptoquant        دادهٔ بازار روزانه (فاندینگ/OI/لیکویدیشن/Taker) از CryptoQuant پلن Basic رایگان (۳۰ روز تاریخچه)
   dune               خواندن نتیجهٔ Query های Dune (دستی؛ DUNE_API_KEY و DUNE_QUERY_IDS)
   bigquery           آمار ساعتی بلوک‌های بیت‌کوین از BigQuery (GCP_SA_JSON)
-  webchart <URL>     استخراج عدد چارت‌های ECharts یک صفحهٔ وب (Playwright)
+  webchart <URL,...> اسکن کامل صفحهٔ وب: چارت‌ها + جدول‌ها (عکس لحظه‌ای) + JSON شبکه + فایل diag (Playwright)
   tvdemo <SYM> <EXCH> <TF>   نمونهٔ دریافت کندل بستهٔ TradingView با تلاش مجدد خودکار (تابع tv_closed_candles برای ربات)
   retry              فقط منبع‌های دارای حفرهٔ باز (data/_gaps.json) را دوباره امتحان می‌کند
   report             گزارش سلامت دادهٔ ذخیره‌شده (تعداد ردیف، آخرین زمان، حفره‌ها)
@@ -304,6 +304,9 @@ def safe_get(*a, **k):
 
 
 # ------------------------------------------------------------------ Coinalyze
+AUTO_PRIORITY = ["BTC", "ETH", "SOL", "BNB", "XRP", "DOGE", "ADA", "AVAX", "LINK", "TRX", "DOT", "LTC", "BCH",
+                 "SUI", "TON", "NEAR", "APT", "ARB", "OP", "SHIB", "1000SHIB", "1000PEPE", "PEPE", "UNI", "ATOM",
+                 "FIL", "ETC", "INJ", "AAVE", "HBAR", "ICP", "TIA", "SEI", "WLD", "RUNE", "FET", "ENA", "WIF", "1000BONK"]
 CZ_BASE = "https://api.coinalyze.net/v1"
 CZ_INTERVALS = {"1min": 60, "5min": 300, "15min": 900, "30min": 1800, "1hour": 3600,
                 "2hour": 7200, "4hour": 14400, "6hour": 21600, "12hour": 43200, "daily": 86400}
@@ -340,9 +343,16 @@ def coinalyze(_argv=None):
     if symbols == ["auto"]:
         mx = int(os.environ.get("COINALYZE_MAX_SYMBOLS", "50"))
         suff = tuple(env_list("COINALYZE_AUTO_SUFFIXES", ".A"))
-        symbols = sorted(m["symbol"] for m in cz_markets(key)
-                         if m.get("is_perpetual") and m.get("margined") == "STABLE"
-                         and str(m.get("symbol", "")).endswith(suff))[:mx]
+        cand = sorted(m["symbol"] for m in cz_markets(key)
+                      if m.get("is_perpetual") and m.get("margined") == "STABLE"
+                      and str(m.get("symbol", "")).endswith(suff))
+        prio = env_list("COINALYZE_PRIORITY", ",".join(AUTO_PRIORITY))
+        first = []
+        for base in prio:  # اول ارزهای مهم (به ترتیب فهرست)، بعد بقیه به ترتیب الفبا
+            for s in cand:
+                if s.startswith(base + "USDT_PERP.") and s not in first:
+                    first.append(s)
+        symbols = (first + [s for s in cand if s not in first])[:mx]
         log("auto symbols:", len(symbols))
     intervals = env_list("COINALYZE_INTERVALS", ",".join(CZ_INTERVALS))
     endpoints = env_list("COINALYZE_ENDPOINTS", ",".join(CZ_ENDPOINTS))
@@ -652,7 +662,7 @@ async def _liq_main(duration):
 
 
 def liq(_argv=None):
-    asyncio.run(_liq_main(int(os.environ.get("LIQ_DURATION", "0"))))
+    asyncio.run(_liq_main(int(float(os.environ.get("LIQ_DURATION") or 0))))
 
 
 
@@ -996,7 +1006,13 @@ def any_to_ms(v):
         x = float(v)
         return int(x * 1000 if x < 1e11 else x)
     s = str(v).strip()
-    for fmt in ("%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%dT%H:%M:%S.%fZ", "%Y-%m-%d %H:%M:%S", "%Y-%m-%d"):
+    try:  # رشتهٔ عددی مثل "1764583200000"
+        x = float(s)
+        return int(x * 1000 if x < 1e11 else x)
+    except ValueError:
+        pass
+    for fmt in ("%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%dT%H:%M:%S.%fZ", "%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M",
+                "%Y/%m/%d %H:%M:%S", "%Y/%m/%d %H:%M", "%Y/%m/%d", "%Y-%m-%d"):
         try:
             return int(datetime.strptime(s, fmt).replace(tzinfo=UTC).timestamp() * 1000)
         except ValueError:
@@ -1005,7 +1021,7 @@ def any_to_ms(v):
 
 
 def _kote_get(path, key, params=None):
-    r = safe_get(KOTE + path, params, {"Authorization": "Bearer " + key, "Accept": "application/json"})
+    r = safe_get(KOTE + path, params, {"X-API-Key": key, "Authorization": "Bearer " + key, "Accept": "application/json"})
     if r.status_code != 200:
         return r.status_code, r.text[:160]
     j = r.json()
@@ -1385,29 +1401,125 @@ def _slug(s):
     return re.sub(r"[^A-Za-z0-9._-]+", "_", str(s)).strip("_")[:60] or "x"
 
 
-def webchart(argv):
-    if not argv:
-        print("usage: python collector.py webchart <URL>")
+WEBTABLE_JS = """() => {
+  const out = [];
+  document.querySelectorAll('table').forEach((tb, i) => {
+    const rows = [...tb.querySelectorAll('tr')].map(tr => [...tr.querySelectorAll('th,td')].map(c => (c.innerText || '').trim()));
+    if (rows.length) out.push({i: i, rows: rows.slice(0, 3000)});
+  });
+  return out;
+}"""
+
+TIME_KEYS = ("t", "time", "timestamp", "createTime", "date", "ts", "ctime", "tm")
+
+
+def _json_series(obj, found, path="$", depth=0):
+    """در یک JSON دنبال لیست‌های سری زمانی (دیکشنری‌هایی با کلید زمان) می‌گردد."""
+    if depth > 6:
+        return
+    if isinstance(obj, list):
+        if len(obj) >= 3 and all(isinstance(x, dict) for x in obj[:3]) and any(k in obj[0] for k in TIME_KEYS):
+            found.append((path, obj))
+        elif len(obj) >= 3 and all(isinstance(x, (list, tuple)) and len(x) >= 2 and isinstance(x[0], (int, float)) for x in obj[:3]):
+            found.append((path, [{"t": x[0], "v": list(x[1:])} for x in obj]))
+        else:
+            for i, v in enumerate(obj[:50]):
+                _json_series(v, found, "%s[%d]" % (path, i), depth + 1)
+    elif isinstance(obj, dict):
+        for k, v in obj.items():
+            _json_series(v, found, "%s.%s" % (path, k), depth + 1)
+
+
+def _tables_to_records(tables):
+    """جدول‌های صفحه را به رکوردهای {ستون: مقدار} تبدیل می‌کند (جدول سرستون جدا از بدنه هم پشتیبانی می‌شود)."""
+    out, pending = [], None
+    for tb in tables:
+        rows = [r for r in tb["rows"] if any(c for c in r)]
+        if not rows:
+            continue
+        if len(rows) == 1:
+            pending = rows[0]  # احتمالاً فقط سرستون
+            continue
+        if pending and len(pending) == len(rows[0]):
+            head, body = pending, rows
+        else:
+            head, body = rows[0], rows[1:]
+        pending = None
+        names, seen = [], {}
+        for j, h in enumerate(head):
+            h = (h or "col%d" % j).replace("\n", " ").strip()
+            seen[h] = seen.get(h, 0) + 1
+            names.append(h if seen[h] == 1 else "%s_%d" % (h, seen[h]))
+        for r in body:
+            if len(r) == len(names):
+                out.append((tb["i"], dict(zip(names, r))))
+    return out
+
+
+def webscan(argv):
+    """
+    باز کردن یک یا چند صفحهٔ وب (آدرس‌ها با کاما یا چند آرگومان؛ یا WEB_URLS) با مرورگر بدون‌سر و ذخیرهٔ هرچه خواندنی است:
+      ۱) نمودارهای ECharts/Highcharts (عدد خود سری، نه تصویر)
+      ۲) جدول‌های صفحه (مثلاً جدول همهٔ ارزها) به‌صورت عکس لحظه‌ای با زمان
+      ۳) پاسخ‌های JSON سادهٔ شبکه که سری زمانی دارند (پاسخ رمزگذاری‌شده فقط ثبت می‌شود، رمزگشایی نمی‌شود)
+    همیشه data/web/<site>/diag_latest.json را هم می‌نویسد تا ببینیم صفحه چه ساختاری دارد.
+    """
+    urls = []
+    for a in (argv or []):
+        urls += [u.strip() for u in a.split(",") if u.strip()]
+    urls = urls or env_list("WEB_URLS", "")
+    if not urls:
+        print("usage: python collector.py webchart <URL[,URL2,...]>   یا WEB_URLS")
         return
     try:
         from playwright.sync_api import sync_playwright
     except ImportError:
         log("pip install playwright && playwright install --with-deps chromium")
         return
-    url = argv[0]
+    for url in urls:
+        try:
+            _webscan_one(sync_playwright, url)
+        except Exception as e:
+            log("FAIL webscan", url, repr(e)[:200])
+            gap_add("web", "web:" + _slug(url), repr(e))
+
+
+def _webscan_one(sync_playwright, url):
+    site = _slug(url.split("://", 1)[-1])
+    xhr = []
     with sync_playwright() as p:
         b = p.chromium.launch()
-        pg = b.new_page(viewport={"width": 1400, "height": 900})
+        ctx = b.new_context(viewport={"width": 1600, "height": 1200},
+                            user_agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36")
+        pg = ctx.new_page()
+
+        def on_resp(r):
+            try:
+                if r.request.resource_type in ("xhr", "fetch"):
+                    ct = r.headers.get("content-type", "")
+                    body = None
+                    if "json" in ct or "text" in ct:
+                        try:
+                            body = r.text()
+                        except Exception:
+                            body = None
+                    xhr.append({"url": r.url, "status": r.status, "ct": ct[:40], "body": body})
+            except Exception:
+                pass
+        pg.on("response", on_resp)
         pg.goto(url, wait_until="networkidle", timeout=90000)
-        pg.wait_for_timeout(10000)
-        info = pg.evaluate(WEBCHART_JS)
+        pg.wait_for_timeout(8000)
+        pg.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+        pg.wait_for_timeout(4000)
+        charts = pg.evaluate(WEBCHART_JS)
+        tables = pg.evaluate(WEBTABLE_JS)
+        title = pg.title()
         b.close()
-    if not isinstance(info, dict) or "charts" not in info:
-        log("webchart:", info)
-        return
-    site = _slug(url.split("://", 1)[-1])
-    total = 0
-    for ci, ch in enumerate(info["charts"]):
+    now_ms = int(time.time() * 1000)
+    new = {"echarts": 0, "tables": 0, "xhr": 0}
+    # --- ۱) چارت‌ها ---
+    chart_list = charts.get("charts", []) if isinstance(charts, dict) else []
+    for ci, ch in enumerate(chart_list):
         xs = ch.get("x")
         for s in ch.get("series", []):
             rows = []
@@ -1416,7 +1528,7 @@ def webchart(argv):
                     d = d["value"]
                 try:
                     if isinstance(d, (list, tuple)) and len(d) >= 2:
-                        t, v = any_to_ms(d[0]), d[1:] if len(d) > 2 else d[1]
+                        t, v = any_to_ms(d[0]), (d[1:] if len(d) > 2 else d[1])
                     elif xs and i < len(xs):
                         t, v = any_to_ms(xs[i]), d
                     else:
@@ -1424,16 +1536,60 @@ def webchart(argv):
                 except Exception:
                     continue
                 rows.append({"t": t, "v": v})
-            base = os.path.join(DATA_DIR, "web", site, "c%d_%s" % (ci, _slug(ch.get("title"))), _slug(s.get("name") or s.get("type")))
-            n = append_rows(base, rows)
-            total += n
-            log("webchart", site, ci, s.get("name"), "points=%d new=%d" % (len(rows), n))
-    if total == 0:  # چیزی قابل‌خواندن نبود؛ نمونهٔ خام را برای بررسی نگه دار
-        os.makedirs(os.path.join(DATA_DIR, "web", site), exist_ok=True)
-        raw = os.path.join(DATA_DIR, "web", site, "raw_%s.json" % datetime.now(UTC).strftime("%Y%m%d_%H%M"))
-        with open(raw, "w", encoding="utf-8") as f:
-            json.dump(info, f)
-        log("webchart: نقطهٔ قابل‌تفسیر پیدا نشد؛ نمونهٔ خام ذخیره شد:", raw)
+            base = os.path.join(DATA_DIR, "web", site, "chart%d_%s" % (ci, _slug(ch.get("title"))), _slug(s.get("name") or s.get("type")))
+            new["echarts"] += append_rows(base, rows)
+    # --- ۲) جدول‌ها ---
+    recs = _tables_to_records(tables if isinstance(tables, list) else [])
+    by_t = {}
+    for ti, rec in recs:
+        by_t.setdefault(ti, []).append({"t": now_ms, "cells": rec})
+    for ti, rows in by_t.items():
+        new["tables"] += append_rows(os.path.join(DATA_DIR, "web", site, "table%d" % ti, "snap"), rows, dedupe=False)
+    # --- ۳) پاسخ‌های JSON ---
+    xhr_diag = []
+    for x in xhr:
+        enc = False
+        body = x.get("body")
+        info = {"url": x["url"][:200], "status": x["status"], "ct": x["ct"], "len": len(body) if body else 0}
+        if body:
+            try:
+                j = json.loads(body)
+                if isinstance(j, dict) and isinstance(j.get("data"), str) and len(j["data"]) > 40:
+                    enc = True  # داده رمزگذاری‌شده؛ فقط ثبت می‌شود
+                found = []
+                _json_series(j, found)
+                for pth, lst in found[:5]:
+                    rows = []
+                    for d in lst:
+                        tk = next((k for k in TIME_KEYS if k in d), None)
+                        if tk is None:
+                            continue
+                        try:
+                            dd = dict(d)
+                            dd["t"] = any_to_ms(d[tk])
+                            rows.append(dd)
+                        except Exception:
+                            pass
+                    base = os.path.join(DATA_DIR, "web", site, "xhr", _slug(x["url"].split("?")[0].split("//", 1)[-1])[-50:] + "_" + _slug(pth)[-20:])
+                    new["xhr"] += append_rows(base, rows)
+                info["series_found"] = len(found)
+            except Exception:
+                info["json"] = False
+        info["encrypted"] = enc
+        xhr_diag.append(info)
+    diag = {"url": url, "title": title, "utc": datetime.now(UTC).strftime("%Y-%m-%d %H:%M"),
+            "echarts_found": bool(chart_list), "charts": len(chart_list),
+            "charts_raw": charts if not chart_list else "ok",
+            "tables": len(tables) if isinstance(tables, list) else 0, "table_records": len(recs),
+            "xhr_count": len(xhr), "xhr": xhr_diag[:60], "new_rows": new}
+    os.makedirs(os.path.join(DATA_DIR, "web", site), exist_ok=True)
+    with open(os.path.join(DATA_DIR, "web", site, "diag_latest.json"), "w", encoding="utf-8") as f:
+        json.dump(diag, f, ensure_ascii=False, indent=1)
+    log("webscan", url, "charts=%d tables=%d(records %d) xhr=%d new=%s" % (
+        len(chart_list), diag["tables"], len(recs), len(xhr), new))
+
+
+webchart = webscan  # نام قدیمی (در run-mode.txt و data.yml)
 
 
 # --------------------------------------------------------------------- retry
@@ -1622,7 +1778,7 @@ def run_all(_argv=None):
 MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision": vision,
          "binance": binance, "liq": liq, "coinmetrics": coinmetrics, "bgeometrics": bgeometrics,
          "ccdata": ccdata, "coinglass": coinglass, "kote": kote, "report": report,
-         "probe": probe, "probe-report": probe_report, "webprobe": webprobe, "webchart": webchart,
+         "probe": probe, "probe-report": probe_report, "webprobe": webprobe, "webchart": webscan, "webscan": webscan,
          "fred": fred, "cryptoquant": cryptoquant, "dune": dune, "bigquery": bigquery, "retry": retry,
          "mempool": mempool, "defillama": defillama, "probe-count": probe_count, "tvdemo": tvdemo,
          "daily": run_daily, "all": run_all}
