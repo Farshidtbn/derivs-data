@@ -14,6 +14,9 @@ collector.py  --  یک فایل یکپارچه برای جمع‌آوری داد
   ccdata             کندل اسپات CoinDesk Data / CryptoCompare (کلید رایگان)
   coinglass          Coinglass API رسمی و پولی (کلید لازم)
   kote               آنچین بیت‌کوین از Kote Charts (کلید رایگان؛ جریان صرافی/نهنگ، روزانه و ۵ دقیقه‌ای ۳۰ روز اخیر)
+  okx                OKX رایگان: Long/Short، OI+حجم، Taker (۵m/۱H/۱D) برای همهٔ ارزها + فاندینگ + لیکویدیشن اخیر
+  webhtml <URL,...>  HTML صفحه (بدون مرورگر): JSON داخلی صفحه + جدول‌ها، به‌صورت روزانه
+  webocr <URL,...>   اسکرین‌شات + OCR صفحه (کم‌دقت؛ آخرین راه)
   mempool            دادهٔ هر بلوک بیت‌کوین (کارمزد، اندازه، تراکنش، استخر) از mempool.space + عکس لحظه‌ای mempool
   defillama          Stablecoin و TVL زنجیره‌ها از DefiLlama (رایگان، بدون کلید)
   fred               ماکرو/M2 از FRED (کلید رایگان) — جایگزین رایگان M2 پولی BGeometrics
@@ -46,6 +49,7 @@ collector.py  --  یک فایل یکپارچه برای جمع‌آوری داد
   LIQ_DURATION (ثانیه؛ 0 = بی‌نهایت), LIQ_SYMBOLS
   پروکسی (فقط برای fapi/fstream Binance؛ اول مستقیم، اگر ۴۵۱/۴۰۳ شد خودکار از فهرست‌های عمومی پروکسی می‌آزماید):
     PROXY_URL / PROXY_LIST / PROXY_LIST_URL (اختیاری؛ فهرست خودتان)، PROXY_FALLBACK=0 (خاموش)، PROXY_ALWAYS=1
+  OKX_COINS="auto" (یا BTC,ETH,...)، OKX_MAX_COINS=30، OKX_PERIODS="5m,1H,1D"   WEB_URLS="url1,url2" (برای webhtml روزانه)
   MEMPOOL_START_HEIGHT=630000 (≈ می ۲۰۲۰)، MEMPOOL_MAX_CALLS=1500   DL_CHAINS="Ethereum,Solana,Tron,BSC,Arbitrum,Base"   REPORT_STALE_HOURS=60   DATA_DIR=data
 
 نیازمندی‌ها: pip install requests websockets
@@ -497,6 +501,12 @@ def vision(_argv=None):
         m = date.fromisoformat(st[key]) if key in st else date(start.year, start.month, 1)
         last_full = (today.replace(day=1) - timedelta(days=1)).replace(day=1)
         base = os.path.join(DATA_DIR, "binance_vision", "fundingRate", sym, "8h")
+        _lt = last_ts(base)
+        if _lt:  # ترمیم مکان‌نما: اگر ماهی (مثلاً ماه آخر که هنوز منتشر نشده بود) رد شده، از ماه بعد از آخرین دادهٔ ذخیره‌شده ادامه بده
+            _d = datetime.fromtimestamp(_lt / 1000, UTC).date()
+            _heal = (_d.replace(day=28) + timedelta(days=4)).replace(day=1)
+            if _heal < m:
+                m = _heal
         added = 0
         while m <= last_full:
             url = "%s/monthly/fundingRate/%s/%s-fundingRate-%s.zip" % (VISION, sym, sym, m.strftime("%Y-%m"))
@@ -506,7 +516,10 @@ def vision(_argv=None):
                     added += append_rows(base, parse_zip_csv(r.content))
                 except Exception as e:
                     log("parse error", sym, m, e)
-            elif r.status_code != 404:
+            elif r.status_code == 404:
+                if m >= last_full:
+                    break  # فایل ماه آخر هنوز منتشر نشده؛ بعداً دوباره
+            else:
                 log("vision funding HTTP", r.status_code, url)
                 break
             m = (m.replace(day=28) + timedelta(days=4)).replace(day=1)
@@ -950,10 +963,12 @@ def report(_argv=None):
                         first_gaps.append(fmt_ms(a))
         age_h = (now_ms - ts[-1]) / 3600000.0
         top = os.path.relpath(root, DATA_DIR).split(os.sep)[0]
-        limit_h = {"bgeometrics": 24 * 10, "fred": 24 * 45, "dune": 1e9, "web": 1e9, "probe": 1e9,
+        limit_h = {"bgeometrics": 24 * 14, "fred": 24 * 45, "dune": 1e9, "web": 1e9, "probe": 1e9,
                    "binance_ws": 24 * 3}.get(top, stale_h)
         if "fundingRate" in rel and top == "binance_vision":
-            limit_h = 24 * 45  # فایل ماهانه است و بعد از پایان ماه منتشر می‌شود
+            limit_h = 24 * 45
+        if rel.startswith("mempool" + os.sep + "blocks"):
+            limit_h = 1e9  # تا وقتی بک‌فیل به سر بلوک نرسیده «STALE» معنی ندارد  # فایل ماهانه است و بعد از پایان ماه منتشر می‌شود
         status = "STALE" if age_h > limit_h else ("GAPS" if gaps else "OK")
         out.append({"path": os.path.relpath(root, DATA_DIR), "rows": len(ts), "first": fmt_ms(ts[0]),
                     "last": fmt_ms(ts[-1]), "age_hours": round(age_h, 1), "gaps": gaps,
@@ -1398,7 +1413,7 @@ WEBCHART_JS = """() => {
 
 def _slug(s):
     import re
-    return re.sub(r"[^A-Za-z0-9._-]+", "_", str(s)).strip("_")[:60] or "x"
+    return re.sub(r"[^A-Za-z0-9_-]+", "_", str(s)).strip("_")[:60] or "x"
 
 
 WEBTABLE_JS = """() => {
@@ -1410,7 +1425,7 @@ WEBTABLE_JS = """() => {
   return out;
 }"""
 
-TIME_KEYS = ("t", "time", "timestamp", "createTime", "date", "ts", "ctime", "tm")
+TIME_KEYS = ("t", "time", "timestamp", "createTime", "date", "ts", "ctime", "tm", "added")
 
 
 def _json_series(obj, found, path="$", depth=0):
@@ -1514,6 +1529,11 @@ def _webscan_one(sync_playwright, url):
         charts = pg.evaluate(WEBCHART_JS)
         tables = pg.evaluate(WEBTABLE_JS)
         title = pg.title()
+        try:  # تصویر صفحه برای تشخیص بلاک/چالش (به‌صورت Artifact در GitHub قابل‌دانلود است)
+            os.makedirs("webshots", exist_ok=True)
+            pg.screenshot(path=os.path.join("webshots", site + ".png"), full_page=False)
+        except Exception:
+            pass
         b.close()
     now_ms = int(time.time() * 1000)
     new = {"echarts": 0, "tables": 0, "xhr": 0}
@@ -1603,7 +1623,8 @@ def retry(_argv=None):
     log("retry: %d حفرهٔ باز، منبع‌ها: %s" % (len(g), ", ".join(srcs)))
     fns = {"coinalyze": coinalyze, "vision": vision, "binance": binance, "coinmetrics": coinmetrics, "kote": kote,
            "bgeometrics": bgeometrics, "ccdata": ccdata, "coinglass": coinglass, "fred": fred,
-           "cryptoquant": cryptoquant, "dune": dune, "bigquery": bigquery, "defillama": defillama, "mempool": mempool}
+           "cryptoquant": cryptoquant, "dune": dune, "bigquery": bigquery, "defillama": defillama, "mempool": mempool,
+           "okx": okx}
     _run_list([fns[s] for s in srcs if s in fns] + [report])
 
 
@@ -1663,6 +1684,72 @@ def mempool(_argv=None):
         snap = {"t": int(time.time() * 1000), "count": r1.json().get("count"), "vsize": r1.json().get("vsize"),
                 "total_fee": r1.json().get("total_fee"), "fees": r2.json() if r2.status_code == 200 else None}
         append_rows(os.path.join(DATA_DIR, "mempool", "snapshot", "BTC", "snap"), [snap], dedupe=False)
+    try:
+        mempool_extra()
+    except Exception as e:
+        log("mempool_extra error", repr(e)[:150])
+
+
+
+def _mp_series(name, url_variants, base_dir):
+    for url in url_variants:
+        r = safe_get(url)
+        time.sleep(1.0)
+        if r.status_code != 200:
+            continue
+        try:
+            j = r.json()
+        except Exception:
+            continue
+        found = []
+        _json_series(j, found)
+        total = 0
+        for pth, lst in found[:6]:
+            rows = []
+            for d in lst:
+                if not isinstance(d, dict):
+                    continue
+                tk = next((k for k in TIME_KEYS if k in d), None)
+                if tk is None:
+                    continue
+                try:
+                    dd = dict(d)
+                    dd["t"] = any_to_ms(d[tk])
+                    rows.append(dd)
+                except Exception:
+                    pass
+            total += append_rows(os.path.join(base_dir, name, _slug(pth)[-30:], "1d"), rows)
+        gap_ok("mempool:" + name)
+        log("mempool", name, "+%d" % total)
+        return j
+    gap_add("mempool", "mempool:" + name, "no variant returned 200")
+    return None
+
+
+def mempool_extra(_argv=None):
+    """شاخص‌های شبکه از mempool.space: هش‌ریت و سختی، کارمزد/پاداش میانگین، اندازهٔ بلوک، لایتنینگ، سهم استخرها."""
+    base = os.path.join(DATA_DIR, "mempool_extra")
+    sets = {
+        "hashrate": [MP + "/v1/mining/hashrate/all", MP + "/v1/mining/hashrate/3y"],
+        "difficulty_adjustments": [MP + "/v1/mining/difficulty-adjustments"],
+        "block_fees": [MP + "/v1/mining/blocks/fees/all", MP + "/v1/mining/blocks/fees/3y"],
+        "block_rewards": [MP + "/v1/mining/blocks/rewards/all", MP + "/v1/mining/blocks/rewards/3y"],
+        "block_fee_rates": [MP + "/v1/mining/blocks/fee-rates/all", MP + "/v1/mining/blocks/fee-rates/3y"],
+        "block_sizes_weights": [MP + "/v1/mining/blocks/sizes-weights/all", MP + "/v1/mining/blocks/sizes-weights/3y"],
+        "lightning": [MP + "/v1/lightning/statistics/all", MP + "/v1/lightning/statistics/3y"],
+    }
+    for name, urls in sets.items():
+        _mp_series(name, urls, base)
+    # سهم استخرها (عکس لحظه‌ای)
+    r = safe_get(MP + "/v1/mining/pools/1w")
+    if r.status_code == 200:
+        try:
+            pools = r.json().get("pools", [])
+            rows = [{"t": int(time.time() * 1000), "pool": p.get("slug") or p.get("name"), "blocks": p.get("blockCount"),
+                     "share": p.get("share")} for p in pools]
+            append_rows(os.path.join(base, "pools_1w", "snap"), rows, dedupe=False)
+        except Exception:
+            pass
 
 
 # -------------------------------------------------------------- DefiLlama (رایگان، بدون کلید)
@@ -1757,6 +1844,269 @@ def tvdemo(argv):
     print(tv_closed_candles(sym, exch, iv, 10).tail(5))
 
 
+
+# ----------------------------------------------------------- OKX (عمومی، بدون کلید؛ از GitHub باز است)
+OKX = "https://www.okx.com"
+OKX_PERIODS = {"5m": 300000, "1H": 3600000, "1D": 86400000}
+
+
+def _okx_get(path, params):
+    r = safe_get(OKX + path, params)
+    time.sleep(0.45)  # سقف: ۵ درخواست در ۲ ثانیه برای هر IP
+    if r.status_code != 200:
+        return r.status_code, None
+    try:
+        j = r.json()
+    except Exception:
+        return 599, None
+    if str(j.get("code")) != "0":
+        return 400, j.get("msg")
+    return 200, j.get("data")
+
+
+def okx(_argv=None):
+    """
+    OKX rubik (نسبت Long/Short، OI+حجم، Taker) برای همهٔ ارزهای قرارداد، + فاندینگ تاریخی + لیکویدیشن اخیر.
+    نگه‌داری OKX: ۵ دقیقه ≈ ۲ روز اخیر، ۱ ساعت ≈ ۳۰ روز، ۱ روز ≈ ۱۸۰ روز؛ پس باید دست‌کم روزی یک بار اجرا شود.
+    """
+    code, data = _okx_get("/api/v5/rubik/stat/trading-data/support-coin", {})
+    coins = []
+    if code == 200 and isinstance(data, dict):
+        coins = list(data.get("contract") or [])
+    if not coins:
+        coins = ["BTC", "ETH"]
+        log("okx: فهرست ارزها گرفته نشد؛ فقط BTC/ETH")
+    want = env_list("OKX_COINS", "auto")
+    if want != ["auto"]:
+        coins = [c for c in coins if c in want] or want
+    else:
+        mx = int(os.environ.get("OKX_MAX_COINS", "30"))
+        pri = [c for c in AUTO_PRIORITY if c in coins]
+        coins = (pri + [c for c in coins if c not in pri])[:mx]
+    periods = env_list("OKX_PERIODS", "5m,1H,1D")
+    log("okx coins:", len(coins))
+    kinds = [("long-short-account-ratio", "/api/v5/rubik/stat/contracts/long-short-account-ratio", ("ratio",)),
+             ("open-interest-volume", "/api/v5/rubik/stat/contracts/open-interest-volume", ("oi", "vol")),
+             ("taker-volume", "/api/v5/rubik/stat/taker-volume", ("sell", "buy"))]
+    for coin in coins:
+        for per in periods:
+            for name, path, cols in kinds:
+                base = os.path.join(DATA_DIR, "okx", name, coin, per)
+                gkey = "okx:%s:%s:%s" % (name, coin, per)
+                params = {"ccy": coin, "period": per}
+                if name == "taker-volume":
+                    params["instType"] = "CONTRACTS"
+                code, data = _okx_get(path, params)
+                if code != 200 or data is None:
+                    gap_add("okx", gkey, "HTTP/code %s %s" % (code, str(data)[:80]))
+                    continue
+                rows = []
+                for row in data:
+                    try:
+                        d = {"t": int(row[0])}
+                        for i, c in enumerate(cols):
+                            d[c] = float(row[i + 1])
+                        rows.append(d)
+                    except (ValueError, IndexError):
+                        continue
+                n = append_rows(base, rows)
+                gap_ok(gkey)
+                if n:
+                    log("okx", name, coin, per, "+%d" % n)
+        # --- فاندینگ تاریخی (OKX حدود ۳ ماه نگه می‌دارد) ---
+        inst = "%s-USDT-SWAP" % coin
+        base = os.path.join(DATA_DIR, "okx", "funding-rate", coin, "8h")
+        lt, after, got, pages = last_ts(base), None, [], 0
+        while pages < 10:
+            params = {"instId": inst, "limit": 100}
+            if after:
+                params["after"] = after
+            code, data = _okx_get("/api/v5/public/funding-rate-history", params)
+            pages += 1
+            if code != 200 or not data:
+                if code != 200:
+                    gap_add("okx", "okx:funding:" + coin, "code %s" % code)
+                break
+            for d in data:
+                try:
+                    got.append({"t": int(d["fundingTime"]), "rate": float(d["fundingRate"]),
+                                "realized": float(d["realizedRate"]) if d.get("realizedRate") not in (None, "") else None})
+                except (ValueError, KeyError):
+                    pass
+            oldest = min(int(d["fundingTime"]) for d in data)
+            if oldest <= lt or len(data) < 100:
+                break
+            after = str(oldest)
+        n = append_rows(base, got)
+        if n:
+            log("okx funding", coin, "+%d" % n)
+        # --- لیکویدیشن‌های اخیر ---
+        base = os.path.join(DATA_DIR, "okx", "liquidation", coin, "event")
+        code, data = _okx_get("/api/v5/public/liquidation-orders",
+                              {"instType": "SWAP", "uly": "%s-USDT" % coin, "state": "filled", "limit": 100})
+        if code == 200 and data:
+            rows = []
+            for blk in data:
+                for d in blk.get("details", []):
+                    try:
+                        dd = dict(d)
+                        dd["t"] = int(d["ts"])
+                        dd["instId"] = blk.get("instId")
+                        rows.append(dd)
+                    except (ValueError, KeyError):
+                        pass
+            n = append_rows(base, rows)
+            if n:
+                log("okx liquidation", coin, "+%d" % n)
+
+
+
+# --------------------------------------------- خواندن HTML صفحه (سبک، بدون مرورگر) و OCR تصویر صفحه
+from html.parser import HTMLParser
+import re as _re
+import hashlib
+
+
+class _TableParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.tables, self._cur, self._row, self._cell, self._depth = [], None, None, None, 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "table":
+            self._cur = {"i": len(self.tables), "rows": []}
+        elif tag == "tr" and self._cur is not None:
+            self._row = []
+        elif tag in ("td", "th") and self._row is not None:
+            self._cell = []
+
+    def handle_endtag(self, tag):
+        if tag in ("td", "th") and self._row is not None and self._cell is not None:
+            self._row.append(" ".join("".join(self._cell).split()))
+            self._cell = None
+        elif tag == "tr" and self._cur is not None and self._row is not None:
+            self._cur["rows"].append(self._row)
+            self._row = None
+        elif tag == "table" and self._cur is not None:
+            self.tables.append(self._cur)
+            self._cur = None
+
+    def handle_data(self, data):
+        if self._cell is not None:
+            self._cell.append(data)
+
+
+BROWSER_UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+              "Chrome/124.0 Safari/537.36")
+
+
+def webhtml(argv):
+    """
+    ساده‌ترین روش: HTML صفحه را مثل مرورگر می‌گیرد (بدون Playwright) و
+      - JSON داخلی صفحه (__NEXT_DATA__ و script های application/json) را با تاریخ ذخیره می‌کند (فقط وقتی تغییر کرده)،
+      - سری‌های زمانی داخل آن JSON را استخراج می‌کند،
+      - جدول‌های <table> را به‌صورت عکس لحظه‌ای ذخیره می‌کند.
+    صفحه‌هایی که با جاوااسکریپت ساخته می‌شوند ممکن است در HTML خام چیزی نداشته باشند؛ آن‌ها برای webchart (مرورگر) هستند.
+    """
+    urls = []
+    for a in (argv or []):
+        urls += [u.strip() for u in a.split(",") if u.strip()]
+    urls = urls or env_list("WEB_URLS", "")
+    st = load_state()
+    for url in urls:
+        site = _slug(url.split("://", 1)[-1])
+        r = safe_get(url, headers={"User-Agent": BROWSER_UA, "Accept": "text/html,application/xhtml+xml"})
+        if r.status_code != 200:
+            log("FAIL webhtml", url, r.status_code)
+            gap_add("web", "webhtml:" + site, "HTTP %s" % r.status_code)
+            continue
+        html = r.text
+        now_ms = int(time.time() * 1000)
+        info = {"url": url, "bytes": len(html), "utc": fmt_ms(now_ms)}
+        blobs = []
+        for m in _re.finditer(r'<script[^>]*?(?:id="__NEXT_DATA__"|type="application/(?:ld\+)?json")[^>]*>(.*?)</script>', html, _re.S):
+            blobs.append(m.group(1))
+        info["json_blobs"] = len(blobs)
+        new = {"json_series": 0, "tables": 0}
+        base = os.path.join(DATA_DIR, "web", site, "html")
+        for i, b in enumerate(blobs):
+            h = hashlib.sha1(b.encode("utf-8", "ignore")).hexdigest()
+            key = "webhtml:%s:%d" % (site, i)
+            try:
+                j = json.loads(b)
+            except Exception:
+                continue
+            if st.get(key) != h and len(b) < 3_000_000:
+                os.makedirs(base, exist_ok=True)
+                with open(os.path.join(base, "blob%d_%s.json" % (i, datetime.now(UTC).strftime("%Y%m%d_%H%M"))), "w", encoding="utf-8") as f:
+                    f.write(b)
+                st[key] = h
+            found = []
+            _json_series(j, found)
+            for pth, lst in found[:8]:
+                rows = []
+                for d in lst:
+                    if not isinstance(d, dict):
+                        continue
+                    tk = next((k for k in TIME_KEYS if k in d), None)
+                    if tk:
+                        try:
+                            dd = dict(d)
+                            dd["t"] = any_to_ms(d[tk])
+                            rows.append(dd)
+                        except Exception:
+                            pass
+                new["json_series"] += append_rows(os.path.join(DATA_DIR, "web", site, "htmljson", _slug(pth)[-40:]), rows)
+        tp = _TableParser()
+        try:
+            tp.feed(html)
+        except Exception:
+            pass
+        info["tables"] = len(tp.tables)
+        by_t = {}
+        for ti, rec in _tables_to_records(tp.tables):
+            by_t.setdefault(ti, []).append({"t": now_ms, "cells": rec})
+        for ti, rows in by_t.items():
+            new["tables"] += append_rows(os.path.join(DATA_DIR, "web", site, "htmltable%d" % ti, "snap"), rows, dedupe=False)
+        info["new_rows"] = new
+        os.makedirs(os.path.join(DATA_DIR, "web", site), exist_ok=True)
+        with open(os.path.join(DATA_DIR, "web", site, "diag_html_latest.json"), "w", encoding="utf-8") as f:
+            json.dump(info, f, ensure_ascii=False, indent=1)
+        log("webhtml", url, info)
+    save_state(st)
+
+
+def webocr(argv):
+    """اسکرین‌شات کل صفحه با Playwright + OCR (Tesseract). متن خوانده‌شده با زمان ذخیره می‌شود. دقت پایین است؛ آخرین راه."""
+    urls = []
+    for a in (argv or []):
+        urls += [u.strip() for u in a.split(",") if u.strip()]
+    urls = urls or env_list("WEB_URLS", "")
+    try:
+        from playwright.sync_api import sync_playwright
+        import pytesseract
+        from PIL import Image
+    except ImportError:
+        log("نیاز: pip install playwright pytesseract pillow  و  apt-get install tesseract-ocr")
+        return
+    os.makedirs("webshots", exist_ok=True)
+    for url in urls:
+        site = _slug(url.split("://", 1)[-1])
+        with sync_playwright() as p:
+            b = p.chromium.launch()
+            pg = b.new_context(viewport={"width": 1600, "height": 1200}, user_agent=BROWSER_UA).new_page()
+            pg.goto(url, wait_until="networkidle", timeout=90000)
+            pg.wait_for_timeout(10000)
+            path = os.path.join("webshots", site + "_ocr.png")
+            pg.screenshot(path=path, full_page=True)
+            b.close()
+        text = pytesseract.image_to_string(Image.open(path), config="--psm 6")
+        lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
+        append_rows(os.path.join(DATA_DIR, "web", site, "ocr", "snap"),
+                    [{"t": int(time.time() * 1000), "lines": lines[:3000]}], dedupe=False)
+        log("webocr", url, "lines=%d" % len(lines))
+
+
 # ----------------------------------------------------------------------- main
 def _run_list(fns):
     for fn in fns:
@@ -1766,13 +2116,18 @@ def _run_list(fns):
             log("ERROR in", fn.__name__, repr(e))
 
 
+def _web_if_configured(_argv=None):
+    if env_list("WEB_URLS", ""):
+        webhtml([])
+
+
 def run_daily(_argv=None):
     """مراحل روزانه (سریع): coinalyze + vision + binance + coinmetrics + kote + گزارش."""
-    _run_list((coinalyze, vision, binance, coinmetrics, kote, fred, cryptoquant, defillama, mempool, ccdata, bigquery, report))
+    _run_list((coinalyze, vision, binance, okx, coinmetrics, kote, fred, cryptoquant, defillama, mempool, ccdata, bigquery, _web_if_configured, report))
 
 
 def run_all(_argv=None):
-    _run_list((coinalyze, vision, binance, coinmetrics, kote, bgeometrics, fred, cryptoquant, defillama, mempool, ccdata, bigquery, report))
+    _run_list((coinalyze, vision, binance, okx, coinmetrics, kote, bgeometrics, fred, cryptoquant, defillama, mempool, ccdata, bigquery, _web_if_configured, report))
 
 
 MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision": vision,
@@ -1781,6 +2136,7 @@ MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision
          "probe": probe, "probe-report": probe_report, "webprobe": webprobe, "webchart": webscan, "webscan": webscan,
          "fred": fred, "cryptoquant": cryptoquant, "dune": dune, "bigquery": bigquery, "retry": retry,
          "mempool": mempool, "defillama": defillama, "probe-count": probe_count, "tvdemo": tvdemo,
+         "okx": okx, "webhtml": webhtml, "webocr": webocr, "mempool-extra": mempool_extra,
          "daily": run_daily, "all": run_all}
 
 if __name__ == "__main__":
