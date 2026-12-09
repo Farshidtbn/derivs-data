@@ -1,0 +1,429 @@
+{
+ "url": "https://www.coinglass.com/LiquidationData",
+ "title": "Crypto & BTC Liquidations: Data, Heatmap by Coin | CoinGlass",
+ "utc": "2026-12-09 12:01",
+ "echarts_found": false,
+ "charts": 0,
+ "charts_raw": {
+  "error": "echarts not found",
+  "highcharts": false
+ },
+ "tables": 4,
+ "table_records": 41,
+ "xhr_count": 51,
+ "xhr": [
+  {
+   "url": "https://app.termly.io/api/v1/snippets/websites/895f7d84-d4c6-4c01-888f-2b4f7d169d3e/cookies?lang=en",
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "len": 5426,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://app.termly.io/api/v1/snippets/websites/895f7d84-d4c6-4c01-888f-2b4f7d169d3e/statistics",
+   "status": 201,
+   "ct": "application/json; charset=utf-8",
+   "len": 3,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://app.termly.io/resource-blocker/i18n/en.json?v=10be5e9",
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "len": 15013,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://monitor.cgmdsa.com/api/1/envelope/?sentry_version=7&sentry_key=881641eaf91544b3a600c512317b68ef&sentry_client=sentry.javascript.nextjs%2F10.75.3",
+   "status": 429,
+   "ct": "text/html; charset=utf-8",
+   "len": 17,
+   "json": false,
+   "encrypted": false
+  },
+  {
+   "url": "https://monitor.cgmdsa.com/api/1/envelope/?sentry_version=7&sentry_key=881641eaf91544b3a600c512317b68ef&sentry_client=sentry.javascript.nextjs%2F10.75.3",
+   "status": 200,
+   "ct": "application/json",
+   "len": 2,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://capi.coinglass.com/api/strapi/page?slug=liquidations&lang=en",
+   "status": 200,
+   "ct": "application/json",
+   "len": 4231,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://capi.coinglass.com/coin-community/api/userapi/info",
+   "status": 200,
+   "ct": "application/json",
+   "len": 50,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://capi.coinglass.com/api/futures/home/statistics",
+   "status": 200,
+   "ct": "application/json",
+   "len": 309,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/futures/liquidation/ex/info?time=h4&symbol=",
+   "status": 200,
+   "ct": "application/json",
+   "len": 1397,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/coin/liquidation",
+   "status": 200,
+   "ct": "application/json",
+   "len": 609,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/coin/liq/heatmap?time=h24&type=coin",
+   "status": 200,
+   "ct": "application/json",
+   "len": 4705,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/futures/liquidation/ex/info?time=h24&symbol=",
+   "status": 200,
+   "ct": "application/json",
+   "len": 1441,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/futures/liquidation/maxOrder",
+   "status": 200,
+   "ct": "application/json",
+   "len": 589,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/coin-community/api/alarm/msg",
+   "status": 200,
+   "ct": "application/json",
+   "len": 50,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://fapi.coinglass.com/api/calendar/liquidation/event",
+   "status": 200,
+   "ct": "application/json",
+   "len": 1313,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/support/symbol",
+   "status": 200,
+   "ct": "application/json",
+   "len": 23422,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://capi.coinglass.com/api/futures/liquidation/order?symbol=&exName=&volUsd=&pageNum=1&pageSize=1000",
+   "status": 200,
+   "ct": "application/json",
+   "len": 49249,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://www.coinglass.com/_next/data/nyrLxQIoi2iU30XqqHsF2/en/pro/futures/FuturesVolume.json",
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "len": 34447,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://www.coinglass.com/_next/data/nyrLxQIoi2iU30XqqHsF2/en/pro/futures/Cryptofutures.json",
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "len": 33685,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://www.coinglass.com/_next/data/nyrLxQIoi2iU30XqqHsF2/en/liquidations.json",
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "len": 72287,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://www.coinglass.com/_next/data/nyrLxQIoi2iU30XqqHsF2/en/LongShortRatio.json",
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "len": 54945,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://capi.coinglass.com/api/futures/liquidation/chart?symbol=&timeType=10&range=1d",
+   "status": 200,
+   "ct": "application/json",
+   "len": 30881,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/home/coinMarkets?pageNum=1&keyword=",
+   "status": 200,
+   "ct": "application/json",
+   "len": 25677,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/v2/support/symbol",
+   "status": 200,
+   "ct": "application/json",
+   "len": 36769,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://s3.coinglass.com/v1/cg/_next/static/css/7e086cc5d9554b23.css",
+   "status": 200,
+   "ct": "text/css",
+   "len": 15174,
+   "json": false,
+   "encrypted": false
+  },
+  {
+   "url": "https://s3.coinglass.com/v1/cg/_next/static/css/1d7d610bd4d8d247.css",
+   "status": 200,
+   "ct": "text/css",
+   "len": 10192,
+   "json": false,
+   "encrypted": false
+  },
+  {
+   "url": "https://s3.coinglass.com/v1/cg/_next/static/css/0e9fd1d3ceb0398d.css",
+   "status": 200,
+   "ct": "text/css",
+   "len": 8222,
+   "json": false,
+   "encrypted": false
+  },
+  {
+   "url": "https://s3.coinglass.com/v1/cg/_next/static/css/b8b211b79de5161b.css",
+   "status": 200,
+   "ct": "text/css",
+   "len": 27078,
+   "json": false,
+   "encrypted": false
+  },
+  {
+   "url": "https://capi.coinglass.com/api/coin/liquidation",
+   "status": 200,
+   "ct": "application/json",
+   "len": 609,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/futures/liquidation/maxOrder",
+   "status": 200,
+   "ct": "application/json",
+   "len": 589,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://www.coinglass.com/_next/data/nyrLxQIoi2iU30XqqHsF2/en/Disclaimer.json",
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "len": 44944,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://www.coinglass.com/_next/data/nyrLxQIoi2iU30XqqHsF2/en/terms.json",
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "len": 46323,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://www.coinglass.com/_next/data/nyrLxQIoi2iU30XqqHsF2/en/privacy-policy.json",
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "len": 51620,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://www.coinglass.com/_next/data/nyrLxQIoi2iU30XqqHsF2/en/pro.json",
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "len": 47196,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://www.coinglass.com/_next/data/nyrLxQIoi2iU30XqqHsF2/en/pro/onchain.json",
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "len": 109609,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://www.coinglass.com/_next/data/nyrLxQIoi2iU30XqqHsF2/en/learn.json",
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "len": 81668,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://www.coinglass.com/_next/data/nyrLxQIoi2iU30XqqHsF2/en/alert.json",
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "len": 37881,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://www.coinglass.com/_next/data/nyrLxQIoi2iU30XqqHsF2/en/aboutus.json",
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "len": 43076,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://www.coinglass.com/_next/data/nyrLxQIoi2iU30XqqHsF2/en/stocks.json",
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "len": 52088,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://s3.coinglass.com/v1/cg/_next/static/css/7476692f60f007d4.css",
+   "status": 200,
+   "ct": "text/css",
+   "len": 15112,
+   "json": false,
+   "encrypted": false
+  },
+  {
+   "url": "https://s3.coinglass.com/v1/cg/_next/static/css/3c91a7742408e21d.css",
+   "status": 200,
+   "ct": "text/css",
+   "len": 15107,
+   "json": false,
+   "encrypted": false
+  },
+  {
+   "url": "https://s3.coinglass.com/v1/cg/_next/static/css/e08d430c4ef458c6.css",
+   "status": 200,
+   "ct": "text/css",
+   "len": 15178,
+   "json": false,
+   "encrypted": false
+  },
+  {
+   "url": "https://s3.coinglass.com/v1/cg/_next/static/css/e26ddbf0f1a567a6.css",
+   "status": 200,
+   "ct": "text/css",
+   "len": 15116,
+   "json": false,
+   "encrypted": false
+  },
+  {
+   "url": "https://s3.coinglass.com/v1/cg/_next/static/css/09e42dd02fe30673.css",
+   "status": 200,
+   "ct": "text/css",
+   "len": 22102,
+   "json": false,
+   "encrypted": false
+  },
+  {
+   "url": "https://s3.coinglass.com/v1/cg/_next/static/css/48ef2dd9bc7c38ac.css",
+   "status": 200,
+   "ct": "text/css",
+   "len": 15975,
+   "json": false,
+   "encrypted": false
+  },
+  {
+   "url": "https://s3.coinglass.com/v1/cg/_next/static/css/f7c4665d7371b0d9.css",
+   "status": 200,
+   "ct": "text/css",
+   "len": 15775,
+   "json": false,
+   "encrypted": false
+  },
+  {
+   "url": "https://s3.coinglass.com/v1/cg/_next/static/css/e4d502669eaf5de7.css",
+   "status": 200,
+   "ct": "text/css",
+   "len": 20584,
+   "json": false,
+   "encrypted": false
+  },
+  {
+   "url": "https://s3.coinglass.com/v1/cg/_next/static/css/2f5c20a1712f0759.css",
+   "status": 200,
+   "ct": "text/css",
+   "len": 15818,
+   "json": false,
+   "encrypted": false
+  },
+  {
+   "url": "https://s3.coinglass.com/v1/cg/_next/static/css/4eef79757717b8c1.css",
+   "status": 200,
+   "ct": "text/css",
+   "len": 16393,
+   "json": false,
+   "encrypted": false
+  },
+  {
+   "url": "https://capi.coinglass.com/api/futures/liquidation/maxOrder",
+   "status": 200,
+   "ct": "application/json",
+   "len": 589,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/coin/liquidation",
+   "status": 200,
+   "ct": "application/json",
+   "len": 629,
+   "series_found": 0,
+   "encrypted": true
+  }
+ ],
+ "new_rows": {
+  "echarts": 0,
+  "tables": 41,
+  "xhr": 0
+ }
+}

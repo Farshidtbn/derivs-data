@@ -1,0 +1,173 @@
+{
+ "url": "https://www.coinglass.com/BitcoinOpenInterest",
+ "title": "Bitcoin (BTC) Open Interest (OI) Chart & Data | CoinGlass",
+ "utc": "2026-12-09 12:01",
+ "echarts_found": false,
+ "charts": 0,
+ "charts_raw": {
+  "error": "echarts not found",
+  "highcharts": false
+ },
+ "tables": 1,
+ "table_records": 23,
+ "xhr_count": 19,
+ "xhr": [
+  {
+   "url": "https://app.termly.io/api/v1/snippets/websites/895f7d84-d4c6-4c01-888f-2b4f7d169d3e/cookies?lang=en",
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "len": 5426,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://app.termly.io/api/v1/snippets/websites/895f7d84-d4c6-4c01-888f-2b4f7d169d3e/statistics",
+   "status": 201,
+   "ct": "application/json; charset=utf-8",
+   "len": 3,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://app.termly.io/resource-blocker/i18n/en.json?v=10be5e9",
+   "status": 200,
+   "ct": "application/json; charset=utf-8",
+   "len": 15013,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://monitor.cgmdsa.com/api/1/envelope/?sentry_version=7&sentry_key=881641eaf91544b3a600c512317b68ef&sentry_client=sentry.javascript.nextjs%2F10.75.3",
+   "status": 429,
+   "ct": "text/html; charset=utf-8",
+   "len": 17,
+   "json": false,
+   "encrypted": false
+  },
+  {
+   "url": "https://monitor.cgmdsa.com/api/1/envelope/?sentry_version=7&sentry_key=881641eaf91544b3a600c512317b68ef&sentry_client=sentry.javascript.nextjs%2F10.75.3",
+   "status": 429,
+   "ct": "text/html; charset=utf-8",
+   "len": 17,
+   "json": false,
+   "encrypted": false
+  },
+  {
+   "url": "https://capi.coinglass.com/coin-community/api/alarm/msg",
+   "status": 200,
+   "ct": "application/json",
+   "len": 50,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://capi.coinglass.com/api/coin/detail/futures/leverageRatio?symbol=BTC&range=1y",
+   "status": 200,
+   "ct": "application/json",
+   "len": 4385,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/coin/detail/futures/oiSignals?symbol=BTC&windows=30m,1h,4h,24h&multiPeriod=true",
+   "status": 200,
+   "ct": "application/json",
+   "len": 1869,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/support/symbol",
+   "status": 200,
+   "ct": "application/json",
+   "len": 23422,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://capi.coinglass.com/api/home/oi/summary",
+   "status": 200,
+   "ct": "application/json",
+   "len": 885,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/coin-community/api/userapi/info",
+   "status": 200,
+   "ct": "application/json",
+   "len": 50,
+   "series_found": 0,
+   "encrypted": false
+  },
+  {
+   "url": "https://capi.coinglass.com/api/coin/detail/futures/leverageRatio?symbol=BTC&range=all",
+   "status": 200,
+   "ct": "application/json",
+   "len": 21153,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/futures/home/statistics",
+   "status": 200,
+   "ct": "application/json",
+   "len": 309,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/v2/support/symbol",
+   "status": 200,
+   "ct": "application/json",
+   "len": 36769,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/home/v2/coinMarkets?ex=all&tags=crypto&sort=openInterest&order=desc&pageNum=1&pageSize=100",
+   "status": 200,
+   "ct": "application/json",
+   "len": 117409,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/openInterest/v3/chart?symbol=BTC&timeType=0&exchangeName=&currency=BTC&type=0&sort=exchange",
+   "status": 200,
+   "ct": "application/json",
+   "len": 209077,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/coin/detail/futures/leverageChart?symbol=BTC&interval=1d&limit=1000",
+   "status": 200,
+   "ct": "application/json",
+   "len": 36493,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/coin/detail/futures/leverageChart?symbol=BTC&interval=1d&limit=1000&endTime=1710460799",
+   "status": 200,
+   "ct": "application/json",
+   "len": 35893,
+   "series_found": 0,
+   "encrypted": true
+  },
+  {
+   "url": "https://capi.coinglass.com/api/coin/detail/futures/leverageChart?symbol=BTC&interval=1d&limit=200&endTime=1624060799",
+   "status": 200,
+   "ct": "application/json",
+   "len": 10381,
+   "series_found": 0,
+   "encrypted": true
+  }
+ ],
+ "new_rows": {
+  "echarts": 0,
+  "tables": 23,
+  "xhr": 0
+ }
+}
