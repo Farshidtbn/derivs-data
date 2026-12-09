@@ -1,8 +1,18 @@
 {
  "bg_cursor": 10,
- "mempool_next_height": 765000,
+ "mempool_next_height": 787500,
  "vision_funding:BTCUSDT": "2026-12-01",
  "vision_funding:ETHUSDT": "2026-12-01",
- "vision_metrics:BTCUSDT": "2026-12-08",
- "vision_metrics:ETHUSDT": "2026-12-08"
+ "vision_metrics:BTCUSDT": "2026-12-09",
+ "vision_metrics:ETHUSDT": "2026-12-09",
+ "webhtml:www_coinglass_com_BitcoinOpenInterest:0": "5ce2cdfea8806ac22feb30a863cfd5292cd17e7f",
+ "webhtml:www_coinglass_com_BitcoinOpenInterest:1": "3980386163c87993f31d101ad766b053a5c4e63c",
+ "webhtml:www_coinglass_com_BitcoinOpenInterest:2": "b02e50f82d4016323730f142b1c4e1ce139ae428",
+ "webhtml:www_coinglass_com_BitcoinOpenInterest:3": "ea97e557cffbb06bf8e11f1d98d19b5255af4d12",
+ "webhtml:www_coinglass_com_FundingRate:0": "a521e1a7188d2d174d54cfa5d87f8059d6faac22",
+ "webhtml:www_coinglass_com_FundingRate:1": "cd600d6a134bb08a91d9b1a46fd5bcf1dc4dbe89",
+ "webhtml:www_coinglass_com_LiquidationData:0": "f316e3aa46982d51d48d3b7bfbabad80db9f1167",
+ "webhtml:www_coinglass_com_LiquidationData:1": "883f00d8b68361b54f498be74ed71bb454827214",
+ "webhtml:www_coinglass_com_LongShortRatio:0": "e3eb2f0c357418f418785ac4a4d5d3f398cc8a23",
+ "webhtml:www_coinglass_com_LongShortRatio:1": "7abd25b1273b2f6a17ce2df205ec5cea39bedd22"
 }

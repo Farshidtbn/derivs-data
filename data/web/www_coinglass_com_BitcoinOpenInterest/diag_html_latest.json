@@ -1,0 +1,11 @@
+{
+ "url": "https://www.coinglass.com/BitcoinOpenInterest",
+ "bytes": 555310,
+ "utc": "2026-12-09 18:25",
+ "json_blobs": 4,
+ "tables": 1,
+ "new_rows": {
+  "json_series": 0,
+  "tables": 23
+ }
+}
