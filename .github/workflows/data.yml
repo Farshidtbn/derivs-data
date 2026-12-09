@@ -12,10 +12,10 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "daily | all | retry | coinalyze | vision | binance | coinmetrics | kote | bgeometrics | fred | cryptoquant | ccdata | coinglass | dune | bigquery | liq | webprobe | webchart | report"
+        description: "daily | all | retry | coinalyze | vision | binance | okx | coinmetrics | kote | bgeometrics | mempool | defillama | fred | cryptoquant | ccdata | coinglass | dune | bigquery | liq | webchart | webhtml | webocr | report"
         default: "daily"
       url:
-        description: "فقط برای webprobe: آدرس صفحهٔ چارت"
+        description: "فقط برای webchart/webhtml/webocr: آدرس صفحه (چند آدرس با کاما)"
         default: ""
 
 permissions:
@@ -59,11 +59,18 @@ jobs:
 
       - run: pip install -U requests websockets python-socks google-cloud-bigquery
 
-      - name: install playwright (فقط برای webprobe/webchart)
-        if: steps.m.outputs.mode == 'webprobe' || steps.m.outputs.mode == 'webchart'
+      - name: install playwright (فقط برای webchart/webocr)
+        if: steps.m.outputs.mode == 'webprobe' || steps.m.outputs.mode == 'webchart' || steps.m.outputs.mode == 'webocr'
         run: |
           pip install playwright
           playwright install --with-deps chromium
+
+      - name: install tesseract (فقط برای webocr)
+        if: steps.m.outputs.mode == 'webocr'
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y tesseract-ocr
+          pip install pytesseract pillow
 
       - name: run
         env:
@@ -81,19 +88,32 @@ jobs:
           COINGLASS_API_KEY: ${{ secrets.COINGLASS_API_KEY }}
           PROXY_LIST_URL: ${{ secrets.PROXY_LIST_URL }}
           # --- تنظیمات (قابل‌ویرایش) ---
-          COINALYZE_SYMBOLS: "auto"   # یا "auto" = همهٔ USDT-پرپ‌های Binance (تا ۵۰ تا)
+          COINALYZE_SYMBOLS: "auto"      # auto = ارزهای مهم Binance اول، بعد بقیه (تا سقف زیر)
           COINALYZE_MAX_SYMBOLS: "20"
+          OKX_MAX_COINS: "30"
+          WEB_URLS: "https://www.coinglass.com/LongShortRatio,https://www.coinglass.com/LiquidationData,https://www.coinglass.com/FundingRate,https://www.coinglass.com/BitcoinOpenInterest"
           BINANCE_SYMBOLS: "BTCUSDT,ETHUSDT"
           VISION_START: "2020-01-01"
           CM_ASSETS: "btc,eth"
           LIQ_DURATION: "20400"
         run: |
-          if [ "$MODE" = "webprobe" ] || [ "$MODE" = "webchart" ]; then python collector.py "$MODE" "$URL"
-          else python collector.py "$MODE"; fi
+          case "$MODE" in
+            webprobe|webchart|webscan|webhtml|webocr) python collector.py "$MODE" "$URL" ;;
+            *) python collector.py "$MODE" ;;
+          esac
 
       - name: health report
-        if: always() && steps.m.outputs.mode != 'webprobe' && steps.m.outputs.mode != 'webchart'
+        if: always() && steps.m.outputs.mode != 'webprobe' && steps.m.outputs.mode != 'webchart' && steps.m.outputs.mode != 'webocr'
         run: python collector.py report
+
+      - name: upload page screenshots (برای دیدن اینکه صفحه چه شکلی دیده شد)
+        if: always() && (steps.m.outputs.mode == 'webchart' || steps.m.outputs.mode == 'webocr')
+        uses: actions/upload-artifact@v4
+        with:
+          name: webshots
+          path: webshots
+          if-no-files-found: ignore
+          retention-days: 7
 
       - name: weekly report issue (دوشنبه‌ها؛ برای شما اعلان GitHub می‌آید)
         if: always() && github.event_name == 'schedule' && steps.m.outputs.mode == 'daily'
