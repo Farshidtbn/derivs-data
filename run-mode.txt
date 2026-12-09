@@ -1,2 +1,2 @@
 webchart
-https://www.coinglass.com/LongShortRatio
+https://www.coinglass.com/LongShortRatio,https://www.coinglass.com/LiquidationData,https://www.coinglass.com/FundingRate,https://www.coinglass.com/BitcoinOpenInterest
