@@ -6,13 +6,15 @@ on:
     paths:
       - "run-mode.txt"          # از گوشی: این فایل را ویرایش و Commit کنید تا اجرا شود
   schedule:
-    - cron: "23 3,15 * * *"     # روزی دو بار: mode = daily
-    - cron: "41 5,17 * * *"     # روزی دو بار: mode = bgeometrics (هر بار ~۴۷ دقیقه؛ سقف رایگان ۱۵ درخواست در روز)
-    - cron: "13 */3 * * *"      # هر ۳ ساعت: mode = retry (فقط اگر حفرهٔ باز باشد کاری می‌کند)
+    - cron: "23 3,15 * * *"     # روزی دو بار: mode = fast   (۱ و ۵ دقیقه، OKX، Binance، Bybit)
+    - cron: "11 7 * * *"        # روزی یک بار: mode = daily  (۱۵ دقیقه تا ۲ ساعت همهٔ ارزها + منبع‌های روزانه)
+    - cron: "7 12 * * 0"        # یکشنبه‌ها:    mode = slow   (۴ ساعت تا روزانهٔ همهٔ ارزها)
+    - cron: "41 5,17 * * *"     # روزی دو بار: mode = bgeometrics (~۴۷ دقیقه)
+    - cron: "13 */3 * * *"      # هر ۳ ساعت:   mode = retry  (فقط اگر حفرهٔ باز باشد کاری می‌کند)
   workflow_dispatch:
     inputs:
       mode:
-        description: "daily | all | retry | coinalyze | vision | binance | okx | coinmetrics | kote | bgeometrics | mempool | defillama | fred | cryptoquant | ccdata | coinglass | dune | bigquery | liq | webchart | webhtml | webocr | report"
+        description: "fast | daily | slow | all | retry | coinalyze-fast | coinalyze-mid | coinalyze-slow | vision | binance | okx | bybit | coinmetrics | kote | bgeometrics | mempool | defillama | fred | cryptoquant | ccdata | coinglass | snowflake | dune | bigquery | liq | webchart | webhtml | webocr | webcrawl | report"
         default: "daily"
       url:
         description: "فقط برای webchart/webhtml/webocr: آدرس صفحه (چند آدرس با کاما)"
@@ -52,7 +54,9 @@ jobs:
             U=$(sed -n 2p run-mode.txt | tr -d '\r ')
           elif [ "$SCHEDULE" = "41 5,17 * * *" ]; then M="bgeometrics"
           elif [ "$SCHEDULE" = "13 */3 * * *" ]; then M="retry"
-          else M="daily"; fi
+          elif [ "$SCHEDULE" = "11 7 * * *" ]; then M="daily"
+          elif [ "$SCHEDULE" = "7 12 * * 0" ]; then M="slow"
+          else M="fast"; fi
           echo "mode=$M" >> "$GITHUB_OUTPUT"
           echo "url=$U" >> "$GITHUB_OUTPUT"
           echo "mode = $M  url = $U"
@@ -72,6 +76,12 @@ jobs:
           sudo apt-get install -y tesseract-ocr
           pip install pytesseract pillow
 
+      - name: install snowflake connector (فقط اگر Secret ها تنظیم شده)
+        env:
+          SNOWFLAKE_ACCOUNT: ${{ secrets.SNOWFLAKE_ACCOUNT }}
+        run: |
+          if [ -n "$SNOWFLAKE_ACCOUNT" ]; then pip install snowflake-connector-python cryptography; fi
+
       - name: run
         env:
           MODE: ${{ steps.m.outputs.mode }}
@@ -85,15 +95,28 @@ jobs:
           DUNE_API_KEY: ${{ secrets.DUNE_API_KEY }}
           DUNE_QUERY_IDS: ${{ secrets.DUNE_QUERY_IDS }}
           GCP_SA_JSON: ${{ secrets.GCP_SA_JSON }}
+          SNOWFLAKE_ACCOUNT: ${{ secrets.SNOWFLAKE_ACCOUNT }}
+          SNOWFLAKE_USER: ${{ secrets.SNOWFLAKE_USER }}
+          SNOWFLAKE_PASSWORD: ${{ secrets.SNOWFLAKE_PASSWORD }}
+          SNOWFLAKE_TOKEN: ${{ secrets.SNOWFLAKE_TOKEN }}
+          SNOWFLAKE_PRIVATE_KEY: ${{ secrets.SNOWFLAKE_PRIVATE_KEY }}
+          SNOWFLAKE_WAREHOUSE: ${{ secrets.SNOWFLAKE_WAREHOUSE }}
+          SNOWFLAKE_ROLE: ${{ secrets.SNOWFLAKE_ROLE }}
           COINGLASS_API_KEY: ${{ secrets.COINGLASS_API_KEY }}
           PROXY_LIST_URL: ${{ secrets.PROXY_LIST_URL }}
           # --- تنظیمات (قابل‌ویرایش) ---
-          COINALYZE_SYMBOLS: "auto"      # auto = ارزهای مهم Binance اول، بعد بقیه (تا سقف زیر)
-          COINALYZE_MAX_SYMBOLS: "20"
+          COINALYZE_SYMBOLS: "auto"           # auto = همهٔ USDT-پرپ‌های Binance در Coinalyze (مهم‌ها اول)
+          COINALYZE_MAX_SYMBOLS: "1000"       # سقف برای تایم‌فریم‌های ۱۵ دقیقه به بالا
+          COINALYZE_FAST_MAX: "60"            # سقف برای ۱ و ۵ دقیقه (۶۰ ارز مهم؛ جاروی کامل زیر ۳۰ دقیقه)
+          COINALYZE_MAX_MINUTES: "200"
+          BINANCE_SYMBOLS: "auto"             # Binance Vision (OI/Long-Short ۵ دقیقه‌ای): همهٔ USDT-پرپ‌ها تا سقف زیر
+          BINANCE_MAX_SYMBOLS: "30"
+          BINANCE_FAPI_SYMBOLS: "BTCUSDT,ETHUSDT"
+          BYBIT_SYMBOLS: "BTCUSDT,ETHUSDT"
+          VISION_START: "2023-01-01"
           OKX_MAX_COINS: "30"
-          WEB_URLS: "https://www.coinglass.com/LongShortRatio,https://www.coinglass.com/LiquidationData,https://www.coinglass.com/FundingRate,https://www.coinglass.com/BitcoinOpenInterest"
-          BINANCE_SYMBOLS: "BTCUSDT,ETHUSDT"
-          VISION_START: "2020-01-01"
+          WEB_SHOT_KEEP: "1"
+          WEB_URLS: "https://www.coinglass.com/LongShortRatio,https://www.coinglass.com/LiquidationData,https://www.coinglass.com/FundingRate,https://www.coinglass.com/BitcoinOpenInterest,@data/web_urls.txt"
           CM_ASSETS: "btc,eth"
           LIQ_DURATION: "20400"
         run: |
