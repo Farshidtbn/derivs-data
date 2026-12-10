@@ -30,16 +30,22 @@ collector.py  --  یک فایل یکپارچه برای جمع‌آوری داد
   probe              آزمون اینکه از سرور GitHub کدام سایت/صرافی در دسترس است (برای اجرای زمان‌بندی‌شده)
   probe-report       خلاصهٔ نتیجهٔ probe به تفکیک ساعت UTC
   webprobe <URL>     بررسی چارت‌های یک صفحهٔ وب با مرورگر بدون‌سر (Playwright)
-  daily              coinalyze + vision + binance + coinmetrics + kote + ccdata + report   (اجرای معمول روزانه)
-  all                daily + bgeometrics (بگومتریکس به‌خاطر سقف ۸ درخواست/ساعت حدود ۴۷ دقیقه طول می‌کشد)
+  fast               (هر ۱۲ ساعت) coinalyze 1min/5min + binance + okx + bybit + report
+  daily              (روزانه) coinalyze 15min..2hour (همهٔ ارزها) + vision + coinmetrics + kote + fred + cryptoquant + defillama + mempool + ... + report
+  slow               (هفتگی) coinalyze 4hour..daily برای همهٔ ارزها
+  all                همه + bgeometrics (بگومتریکس به‌خاطر سقف ۸ درخواست/ساعت حدود ۴۷ دقیقه طول می‌کشد)
+  bybit              OI، نسبت Long/Short و فاندینگ Bybit (با پروکسی خودکار)
+  webcrawl <URL>     پیدا کردن لینک‌های یک سایت → data/web_urls.txt (بعد WEB_URLS="@data/web_urls.txt")
+  snowflake          اجرای SQL های snowflake_queries.json (مثلاً Dune Datashare)
 
 خروجی: data/<منبع>/<دیتاست>/<نماد>/<تایم‌فریم>/<YYYY-MM>.jsonl   (فقط خط‌های جدید اضافه می‌شود)
 وضعیت بک‌فیل و چرخش: data/_state.json
 
 متغیرهای محیطی (اختیاری مگر کلیدها):
-  COINALYZE_API_KEY, COINALYZE_SYMBOLS ("BTCUSDT_PERP.A,..." یا "auto"), COINALYZE_MAX_SYMBOLS=50,
+  COINALYZE_API_KEY, COINALYZE_SYMBOLS ("BTCUSDT_PERP.A,..." یا "auto"), COINALYZE_MAX_SYMBOLS=50 (برای همه 1000)، COINALYZE_FAST_MAX=60,
   COINALYZE_AUTO_SUFFIXES=".A", COINALYZE_INTERVALS, COINALYZE_ENDPOINTS, COINALYZE_USD=true, COINALYZE_MAX_MINUTES=270
-  BINANCE_SYMBOLS="BTCUSDT,ETHUSDT", BINANCE_PERIODS, BINANCE_DATASETS
+  BINANCE_SYMBOLS="BTCUSDT,ETHUSDT" (یا auto با BINANCE_MAX_SYMBOLS=30)، BINANCE_FAPI_SYMBOLS، BINANCE_PERIODS، BINANCE_DATASETS
+  BYBIT_SYMBOLS="BTCUSDT,ETHUSDT"   WEB_SHOT_KEEP=1 (یک JPEG فشردهٔ صفحه در روز داخل ریپو)
   VISION_START=2020-01-01, VISION_MAX_DAYS=800, VISION_LIQ=false
   CM_ASSETS="btc,eth", CM_METRICS (خالی = همهٔ متریک‌های روزانهٔ Community)
   KOTE_API_KEY, KOTE_GRANULARITIES="day,5m", KOTE_CHARTS (خالی = همهٔ چارت‌ها)
@@ -66,8 +72,15 @@ UA = {"User-Agent": "derivs-collector/1.0"}
 UTC = timezone.utc
 
 
+LOG_BUF = []
+
+
 def log(*a):
-    print(datetime.now(UTC).strftime("%H:%M:%S"), *a, flush=True)
+    line = " ".join(str(x) for x in (datetime.now(UTC).strftime("%H:%M:%S"),) + a)
+    print(line, flush=True)
+    LOG_BUF.append(line)
+    if len(LOG_BUF) > 3000:
+        del LOG_BUF[:1000]
 
 
 def env_list(name, default=""):
@@ -185,7 +198,7 @@ class Blocked(Exception):
 
 
 PROXY = os.environ.get("PROXY_URL", "").strip()
-PROXY_HOSTS = env_list("PROXY_HOSTS", "fapi.binance.com,fstream.binance.com")
+PROXY_HOSTS = env_list("PROXY_HOSTS", "fapi.binance.com,fstream.binance.com,api.bybit.com")
 PROXY_FALLBACK = os.environ.get("PROXY_FALLBACK", "1") != "0"   # اگر Binance مستقیم بلاک بود، پروکسی را امتحان کن
 PROXY_ALWAYS = os.environ.get("PROXY_ALWAYS", "0") == "1"       # از همان اول فقط با پروکسی
 DEFAULT_PROXY_LISTS = [
@@ -269,7 +282,7 @@ def http_get(url, params=None, headers=None, tries=6, timeout=40):
             _drop_proxy(px)
             time.sleep(min(5 * 2 ** i, 60))
             continue
-        if r.status_code in (451, 403) and "binance.com" in url:
+        if r.status_code in (451, 403) and ("binance.com" in url or "bybit.com" in url):
             if px:
                 _drop_proxy(px)
                 continue
@@ -338,78 +351,122 @@ def coinalyze_markets(argv):
             print(s, "|", m.get("exchange"), "|", m.get("symbol_on_exchange"), "|", m.get("base_asset"), m.get("quote_asset"))
 
 
-def coinalyze(_argv=None):
+CZ_GROUPS = {"fast": ["1min", "5min"],
+             "mid": ["15min", "30min", "1hour", "2hour"],
+             "slow": ["4hour", "6hour", "12hour", "daily"]}
+
+
+def _cz_symbols(key, mx):
+    symbols = env_list("COINALYZE_SYMBOLS", "BTCUSDT_PERP.A,ETHUSDT_PERP.A")
+    if symbols != ["auto"]:
+        return symbols[:mx] if mx else symbols
+    suff = tuple(env_list("COINALYZE_AUTO_SUFFIXES", ".A"))
+    cand = sorted(m["symbol"] for m in cz_markets(key)
+                  if m.get("is_perpetual") and m.get("margined") == "STABLE"
+                  and str(m.get("symbol", "")).endswith(suff))
+    prio = env_list("COINALYZE_PRIORITY", ",".join(AUTO_PRIORITY))
+    first = []
+    for base in prio:  # اول ارزهای مهم، بعد بقیه الفبایی
+        for s in cand:
+            if s.startswith(base + "USDT_PERP.") and s not in first:
+                first.append(s)
+    return (first + [s for s in cand if s not in first])[:mx]
+
+
+def _cz_fetch(key, ep, sym, iv, now, usd="true"):
+    """یک دیتاست (endpoint, نماد, تایم‌فریم) را از آخرین زمان ذخیره‌شده ادامه می‌دهد. برمی‌گرداند (ردیف جدید، شکست؟)."""
+    sec = CZ_INTERVALS[iv]
+    base = os.path.join(DATA_DIR, "coinalyze", ep.replace("-history", ""), sym, iv)
+    lt = last_ts(base) // 1000
+    if lt:
+        start = lt - sec
+    elif iv == "daily":
+        start = int(datetime(2019, 1, 1, tzinfo=UTC).timestamp())
+    else:
+        start = now - 2000 * sec
+    span = 1500 * sec
+    got, t0, failed = [], start, False
+    gkey = "coinalyze:%s:%s:%s" % (ep, sym, iv)
+    while t0 < now:
+        t1 = min(t0 + span, now)
+        params = {"symbols": sym, "interval": iv, "from": t0, "to": t1}
+        if usd == "true" and ep in ("open-interest-history", "liquidation-history"):
+            params["convert_to_usd"] = "true"
+        r = safe_get(CZ_BASE + "/" + ep, params, {"api_key": key})
+        time.sleep(1.6)  # سقف ۴۰ درخواست در دقیقه
+        if r.status_code != 200:
+            log("FAIL", ep, sym, iv, r.status_code, r.text[:160])
+            failed = True
+            gap_add("coinalyze", gkey, "HTTP %s %s" % (r.status_code, r.text[:100]))
+            break
+        for item in r.json():
+            for h in item.get("history", []):
+                h = dict(h)
+                h["t"] = int(h["t"]) * 1000
+                got.append(h)
+        t0 = t1
+    n = append_rows(base, got)
+    if not failed:
+        gap_ok(gkey)
+    return n, failed
+
+
+def coinalyze(_argv=None, group=None):
+    """
+    group: fast (1min,5min) | mid (15min..2hour) | slow (4hour..daily) | None = همه.
+    نمادها به‌صورت چرخشی پردازش می‌شوند و اگر زمان تمام شد، اجرای بعدی از همان‌جا ادامه می‌دهد (مکان‌نما در _state.json).
+    """
     key = os.environ.get("COINALYZE_API_KEY")
     if not key:
         log("COINALYZE_API_KEY تنظیم نشده؛ coinalyze رد شد")
         return
-    symbols = env_list("COINALYZE_SYMBOLS", "BTCUSDT_PERP.A,ETHUSDT_PERP.A")
-    if symbols == ["auto"]:
-        mx = int(os.environ.get("COINALYZE_MAX_SYMBOLS", "50"))
-        suff = tuple(env_list("COINALYZE_AUTO_SUFFIXES", ".A"))
-        cand = sorted(m["symbol"] for m in cz_markets(key)
-                      if m.get("is_perpetual") and m.get("margined") == "STABLE"
-                      and str(m.get("symbol", "")).endswith(suff))
-        prio = env_list("COINALYZE_PRIORITY", ",".join(AUTO_PRIORITY))
-        first = []
-        for base in prio:  # اول ارزهای مهم (به ترتیب فهرست)، بعد بقیه به ترتیب الفبا
-            for s in cand:
-                if s.startswith(base + "USDT_PERP.") and s not in first:
-                    first.append(s)
-        symbols = (first + [s for s in cand if s not in first])[:mx]
-        log("auto symbols:", len(symbols))
-    intervals = env_list("COINALYZE_INTERVALS", ",".join(CZ_INTERVALS))
+    mx = int(os.environ.get("COINALYZE_FAST_MAX", "60")) if group == "fast" else int(os.environ.get("COINALYZE_MAX_SYMBOLS", "50"))
+    symbols = _cz_symbols(key, mx)
+    if not symbols:
+        log("coinalyze: فهرست نماد خالی")
+        return
+    intervals = env_list("COINALYZE_INTERVALS", "") or (CZ_GROUPS[group] if group else list(CZ_INTERVALS))
     endpoints = env_list("COINALYZE_ENDPOINTS", ",".join(CZ_ENDPOINTS))
     usd = os.environ.get("COINALYZE_USD", "true")
     deadline = time.time() + 60 * float(os.environ.get("COINALYZE_MAX_MINUTES", "270"))
     now = int(time.time())
+    st = load_state()
+    ckey = "cz_cursor:%s" % (group or "all")
+    start_idx = int(st.get(ckey, 0)) % len(symbols)
+    order = symbols[start_idx:] + symbols[:start_idx]
+    log("coinalyze group=%s symbols=%d intervals=%s start_idx=%d" % (group, len(symbols), ",".join(intervals), start_idx))
     total = 0
-    for ep in endpoints:
-        for sym in symbols:
+    for si, sym in enumerate(order):
+        for ep in endpoints:
             for iv in intervals:
-                if time.time() > deadline:
-                    log("زمان تمام شد؛ بقیه در اجرای بعدی ادامه می‌یابد")
-                    return
                 if iv not in CZ_INTERVALS:
-                    log("interval نامعتبر:", iv)
                     continue
-                sec = CZ_INTERVALS[iv]
-                base = os.path.join(DATA_DIR, "coinalyze", ep.replace("-history", ""), sym, iv)
-                lt = last_ts(base) // 1000
-                if lt:
-                    start = lt - sec
-                elif iv == "daily":
-                    start = int(datetime(2019, 1, 1, tzinfo=UTC).timestamp())
-                else:
-                    start = now - 2000 * sec
-                span = 1500 * sec
-                got, t0, failed = [], start, False
-                gkey = "coinalyze:%s:%s:%s" % (ep, sym, iv)
-                while t0 < now:
-                    t1 = min(t0 + span, now)
-                    params = {"symbols": sym, "interval": iv, "from": t0, "to": t1}
-                    if usd == "true" and ep in ("open-interest-history", "liquidation-history"):
-                        params["convert_to_usd"] = "true"
-                    r = safe_get(CZ_BASE + "/" + ep, params, {"api_key": key})
-                    time.sleep(1.6)  # سقف ۴۰ درخواست در دقیقه
-                    if r.status_code != 200:
-                        log("FAIL", ep, sym, iv, r.status_code, r.text[:160])
-                        failed = True
-                        gap_add("coinalyze", gkey, "HTTP %s %s" % (r.status_code, r.text[:100]))
-                        break
-                    for item in r.json():
-                        for h in item.get("history", []):
-                            h = dict(h)
-                            h["t"] = int(h["t"]) * 1000
-                            got.append(h)
-                    t0 = t1
-                n = append_rows(base, got)
-                if not failed:
-                    gap_ok(gkey)
+                if time.time() > deadline:
+                    st[ckey] = (start_idx + si) % len(symbols)
+                    save_state(st)
+                    log("زمان تمام شد؛ اجرای بعدی از نماد شمارهٔ %d ادامه می‌دهد" % st[ckey])
+                    return
+                n, _failed = _cz_fetch(key, ep, sym, iv, now, usd)
                 total += n
                 if n:
                     log("coinalyze", ep, sym, iv, "+%d" % n)
+        st[ckey] = (start_idx + si + 1) % len(symbols)
+        if si % 5 == 4:
+            save_state(st)
+    save_state(st)
     log("coinalyze done, new rows:", total)
+
+
+def coinalyze_fast(_a=None):
+    coinalyze(group="fast")
+
+
+def coinalyze_mid(_a=None):
+    coinalyze(group="mid")
+
+
+def coinalyze_slow(_a=None):
+    coinalyze(group="slow")
 
 
 # ----------------------------------------------------------- data.binance.vision
@@ -457,8 +514,29 @@ def parse_zip_csv(content):
     return out
 
 
+def _binance_symbols(env_name="BINANCE_SYMBOLS", max_env="BINANCE_MAX_SYMBOLS", default="BTCUSDT,ETHUSDT"):
+    """auto = همهٔ USDT-پرپ‌های Binance (از فهرست Coinalyze) با اولویت ارزهای مهم، تا سقف max_env."""
+    want = env_list(env_name, default)
+    if want != ["auto"]:
+        return want
+    key = os.environ.get("COINALYZE_API_KEY")
+    if not key:
+        log("BINANCE auto نیاز به COINALYZE_API_KEY دارد؛ فقط BTC/ETH")
+        return ["BTCUSDT", "ETHUSDT"]
+    names = []
+    for m in cz_markets(key):
+        if m.get("is_perpetual") and m.get("margined") == "STABLE" and str(m.get("symbol", "")).endswith(".A"):
+            soe = str(m.get("symbol_on_exchange", ""))
+            if soe.endswith("USDT"):
+                names.append(soe)
+    names = sorted(set(names))
+    first = [p + "USDT" for p in AUTO_PRIORITY if (p + "USDT") in names]
+    mx = int(os.environ.get(max_env, "30"))
+    return (first + [n for n in names if n not in first])[:mx]
+
+
 def vision(_argv=None):
-    symbols = env_list("BINANCE_SYMBOLS", "BTCUSDT,ETHUSDT")
+    symbols = _binance_symbols()
     start = date.fromisoformat(os.environ.get("VISION_START", "2020-01-01"))
     maxd = int(os.environ.get("VISION_MAX_DAYS", "800"))
     st = load_state()
@@ -536,7 +614,7 @@ PERIOD_MS = {"5m": 300000, "15m": 900000, "30m": 1800000, "1h": 3600000, "2h": 7
 
 
 def binance(_argv=None):
-    symbols = env_list("BINANCE_SYMBOLS", "BTCUSDT,ETHUSDT")
+    symbols = _binance_symbols("BINANCE_FAPI_SYMBOLS", "BINANCE_FAPI_MAX", "BTCUSDT,ETHUSDT")
     periods = env_list("BINANCE_PERIODS", ",".join(PERIOD_MS))
     dsets = env_list("BINANCE_DATASETS",
                      "globalLongShortAccountRatio,topLongShortAccountRatio,"
@@ -1062,6 +1140,11 @@ def kote(_argv=None):
         log("KOTE_API_KEY تنظیم نشده؛ kote رد شد (کلید رایگان: https://kotecharts.com/account)")
         return
     code, cat = _kote_get("/api/v1/public/charts", key)
+    os.makedirs(os.path.join(DATA_DIR, "kote"), exist_ok=True)
+    _kdiag = {"utc": datetime.now(UTC).strftime("%Y-%m-%d %H:%M"), "catalog_status": code,
+              "catalog_sample": (cat if isinstance(cat, str) else json.dumps(cat)[:600]), "errors": []}
+    with open(os.path.join(DATA_DIR, "kote", "_diag.json"), "w", encoding="utf-8") as _f:
+        json.dump(_kdiag, _f, ensure_ascii=False, indent=1)
     if code != 200:
         log("FAIL kote catalog", code, cat)
         gap_add("kote", "kote:catalog", "HTTP %s" % code)
@@ -1082,6 +1165,8 @@ def kote(_argv=None):
         ids = [i for i in ids if i in only]
     grans = env_list("KOTE_GRANULARITIES", "day,5m")
     log("kote charts:", len(ids))
+    _kdiag["charts_found"] = len(ids)
+    _kdiag["ids_sample"] = ids[:8]
     for cid in ids:
         for gran in grans:
             base = os.path.join(DATA_DIR, "kote", cid, gran)
@@ -1095,6 +1180,8 @@ def kote(_argv=None):
             time.sleep(0.4)  # سقف: ۳ درخواست در ثانیه
             if code != 200:
                 log("FAIL kote", cid, gran, code, j)
+                if len(_kdiag["errors"]) < 10:
+                    _kdiag["errors"].append("%s/%s: %s %s" % (cid, gran, code, str(j)[:80]))
                 gap_add("kote", "kote:%s:%s" % (cid, gran), "HTTP %s" % code)
                 continue
             gap_ok("kote:%s:%s" % (cid, gran))
@@ -1112,6 +1199,8 @@ def kote(_argv=None):
             n = append_rows(base, rows)
             if n:
                 log("kote", cid, gran, "+%d" % n)
+    with open(os.path.join(DATA_DIR, "kote", "_diag.json"), "w", encoding="utf-8") as _f:
+        json.dump(_kdiag, _f, ensure_ascii=False, indent=1)
 
 
 # ------------------------------------------- آزمون دسترسی از سرور GitHub (probe)
@@ -1411,6 +1500,31 @@ WEBCHART_JS = """() => {
 }"""
 
 
+def _resolve_urls(args):
+    """آدرس‌ها: آرگومان‌ها یا WEB_URLS؛ جداشده با کاما. ورودی‌های @مسیر = فایل متنی (هر خط یک آدرس)."""
+    toks = []
+    for a in (args or []):
+        toks += [u.strip() for u in str(a).split(",") if u.strip()]
+    if not toks:
+        toks = env_list("WEB_URLS", "")
+    out = []
+    for t in toks:
+        if t.startswith("@"):
+            try:
+                with open(t[1:], encoding="utf-8") as f:
+                    out += [ln.strip() for ln in f if ln.strip() and not ln.startswith("#")]
+            except OSError:
+                log("فایل فهرست آدرس پیدا نشد:", t[1:])
+        else:
+            out.append(t)
+    seen, res = set(), []
+    for u in out:
+        if u not in seen:
+            seen.add(u)
+            res.append(u)
+    return res
+
+
 def _slug(s):
     import re
     return re.sub(r"[^A-Za-z0-9_-]+", "_", str(s)).strip("_")[:60] or "x"
@@ -1479,10 +1593,7 @@ def webscan(argv):
       ۳) پاسخ‌های JSON سادهٔ شبکه که سری زمانی دارند (پاسخ رمزگذاری‌شده فقط ثبت می‌شود، رمزگشایی نمی‌شود)
     همیشه data/web/<site>/diag_latest.json را هم می‌نویسد تا ببینیم صفحه چه ساختاری دارد.
     """
-    urls = []
-    for a in (argv or []):
-        urls += [u.strip() for u in a.split(",") if u.strip()]
-    urls = urls or env_list("WEB_URLS", "")
+    urls = _resolve_urls(argv)
     if not urls:
         print("usage: python collector.py webchart <URL[,URL2,...]>   یا WEB_URLS")
         return
@@ -1523,17 +1634,31 @@ def _webscan_one(sync_playwright, url):
                 pass
         pg.on("response", on_resp)
         pg.goto(url, wait_until="networkidle", timeout=90000)
-        pg.wait_for_timeout(8000)
+        pg.wait_for_timeout(6000)
+        for label in ("Decline", "Reject", "Accept"):  # بستن پنجرهٔ کوکی تا روی محتوا را نپوشاند
+            try:
+                pg.get_by_role("button", name=label).first.click(timeout=2500)
+                break
+            except Exception:
+                pass
+        pg.wait_for_timeout(2000)
+        try:  # تصویر بالای صفحه (قبل از اسکرول) برای تشخیص بلاک/چالش؛ در GitHub به‌صورت Artifact قابل‌دانلود است
+            os.makedirs("webshots", exist_ok=True)
+            pg.screenshot(path=os.path.join("webshots", site + ".png"), full_page=False)
+            if os.environ.get("WEB_SHOT_KEEP") == "1":  # یک تصویر JPEG فشرده در روز داخل مخزن
+                sd = os.path.join(DATA_DIR, "web", site, "shots")
+                os.makedirs(sd, exist_ok=True)
+                day = datetime.now(UTC).strftime("%Y%m%d")
+                if not any(fn.startswith(day) for fn in os.listdir(sd)):
+                    pg.screenshot(path=os.path.join(sd, datetime.now(UTC).strftime("%Y%m%d_%H%M") + ".jpg"),
+                                  type="jpeg", quality=55, full_page=True)
+        except Exception:
+            pass
         pg.evaluate("window.scrollTo(0, document.body.scrollHeight)")
         pg.wait_for_timeout(4000)
         charts = pg.evaluate(WEBCHART_JS)
         tables = pg.evaluate(WEBTABLE_JS)
         title = pg.title()
-        try:  # تصویر صفحه برای تشخیص بلاک/چالش (به‌صورت Artifact در GitHub قابل‌دانلود است)
-            os.makedirs("webshots", exist_ok=True)
-            pg.screenshot(path=os.path.join("webshots", site + ".png"), full_page=False)
-        except Exception:
-            pass
         b.close()
     now_ms = int(time.time() * 1000)
     new = {"echarts": 0, "tables": 0, "xhr": 0}
@@ -1571,6 +1696,16 @@ def _webscan_one(sync_playwright, url):
         enc = False
         body = x.get("body")
         info = {"url": x["url"][:200], "status": x["status"], "ct": x["ct"], "len": len(body) if body else 0}
+        if body and "/_next/data/" in x["url"]:  # JSON ساده‌ی خود صفحه (SSR)؛ فقط برای همین صفحه نگه‌دار
+            leaf = url.rstrip("/").rsplit("/", 1)[-1].lower() + ".json"
+            if x["url"].split("?")[0].lower().endswith("/" + leaf) and len(body) < 3_000_000:
+                nd = os.path.join(DATA_DIR, "web", site, "nextdata")
+                os.makedirs(nd, exist_ok=True)
+                hh = hashlib.sha1(body.encode("utf-8", "ignore")).hexdigest()[:10]
+                if not any(fn.endswith(hh + ".json") for fn in os.listdir(nd)):
+                    with open(os.path.join(nd, datetime.now(UTC).strftime("%Y%m%d_%H%M") + "_" + hh + ".json"), "w", encoding="utf-8") as f:
+                        f.write(body)
+                    new["xhr"] += 1
         if body:
             try:
                 j = json.loads(body)
@@ -1621,10 +1756,18 @@ def retry(_argv=None):
         log("retry: حفرهٔ بازی وجود ندارد")
         return
     log("retry: %d حفرهٔ باز، منبع‌ها: %s" % (len(g), ", ".join(srcs)))
+    cz_keys = [k for k, v in g.items() if v.get("source") == "coinalyze" and k.count(":") >= 3]
+    if cz_keys and os.environ.get("COINALYZE_API_KEY"):
+        now = int(time.time())
+        for k in cz_keys:
+            _p, ep, sym, iv = k.split(":", 3)
+            if iv in CZ_INTERVALS:
+                _cz_fetch(os.environ["COINALYZE_API_KEY"], ep, sym, iv, now, os.environ.get("COINALYZE_USD", "true"))
+        srcs = [s for s in srcs if s != "coinalyze"]
     fns = {"coinalyze": coinalyze, "vision": vision, "binance": binance, "coinmetrics": coinmetrics, "kote": kote,
            "bgeometrics": bgeometrics, "ccdata": ccdata, "coinglass": coinglass, "fred": fred,
            "cryptoquant": cryptoquant, "dune": dune, "bigquery": bigquery, "defillama": defillama, "mempool": mempool,
-           "okx": okx}
+           "okx": okx, "bybit": bybit, "snowflake": snowflake}
     _run_list([fns[s] for s in srcs if s in fns] + [report])
 
 
@@ -2008,10 +2151,7 @@ def webhtml(argv):
       - جدول‌های <table> را به‌صورت عکس لحظه‌ای ذخیره می‌کند.
     صفحه‌هایی که با جاوااسکریپت ساخته می‌شوند ممکن است در HTML خام چیزی نداشته باشند؛ آن‌ها برای webchart (مرورگر) هستند.
     """
-    urls = []
-    for a in (argv or []):
-        urls += [u.strip() for u in a.split(",") if u.strip()]
-    urls = urls or env_list("WEB_URLS", "")
+    urls = _resolve_urls(argv)
     st = load_state()
     for url in urls:
         site = _slug(url.split("://", 1)[-1])
@@ -2078,10 +2218,7 @@ def webhtml(argv):
 
 def webocr(argv):
     """اسکرین‌شات کل صفحه با Playwright + OCR (Tesseract). متن خوانده‌شده با زمان ذخیره می‌شود. دقت پایین است؛ آخرین راه."""
-    urls = []
-    for a in (argv or []):
-        urls += [u.strip() for u in a.split(",") if u.strip()]
-    urls = urls or env_list("WEB_URLS", "")
+    urls = _resolve_urls(argv)
     try:
         from playwright.sync_api import sync_playwright
         import pytesseract
@@ -2094,7 +2231,8 @@ def webocr(argv):
         site = _slug(url.split("://", 1)[-1])
         with sync_playwright() as p:
             b = p.chromium.launch()
-            pg = b.new_context(viewport={"width": 1600, "height": 1200}, user_agent=BROWSER_UA).new_page()
+            pg = b.new_context(viewport={"width": 1600, "height": 1200}, user_agent=BROWSER_UA,
+                               device_scale_factor=2).new_page()
             pg.goto(url, wait_until="networkidle", timeout=90000)
             pg.wait_for_timeout(10000)
             path = os.path.join("webshots", site + "_ocr.png")
@@ -2105,6 +2243,267 @@ def webocr(argv):
         append_rows(os.path.join(DATA_DIR, "web", site, "ocr", "snap"),
                     [{"t": int(time.time() * 1000), "lines": lines[:3000]}], dedupe=False)
         log("webocr", url, "lines=%d" % len(lines))
+
+
+
+# ------------------------------------------------ Bybit (از GitHub ۴۰۳ می‌دهد؛ فقط با پروکسی خودکار)
+BYBIT = "https://api.bybit.com"
+
+
+def _bybit_get(path, params):
+    r = safe_get(BYBIT + path, params)
+    time.sleep(0.25)
+    if r.status_code != 200:
+        return r.status_code, None
+    try:
+        j = r.json()
+    except Exception:
+        return 599, None
+    if j.get("retCode") != 0:
+        return 400, j.get("retMsg")
+    return 200, j.get("result") or {}
+
+
+def bybit(_argv=None):
+    """OI تاریخی، نسبت Long/Short حساب‌ها و فاندینگ از Bybit v5 (نام پارامترها از حافظه؛ تست نشده با سرور واقعی)."""
+    symbols = _binance_symbols("BYBIT_SYMBOLS", "BYBIT_MAX_SYMBOLS", "BTCUSDT,ETHUSDT")
+    try:
+        for sym in symbols:
+            # --- open interest ---
+            for per in env_list("BYBIT_OI_PERIODS", "5min,15min,30min,1h,4h,1d"):
+                base = os.path.join(DATA_DIR, "bybit", "open-interest", sym, per)
+                lt, cursor, got, pages = last_ts(base), None, [], 0
+                gkey = "bybit:oi:%s:%s" % (sym, per)
+                while pages < 40:
+                    params = {"category": "linear", "symbol": sym, "intervalTime": per, "limit": 200}
+                    if lt:
+                        params["startTime"] = lt + 1
+                    if cursor:
+                        params["cursor"] = cursor
+                    code, res = _bybit_get("/v5/market/open-interest", params)
+                    pages += 1
+                    if code != 200:
+                        gap_add("bybit", gkey, "code %s %s" % (code, str(res)[:80]))
+                        break
+                    for d in res.get("list", []):
+                        try:
+                            got.append({"t": int(d["timestamp"]), "oi": float(d["openInterest"])})
+                        except (ValueError, KeyError):
+                            pass
+                    cursor = res.get("nextPageCursor")
+                    if not cursor:
+                        gap_ok(gkey)
+                        break
+                n = append_rows(base, got)
+                if n:
+                    log("bybit oi", sym, per, "+%d" % n)
+            # --- account ratio ---
+            for per in env_list("BYBIT_LS_PERIODS", "5min,15min,30min,1h,4h,1d"):
+                base = os.path.join(DATA_DIR, "bybit", "account-ratio", sym, per)
+                lt = last_ts(base)
+                params = {"category": "linear", "symbol": sym, "period": per, "limit": 500}
+                if lt:
+                    params["startTime"] = lt + 1
+                code, res = _bybit_get("/v5/market/account-ratio", params)
+                gkey = "bybit:ls:%s:%s" % (sym, per)
+                if code != 200:
+                    gap_add("bybit", gkey, "code %s %s" % (code, str(res)[:80]))
+                    continue
+                rows = []
+                for d in res.get("list", []):
+                    try:
+                        rows.append({"t": int(d["timestamp"]), "buy": float(d["buyRatio"]), "sell": float(d["sellRatio"])})
+                    except (ValueError, KeyError):
+                        pass
+                gap_ok(gkey)
+                n = append_rows(base, rows)
+                if n:
+                    log("bybit ls", sym, per, "+%d" % n)
+            # --- funding history ---
+            base = os.path.join(DATA_DIR, "bybit", "funding-rate", sym, "8h")
+            lt, end, got, pages = last_ts(base), None, [], 0
+            while pages < 15:
+                params = {"category": "linear", "symbol": sym, "limit": 200}
+                if end:
+                    params["endTime"] = end
+                code, res = _bybit_get("/v5/market/funding/history", params)
+                pages += 1
+                if code != 200:
+                    gap_add("bybit", "bybit:funding:" + sym, "code %s" % code)
+                    break
+                lst = res.get("list", [])
+                for d in lst:
+                    try:
+                        got.append({"t": int(d["fundingRateTimestamp"]), "rate": float(d["fundingRate"])})
+                    except (ValueError, KeyError):
+                        pass
+                if not lst:
+                    break
+                oldest = min(int(d["fundingRateTimestamp"]) for d in lst)
+                if oldest <= lt or len(lst) < 200:
+                    break
+                end = oldest - 1
+            n = append_rows(base, got)
+            if n:
+                log("bybit funding", sym, "+%d" % n)
+    except Blocked as e:
+        log("BLOCKED (bybit):", e)
+        gap_add("bybit", "bybit:blocked", str(e))
+
+
+
+# --------------------------------------------- کشف لینک‌های یک سایت (webcrawl) برای فهرست WEB_URLS
+def webcrawl(argv):
+    """
+    از آدرس‌های شروع (seed) لینک‌های هم‌دامنه را از HTML و sitemap.xml پیدا می‌کند و در data/web_urls.txt می‌نویسد
+    (اضافه می‌شود، تکراری نمی‌شود). بعد WEB_URLS را به "@data/web_urls.txt" وصل کنید تا webhtml/webchart همه را بخواند.
+    متغیرها: WEB_CRAWL_DEPTH=1، WEB_MAX_PAGES=300، WEB_EXCLUDE="/_next,/static,.png,.jpg,.svg,.css,.js,/login,/user"
+    """
+    from urllib.parse import urljoin, urlparse
+    seeds = _resolve_urls(argv)
+    if not seeds:
+        print("usage: python collector.py webcrawl <URL>")
+        return
+    depth = int(os.environ.get("WEB_CRAWL_DEPTH", "1"))
+    maxp = int(os.environ.get("WEB_MAX_PAGES", "300"))
+    excl = env_list("WEB_EXCLUDE", "/_next,/static,.png,.jpg,.jpeg,.svg,.gif,.css,.js,.ico,.woff,.pdf,.zip,/login,/register,/user,mailto:,javascript:")
+    path = os.path.join(DATA_DIR, "web_urls.txt")
+    known = set()
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            known = {ln.strip() for ln in f if ln.strip()}
+    found = set()
+
+    def norm(base, href):
+        u = urljoin(base, href.split("#")[0])
+        p = urlparse(u)
+        if p.scheme not in ("http", "https"):
+            return None
+        u = "%s://%s%s" % (p.scheme, p.netloc, p.path.rstrip("/") or "/")
+        return u if not any(x in u for x in excl) else None
+
+    for seed in seeds:
+        host = urlparse(seed).netloc
+        frontier, seen = [seed], {seed}
+        # sitemap
+        for sm in ("/sitemap.xml",):
+            r = safe_get("%s://%s%s" % (urlparse(seed).scheme, host, sm), headers={"User-Agent": BROWSER_UA})
+            if r.status_code == 200:
+                for m in _re.finditer(r"<loc>\s*([^<\s]+)\s*</loc>", r.text):
+                    u = norm(seed, m.group(1))
+                    if u and urlparse(u).netloc == host:
+                        found.add(u)
+        for _lvl in range(depth + 1):
+            nxt = []
+            for u in frontier:
+                if len(found) >= maxp:
+                    break
+                r = safe_get(u, headers={"User-Agent": BROWSER_UA, "Accept": "text/html"})
+                time.sleep(0.5)
+                if r.status_code != 200:
+                    continue
+                found.add(u)
+                for m in _re.finditer(r'href="([^"]+)"', r.text):
+                    v = norm(u, m.group(1))
+                    if v and urlparse(v).netloc == host and v not in seen:
+                        seen.add(v)
+                        found.add(v)
+                        nxt.append(v)
+            frontier = nxt[:maxp]
+    new = sorted(found - known)
+    os.makedirs(DATA_DIR, exist_ok=True)
+    with open(path, "a", encoding="utf-8") as f:
+        for u in new:
+            f.write(u + "\n")
+    log("webcrawl: %d لینک جدید (کل فهرست %d) ← %s" % (len(new), len(known) + len(new), path))
+
+
+# --------------------------------------------------------- Snowflake (اجرای SQL های شما، مثلاً Dune Datashare)
+def snowflake(_argv=None):
+    """
+    فایل snowflake_queries.json در ریشهٔ ریپو: لیستی از {"name": "...", "sql": "...", "time_col": "block_date" (اختیاری)}.
+    در sql می‌توانید {since} بگذارید (آخرین زمان ذخیره‌شده، یا 1970-01-01). خروجی: data/snowflake/<name>/query/*.jsonl
+    متغیرها: SNOWFLAKE_ACCOUNT (org-account)، SNOWFLAKE_USER، SNOWFLAKE_WAREHOUSE، و یکی از:
+      SNOWFLAKE_PASSWORD | SNOWFLAKE_TOKEN (Programmatic Access Token) | SNOWFLAKE_PRIVATE_KEY (PEM)
+    اختیاری: SNOWFLAKE_ROLE، SNOWFLAKE_DATABASE
+    """
+    acct, user = os.environ.get("SNOWFLAKE_ACCOUNT"), os.environ.get("SNOWFLAKE_USER")
+    if not acct or not user:
+        log("SNOWFLAKE_ACCOUNT / SNOWFLAKE_USER تنظیم نشده؛ snowflake رد شد")
+        return
+    try:
+        import snowflake.connector as sf
+    except ImportError:
+        log("pip install snowflake-connector-python")
+        return
+    try:
+        with open("snowflake_queries.json", encoding="utf-8") as f:
+            queries = json.load(f)
+    except Exception as e:
+        log("snowflake_queries.json خوانده نشد:", e)
+        return
+    kw = {"account": acct, "user": user}
+    for env, k in (("SNOWFLAKE_WAREHOUSE", "warehouse"), ("SNOWFLAKE_ROLE", "role"), ("SNOWFLAKE_DATABASE", "database")):
+        if os.environ.get(env):
+            kw[k] = os.environ[env]
+    if os.environ.get("SNOWFLAKE_PRIVATE_KEY"):
+        from cryptography.hazmat.primitives import serialization
+        pk = serialization.load_pem_private_key(os.environ["SNOWFLAKE_PRIVATE_KEY"].encode(), password=None)
+        kw["private_key"] = pk.private_bytes(serialization.Encoding.DER, serialization.PrivateFormat.PKCS8,
+                                              serialization.NoEncryption())
+    elif os.environ.get("SNOWFLAKE_TOKEN"):
+        kw["authenticator"] = "PROGRAMMATIC_ACCESS_TOKEN"
+        kw["token"] = os.environ["SNOWFLAKE_TOKEN"]
+    else:
+        kw["password"] = os.environ.get("SNOWFLAKE_PASSWORD", "")
+    try:
+        con = sf.connect(**kw)
+    except Exception as e:
+        log("FAIL snowflake connect:", repr(e)[:200])
+        gap_add("snowflake", "snowflake:connect", repr(e))
+        return
+    from decimal import Decimal
+    for q in queries:
+        name, sql, tcol = q.get("name"), q.get("sql"), q.get("time_col")
+        if not name or not sql:
+            continue
+        base = os.path.join(DATA_DIR, "snowflake", _slug(name), "query")
+        lt = last_ts(base)
+        since = datetime.fromtimestamp(lt / 1000, UTC).strftime("%Y-%m-%d %H:%M:%S") if lt else "1970-01-01 00:00:00"
+        try:
+            cur = con.cursor()
+            cur.execute(sql.replace("{since}", since))
+            cols = [c[0].lower() for c in cur.description]
+            rows = []
+            while True:
+                batch = cur.fetchmany(5000)
+                if not batch:
+                    break
+                for r in batch:
+                    d = {}
+                    for c, v in zip(cols, r):
+                        if isinstance(v, Decimal):
+                            v = float(v)
+                        elif isinstance(v, (bytes, bytearray)):
+                            v = bytes(v).hex()
+                        elif hasattr(v, "isoformat"):
+                            v = v.isoformat()
+                        d[c] = v
+                    rows.append(d)
+            gap_ok("snowflake:" + name)
+        except Exception as e:
+            log("FAIL snowflake", name, repr(e)[:200])
+            gap_add("snowflake", "snowflake:" + name, repr(e))
+            continue
+        tc = (tcol or "").lower()
+        if tc and rows and tc in rows[0]:
+            for d in rows:
+                d["t"] = any_to_ms(d[tc])
+            n = append_rows(base, rows)
+        else:
+            n = append_rows(base, [{"t": int(time.time() * 1000), "row": d} for d in rows], dedupe=False)
+        log("snowflake", name, "+%d" % n)
+    con.close()
 
 
 # ----------------------------------------------------------------------- main
@@ -2121,13 +2520,26 @@ def _web_if_configured(_argv=None):
         webhtml([])
 
 
+def run_fast(_argv=None):
+    """هر ~۱۲ ساعت: دادهٔ ۱ و ۵ دقیقه (Coinalyze برای ارزهای مهم)، OKX، Binance، Bybit."""
+    _run_list((coinalyze_fast, binance, okx, bybit, report))
+
+
 def run_daily(_argv=None):
-    """مراحل روزانه (سریع): coinalyze + vision + binance + coinmetrics + kote + گزارش."""
-    _run_list((coinalyze, vision, binance, okx, coinmetrics, kote, fred, cryptoquant, defillama, mempool, ccdata, bigquery, _web_if_configured, report))
+    """روزانه: تایم‌فریم ۱۵ دقیقه تا ۲ ساعت Coinalyze (همهٔ ارزها) + منبع‌های روزانه."""
+    _run_list((coinalyze_mid, vision, coinmetrics, kote, fred, cryptoquant, defillama, mempool, ccdata,
+               bigquery, snowflake, _web_if_configured, report))
+
+
+def run_slow(_argv=None):
+    """هفتگی: ۴ ساعت تا روزانهٔ Coinalyze برای همهٔ ارزها."""
+    _run_list((coinalyze_slow, report))
 
 
 def run_all(_argv=None):
-    _run_list((coinalyze, vision, binance, okx, coinmetrics, kote, bgeometrics, fred, cryptoquant, defillama, mempool, ccdata, bigquery, _web_if_configured, report))
+    _run_list((coinalyze_fast, coinalyze_mid, coinalyze_slow, vision, binance, okx, bybit, coinmetrics, kote,
+               bgeometrics, fred, cryptoquant, defillama, mempool, ccdata, bigquery, snowflake,
+               _web_if_configured, report))
 
 
 MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision": vision,
@@ -2137,11 +2549,29 @@ MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision
          "fred": fred, "cryptoquant": cryptoquant, "dune": dune, "bigquery": bigquery, "retry": retry,
          "mempool": mempool, "defillama": defillama, "probe-count": probe_count, "tvdemo": tvdemo,
          "okx": okx, "webhtml": webhtml, "webocr": webocr, "mempool-extra": mempool_extra,
+         "bybit": bybit, "webcrawl": webcrawl, "snowflake": snowflake,
+         "coinalyze-fast": coinalyze_fast, "coinalyze-mid": coinalyze_mid, "coinalyze-slow": coinalyze_slow,
+         "fast": run_fast, "slow": run_slow,
          "daily": run_daily, "all": run_all}
+
+def _write_run_log(mode):
+    """آخرین ۶۰۰ خط لاگ این mode در data/_logs/<mode>.log (برای خواندن از گوشی بدون باز کردن لاگ Actions)."""
+    try:
+        d = os.path.join(DATA_DIR, "_logs")
+        os.makedirs(d, exist_ok=True)
+        with open(os.path.join(d, _slug(mode) + ".log"), "w", encoding="utf-8") as f:
+            f.write("\n".join(LOG_BUF[-600:]) + "\n")
+    except Exception:
+        pass
+
 
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "all"
     if mode not in MODES:
         print(__doc__)
         sys.exit(1)
-    MODES[mode](sys.argv[2:])
+    try:
+        MODES[mode](sys.argv[2:])
+    finally:
+        if mode not in ("report", "probe", "probe-count", "probe-report"):
+            _write_run_log(mode)
