@@ -1,0 +1,10 @@
+[
+  {
+    "name": "explore_tables",
+    "sql": "SELECT table_schema, table_name FROM prod_datashares.information_schema.tables ORDER BY 1, 2 LIMIT 5000"
+  },
+  {
+    "name": "explore_transfers_columns",
+    "sql": "SELECT column_name, data_type FROM prod_datashares.information_schema.columns WHERE table_schema = 'TOKENS' AND table_name = 'TRANSFERS' ORDER BY ordinal_position"
+  }
+]
