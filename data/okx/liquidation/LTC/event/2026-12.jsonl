@@ -31,3 +31,10 @@
 {"bkLoss":"0","bkPx":"36.37","ccy":"","posSide":"short","side":"buy","sz":"0.5","time":1796833590881,"ts":"1796833590881","t":1796833590881,"instId":"LTC-USDT-SWAP"}
 {"bkLoss":"0","bkPx":"35.77","ccy":"","posSide":"long","side":"sell","sz":"1500","time":1796837531089,"ts":"1796837531089","t":1796837531089,"instId":"LTC-USDT-SWAP"}
 {"bkLoss":"0","bkPx":"35.76","ccy":"","posSide":"long","side":"sell","sz":"11","time":1796837531593,"ts":"1796837531593","t":1796837531593,"instId":"LTC-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"35.15","ccy":"","posSide":"long","side":"sell","sz":"35.4","time":1796844949945,"ts":"1796844949945","t":1796844949945,"instId":"LTC-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"35.34","ccy":"","posSide":"long","side":"sell","sz":"300","time":1796852423859,"ts":"1796852423859","t":1796852423859,"instId":"LTC-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"35.86","ccy":"","posSide":"short","side":"buy","sz":"100","time":1796856446422,"ts":"1796856446422","t":1796856446422,"instId":"LTC-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"36.16","ccy":"","posSide":"short","side":"buy","sz":"12.2","time":1796885531554,"ts":"1796885531554","t":1796885531554,"instId":"LTC-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"35.91","ccy":"","posSide":"long","side":"sell","sz":"20","time":1796891862087,"ts":"1796891862087","t":1796891862087,"instId":"LTC-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"35.56","ccy":"","posSide":"long","side":"sell","sz":"9.1","time":1796894018938,"ts":"1796894018938","t":1796894018938,"instId":"LTC-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"35.33","ccy":"","posSide":"long","side":"sell","sz":"71","time":1796915262607,"ts":"1796915262607","t":1796915262607,"instId":"LTC-USDT-SWAP"}

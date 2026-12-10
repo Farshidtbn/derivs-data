@@ -1,0 +1,600 @@
+18:58:18 coinalyze funding-rate-history 1000BONKUSDC_PERP.A 1min +2000
+18:58:22 coinalyze funding-rate-history 1000BONKUSDC_PERP.A 5min +2000
+18:58:27 coinalyze predicted-funding-rate-history 1000BONKUSDC_PERP.A 1min +2000
+18:58:31 coinalyze predicted-funding-rate-history 1000BONKUSDC_PERP.A 5min +2000
+18:58:35 coinalyze liquidation-history 1000BONKUSDC_PERP.A 1min +1
+18:58:38 coinalyze liquidation-history 1000BONKUSDC_PERP.A 5min +27
+18:58:46 coinalyze long-short-ratio-history 1000BONKUSDC_PERP.A 5min +1851
+18:58:51 coinalyze ohlcv-history 1000BONKUSDC_PERP.A 1min +1945
+18:58:55 coinalyze ohlcv-history 1000BONKUSDC_PERP.A 5min +2000
+18:59:00 coinalyze open-interest-history 1000CATUSDT_PERP.A 1min +1919
+18:59:04 coinalyze open-interest-history 1000CATUSDT_PERP.A 5min +1724
+18:59:08 coinalyze funding-rate-history 1000CATUSDT_PERP.A 1min +2000
+18:59:12 coinalyze funding-rate-history 1000CATUSDT_PERP.A 5min +2000
+18:59:17 coinalyze predicted-funding-rate-history 1000CATUSDT_PERP.A 1min +2000
+18:59:21 coinalyze predicted-funding-rate-history 1000CATUSDT_PERP.A 5min +2000
+18:59:25 coinalyze liquidation-history 1000CATUSDT_PERP.A 1min +3
+18:59:28 coinalyze liquidation-history 1000CATUSDT_PERP.A 5min +53
+18:59:36 coinalyze long-short-ratio-history 1000CATUSDT_PERP.A 5min +1858
+18:59:41 coinalyze ohlcv-history 1000CATUSDT_PERP.A 1min +1921
+18:59:45 coinalyze ohlcv-history 1000CATUSDT_PERP.A 5min +2000
+18:59:50 coinalyze open-interest-history 1000CHEEMSUSDT_PERP.A 1min +2000
+18:59:54 coinalyze open-interest-history 1000CHEEMSUSDT_PERP.A 5min +1724
+18:59:59 coinalyze funding-rate-history 1000CHEEMSUSDT_PERP.A 1min +2000
+19:00:03 coinalyze funding-rate-history 1000CHEEMSUSDT_PERP.A 5min +2000
+19:00:07 coinalyze predicted-funding-rate-history 1000CHEEMSUSDT_PERP.A 1min +2000
+19:00:11 coinalyze predicted-funding-rate-history 1000CHEEMSUSDT_PERP.A 5min +2000
+19:00:15 coinalyze liquidation-history 1000CHEEMSUSDT_PERP.A 1min +188
+19:00:19 coinalyze liquidation-history 1000CHEEMSUSDT_PERP.A 5min +309
+19:00:27 coinalyze long-short-ratio-history 1000CHEEMSUSDT_PERP.A 5min +1852
+19:00:31 coinalyze ohlcv-history 1000CHEEMSUSDT_PERP.A 1min +2000
+19:00:36 coinalyze ohlcv-history 1000CHEEMSUSDT_PERP.A 5min +2000
+19:00:40 coinalyze open-interest-history 1000LUNCUSDT_PERP.A 1min +1999
+19:00:45 coinalyze open-interest-history 1000LUNCUSDT_PERP.A 5min +1724
+19:00:49 coinalyze funding-rate-history 1000LUNCUSDT_PERP.A 1min +2000
+19:00:54 coinalyze funding-rate-history 1000LUNCUSDT_PERP.A 5min +2000
+19:00:58 coinalyze predicted-funding-rate-history 1000LUNCUSDT_PERP.A 1min +2000
+19:01:02 coinalyze predicted-funding-rate-history 1000LUNCUSDT_PERP.A 5min +2000
+19:01:06 coinalyze liquidation-history 1000LUNCUSDT_PERP.A 1min +33
+19:01:10 coinalyze liquidation-history 1000LUNCUSDT_PERP.A 5min +210
+19:01:17 coinalyze long-short-ratio-history 1000LUNCUSDT_PERP.A 5min +1861
+19:01:22 coinalyze ohlcv-history 1000LUNCUSDT_PERP.A 1min +1999
+19:01:27 coinalyze ohlcv-history 1000LUNCUSDT_PERP.A 5min +2000
+19:01:31 coinalyze open-interest-history 1000PEPEUSDC_PERP.A 1min +2000
+19:01:36 coinalyze open-interest-history 1000PEPEUSDC_PERP.A 5min +1724
+19:01:40 coinalyze funding-rate-history 1000PEPEUSDC_PERP.A 1min +2000
+19:01:44 coinalyze funding-rate-history 1000PEPEUSDC_PERP.A 5min +2000
+19:01:49 coinalyze predicted-funding-rate-history 1000PEPEUSDC_PERP.A 1min +2000
+19:01:53 coinalyze predicted-funding-rate-history 1000PEPEUSDC_PERP.A 5min +2000
+19:01:57 coinalyze liquidation-history 1000PEPEUSDC_PERP.A 1min +29
+19:02:01 coinalyze liquidation-history 1000PEPEUSDC_PERP.A 5min +237
+19:02:09 coinalyze long-short-ratio-history 1000PEPEUSDC_PERP.A 5min +1854
+19:02:13 coinalyze ohlcv-history 1000PEPEUSDC_PERP.A 1min +2000
+19:02:18 coinalyze ohlcv-history 1000PEPEUSDC_PERP.A 5min +2000
+19:02:22 coinalyze open-interest-history 1000RATSUSDT_PERP.A 1min +1946
+19:02:27 coinalyze open-interest-history 1000RATSUSDT_PERP.A 5min +1724
+19:02:31 coinalyze funding-rate-history 1000RATSUSDT_PERP.A 1min +2000
+19:02:35 coinalyze funding-rate-history 1000RATSUSDT_PERP.A 5min +2000
+19:02:40 coinalyze predicted-funding-rate-history 1000RATSUSDT_PERP.A 1min +2000
+19:02:44 coinalyze predicted-funding-rate-history 1000RATSUSDT_PERP.A 5min +2000
+19:02:48 coinalyze liquidation-history 1000RATSUSDT_PERP.A 1min +17
+19:02:52 coinalyze liquidation-history 1000RATSUSDT_PERP.A 5min +176
+19:03:00 coinalyze long-short-ratio-history 1000RATSUSDT_PERP.A 5min +1856
+19:03:04 coinalyze ohlcv-history 1000RATSUSDT_PERP.A 1min +1946
+19:03:09 coinalyze ohlcv-history 1000RATSUSDT_PERP.A 5min +2000
+19:03:13 coinalyze open-interest-history 1000SATSUSDT_PERP.A 1min +1865
+19:03:18 coinalyze open-interest-history 1000SATSUSDT_PERP.A 5min +1724
+19:03:22 coinalyze funding-rate-history 1000SATSUSDT_PERP.A 1min +2000
+19:03:26 coinalyze funding-rate-history 1000SATSUSDT_PERP.A 5min +2000
+19:03:30 coinalyze predicted-funding-rate-history 1000SATSUSDT_PERP.A 1min +2000
+19:03:35 coinalyze predicted-funding-rate-history 1000SATSUSDT_PERP.A 5min +2000
+19:03:39 coinalyze liquidation-history 1000SATSUSDT_PERP.A 1min +11
+19:03:42 coinalyze liquidation-history 1000SATSUSDT_PERP.A 5min +103
+19:03:51 coinalyze long-short-ratio-history 1000SATSUSDT_PERP.A 5min +1852
+19:03:55 coinalyze ohlcv-history 1000SATSUSDT_PERP.A 1min +1870
+19:04:00 coinalyze ohlcv-history 1000SATSUSDT_PERP.A 5min +2000
+19:04:04 coinalyze open-interest-history 1000SHIBUSDC_PERP.A 1min +1978
+19:04:09 coinalyze open-interest-history 1000SHIBUSDC_PERP.A 5min +1724
+19:04:13 coinalyze funding-rate-history 1000SHIBUSDC_PERP.A 1min +2000
+19:04:17 coinalyze funding-rate-history 1000SHIBUSDC_PERP.A 5min +2000
+19:04:21 coinalyze predicted-funding-rate-history 1000SHIBUSDC_PERP.A 1min +2000
+19:04:26 coinalyze predicted-funding-rate-history 1000SHIBUSDC_PERP.A 5min +2000
+19:04:29 coinalyze liquidation-history 1000SHIBUSDC_PERP.A 1min +1
+19:04:33 coinalyze liquidation-history 1000SHIBUSDC_PERP.A 5min +42
+19:04:41 coinalyze long-short-ratio-history 1000SHIBUSDC_PERP.A 5min +1864
+19:04:46 coinalyze ohlcv-history 1000SHIBUSDC_PERP.A 1min +1979
+19:04:50 coinalyze ohlcv-history 1000SHIBUSDC_PERP.A 5min +2000
+19:04:55 coinalyze open-interest-history 1000XECUSDT_PERP.A 1min +1999
+19:04:59 coinalyze open-interest-history 1000XECUSDT_PERP.A 5min +1724
+19:05:04 coinalyze funding-rate-history 1000XECUSDT_PERP.A 1min +2000
+19:05:08 coinalyze funding-rate-history 1000XECUSDT_PERP.A 5min +2000
+19:05:12 coinalyze predicted-funding-rate-history 1000XECUSDT_PERP.A 1min +2000
+19:05:17 coinalyze predicted-funding-rate-history 1000XECUSDT_PERP.A 5min +2000
+19:05:20 coinalyze liquidation-history 1000XECUSDT_PERP.A 1min +26
+19:05:24 coinalyze liquidation-history 1000XECUSDT_PERP.A 5min +267
+19:05:32 coinalyze long-short-ratio-history 1000XECUSDT_PERP.A 5min +1868
+19:05:37 coinalyze ohlcv-history 1000XECUSDT_PERP.A 1min +1999
+19:05:41 coinalyze ohlcv-history 1000XECUSDT_PERP.A 5min +2000
+19:05:46 coinalyze open-interest-history 1INCHUSDT_PERP.A 1min +1992
+19:05:51 coinalyze open-interest-history 1INCHUSDT_PERP.A 5min +1724
+19:05:55 coinalyze funding-rate-history 1INCHUSDT_PERP.A 1min +2000
+19:05:59 coinalyze funding-rate-history 1INCHUSDT_PERP.A 5min +2000
+19:06:04 coinalyze predicted-funding-rate-history 1INCHUSDT_PERP.A 1min +2000
+19:06:08 coinalyze predicted-funding-rate-history 1INCHUSDT_PERP.A 5min +2000
+19:06:12 coinalyze liquidation-history 1INCHUSDT_PERP.A 1min +13
+19:06:16 coinalyze liquidation-history 1INCHUSDT_PERP.A 5min +57
+19:06:24 coinalyze long-short-ratio-history 1INCHUSDT_PERP.A 5min +1861
+19:06:28 coinalyze ohlcv-history 1INCHUSDT_PERP.A 1min +1992
+19:06:33 coinalyze ohlcv-history 1INCHUSDT_PERP.A 5min +2000
+19:06:37 coinalyze open-interest-history 1MBABYDOGEUSDT_PERP.A 1min +1897
+19:06:42 coinalyze open-interest-history 1MBABYDOGEUSDT_PERP.A 5min +1724
+19:06:46 coinalyze funding-rate-history 1MBABYDOGEUSDT_PERP.A 1min +2000
+19:06:50 coinalyze funding-rate-history 1MBABYDOGEUSDT_PERP.A 5min +2000
+19:06:54 coinalyze predicted-funding-rate-history 1MBABYDOGEUSDT_PERP.A 1min +2000
+19:06:59 coinalyze predicted-funding-rate-history 1MBABYDOGEUSDT_PERP.A 5min +2000
+19:07:03 coinalyze liquidation-history 1MBABYDOGEUSDT_PERP.A 1min +8
+19:07:06 coinalyze liquidation-history 1MBABYDOGEUSDT_PERP.A 5min +56
+19:07:15 coinalyze long-short-ratio-history 1MBABYDOGEUSDT_PERP.A 5min +1855
+19:07:19 coinalyze ohlcv-history 1MBABYDOGEUSDT_PERP.A 1min +1903
+19:07:24 coinalyze ohlcv-history 1MBABYDOGEUSDT_PERP.A 5min +2000
+19:07:28 coinalyze open-interest-history 2ZUSDT_PERP.A 1min +1942
+19:07:33 coinalyze open-interest-history 2ZUSDT_PERP.A 5min +1724
+19:07:37 coinalyze funding-rate-history 2ZUSDT_PERP.A 1min +2000
+19:07:41 coinalyze funding-rate-history 2ZUSDT_PERP.A 5min +2000
+19:07:45 coinalyze predicted-funding-rate-history 2ZUSDT_PERP.A 1min +2000
+19:07:50 coinalyze predicted-funding-rate-history 2ZUSDT_PERP.A 5min +2000
+19:07:53 coinalyze liquidation-history 2ZUSDT_PERP.A 1min +10
+19:07:57 coinalyze liquidation-history 2ZUSDT_PERP.A 5min +72
+19:08:06 coinalyze long-short-ratio-history 2ZUSDT_PERP.A 5min +1852
+19:08:10 coinalyze ohlcv-history 2ZUSDT_PERP.A 1min +1945
+19:08:14 coinalyze ohlcv-history 2ZUSDT_PERP.A 5min +2000
+19:08:19 coinalyze open-interest-history 4USDT_PERP.A 1min +1989
+19:08:23 coinalyze open-interest-history 4USDT_PERP.A 5min +1724
+19:08:28 coinalyze funding-rate-history 4USDT_PERP.A 1min +2000
+19:08:32 coinalyze funding-rate-history 4USDT_PERP.A 5min +2000
+19:08:36 coinalyze predicted-funding-rate-history 4USDT_PERP.A 1min +2000
+19:08:40 coinalyze predicted-funding-rate-history 4USDT_PERP.A 5min +2000
+19:08:44 coinalyze liquidation-history 4USDT_PERP.A 1min +16
+19:08:48 coinalyze liquidation-history 4USDT_PERP.A 5min +113
+19:08:56 coinalyze long-short-ratio-history 4USDT_PERP.A 5min +1866
+19:09:01 coinalyze ohlcv-history 4USDT_PERP.A 1min +1990
+19:09:05 coinalyze ohlcv-history 4USDT_PERP.A 5min +2000
+19:09:10 coinalyze open-interest-history AAOIUSDT_PERP.A 1min +2000
+19:09:14 coinalyze open-interest-history AAOIUSDT_PERP.A 5min +1724
+19:09:18 coinalyze funding-rate-history AAOIUSDT_PERP.A 1min +2000
+19:09:22 coinalyze funding-rate-history AAOIUSDT_PERP.A 5min +2000
+19:09:27 coinalyze predicted-funding-rate-history AAOIUSDT_PERP.A 1min +2000
+19:09:31 coinalyze predicted-funding-rate-history AAOIUSDT_PERP.A 5min +2000
+19:09:35 coinalyze liquidation-history AAOIUSDT_PERP.A 1min +18
+19:09:38 coinalyze liquidation-history AAOIUSDT_PERP.A 5min +62
+19:09:47 coinalyze long-short-ratio-history AAOIUSDT_PERP.A 5min +1853
+19:09:51 coinalyze ohlcv-history AAOIUSDT_PERP.A 1min +2000
+19:09:56 coinalyze ohlcv-history AAOIUSDT_PERP.A 5min +2000
+19:10:00 coinalyze open-interest-history AAPLUSDT_PERP.A 1min +1998
+19:10:05 coinalyze open-interest-history AAPLUSDT_PERP.A 5min +1724
+19:10:09 coinalyze funding-rate-history AAPLUSDT_PERP.A 1min +2000
+19:10:13 coinalyze funding-rate-history AAPLUSDT_PERP.A 5min +2000
+19:10:17 coinalyze predicted-funding-rate-history AAPLUSDT_PERP.A 1min +2000
+19:10:21 coinalyze predicted-funding-rate-history AAPLUSDT_PERP.A 5min +2000
+19:10:25 coinalyze liquidation-history AAPLUSDT_PERP.A 1min +9
+19:10:29 coinalyze liquidation-history AAPLUSDT_PERP.A 5min +54
+19:10:37 coinalyze long-short-ratio-history AAPLUSDT_PERP.A 5min +1854
+19:10:42 coinalyze ohlcv-history AAPLUSDT_PERP.A 1min +1998
+19:10:46 coinalyze ohlcv-history AAPLUSDT_PERP.A 5min +2000
+19:10:51 coinalyze open-interest-history AAVEUSDC_PERP.A 1min +2000
+19:10:55 coinalyze open-interest-history AAVEUSDC_PERP.A 5min +1724
+19:11:00 coinalyze funding-rate-history AAVEUSDC_PERP.A 1min +2000
+19:11:04 coinalyze funding-rate-history AAVEUSDC_PERP.A 5min +2000
+19:11:08 coinalyze predicted-funding-rate-history AAVEUSDC_PERP.A 1min +2000
+19:11:12 coinalyze predicted-funding-rate-history AAVEUSDC_PERP.A 5min +2000
+19:11:16 coinalyze liquidation-history AAVEUSDC_PERP.A 1min +12
+19:11:20 coinalyze liquidation-history AAVEUSDC_PERP.A 5min +59
+19:11:28 coinalyze long-short-ratio-history AAVEUSDC_PERP.A 5min +1860
+19:11:33 coinalyze ohlcv-history AAVEUSDC_PERP.A 1min +2000
+19:11:37 coinalyze ohlcv-history AAVEUSDC_PERP.A 5min +2000
+19:11:41 coinalyze open-interest-history ABBVUSDT_PERP.A 1min +475
+19:11:45 coinalyze open-interest-history ABBVUSDT_PERP.A 5min +1083
+19:11:50 coinalyze funding-rate-history ABBVUSDT_PERP.A 1min +2000
+19:11:54 coinalyze funding-rate-history ABBVUSDT_PERP.A 5min +2000
+19:11:58 coinalyze predicted-funding-rate-history ABBVUSDT_PERP.A 1min +2000
+19:12:02 coinalyze predicted-funding-rate-history ABBVUSDT_PERP.A 5min +2000
+19:12:06 coinalyze liquidation-history ABBVUSDT_PERP.A 1min +1
+19:12:10 coinalyze liquidation-history ABBVUSDT_PERP.A 5min +3
+19:12:17 coinalyze long-short-ratio-history ABBVUSDT_PERP.A 5min +1045
+19:12:21 coinalyze ohlcv-history ABBVUSDT_PERP.A 1min +478
+19:12:25 coinalyze ohlcv-history ABBVUSDT_PERP.A 5min +1083
+19:12:30 coinalyze open-interest-history ACEUSDT_PERP.A 1min +2000
+19:12:34 coinalyze open-interest-history ACEUSDT_PERP.A 5min +1724
+19:12:39 coinalyze funding-rate-history ACEUSDT_PERP.A 1min +2000
+19:12:43 coinalyze funding-rate-history ACEUSDT_PERP.A 5min +2000
+19:12:47 coinalyze predicted-funding-rate-history ACEUSDT_PERP.A 1min +2000
+19:12:52 coinalyze predicted-funding-rate-history ACEUSDT_PERP.A 5min +2000
+19:12:56 coinalyze liquidation-history ACEUSDT_PERP.A 1min +17
+19:12:59 coinalyze liquidation-history ACEUSDT_PERP.A 5min +140
+19:13:07 coinalyze long-short-ratio-history ACEUSDT_PERP.A 5min +1856
+19:13:12 coinalyze ohlcv-history ACEUSDT_PERP.A 1min +2000
+19:13:16 coinalyze ohlcv-history ACEUSDT_PERP.A 5min +2000
+19:13:21 coinalyze open-interest-history ACHUSDT_PERP.A 1min +1976
+19:13:25 coinalyze open-interest-history ACHUSDT_PERP.A 5min +1724
+19:13:30 coinalyze funding-rate-history ACHUSDT_PERP.A 1min +2000
+19:13:34 coinalyze funding-rate-history ACHUSDT_PERP.A 5min +2000
+19:13:38 coinalyze predicted-funding-rate-history ACHUSDT_PERP.A 1min +2000
+19:13:42 coinalyze predicted-funding-rate-history ACHUSDT_PERP.A 5min +2000
+19:13:46 coinalyze liquidation-history ACHUSDT_PERP.A 1min +4
+19:13:50 coinalyze liquidation-history ACHUSDT_PERP.A 5min +28
+19:13:58 coinalyze long-short-ratio-history ACHUSDT_PERP.A 5min +1863
+19:14:02 coinalyze ohlcv-history ACHUSDT_PERP.A 1min +1978
+19:14:07 coinalyze ohlcv-history ACHUSDT_PERP.A 5min +2000
+19:14:11 coinalyze open-interest-history ACNUSDT_PERP.A 1min +899
+19:14:15 coinalyze open-interest-history ACNUSDT_PERP.A 5min +1554
+19:14:19 coinalyze funding-rate-history ACNUSDT_PERP.A 1min +2000
+19:14:24 coinalyze funding-rate-history ACNUSDT_PERP.A 5min +2000
+19:14:28 coinalyze predicted-funding-rate-history ACNUSDT_PERP.A 1min +2000
+19:14:32 coinalyze predicted-funding-rate-history ACNUSDT_PERP.A 5min +2000
+19:14:36 coinalyze liquidation-history ACNUSDT_PERP.A 1min +1
+19:14:40 coinalyze liquidation-history ACNUSDT_PERP.A 5min +13
+19:14:47 coinalyze long-short-ratio-history ACNUSDT_PERP.A 5min +1471
+19:14:52 coinalyze ohlcv-history ACNUSDT_PERP.A 1min +904
+19:14:56 coinalyze ohlcv-history ACNUSDT_PERP.A 5min +1557
+19:15:01 coinalyze open-interest-history ACTUSDT_PERP.A 1min +2000
+19:15:05 coinalyze open-interest-history ACTUSDT_PERP.A 5min +1724
+19:15:09 coinalyze funding-rate-history ACTUSDT_PERP.A 1min +2000
+19:15:14 coinalyze funding-rate-history ACTUSDT_PERP.A 5min +2000
+19:15:18 coinalyze predicted-funding-rate-history ACTUSDT_PERP.A 1min +2000
+19:15:22 coinalyze predicted-funding-rate-history ACTUSDT_PERP.A 5min +2000
+19:15:26 coinalyze liquidation-history ACTUSDT_PERP.A 1min +24
+19:15:30 coinalyze liquidation-history ACTUSDT_PERP.A 5min +305
+19:15:37 coinalyze long-short-ratio-history ACTUSDT_PERP.A 5min +1861
+19:15:42 coinalyze ohlcv-history ACTUSDT_PERP.A 1min +2000
+19:15:47 coinalyze ohlcv-history ACTUSDT_PERP.A 5min +2000
+19:15:51 coinalyze open-interest-history ACUUSDT_PERP.A 1min +1940
+19:15:56 coinalyze open-interest-history ACUUSDT_PERP.A 5min +1724
+19:16:00 coinalyze funding-rate-history ACUUSDT_PERP.A 1min +2000
+19:16:04 coinalyze funding-rate-history ACUUSDT_PERP.A 5min +2000
+19:16:08 coinalyze predicted-funding-rate-history ACUUSDT_PERP.A 1min +2000
+19:16:13 coinalyze predicted-funding-rate-history ACUUSDT_PERP.A 5min +2000
+19:16:16 coinalyze liquidation-history ACUUSDT_PERP.A 1min +7
+19:16:20 coinalyze liquidation-history ACUUSDT_PERP.A 5min +39
+19:16:28 coinalyze long-short-ratio-history ACUUSDT_PERP.A 5min +1855
+19:16:32 coinalyze ohlcv-history ACUUSDT_PERP.A 1min +1942
+19:16:37 coinalyze ohlcv-history ACUUSDT_PERP.A 5min +2000
+19:16:37 coinalyze done, new rows: 859560
+19:16:37 Binance مستقیم بلاک است (HTTP 451)؛ تلاش با پروکسی...
+19:17:29 proxy pool: 10/400 usable
+19:17:46 binance globalLongShortAccountRatio BTCUSDT 5m +107
+19:18:26 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=15m&limit=500&startTime=1796897700001&endTime=1796930197500 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='186.33.5.13', port=8080) at 0x77db3feb6690>, 'Connection to 186.33.5.13 timed out. (connect timeout=40)')))
+19:19:11 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=15m&limit=500&startTime=1796897700001&endTime=1796930197500 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='190.110.36.197', port=999) at 0x77db3feb4770>, 'Connection to 190.110.36.197 timed out. (connect timeout=40)')))
+19:19:30 binance globalLongShortAccountRatio BTCUSDT 15m +36
+19:20:25 network error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+19:20:33 binance globalLongShortAccountRatio BTCUSDT 30m +18
+19:21:15 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1h&limit=500&startTime=1796896800001&endTime=1796930197500 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='180.148.25.46', port=8181) at 0x77db4023c800>, 'Connection to 180.148.25.46 timed out. (connect timeout=40)')))
+19:22:05 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1h&limit=500&startTime=1796896800001&endTime=1796930197500 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='103.120.76.158', port=8080) at 0x77db3fef0ad0>, 'Connection to 103.120.76.158 timed out. (connect timeout=40)')))
+19:22:28 binance globalLongShortAccountRatio BTCUSDT 1h +9
+19:22:31 binance globalLongShortAccountRatio BTCUSDT 2h +4
+19:22:49 binance globalLongShortAccountRatio BTCUSDT 4h +2
+19:23:04 binance globalLongShortAccountRatio BTCUSDT 6h +2
+19:23:16 binance globalLongShortAccountRatio BTCUSDT 12h +1
+19:23:32 binance topLongShortAccountRatio BTCUSDT 5m +107
+19:24:12 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/topLongShortAccountRatio?symbol=BTCUSDT&period=15m&limit=500&startTime=1796897700001&endTime=1796930197500 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='41.79.9.229', port=8080) at 0x77db3fe911c0>, 'Connection to 41.79.9.229 timed out. (connect timeout=40)')))
+19:24:31 binance topLongShortAccountRatio BTCUSDT 15m +36
+19:24:38 binance topLongShortAccountRatio BTCUSDT 30m +18
+19:25:18 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/topLongShortAccountRatio?symbol=BTCUSDT&period=1h&limit=500&startTime=1796896800001&endTime=1796930197500 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='45.167.125.63', port=999) at 0x77db3fef3f50>, 'Connection to 45.167.125.63 timed out. (connect timeout=40)')))
+19:26:02 binance topLongShortAccountRatio BTCUSDT 1h +9
+19:26:07 binance topLongShortAccountRatio BTCUSDT 2h +4
+19:26:12 binance topLongShortAccountRatio BTCUSDT 4h +2
+19:26:53 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/topLongShortAccountRatio?symbol=BTCUSDT&period=6h&limit=500&startTime=1796882400001&endTime=1796930197500 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='200.70.35.2', port=8080) at 0x77db401010d0>, 'Connection to 200.70.35.2 timed out. (connect timeout=40)')))
+19:27:07 binance topLongShortAccountRatio BTCUSDT 6h +2
+19:27:11 network error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+19:27:16 BLOCKED: HTTP 451 from https://fapi.binance.com/futures/data/topLongShortAccountRatio (احتمالاً IP آمریکا/محدودیت منطقه‌ای)
+19:27:16 راه‌حل: اجرای این مرحله روی VPS/کامپیوتر خودتان یا self-hosted runner، یا استفاده از حالت vision/coinalyze
+19:27:17 okx coins: 30
+19:27:17 okx long-short-account-ratio BTC 5m +309
+19:27:18 okx open-interest-volume BTC 5m +309
+19:27:18 okx taker-volume BTC 5m +72
+19:27:19 okx long-short-account-ratio BTC 1H +26
+19:27:20 okx open-interest-volume BTC 1H +26
+19:27:20 okx taker-volume BTC 1H +26
+19:27:21 okx long-short-account-ratio BTC 1D +1
+19:27:21 okx open-interest-volume BTC 1D +1
+19:27:22 okx taker-volume BTC 1D +1
+19:27:23 okx funding BTC +3
+19:27:23 okx liquidation BTC +88
+19:27:24 okx long-short-account-ratio ETH 5m +309
+19:27:25 okx open-interest-volume ETH 5m +309
+19:27:25 okx taker-volume ETH 5m +72
+19:27:26 okx long-short-account-ratio ETH 1H +26
+19:27:26 okx open-interest-volume ETH 1H +26
+19:27:27 okx taker-volume ETH 1H +26
+19:27:28 okx long-short-account-ratio ETH 1D +1
+19:27:28 okx open-interest-volume ETH 1D +1
+19:27:29 okx taker-volume ETH 1D +1
+19:27:30 okx funding ETH +3
+19:27:30 okx liquidation ETH +99
+19:27:31 okx long-short-account-ratio SOL 5m +309
+19:27:31 okx open-interest-volume SOL 5m +309
+19:27:32 okx taker-volume SOL 5m +72
+19:27:33 okx long-short-account-ratio SOL 1H +26
+19:27:33 okx open-interest-volume SOL 1H +26
+19:27:34 okx taker-volume SOL 1H +26
+19:27:34 okx long-short-account-ratio SOL 1D +1
+19:27:35 okx open-interest-volume SOL 1D +1
+19:27:36 okx taker-volume SOL 1D +1
+19:27:36 okx funding SOL +3
+19:27:37 okx liquidation SOL +97
+19:27:37 okx long-short-account-ratio BNB 5m +309
+19:27:38 okx open-interest-volume BNB 5m +309
+19:27:39 okx taker-volume BNB 5m +72
+19:27:39 okx long-short-account-ratio BNB 1H +26
+19:27:40 okx open-interest-volume BNB 1H +26
+19:27:40 okx taker-volume BNB 1H +26
+19:27:41 okx long-short-account-ratio BNB 1D +1
+19:27:42 okx open-interest-volume BNB 1D +1
+19:27:42 okx taker-volume BNB 1D +1
+19:27:43 okx funding BNB +3
+19:27:43 okx liquidation BNB +14
+19:27:44 okx long-short-account-ratio XRP 5m +309
+19:27:45 okx open-interest-volume XRP 5m +309
+19:27:45 okx taker-volume XRP 5m +72
+19:27:46 okx long-short-account-ratio XRP 1H +26
+19:27:46 okx open-interest-volume XRP 1H +26
+19:27:47 okx taker-volume XRP 1H +26
+19:27:48 okx long-short-account-ratio XRP 1D +1
+19:27:48 okx open-interest-volume XRP 1D +1
+19:27:49 okx taker-volume XRP 1D +1
+19:27:49 okx funding XRP +3
+19:27:50 okx liquidation XRP +100
+19:27:51 okx long-short-account-ratio DOGE 5m +309
+19:27:51 okx open-interest-volume DOGE 5m +309
+19:27:52 okx taker-volume DOGE 5m +72
+19:27:53 okx long-short-account-ratio DOGE 1H +26
+19:27:53 okx open-interest-volume DOGE 1H +26
+19:27:54 okx taker-volume DOGE 1H +26
+19:27:54 okx long-short-account-ratio DOGE 1D +1
+19:27:55 okx open-interest-volume DOGE 1D +1
+19:27:56 okx taker-volume DOGE 1D +1
+19:27:56 okx funding DOGE +3
+19:27:57 okx liquidation DOGE +97
+19:27:57 okx long-short-account-ratio ADA 5m +309
+19:27:58 okx open-interest-volume ADA 5m +309
+19:27:59 okx taker-volume ADA 5m +72
+19:27:59 okx long-short-account-ratio ADA 1H +26
+19:28:00 okx open-interest-volume ADA 1H +26
+19:28:00 okx taker-volume ADA 1H +26
+19:28:01 okx long-short-account-ratio ADA 1D +1
+19:28:02 okx open-interest-volume ADA 1D +1
+19:28:02 okx taker-volume ADA 1D +1
+19:28:03 okx funding ADA +3
+19:28:03 okx liquidation ADA +7
+19:28:04 okx long-short-account-ratio AVAX 5m +308
+19:28:05 okx open-interest-volume AVAX 5m +309
+19:28:05 okx taker-volume AVAX 5m +72
+19:28:06 okx long-short-account-ratio AVAX 1H +26
+19:28:07 okx open-interest-volume AVAX 1H +26
+19:28:07 okx taker-volume AVAX 1H +26
+19:28:08 okx long-short-account-ratio AVAX 1D +1
+19:28:08 okx open-interest-volume AVAX 1D +1
+19:28:09 okx taker-volume AVAX 1D +1
+19:28:10 okx funding AVAX +3
+19:28:10 okx liquidation AVAX +6
+19:28:11 okx long-short-account-ratio LINK 5m +308
+19:28:11 okx open-interest-volume LINK 5m +309
+19:28:12 okx taker-volume LINK 5m +72
+19:28:13 okx long-short-account-ratio LINK 1H +26
+19:28:13 okx open-interest-volume LINK 1H +26
+19:28:14 okx taker-volume LINK 1H +26
+19:28:14 okx long-short-account-ratio LINK 1D +1
+19:28:15 okx open-interest-volume LINK 1D +1
+19:28:16 okx taker-volume LINK 1D +1
+19:28:16 okx funding LINK +3
+19:28:17 okx liquidation LINK +10
+19:28:17 okx long-short-account-ratio TRX 5m +308
+19:28:18 okx open-interest-volume TRX 5m +309
+19:28:19 okx taker-volume TRX 5m +72
+19:28:19 okx long-short-account-ratio TRX 1H +26
+19:28:20 okx open-interest-volume TRX 1H +26
+19:28:20 okx taker-volume TRX 1H +26
+19:28:21 okx long-short-account-ratio TRX 1D +1
+19:28:22 okx open-interest-volume TRX 1D +1
+19:28:22 okx taker-volume TRX 1D +1
+19:28:23 okx funding TRX +3
+19:28:24 okx long-short-account-ratio DOT 5m +308
+19:28:25 okx open-interest-volume DOT 5m +309
+19:28:25 okx taker-volume DOT 5m +72
+19:28:26 okx long-short-account-ratio DOT 1H +26
+19:28:27 okx open-interest-volume DOT 1H +26
+19:28:27 okx taker-volume DOT 1H +26
+19:28:28 okx long-short-account-ratio DOT 1D +1
+19:28:28 okx open-interest-volume DOT 1D +1
+19:28:29 okx taker-volume DOT 1D +1
+19:28:30 okx funding DOT +3
+19:28:30 okx liquidation DOT +10
+19:28:31 okx long-short-account-ratio LTC 5m +309
+19:28:32 okx open-interest-volume LTC 5m +309
+19:28:32 okx taker-volume LTC 5m +72
+19:28:33 okx long-short-account-ratio LTC 1H +26
+19:28:33 okx open-interest-volume LTC 1H +26
+19:28:34 okx taker-volume LTC 1H +26
+19:28:35 okx long-short-account-ratio LTC 1D +1
+19:28:35 okx open-interest-volume LTC 1D +1
+19:28:36 okx taker-volume LTC 1D +1
+19:28:36 okx funding LTC +3
+19:28:37 okx liquidation LTC +7
+19:28:38 okx long-short-account-ratio BCH 5m +308
+19:28:38 okx open-interest-volume BCH 5m +309
+19:28:39 okx taker-volume BCH 5m +72
+19:28:39 okx long-short-account-ratio BCH 1H +26
+19:28:40 okx open-interest-volume BCH 1H +26
+19:28:41 okx taker-volume BCH 1H +26
+19:28:41 okx long-short-account-ratio BCH 1D +1
+19:28:42 okx open-interest-volume BCH 1D +1
+19:28:42 okx taker-volume BCH 1D +1
+19:28:43 okx funding BCH +3
+19:28:44 okx liquidation BCH +34
+19:28:44 okx long-short-account-ratio SUI 5m +308
+19:28:45 okx open-interest-volume SUI 5m +309
+19:28:46 okx taker-volume SUI 5m +72
+19:28:46 okx long-short-account-ratio SUI 1H +26
+19:28:47 okx open-interest-volume SUI 1H +26
+19:28:47 okx taker-volume SUI 1H +26
+19:28:48 okx long-short-account-ratio SUI 1D +1
+19:28:49 okx open-interest-volume SUI 1D +1
+19:28:49 okx taker-volume SUI 1D +1
+19:28:50 okx funding SUI +3
+19:28:50 okx liquidation SUI +26
+19:28:51 okx long-short-account-ratio NEAR 5m +308
+19:28:52 okx open-interest-volume NEAR 5m +309
+19:28:52 okx taker-volume NEAR 5m +72
+19:28:53 okx long-short-account-ratio NEAR 1H +26
+19:28:53 okx open-interest-volume NEAR 1H +26
+19:28:54 okx taker-volume NEAR 1H +26
+19:28:55 okx long-short-account-ratio NEAR 1D +1
+19:28:55 okx open-interest-volume NEAR 1D +1
+19:28:56 okx taker-volume NEAR 1D +1
+19:28:56 okx funding NEAR +3
+19:28:57 okx liquidation NEAR +71
+19:28:58 okx long-short-account-ratio APT 5m +308
+19:28:58 okx open-interest-volume APT 5m +309
+19:28:59 okx taker-volume APT 5m +72
+19:29:00 okx long-short-account-ratio APT 1H +26
+19:29:00 okx open-interest-volume APT 1H +26
+19:29:01 okx taker-volume APT 1H +26
+19:29:01 okx long-short-account-ratio APT 1D +1
+19:29:02 okx open-interest-volume APT 1D +1
+19:29:03 okx taker-volume APT 1D +1
+19:29:03 okx funding APT +3
+19:29:04 okx liquidation APT +10
+19:29:04 okx long-short-account-ratio ARB 5m +308
+19:29:05 okx open-interest-volume ARB 5m +309
+19:29:06 okx taker-volume ARB 5m +72
+19:29:06 okx long-short-account-ratio ARB 1H +26
+19:29:07 okx open-interest-volume ARB 1H +26
+19:29:08 okx taker-volume ARB 1H +26
+19:29:08 okx long-short-account-ratio ARB 1D +1
+19:29:09 okx open-interest-volume ARB 1D +1
+19:29:09 okx taker-volume ARB 1D +1
+19:29:10 okx funding ARB +3
+19:29:11 okx liquidation ARB +35
+19:29:11 okx long-short-account-ratio OP 5m +308
+19:29:12 okx open-interest-volume OP 5m +309
+19:29:12 okx taker-volume OP 5m +72
+19:29:13 okx long-short-account-ratio OP 1H +26
+19:29:14 okx open-interest-volume OP 1H +26
+19:29:14 okx taker-volume OP 1H +26
+19:29:15 okx long-short-account-ratio OP 1D +1
+19:29:15 okx open-interest-volume OP 1D +1
+19:29:16 okx taker-volume OP 1D +1
+19:29:17 okx funding OP +3
+19:29:17 okx liquidation OP +15
+19:29:18 okx long-short-account-ratio SHIB 5m +308
+19:29:19 okx open-interest-volume SHIB 5m +308
+19:29:19 okx taker-volume SHIB 5m +72
+19:29:20 okx long-short-account-ratio SHIB 1H +26
+19:29:20 okx open-interest-volume SHIB 1H +26
+19:29:21 okx taker-volume SHIB 1H +26
+19:29:22 okx long-short-account-ratio SHIB 1D +1
+19:29:22 okx open-interest-volume SHIB 1D +1
+19:29:23 okx taker-volume SHIB 1D +1
+19:29:24 okx funding SHIB +3
+19:29:24 okx liquidation SHIB +9
+19:29:25 okx long-short-account-ratio PEPE 5m +308
+19:29:25 okx open-interest-volume PEPE 5m +309
+19:29:26 okx taker-volume PEPE 5m +72
+19:29:27 okx long-short-account-ratio PEPE 1H +26
+19:29:27 okx open-interest-volume PEPE 1H +26
+19:29:28 okx taker-volume PEPE 1H +26
+19:29:28 okx long-short-account-ratio PEPE 1D +1
+19:29:29 okx open-interest-volume PEPE 1D +1
+19:29:30 okx taker-volume PEPE 1D +1
+19:29:30 okx funding PEPE +3
+19:29:31 okx liquidation PEPE +98
+19:29:31 okx long-short-account-ratio UNI 5m +308
+19:29:32 okx open-interest-volume UNI 5m +308
+19:29:33 okx taker-volume UNI 5m +72
+19:29:33 okx long-short-account-ratio UNI 1H +26
+19:29:34 okx open-interest-volume UNI 1H +26
+19:29:35 okx taker-volume UNI 1H +26
+19:29:35 okx long-short-account-ratio UNI 1D +1
+19:29:36 okx open-interest-volume UNI 1D +1
+19:29:36 okx taker-volume UNI 1D +1
+19:29:37 okx funding UNI +3
+19:29:38 okx liquidation UNI +20
+19:29:38 okx long-short-account-ratio ATOM 5m +308
+19:29:39 okx open-interest-volume ATOM 5m +307
+19:29:39 okx taker-volume ATOM 5m +72
+19:29:40 okx long-short-account-ratio ATOM 1H +26
+19:29:41 okx open-interest-volume ATOM 1H +26
+19:29:41 okx taker-volume ATOM 1H +26
+19:29:42 okx long-short-account-ratio ATOM 1D +1
+19:29:42 okx open-interest-volume ATOM 1D +1
+19:29:43 okx taker-volume ATOM 1D +1
+19:29:44 okx funding ATOM +3
+19:29:44 okx liquidation ATOM +2
+19:29:45 okx long-short-account-ratio FIL 5m +308
+19:29:46 okx open-interest-volume FIL 5m +308
+19:29:46 okx taker-volume FIL 5m +72
+19:29:47 okx long-short-account-ratio FIL 1H +26
+19:29:48 okx open-interest-volume FIL 1H +26
+19:29:48 okx taker-volume FIL 1H +26
+19:29:49 okx long-short-account-ratio FIL 1D +1
+19:29:49 okx open-interest-volume FIL 1D +1
+19:29:50 okx taker-volume FIL 1D +1
+19:29:51 okx funding FIL +3
+19:29:51 okx liquidation FIL +45
+19:29:52 okx long-short-account-ratio ETC 5m +308
+19:29:52 okx open-interest-volume ETC 5m +309
+19:29:53 okx taker-volume ETC 5m +72
+19:29:54 okx long-short-account-ratio ETC 1H +26
+19:29:54 okx open-interest-volume ETC 1H +26
+19:29:55 okx taker-volume ETC 1H +26
+19:29:55 okx long-short-account-ratio ETC 1D +1
+19:29:56 okx open-interest-volume ETC 1D +1
+19:29:57 okx taker-volume ETC 1D +1
+19:29:57 okx funding ETC +3
+19:29:58 okx liquidation ETC +4
+19:29:59 okx long-short-account-ratio INJ 5m +308
+19:29:59 okx open-interest-volume INJ 5m +308
+19:30:00 okx taker-volume INJ 5m +72
+19:30:00 okx long-short-account-ratio INJ 1H +26
+19:30:01 okx open-interest-volume INJ 1H +26
+19:30:02 okx taker-volume INJ 1H +26
+19:30:02 okx long-short-account-ratio INJ 1D +1
+19:30:03 okx open-interest-volume INJ 1D +1
+19:30:04 okx taker-volume INJ 1D +1
+19:30:04 okx funding INJ +3
+19:30:05 okx liquidation INJ +16
+19:30:05 okx long-short-account-ratio AAVE 5m +308
+19:30:06 okx open-interest-volume AAVE 5m +309
+19:30:07 okx taker-volume AAVE 5m +72
+19:30:07 okx long-short-account-ratio AAVE 1H +26
+19:30:08 okx open-interest-volume AAVE 1H +26
+19:30:09 okx taker-volume AAVE 1H +26
+19:30:09 okx long-short-account-ratio AAVE 1D +1
+19:30:10 okx open-interest-volume AAVE 1D +1
+19:30:10 okx taker-volume AAVE 1D +1
+19:30:11 okx funding AAVE +3
+19:30:12 okx liquidation AAVE +18
+19:30:12 okx long-short-account-ratio HBAR 5m +308
+19:30:13 okx open-interest-volume HBAR 5m +309
+19:30:13 okx taker-volume HBAR 5m +72
+19:30:14 okx long-short-account-ratio HBAR 1H +26
+19:30:15 okx open-interest-volume HBAR 1H +26
+19:30:15 okx taker-volume HBAR 1H +26
+19:30:16 okx long-short-account-ratio HBAR 1D +1
+19:30:16 okx open-interest-volume HBAR 1D +1
+19:30:17 okx taker-volume HBAR 1D +1
+19:30:18 okx funding HBAR +3
+19:30:18 okx liquidation HBAR +6
+19:30:19 okx long-short-account-ratio ICP 5m +309
+19:30:20 okx open-interest-volume ICP 5m +307
+19:30:20 okx taker-volume ICP 5m +72
+19:30:21 okx long-short-account-ratio ICP 1H +26
+19:30:21 okx open-interest-volume ICP 1H +26
+19:30:22 okx taker-volume ICP 1H +26
+19:30:23 okx long-short-account-ratio ICP 1D +1
+19:30:23 okx open-interest-volume ICP 1D +1
+19:30:24 okx taker-volume ICP 1D +1
+19:30:25 okx funding ICP +3
+19:30:25 okx liquidation ICP +7
+19:30:26 okx long-short-account-ratio TIA 5m +308
+19:30:27 okx open-interest-volume TIA 5m +308
+19:30:27 okx taker-volume TIA 5m +72
+19:30:28 okx long-short-account-ratio TIA 1H +26
+19:30:28 okx open-interest-volume TIA 1H +26
+19:30:29 okx taker-volume TIA 1H +26
+19:30:30 okx long-short-account-ratio TIA 1D +1
+19:30:30 okx open-interest-volume TIA 1D +1
+19:30:31 okx taker-volume TIA 1D +1
+19:30:31 okx funding TIA +6
+19:30:32 okx liquidation TIA +11
+19:30:33 okx long-short-account-ratio SEI 5m +309
+19:30:33 okx open-interest-volume SEI 5m +309
+19:30:34 okx taker-volume SEI 5m +72
+19:30:35 okx long-short-account-ratio SEI 1H +26
+19:30:35 okx open-interest-volume SEI 1H +26
+19:30:36 okx taker-volume SEI 1H +26
+19:30:36 okx long-short-account-ratio SEI 1D +1
+19:30:37 okx open-interest-volume SEI 1D +1
+19:30:38 okx taker-volume SEI 1D +1
+19:30:38 okx funding SEI +6
+19:30:39 okx liquidation SEI +4
+19:30:39 BLOCKED (bybit): HTTP 403 from https://api.bybit.com/v5/market/open-interest (احتمالاً IP آمریکا/محدودیت منطقه‌ای)
