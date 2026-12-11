@@ -1,0 +1,30 @@
+05:55:21 retry: 6 حفرهٔ باز، منبع‌ها: bgeometrics, binance, bybit
+05:55:22 bgeometrics vdd-multiple +4
+06:03:07 bgeometrics supply-adjusted-cdd +4
+06:10:53 bgeometrics hodl-waves-supply +5
+06:18:38 bgeometrics realized-cap-hodl-waves +5
+06:26:24 bgeometrics aviv +4
+06:34:09 bgeometrics asol +4
+06:41:55 bgeometrics nvts +4
+06:41:55 bgeometrics finished, requests: 7
+06:41:55 Binance مستقیم بلاک است (HTTP 451)؛ تلاش با پروکسی...
+06:42:43 proxy pool: 27/400 usable
+06:43:23 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=5m&limit=500&startTime=1796930100001&endTime=1796971315345 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='103.165.155.55', port=1111) at 0x79a80a173770>, 'Connection to 103.165.155.55 timed out. (connect timeout=40)')))
+06:44:13 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=40)
+06:45:13 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=5m&limit=500&startTime=1796930100001&endTime=1796971315345 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='1.10.248.236', port=80) at 0x79a800ffa450>, 'Connection to 1.10.248.236 timed out. (connect timeout=40)')))
+06:46:33 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=5m&limit=500&startTime=1796930100001&endTime=1796971315345 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='1.0.171.213', port=8080) at 0x79a800f70830>, 'Connection to 1.0.171.213 timed out. (connect timeout=40)')))
+06:48:13 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=5m&limit=500&startTime=1796930100001&endTime=1796971315345 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='38.95.88.58', port=999) at 0x79a80a106150>, 'Connection to 38.95.88.58 timed out. (connect timeout=40)')))
+06:49:13 FAIL globalLongShortAccountRatio BTCUSDT 5m 451 {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact custom
+06:49:53 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=15m&limit=500&startTime=1796930100001&endTime=1796971315345 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='79.98.32.137', port=8080) at 0x79a80ab730e0>, 'Connection to 79.98.32.137 timed out. (connect timeout=40)')))
+06:50:02 binance globalLongShortAccountRatio BTCUSDT 15m +45
+06:50:42 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=30m&limit=500&startTime=1796929200001&endTime=1796971315345 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='205.234.123.37', port=8080) at 0x79a800f73b00>, 'Connection to 205.234.123.37 timed out. (connect timeout=40)')))
+06:50:50 binance globalLongShortAccountRatio BTCUSDT 30m +23
+06:51:30 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1h&limit=500&startTime=1796929200001&endTime=1796971315345 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='1.20.101.24', port=80) at 0x79a800f06810>, 'Connection to 1.20.101.24 timed out. (connect timeout=40)')))
+06:51:45 binance globalLongShortAccountRatio BTCUSDT 1h +11
+06:52:25 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=2h&limit=500&startTime=1796925600001&endTime=1796971315345 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='187.172.50.220', port=999) at 0x79a800f73b60>, 'Connection to 187.172.50.220 timed out. (connect timeout=40)')))
+06:53:10 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=2h&limit=500&startTime=1796925600001&endTime=1796971315345 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='103.219.224.209', port=8080) at 0x79a80aa8c2f0>, 'Connection to 103.219.224.209 timed out. (connect timeout=40)')))
+06:53:20 BLOCKED: HTTP 451 from https://fapi.binance.com/futures/data/globalLongShortAccountRatio (احتمالاً IP آمریکا/محدودیت منطقه‌ای)
+06:53:20 راه‌حل: اجرای این مرحله روی VPS/کامپیوتر خودتان یا self-hosted runner، یا استفاده از حالت vision/coinalyze
+06:53:20 BLOCKED (bybit): HTTP 403 from https://api.bybit.com/v5/market/open-interest (احتمالاً IP آمریکا/محدودیت منطقه‌ای)
