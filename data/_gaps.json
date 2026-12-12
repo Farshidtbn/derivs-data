@@ -35,10 +35,10 @@
   "source": "binance"
  },
  "bybit:blocked": {
-  "attempts": 3,
+  "attempts": 4,
   "detail": "HTTP 403 from https://api.bybit.com/v5/market/open-interest (احتمالاً IP آمریکا/محدودیت منطقه‌ای)",
   "first_seen": "2026-12-10 19:30",
-  "last_seen": "2026-12-11 20:37",
+  "last_seen": "2026-12-12 00:21",
   "source": "bybit"
  }
 }
