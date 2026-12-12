@@ -399,25 +399,55 @@ def _build_pool():
     return ok[:int(os.environ.get("PROXY_KEEP", "40"))]
 
 
+_PROXY_STAT = {}      # proxy -> [موفق، ناموفق، میانگین تأخیر ثانیه]
+_POOL_BUILT_AT = [0.0]
+
+
+def _proxy_score(p):
+    ok, bad, lat = _PROXY_STAT.get(p, [0, 0, 3.0])
+    return (ok + 1.0) / (ok + bad + 2.0) / (0.5 + lat)
+
+
+def _proxy_note(p, ok, lat=None):
+    if not p:
+        return
+    st = _PROXY_STAT.setdefault(p, [0, 0, 3.0])
+    if ok:
+        st[0] += 1
+        if lat is not None:
+            st[2] = 0.7 * st[2] + 0.3 * lat
+    else:
+        st[1] += 1
+
+
 def _proxy_for(url):
     global _POOL
     if not any(h in url for h in PROXY_HOSTS):
         return None
     if not (_USE_PROXY or PROXY_ALWAYS):
         return None
-    if _POOL is None:
-        with _POOL_LOCK:
-            if _POOL is None:
-                _POOL = _build_pool()
+    with _POOL_LOCK:
+        # استخر ساخته نشده یا خالی/کم شده: دوباره می‌سازد (حداکثر هر PROXY_REFILL_MIN دقیقه)
+        low = int(os.environ.get("PROXY_MIN", "8"))
+        gap = 60 * float(os.environ.get("PROXY_REFILL_MIN", "10"))
+        if _POOL is None or (len(_POOL) < low and time.time() - _POOL_BUILT_AT[0] > gap):
+            old = list(_POOL or [])
+            fresh = _build_pool()
+            _POOL = list(dict.fromkeys(old + fresh))
+            _POOL_BUILT_AT[0] = time.time()
     try:
-        return random.choice(_POOL) if _POOL else None
-    except IndexError:
+        picks = random.sample(_POOL, min(4, len(_POOL)))   # از چند نامزد، بهترین (سالم‌ترین و سریع‌ترین) انتخاب می‌شود
+        return max(picks, key=_proxy_score) if picks else None
+    except ValueError:
         return None
 
 
 def _drop_proxy(px):
-    if px and _POOL and px in _POOL:
-        _POOL.remove(px)
+    if px:
+        _proxy_note(px, False)
+        st = _PROXY_STAT.get(px, [0, 0, 3.0])
+        if _POOL and px in _POOL and st[1] >= 2 and st[1] > st[0]:   # فقط وقتی واقعاً بد بود حذف می‌شود
+            _POOL.remove(px)
 
 
 def http_get(url, params=None, headers=None, tries=6, timeout=40):
@@ -427,6 +457,7 @@ def http_get(url, params=None, headers=None, tries=6, timeout=40):
     r = None
     for i in range(tries):
         px = _proxy_for(url)
+        _t0 = time.time()
         try:
             r = requests.get(url, params=params, headers=h, timeout=timeout,
                              proxies={"http": px, "https": px} if px else None)
@@ -455,6 +486,7 @@ def http_get(url, params=None, headers=None, tries=6, timeout=40):
         if r.status_code >= 500:
             time.sleep(min(5 * 2 ** i, 60))
             continue
+        _proxy_note(px, True, time.time() - _t0)
         return r
     return r
 
@@ -2073,6 +2105,37 @@ webchart = webscan  # نام قدیمی (در run-mode.txt و data.yml)
 
 
 # --------------------------------------------------------------------- retry
+def gap_sweep(max_req=80):
+    """
+    تلاش مجدد کوتاه‌فاصله برای حفره‌های باز Coinalyze، به ترتیب «فوریت» (سن آخرین دادهٔ ذخیره‌شده ÷ مدت نگه‌داری منبع).
+    در حلقهٔ fast بین دورها هر چند دقیقه صدا زده می‌شود تا قبل از پاک شدن دادهٔ منبع بارها امتحان شود.
+    """
+    key = os.environ.get("COINALYZE_API_KEY")
+    if not key:
+        return 0
+    cz = [k for k, v in gap_load().items() if v.get("source") == "coinalyze" and k.count(":") >= 3]
+    if not cz:
+        return 0
+    now_ms, now_s = int(time.time() * 1000), int(time.time())
+
+    def urg(k):
+        _p, ep, sym, iv = k.split(":", 3)
+        ret = _retention_s("coinalyze", iv)
+        lt = last_ts(os.path.join(DATA_DIR, "coinalyze", ep.replace("-history", ""), sym, iv))
+        return ((now_ms - lt) / 1000.0 / ret) if (ret and lt) else 0.0
+
+    cz.sort(key=urg, reverse=True)
+    done = 0
+    for k in cz[:max_req]:
+        _p, ep, sym, iv = k.split(":", 3)
+        if iv in CZ_INTERVALS:
+            _cz_fetch(key, ep, sym, iv, now_s, os.environ.get("COINALYZE_USD", "true"))
+            done += 1
+    left = len([1 for k in cz if k in gap_load()])
+    log("gap-sweep: %d حفره امتحان شد، %d هنوز باز" % (done, left))
+    return done
+
+
 def retry(_argv=None):
     """فقط منبع‌هایی را دوباره اجرا می‌کند که در data/_gaps.json حفرهٔ باز دارند."""
     g = gap_load()
@@ -2977,16 +3040,18 @@ def run_fast(_argv=None):
             os.environ["OKX_MAX_MINUTES"] = str(min(cap_ok, rem))
             os.environ["BYBIT_MAX_MINUTES"] = str(min(cap_by, rem))
         log("fast cycle %d" % cycle)
-        _run_list((coinalyze_fast, binance, okx, bybit))
+        _run_list((coinalyze_fast, binance, okx, bybit, gap_sweep))
         lt_save()
         if not loop_s:
             break
         wait = t0 + period_s - time.time()
         if time.time() + max(wait, 0) + 0.25 * period_s >= t_end:   # برای دور بعدی وقت کافی نیست
             break
-        if wait > 0:
-            log("fast: %.0f دقیقه تا دور بعد" % (wait / 60))
-            time.sleep(wait)
+        sweep_s = 60 * float(os.environ.get("GAP_SWEEP_MINUTES", "5"))
+        while time.time() < t0 + period_s:   # در فاصلهٔ دورها: هر ۵ دقیقه حفره‌های باز دوباره امتحان می‌شوند
+            time.sleep(max(1.0, min(sweep_s, t0 + period_s - time.time())))
+            _run_list((gap_sweep,))
+            lt_save()
     _run_list((report,))
 
 
@@ -3015,7 +3080,7 @@ MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision
          "mempool": mempool, "defillama": defillama, "probe-count": probe_count, "tvdemo": tvdemo,
          "okx": okx, "webhtml": webhtml, "webocr": webocr, "mempool-extra": mempool_extra,
          "bybit": bybit, "snowflake": snowflake, "coinalyze-exchanges": coinalyze_exchanges,
-         "watchdog": watchdog, "vision-bulk": vision_bulk, "bulk-download": bulk_download,
+         "watchdog": watchdog, "gap-sweep": gap_sweep, "vision-bulk": vision_bulk, "bulk-download": bulk_download,
          "coinalyze-fast": coinalyze_fast, "coinalyze-mid": coinalyze_mid, "coinalyze-slow": coinalyze_slow,
          "fast": run_fast, "slow": run_slow,
          "daily": run_daily, "all": run_all}
