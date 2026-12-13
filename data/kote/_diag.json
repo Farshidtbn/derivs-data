@@ -1,9 +1,9 @@
 {
- "utc": "2026-12-13 08:36",
+ "utc": "2026-12-13 13:32",
  "catalog_status": 200,
- "catalog_sample": "{\"dataWindow\": {\"maxDate\": \"2026-12-13\", \"minDate\": \"2009-01-03\", \"maxBlockHeight\": 979952, \"minBlockHeight\": 0}, \"charts\": [{\"chart_id\": \"active-addresses-daily\", \"published_version\": 3529, \"published_at\": \"2026-12-13T08:11:30.081Z\", \"last_t\": \"2026-12-12\", \"available_granularities\": [\"day\", \"3day\", \"week\", \"month\", \"year\"]}, {\"chart_id\": \"address-dormancy\", \"published_version\": 3532, \"published_at\": \"2026-12-13T08:11:30.021Z\", \"last_t\": \"2026-12-12\", \"available_granularities\": [\"day\", \"3day\", \"week\", \"month\", \"year\"]}, {\"chart_id\": \"adjusted-sopr\", \"published_version\": 979568, \"published_at\"",
+ "catalog_sample": "{\"dataWindow\": {\"maxDate\": \"2026-12-13\", \"minDate\": \"2009-01-03\", \"maxBlockHeight\": 979984, \"minBlockHeight\": 0}, \"freshnessRevision\": \"654eab09-1deb-45ed-bfb7-6b8514c53409\", \"charts\": [{\"chart_id\": \"active-addresses-daily\", \"published_version\": 3539, \"published_at\": \"2026-12-13T13:22:37.737Z\", \"last_t\": \"2026-12-12\", \"available_granularities\": [\"day\", \"3day\", \"week\", \"month\", \"year\"], \"freshness\": {\"schemaVersion\": 1, \"cadence\": \"30m\", \"slice\": \"head\", \"exchange\": null, \"state\": \"unknown\", \"reason\": \"evidence_missing\", \"sourceKind\": null, \"lastIncludedBlockHeight\": null, \"referenceHeight\": nu",
  "errors": [],
- "charts_found": 122,
+ "charts_found": 121,
  "ids_sample": [
   "active-addresses-daily",
   "address-dormancy",
