@@ -161,7 +161,7 @@ def gap_ok(key):
 # «آخرین زمان» هر دیتاست در data/_lt/<منبع>.json نگه داشته می‌شود تا اجرای بعدی از همان‌جا ادامه دهد.
 BULK_ON = os.environ.get("BULK", "1") != "0"
 BULK_DIR = os.environ.get("BULK_DIR", "bulk")
-BULK_SOURCES = ("coinalyze", "coinalyze_alt", "binance_fapi", "okx", "bybit")
+BULK_SOURCES = ("coinalyze", "coinalyze_alt", "binance_fapi", "binance_ws", "okx", "bybit")
 BULK_GIT_COINS = set(c.upper() for c in env_list("BULK_GIT_COINS", "BTC,ETH"))
 LT_DIR = os.path.join(DATA_DIR, "_lt")
 _LT = {}
@@ -262,27 +262,36 @@ def last_ts(base):
     return best
 
 
-def _bulk_write(src, rel, rows):
+def _bulk_write_multi(src, pairs):
+    """pairs = [(rel, rows)]: همهٔ ردیف‌ها به‌ازای هر روز در «یک» عضو gzip نوشته می‌شود (فشرده‌سازی بهتر برای فلاش‌های پرتکرار)."""
     by_day = {}
-    for r in rows:
-        by_day.setdefault(datetime.fromtimestamp(r["t"] / 1000, UTC).strftime("%Y-%m-%d"), []).append(r)
+    for rel, rows in pairs:
+        for r in rows:
+            by_day.setdefault(datetime.fromtimestamp(r["t"] / 1000, UTC).strftime("%Y-%m-%d"), []).append((rel, r))
     with _BULK_LOCK:
-        for day, rs in by_day.items():
+        for day, items in by_day.items():
             d = os.path.join(BULK_DIR, src, day)
             os.makedirs(d, exist_ok=True)
-            blob = "".join(json.dumps(dict(r, _p=rel), separators=(",", ":")) + "\n" for r in rs).encode("utf-8")
+            blob = "".join(json.dumps(dict(r, _p=rel), separators=(",", ":")) + "\n" for rel, r in items).encode("utf-8")
             with gzip.open(os.path.join(d, _RUN_TAG + ".jsonl.gz"), "ab") as f:  # هر append یک «عضو gzip» کامل است؛ قطع شدن وسط کار فایل را خراب نمی‌کند
                 f.write(blob)
-        m = _lt_map(_lt_key(src, rel))
-        e = m.get(rel)
-        ts = [r["t"] for r in rows]
-        if e:
-            e[0], e[1], e[2] = max(e[0], max(ts)), min(e[1], min(ts)), e[2] + len(rows)
-        else:
-            m[rel] = [max(ts), min(ts), len(rows)]
+        for rel, rows in pairs:
+            if not rows:
+                continue
+            m = _lt_map(_lt_key(src, rel))
+            e = m.get(rel)
+            ts = [r["t"] for r in rows]
+            if e:
+                e[0], e[1], e[2] = max(e[0], max(ts)), min(e[1], min(ts)), e[2] + len(rows)
+            else:
+                m[rel] = [max(ts), min(ts), len(rows)]
         _LT_DIRTY[0] += 1
         if _LT_DIRTY[0] >= 400:
             lt_save()
+
+
+def _bulk_write(src, rel, rows):
+    _bulk_write_multi(src, [(rel, rows)])
 
 
 def append_rows(base, rows, dedupe=True):
@@ -328,6 +337,12 @@ PROXY_ALWAYS = os.environ.get("PROXY_ALWAYS", "0") == "1"       # از همان 
 DEFAULT_PROXY_LISTS = [
     "https://cdn.jsdelivr.net/gh/proxyscrape/free-proxy-list@main/proxies/protocols/http/data.txt",
     "https://cdn.jsdelivr.net/gh/proxifly/free-proxy-list@main/proxies/protocols/http/data.txt",
+    "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
+    "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt",
+    "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/http/data.txt",
+    "https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt",
+    "https://raw.githubusercontent.com/vakhov/fresh-proxy-list/master/http.txt",
+    "https://raw.githubusercontent.com/ErcinDedeoglu/proxies/main/proxies/http.txt",
 ]
 _POOL = None      # None = هنوز ساخته نشده
 _POOL_LOCK = threading.Lock()
@@ -1390,7 +1405,7 @@ def report(_argv=None):
             age_h = (now_ms - l_) / 3600000.0
             out.append({"path": rel + "  [bulk]", "rows": n_, "first": fmt_ms(f_), "last": fmt_ms(l_),
                         "age_hours": round(age_h, 1), "gaps": 0, "missing_points": 0, "first_gaps": [],
-                        "status": "ALT" if src.endswith("_alt") else ("STALE" if age_h > stale_h else "OK")})
+                        "status": "ALT" if src.endswith("_alt") else ("EVENT" if "/liquidation/" in rel else ("STALE" if age_h > stale_h else "OK"))})
     os.makedirs(DATA_DIR, exist_ok=True)
     with open(os.path.join(DATA_DIR, "_report.json"), "w", encoding="utf-8") as f:
         json.dump({"generated_utc": fmt_ms(now_ms), "datasets": out}, f, indent=1)
@@ -1483,6 +1498,83 @@ def kote(_argv=None):
     os.makedirs(os.path.join(DATA_DIR, "kote"), exist_ok=True)
     _kdiag = {"utc": datetime.now(UTC).strftime("%Y-%m-%d %H:%M"), "catalog_status": code,
               "catalog_sample": (cat if isinstance(cat, str) else json.dumps(cat)[:600]), "errors": []}
+    with open(os.path.join(DATA_DIR, "kote", "_diag.json"), "w", encoding="utf-8") as _f:
+        json.dump(_kdiag, _f, ensure_ascii=False, indent=1)
+    if code != 200:
+        log("FAIL kote catalog", code, cat)
+        gap_add("kote", "kote:catalog", "HTTP %s" % code)
+        return
+    gap_ok("kote:catalog")
+    os.makedirs(os.path.join(DATA_DIR, "kote"), exist_ok=True)
+    with open(os.path.join(DATA_DIR, "kote", "ATTRIBUTION.txt"), "w", encoding="utf-8") as f:
+        f.write("Data: Kote Charts — kotecharts.com\nNon-commercial use only, with attribution (license: https://kotecharts.com/license).\n"
+                "Chart pages: https://kotecharts.com/c/{chart_id}\n")
+    with open(os.path.join(DATA_DIR, "kote", "_catalog.json"), "w", encoding="utf-8") as f:
+        json.dump(cat, f)
+    charts = cat.get("charts") if isinstance(cat, dict) else None
+    avail = {}   # chart_id -> granularities که کاتالوگ خودش اعلام کرده
+    if isinstance(charts, list):
+        ids = []
+        for c in charts:
+            if isinstance(c, dict):
+                cid_ = c.get("chart_id") or c.get("id")
+                if isinstance(cid_, str):
+                    ids.append(cid_)
+                    avail[cid_] = [g for g in (c.get("available_granularities") or []) if isinstance(g, str)]
+            elif isinstance(c, str):
+                ids.append(c)
+    else:
+        ids = []
+        _find_ids(cat, ids)
+    ids = sorted(set(i for i in ids if isinstance(i, str) and i != "overview"))
+    only = env_list("KOTE_CHARTS", "")
+    if only:
+        ids = [i for i in ids if i in only]
+    grans_env = env_list("KOTE_GRANULARITIES", "day,5m")
+    log("kote charts:", len(ids))
+    _kdiag["charts_found"] = len(ids)
+    _kdiag["ids_sample"] = ids[:8]
+    _kdiag["attribution"] = "Data: Kote Charts — kotecharts.com (non-commercial use; cite and link https://kotecharts.com/c/{id})"
+    for cid in ids:
+        # فقط تایم‌فریم‌هایی که خود Kote برای این نمودار اعلام کرده؛ اگر فهرستش خالی بود (نمودار لحظه‌ای)، همان day را یک‌بار می‌گیریم
+        grans = [g for g in grans_env if g in avail.get(cid, [])] if avail.get(cid) else (["day"] if cid in avail else grans_env)
+        for gran in grans:
+            base = os.path.join(DATA_DIR, "kote", cid, gran)
+            for _page in range(int(os.environ.get("KOTE_MAX_PAGES", "12"))):   # اگر API تعداد ردیف را سقف بگذارد، از آخرین زمان ادامه می‌دهیم
+                lt = last_ts(base)
+                params = {"granularity": gran}
+                if gran == "5m":
+                    f0 = datetime.now(UTC) - timedelta(days=30)
+                    if lt:
+                        f0 = max(f0, datetime.fromtimestamp(lt / 1000, UTC) - timedelta(hours=1))
+                    params["from"] = f0.strftime("%Y-%m-%dT%H:%M:%SZ")
+                elif lt:
+                    params["from"] = (datetime.fromtimestamp(lt / 1000, UTC) - timedelta(days=1)).strftime("%Y-%m-%d")
+                code, j = _kote_get("/api/v1/public/charts/" + cid, key, params)
+                time.sleep(0.4)  # سقف: ۳ درخواست در ثانیه
+                if code != 200:
+                    log("FAIL kote", cid, gran, code, j)
+                    if len(_kdiag["errors"]) < 10:
+                        _kdiag["errors"].append("%s/%s: %s %s" % (cid, gran, code, str(j)[:80]))
+                    gap_add("kote", "kote:%s:%s" % (cid, gran), "HTTP %s" % code)
+                    break
+                gap_ok("kote:%s:%s" % (cid, gran))
+                rows = []
+                for d in (j.get("series") or []) if isinstance(j, dict) else []:
+                    if not isinstance(d, dict) or d.get("partial") or "t" not in d:
+                        continue
+                    d = dict(d)
+                    try:
+                        d["t_label"] = d["t"]
+                        d["t"] = any_to_ms(d["t"])
+                    except Exception:
+                        continue
+                    rows.append(d)
+                n = append_rows(base, rows)
+                if n:
+                    log("kote", cid, gran, "+%d" % n)
+                if gran != "5m" or n == 0 or last_ts(base) > (time.time() - 900) * 1000:
+                    break   # به آخر رسیدیم (یا چیز جدیدی نیست)
     with open(os.path.join(DATA_DIR, "kote", "_diag.json"), "w", encoding="utf-8") as _f:
         json.dump(_kdiag, _f, ensure_ascii=False, indent=1)
     if code != 200:
@@ -1811,6 +1903,42 @@ GROUP BY t ORDER BY t
 """
 
 
+def _bq_run_queries(client, bq):
+    """
+    کوئری‌های دلخواه از bq_queries.json (BQ_QUERIES_FILE): لیست {name, sql, step_ms=86400000, label="day", start_days=365}.
+    SQL باید ستون t (میلی‌ثانیه) بدهد و از پارامتر @since (میلی‌ثانیه) برای فیلتر زمان استفاده کند. سقف هزینه: BQ_MAX_GB (پیش‌فرض ۵۰ گیگ اسکن).
+    خروجی: data/bigquery/<name>/<label>/ .  دادهٔ عمومی BigQuery برای هر ماه ۱ ترابایت کوئری رایگان دارد.
+    """
+    path = os.environ.get("BQ_QUERIES_FILE", "bq_queries.json")
+    if not os.path.exists(path):
+        return
+    with open(path, encoding="utf-8") as f:
+        queries = json.load(f)
+    for q in queries:
+        try:
+            name, label = q["name"], q.get("label", "day")
+            step = int(q.get("step_ms", 86400000))
+            base = os.path.join(DATA_DIR, "bigquery", name, label)
+            lt = last_ts(base)
+            since = lt + step if lt else int((time.time() - 86400 * float(q.get("start_days", 365))) * 1000) // step * step
+            if since + step > time.time() * 1000:
+                continue   # هنوز دورهٔ کاملی نگذشته
+            cfg = bq.QueryJobConfig(query_parameters=[bq.ScalarQueryParameter("since", "INT64", since)],
+                                    maximum_bytes_billed=int(float(os.environ.get("BQ_MAX_GB", "50")) * 1e9))
+            rows = [dict(r) for r in client.query(q["sql"], job_config=cfg).result()]
+            for r in rows:
+                r["t"] = int(r["t"])
+                for k, v in list(r.items()):
+                    if hasattr(v, "is_integer") or type(v).__name__ == "Decimal":
+                        r[k] = float(v)
+            n = append_rows(base, rows)
+            gap_ok("bigquery:" + name)
+            log("bigquery", name, "+%d" % n)
+        except Exception as e:
+            log("FAIL bigquery", q.get("name"), repr(e)[:200])
+            gap_add("bigquery", "bigquery:%s" % q.get("name"), repr(e))
+
+
 def bigquery(_argv=None):
     sa = os.environ.get("GCP_SA_JSON")
     if not sa:
@@ -1824,6 +1952,7 @@ def bigquery(_argv=None):
         return
     creds = service_account.Credentials.from_service_account_info(json.loads(sa))
     client = bq.Client(credentials=creds, project=creds.project_id)
+    _bq_run_queries(client, bq)
     base = os.path.join(DATA_DIR, "bigquery", "crypto_bitcoin_blocks", "1h")
     lt = last_ts(base)
     cfg = bq.QueryJobConfig(query_parameters=[bq.ScalarQueryParameter("since", "INT64", lt + 3600000 if lt else 0)])
@@ -2105,6 +2234,107 @@ webchart = webscan  # نام قدیمی (در run-mode.txt و data.yml)
 
 
 # --------------------------------------------------------------------- retry
+# ------------------------------------------------ وب‌سوکت Binance Futures (بدون پروکسی؛ از GitHub باز است)
+# کندل ۱ دقیقه‌ای بسته‌شدهٔ همهٔ نمادهای USDT، نمونهٔ دقیقه‌ای mark price/funding، و لیکویدیشن‌ها (!forceOrder@arr).
+# مسیرها: binance_ws/kline/<SYM>/1m ، binance_ws/mark/<SYM>/1m ، binance_ws/liquidation/<SYM>/event
+WS_URL = os.environ.get("WS_URL", "wss://fstream.binance.com/stream?streams=!markPrice@arr/!forceOrder@arr")
+
+
+def _ws_flush(buf):
+    """بافر {rel: rows} را (با حذف تکراری برای کندل/mark) روی دیسک/Bulk می‌نویسد."""
+    pairs, git_pairs = [], []
+    for rel, rows in buf.items():
+        if not rows:
+            continue
+        base = os.path.join(DATA_DIR, rel)
+        if "/liquidation/" not in rel:
+            lt = last_ts(base)
+            seen, out = set(), []
+            for r in sorted(rows, key=lambda x: x["t"]):
+                if r["t"] > lt and r["t"] not in seen:
+                    seen.add(r["t"])
+                    out.append(r)
+            rows = out
+        if rows:
+            (pairs if _bulk_parts(base) else git_pairs).append((rel, rows))
+    if pairs:
+        _bulk_write_multi("binance_ws", pairs)
+    for rel, rows in git_pairs:
+        append_rows(os.path.join(DATA_DIR, rel), rows, dedupe="/liquidation/" not in rel)
+    buf.clear()
+
+
+async def _ws_session(t_end, buf, state):
+    import websockets
+    async with websockets.connect(WS_URL, open_timeout=20, ping_interval=20, max_size=None) as ws:
+        log("ws: متصل شد")
+        subscribed = state.setdefault("subscribed", set())
+        last_flush = time.time()
+        sub_id = 1
+        while time.time() < t_end:
+            try:
+                raw = await asyncio.wait_for(ws.recv(), timeout=30)
+            except asyncio.TimeoutError:
+                raw = None
+            if raw:
+                msg = json.loads(raw)
+                stream, d = msg.get("stream", ""), msg.get("data")
+                if stream.startswith("!markPrice@arr") and isinstance(d, list):
+                    for it in d:
+                        sym = it.get("s", "")
+                        if not sym.endswith("USDT"):
+                            continue
+                        minute = int(it["E"]) // 60000 * 60000
+                        if state["mark_min"].get(sym, 0) < minute:
+                            state["mark_min"][sym] = minute
+                            buf.setdefault("binance_ws/mark/%s/1m" % sym, []).append(
+                                {"t": minute, "p": float(it["p"]), "i": float(it["i"]), "r": float(it["r"]) if it.get("r") not in (None, "") else None, "T": int(it["T"])})
+                        if sym not in subscribed and len(subscribed) < int(os.environ.get("WS_MAX_SYMBOLS", "1000")):
+                            subscribed.add(sym)
+                            state.setdefault("pending", []).append(sym.lower() + "@kline_1m")
+                elif stream.startswith("!forceOrder") and isinstance(d, dict):
+                    o = d.get("o", {})
+                    if o.get("s"):
+                        buf.setdefault("binance_ws/liquidation/%s/event" % o["s"], []).append(
+                            {"t": int(o["T"]), "S": o["S"], "q": float(o["q"]), "p": float(o["p"]), "ap": float(o["ap"]), "z": float(o["z"]), "X": o.get("X")})
+                elif stream.endswith("@kline_1m") and isinstance(d, dict) and d.get("k", {}).get("x"):
+                    k = d["k"]
+                    buf.setdefault("binance_ws/kline/%s/1m" % k["s"], []).append(
+                        {"t": int(k["t"]), "o": float(k["o"]), "h": float(k["h"]), "l": float(k["l"]), "c": float(k["c"]),
+                         "v": float(k["v"]), "bv": float(k["V"]), "q": float(k["q"]), "tx": int(k["n"])})
+            pend = state.get("pending") or []
+            while pend:   # حداکثر ۵ پیام در ثانیه؛ هر بار ۸۰ stream
+                chunk, state["pending"] = pend[:80], pend[80:]
+                pend = state["pending"]
+                sub_id += 1
+                await ws.send(json.dumps({"method": "SUBSCRIBE", "params": chunk, "id": sub_id}))
+                await asyncio.sleep(0.4)
+            if time.time() - last_flush >= float(os.environ.get("WS_FLUSH_SECONDS", "120")):
+                _ws_flush(buf)
+                last_flush = time.time()
+
+
+def ws_collect(argv=None, t_end=None):
+    """python collector.py ws-collect <دقیقه>   (در حلقهٔ fast به‌صورت خودکار در یک thread اجرا می‌شود)"""
+    if t_end is None:
+        t_end = time.time() + 60 * float((argv or ["10"])[0])
+    buf, state = {}, {"mark_min": {}}
+    backoff = 2
+    while time.time() < t_end:
+        try:
+            asyncio.run(_ws_session(t_end, buf, state))
+            backoff = 2
+        except Exception as e:
+            log("ws error:", repr(e)[:150])
+            state["subscribed"] = set()   # بعد از قطع اتصال، دوباره همه subscribe می‌شوند
+            state["pending"] = []
+            time.sleep(min(backoff, 60))
+            backoff *= 2
+        _ws_flush(buf)
+    _ws_flush(buf)
+    log("ws-collect تمام شد")
+
+
 # ------------------------------------------------ منبع جایگزین (Alt): Binance fapi برای حفره‌های Coinalyze (نمادهای USDT_PERP.A)
 # ردیف‌ها در data/coinalyze_alt/... (همان ساختار) با برچسب "_alt" ذخیره می‌شوند؛ دادهٔ اصلی Coinalyze هیچ‌وقت با آن جایگزین/آلوده نمی‌شود.
 # bulk-download هنگام ادغام، ردیف اصلی را ترجیح می‌دهد و فقط جاهای خالی را با Alt پر می‌کند.
@@ -3115,6 +3345,10 @@ def run_fast(_argv=None):
     cap_ok = float(os.environ.get("OKX_MAX_MINUTES", "120"))
     cap_by = float(os.environ.get("BYBIT_MAX_MINUTES", "120"))
     cycle = 0
+    ws_thread = None
+    if loop_s and os.environ.get("WS_COLLECT", "0") == "1":
+        ws_thread = threading.Thread(target=ws_collect, kwargs={"t_end": t_end}, daemon=True)
+        ws_thread.start()
     while True:
         cycle += 1
         t0 = time.time()
@@ -3137,6 +3371,8 @@ def run_fast(_argv=None):
             time.sleep(max(1.0, min(sweep_s, t0 + period_s - time.time())))
             _run_list((gap_sweep,))
             lt_save()
+    if ws_thread:
+        ws_thread.join(timeout=120)
     _run_list((report,))
 
 
@@ -3165,7 +3401,7 @@ MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision
          "mempool": mempool, "defillama": defillama, "probe-count": probe_count, "tvdemo": tvdemo,
          "okx": okx, "webhtml": webhtml, "webocr": webocr, "mempool-extra": mempool_extra,
          "bybit": bybit, "snowflake": snowflake, "coinalyze-exchanges": coinalyze_exchanges,
-         "watchdog": watchdog, "gap-sweep": gap_sweep, "vision-bulk": vision_bulk, "bulk-download": bulk_download,
+         "watchdog": watchdog, "gap-sweep": gap_sweep, "ws-collect": ws_collect, "vision-bulk": vision_bulk, "bulk-download": bulk_download,
          "coinalyze-fast": coinalyze_fast, "coinalyze-mid": coinalyze_mid, "coinalyze-slow": coinalyze_slow,
          "fast": run_fast, "slow": run_slow,
          "daily": run_daily, "all": run_all}
