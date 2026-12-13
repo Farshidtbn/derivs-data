@@ -1,0 +1,31 @@
+{"t":1593561600000,"value":42,"classification":"Fear","t_label":"2020-07-01"}
+{"t":1593648000000,"value":42,"classification":"Fear","t_label":"2020-07-02"}
+{"t":1593734400000,"value":41,"classification":"Fear","t_label":"2020-07-03"}
+{"t":1593820800000,"value":40,"classification":"Fear","t_label":"2020-07-04"}
+{"t":1593907200000,"value":38,"classification":"Fear","t_label":"2020-07-05"}
+{"t":1593993600000,"value":40,"classification":"Fear","t_label":"2020-07-06"}
+{"t":1594080000000,"value":43,"classification":"Fear","t_label":"2020-07-07"}
+{"t":1594166400000,"value":44,"classification":"Fear","t_label":"2020-07-08"}
+{"t":1594252800000,"value":44,"classification":"Fear","t_label":"2020-07-09"}
+{"t":1594339200000,"value":41,"classification":"Fear","t_label":"2020-07-10"}
+{"t":1594425600000,"value":44,"classification":"Fear","t_label":"2020-07-11"}
+{"t":1594512000000,"value":41,"classification":"Fear","t_label":"2020-07-12"}
+{"t":1594598400000,"value":43,"classification":"Fear","t_label":"2020-07-13"}
+{"t":1594684800000,"value":43,"classification":"Fear","t_label":"2020-07-14"}
+{"t":1594771200000,"value":44,"classification":"Fear","t_label":"2020-07-15"}
+{"t":1594857600000,"value":43,"classification":"Fear","t_label":"2020-07-16"}
+{"t":1594944000000,"value":41,"classification":"Fear","t_label":"2020-07-17"}
+{"t":1595030400000,"value":44,"classification":"Fear","t_label":"2020-07-18"}
+{"t":1595116800000,"value":41,"classification":"Fear","t_label":"2020-07-19"}
+{"t":1595203200000,"value":44,"classification":"Fear","t_label":"2020-07-20"}
+{"t":1595289600000,"value":44,"classification":"Fear","t_label":"2020-07-21"}
+{"t":1595376000000,"value":50,"classification":"Neutral","t_label":"2020-07-22"}
+{"t":1595462400000,"value":55,"classification":"Greed","t_label":"2020-07-23"}
+{"t":1595548800000,"value":53,"classification":"Neutral","t_label":"2020-07-24"}
+{"t":1595635200000,"value":55,"classification":"Greed","t_label":"2020-07-25"}
+{"t":1595721600000,"value":55,"classification":"Greed","t_label":"2020-07-26"}
+{"t":1595808000000,"value":58,"classification":"Greed","t_label":"2020-07-27"}
+{"t":1595894400000,"value":76,"classification":"Extreme Greed","t_label":"2020-07-28"}
+{"t":1595980800000,"value":71,"classification":"Greed","t_label":"2020-07-29"}
+{"t":1596067200000,"value":76,"classification":"Extreme Greed","t_label":"2020-07-30"}
+{"t":1596153600000,"value":75,"classification":"Greed","t_label":"2020-07-31"}

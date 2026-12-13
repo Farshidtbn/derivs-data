@@ -1,0 +1,31 @@
+{"t":1583020800000,"value":39,"classification":"Fear","t_label":"2020-03-01"}
+{"t":1583107200000,"value":38,"classification":"Fear","t_label":"2020-03-02"}
+{"t":1583193600000,"value":38,"classification":"Fear","t_label":"2020-03-03"}
+{"t":1583280000000,"value":40,"classification":"Fear","t_label":"2020-03-04"}
+{"t":1583366400000,"value":41,"classification":"Fear","t_label":"2020-03-05"}
+{"t":1583452800000,"value":39,"classification":"Fear","t_label":"2020-03-06"}
+{"t":1583539200000,"value":38,"classification":"Fear","t_label":"2020-03-07"}
+{"t":1583625600000,"value":33,"classification":"Fear","t_label":"2020-03-08"}
+{"t":1583712000000,"value":17,"classification":"Extreme Fear","t_label":"2020-03-09"}
+{"t":1583798400000,"value":16,"classification":"Extreme Fear","t_label":"2020-03-10"}
+{"t":1583884800000,"value":17,"classification":"Extreme Fear","t_label":"2020-03-11"}
+{"t":1583971200000,"value":14,"classification":"Extreme Fear","t_label":"2020-03-12"}
+{"t":1584057600000,"value":10,"classification":"Extreme Fear","t_label":"2020-03-13"}
+{"t":1584144000000,"value":8,"classification":"Extreme Fear","t_label":"2020-03-14"}
+{"t":1584230400000,"value":12,"classification":"Extreme Fear","t_label":"2020-03-15"}
+{"t":1584316800000,"value":9,"classification":"Extreme Fear","t_label":"2020-03-16"}
+{"t":1584403200000,"value":8,"classification":"Extreme Fear","t_label":"2020-03-17"}
+{"t":1584489600000,"value":11,"classification":"Extreme Fear","t_label":"2020-03-18"}
+{"t":1584576000000,"value":12,"classification":"Extreme Fear","t_label":"2020-03-19"}
+{"t":1584662400000,"value":9,"classification":"Extreme Fear","t_label":"2020-03-20"}
+{"t":1584748800000,"value":9,"classification":"Extreme Fear","t_label":"2020-03-21"}
+{"t":1584835200000,"value":11,"classification":"Extreme Fear","t_label":"2020-03-22"}
+{"t":1584921600000,"value":10,"classification":"Extreme Fear","t_label":"2020-03-23"}
+{"t":1585008000000,"value":12,"classification":"Extreme Fear","t_label":"2020-03-24"}
+{"t":1585094400000,"value":13,"classification":"Extreme Fear","t_label":"2020-03-25"}
+{"t":1585180800000,"value":14,"classification":"Extreme Fear","t_label":"2020-03-26"}
+{"t":1585267200000,"value":12,"classification":"Extreme Fear","t_label":"2020-03-27"}
+{"t":1585353600000,"value":8,"classification":"Extreme Fear","t_label":"2020-03-28"}
+{"t":1585440000000,"value":12,"classification":"Extreme Fear","t_label":"2020-03-29"}
+{"t":1585526400000,"value":10,"classification":"Extreme Fear","t_label":"2020-03-30"}
+{"t":1585612800000,"value":12,"classification":"Extreme Fear","t_label":"2020-03-31"}

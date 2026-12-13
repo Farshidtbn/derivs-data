@@ -1,0 +1,18 @@
+{
+ "utc": "2026-12-13 08:36",
+ "catalog_status": 200,
+ "catalog_sample": "{\"dataWindow\": {\"maxDate\": \"2026-12-13\", \"minDate\": \"2009-01-03\", \"maxBlockHeight\": 979952, \"minBlockHeight\": 0}, \"charts\": [{\"chart_id\": \"active-addresses-daily\", \"published_version\": 3529, \"published_at\": \"2026-12-13T08:11:30.081Z\", \"last_t\": \"2026-12-12\", \"available_granularities\": [\"day\", \"3day\", \"week\", \"month\", \"year\"]}, {\"chart_id\": \"address-dormancy\", \"published_version\": 3532, \"published_at\": \"2026-12-13T08:11:30.021Z\", \"last_t\": \"2026-12-12\", \"available_granularities\": [\"day\", \"3day\", \"week\", \"month\", \"year\"]}, {\"chart_id\": \"adjusted-sopr\", \"published_version\": 979568, \"published_at\"",
+ "errors": [],
+ "charts_found": 122,
+ "ids_sample": [
+  "active-addresses-daily",
+  "address-dormancy",
+  "adjusted-sopr",
+  "ancient-supply",
+  "avg-block-reward",
+  "avg-tx-value",
+  "aviv-ratio",
+  "binary-cdd"
+ ],
+ "attribution": "Data: Kote Charts — kotecharts.com (non-commercial use; cite and link https://kotecharts.com/c/{id})"
+}

@@ -1,0 +1,30 @@
+{"t":1667260800000,"value":30,"classification":"Fear","t_label":"2022-11-01"}
+{"t":1667347200000,"value":30,"classification":"Fear","t_label":"2022-11-02"}
+{"t":1667433600000,"value":30,"classification":"Fear","t_label":"2022-11-03"}
+{"t":1667520000000,"value":30,"classification":"Fear","t_label":"2022-11-04"}
+{"t":1667606400000,"value":38,"classification":"Fear","t_label":"2022-11-05"}
+{"t":1667692800000,"value":40,"classification":"Fear","t_label":"2022-11-06"}
+{"t":1667779200000,"value":33,"classification":"Fear","t_label":"2022-11-07"}
+{"t":1667865600000,"value":31,"classification":"Fear","t_label":"2022-11-08"}
+{"t":1667952000000,"value":29,"classification":"Fear","t_label":"2022-11-09"}
+{"t":1668038400000,"value":22,"classification":"Extreme Fear","t_label":"2022-11-10"}
+{"t":1668124800000,"value":25,"classification":"Extreme Fear","t_label":"2022-11-11"}
+{"t":1668211200000,"value":21,"classification":"Extreme Fear","t_label":"2022-11-12"}
+{"t":1668297600000,"value":22,"classification":"Extreme Fear","t_label":"2022-11-13"}
+{"t":1668384000000,"value":24,"classification":"Extreme Fear","t_label":"2022-11-14"}
+{"t":1668470400000,"value":22,"classification":"Extreme Fear","t_label":"2022-11-15"}
+{"t":1668556800000,"value":23,"classification":"Extreme Fear","t_label":"2022-11-16"}
+{"t":1668643200000,"value":20,"classification":"Extreme Fear","t_label":"2022-11-17"}
+{"t":1668729600000,"value":23,"classification":"Extreme Fear","t_label":"2022-11-18"}
+{"t":1668816000000,"value":23,"classification":"Extreme Fear","t_label":"2022-11-19"}
+{"t":1668902400000,"value":24,"classification":"Extreme Fear","t_label":"2022-11-20"}
+{"t":1668988800000,"value":21,"classification":"Extreme Fear","t_label":"2022-11-21"}
+{"t":1669075200000,"value":22,"classification":"Extreme Fear","t_label":"2022-11-22"}
+{"t":1669161600000,"value":22,"classification":"Extreme Fear","t_label":"2022-11-23"}
+{"t":1669248000000,"value":20,"classification":"Extreme Fear","t_label":"2022-11-24"}
+{"t":1669334400000,"value":20,"classification":"Extreme Fear","t_label":"2022-11-25"}
+{"t":1669420800000,"value":22,"classification":"Extreme Fear","t_label":"2022-11-26"}
+{"t":1669507200000,"value":26,"classification":"Fear","t_label":"2022-11-27"}
+{"t":1669593600000,"value":28,"classification":"Fear","t_label":"2022-11-28"}
+{"t":1669680000000,"value":26,"classification":"Fear","t_label":"2022-11-29"}
+{"t":1669766400000,"value":29,"classification":"Fear","t_label":"2022-11-30"}

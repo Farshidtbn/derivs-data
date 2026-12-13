@@ -1,0 +1,30 @@
+{"t":1727740800000,"value":50,"classification":"Neutral","t_label":"2024-10-01"}
+{"t":1727827200000,"value":42,"classification":"Fear","t_label":"2024-10-02"}
+{"t":1727913600000,"value":37,"classification":"Fear","t_label":"2024-10-03"}
+{"t":1728000000000,"value":41,"classification":"Fear","t_label":"2024-10-04"}
+{"t":1728086400000,"value":49,"classification":"Neutral","t_label":"2024-10-05"}
+{"t":1728172800000,"value":50,"classification":"Neutral","t_label":"2024-10-06"}
+{"t":1728259200000,"value":50,"classification":"Neutral","t_label":"2024-10-07"}
+{"t":1728345600000,"value":49,"classification":"Neutral","t_label":"2024-10-08"}
+{"t":1728432000000,"value":49,"classification":"Neutral","t_label":"2024-10-09"}
+{"t":1728518400000,"value":39,"classification":"Fear","t_label":"2024-10-10"}
+{"t":1728604800000,"value":32,"classification":"Fear","t_label":"2024-10-11"}
+{"t":1728691200000,"value":49,"classification":"Neutral","t_label":"2024-10-12"}
+{"t":1728777600000,"value":50,"classification":"Neutral","t_label":"2024-10-13"}
+{"t":1728864000000,"value":48,"classification":"Neutral","t_label":"2024-10-14"}
+{"t":1728950400000,"value":65,"classification":"Greed","t_label":"2024-10-15"}
+{"t":1729036800000,"value":73,"classification":"Greed","t_label":"2024-10-16"}
+{"t":1729123200000,"value":71,"classification":"Greed","t_label":"2024-10-17"}
+{"t":1729209600000,"value":73,"classification":"Greed","t_label":"2024-10-18"}
+{"t":1729296000000,"value":72,"classification":"Greed","t_label":"2024-10-19"}
+{"t":1729382400000,"value":73,"classification":"Greed","t_label":"2024-10-20"}
+{"t":1729468800000,"value":72,"classification":"Greed","t_label":"2024-10-21"}
+{"t":1729555200000,"value":70,"classification":"Greed","t_label":"2024-10-22"}
+{"t":1729641600000,"value":71,"classification":"Greed","t_label":"2024-10-23"}
+{"t":1729728000000,"value":69,"classification":"Greed","t_label":"2024-10-24"}
+{"t":1729814400000,"value":72,"classification":"Greed","t_label":"2024-10-25"}
+{"t":1729987200000,"value":74,"classification":"Greed","t_label":"2024-10-27"}
+{"t":1730073600000,"value":72,"classification":"Greed","t_label":"2024-10-28"}
+{"t":1730160000000,"value":72,"classification":"Greed","t_label":"2024-10-29"}
+{"t":1730246400000,"value":77,"classification":"Extreme Greed","t_label":"2024-10-30"}
+{"t":1730332800000,"value":77,"classification":"Extreme Greed","t_label":"2024-10-31"}

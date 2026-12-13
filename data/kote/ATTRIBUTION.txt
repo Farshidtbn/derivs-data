@@ -1,0 +1,3 @@
+Data: Kote Charts — kotecharts.com
+Non-commercial use only, with attribution (license: https://kotecharts.com/license).
+Chart pages: https://kotecharts.com/c/{chart_id}

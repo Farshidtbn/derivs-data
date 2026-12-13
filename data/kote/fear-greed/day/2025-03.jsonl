@@ -1,0 +1,31 @@
+{"t":1740787200000,"value":20,"classification":"Extreme Fear","t_label":"2025-03-01"}
+{"t":1740873600000,"value":26,"classification":"Fear","t_label":"2025-03-02"}
+{"t":1740960000000,"value":33,"classification":"Fear","t_label":"2025-03-03"}
+{"t":1741046400000,"value":15,"classification":"Extreme Fear","t_label":"2025-03-04"}
+{"t":1741132800000,"value":20,"classification":"Extreme Fear","t_label":"2025-03-05"}
+{"t":1741219200000,"value":25,"classification":"Extreme Fear","t_label":"2025-03-06"}
+{"t":1741305600000,"value":34,"classification":"Fear","t_label":"2025-03-07"}
+{"t":1741392000000,"value":28,"classification":"Fear","t_label":"2025-03-08"}
+{"t":1741478400000,"value":27,"classification":"Fear","t_label":"2025-03-09"}
+{"t":1741564800000,"value":20,"classification":"Extreme Fear","t_label":"2025-03-10"}
+{"t":1741651200000,"value":24,"classification":"Extreme Fear","t_label":"2025-03-11"}
+{"t":1741737600000,"value":34,"classification":"Fear","t_label":"2025-03-12"}
+{"t":1741824000000,"value":45,"classification":"Fear","t_label":"2025-03-13"}
+{"t":1741910400000,"value":27,"classification":"Fear","t_label":"2025-03-14"}
+{"t":1741996800000,"value":46,"classification":"Fear","t_label":"2025-03-15"}
+{"t":1742083200000,"value":30,"classification":"Fear","t_label":"2025-03-16"}
+{"t":1742169600000,"value":32,"classification":"Fear","t_label":"2025-03-17"}
+{"t":1742256000000,"value":34,"classification":"Fear","t_label":"2025-03-18"}
+{"t":1742342400000,"value":32,"classification":"Fear","t_label":"2025-03-19"}
+{"t":1742428800000,"value":49,"classification":"Neutral","t_label":"2025-03-20"}
+{"t":1742515200000,"value":31,"classification":"Fear","t_label":"2025-03-21"}
+{"t":1742601600000,"value":32,"classification":"Fear","t_label":"2025-03-22"}
+{"t":1742688000000,"value":30,"classification":"Fear","t_label":"2025-03-23"}
+{"t":1742774400000,"value":45,"classification":"Fear","t_label":"2025-03-24"}
+{"t":1742860800000,"value":46,"classification":"Fear","t_label":"2025-03-25"}
+{"t":1742947200000,"value":47,"classification":"Neutral","t_label":"2025-03-26"}
+{"t":1743033600000,"value":40,"classification":"Fear","t_label":"2025-03-27"}
+{"t":1743120000000,"value":44,"classification":"Fear","t_label":"2025-03-28"}
+{"t":1743206400000,"value":26,"classification":"Fear","t_label":"2025-03-29"}
+{"t":1743292800000,"value":32,"classification":"Fear","t_label":"2025-03-30"}
+{"t":1743379200000,"value":34,"classification":"Fear","t_label":"2025-03-31"}
