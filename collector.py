@@ -161,7 +161,7 @@ def gap_ok(key):
 # «آخرین زمان» هر دیتاست در data/_lt/<منبع>.json نگه داشته می‌شود تا اجرای بعدی از همان‌جا ادامه دهد.
 BULK_ON = os.environ.get("BULK", "1") != "0"
 BULK_DIR = os.environ.get("BULK_DIR", "bulk")
-BULK_SOURCES = ("coinalyze", "binance_fapi", "okx", "bybit")
+BULK_SOURCES = ("coinalyze", "coinalyze_alt", "binance_fapi", "okx", "bybit")
 BULK_GIT_COINS = set(c.upper() for c in env_list("BULK_GIT_COINS", "BTC,ETH"))
 LT_DIR = os.path.join(DATA_DIR, "_lt")
 _LT = {}
@@ -1390,7 +1390,7 @@ def report(_argv=None):
             age_h = (now_ms - l_) / 3600000.0
             out.append({"path": rel + "  [bulk]", "rows": n_, "first": fmt_ms(f_), "last": fmt_ms(l_),
                         "age_hours": round(age_h, 1), "gaps": 0, "missing_points": 0, "first_gaps": [],
-                        "status": "STALE" if age_h > stale_h else "OK"})
+                        "status": "ALT" if src.endswith("_alt") else ("STALE" if age_h > stale_h else "OK")})
     os.makedirs(DATA_DIR, exist_ok=True)
     with open(os.path.join(DATA_DIR, "_report.json"), "w", encoding="utf-8") as f:
         json.dump({"generated_utc": fmt_ms(now_ms), "datasets": out}, f, indent=1)
@@ -2105,10 +2105,77 @@ webchart = webscan  # نام قدیمی (در run-mode.txt و data.yml)
 
 
 # --------------------------------------------------------------------- retry
+# ------------------------------------------------ منبع جایگزین (Alt): Binance fapi برای حفره‌های Coinalyze (نمادهای USDT_PERP.A)
+# ردیف‌ها در data/coinalyze_alt/... (همان ساختار) با برچسب "_alt" ذخیره می‌شوند؛ دادهٔ اصلی Coinalyze هیچ‌وقت با آن جایگزین/آلوده نمی‌شود.
+# bulk-download هنگام ادغام، ردیف اصلی را ترجیح می‌دهد و فقط جاهای خالی را با Alt پر می‌کند.
+ALT_IV = {"1min": "1m", "5min": "5m", "15min": "15m", "30min": "30m", "1hour": "1h", "2hour": "2h", "4hour": "4h", "6hour": "6h", "12hour": "12h", "daily": "1d"}
+ALT_FUTDATA_IV = ("5min", "15min", "30min", "1hour", "2hour", "4hour", "6hour", "12hour", "daily")
+
+
+def alt_fill(ep, sym, iv, now_ms):
+    """حفرهٔ Coinalyze را از Binance fapi پر می‌کند (کندل، OI، Long/Short). برمی‌گرداند: تعداد ردیف جدید."""
+    if not sym.endswith("_PERP.A") or not sym[:-7].endswith("USDT") or iv not in ALT_IV:
+        return 0
+    bs = sym[:-7]
+    base = os.path.join(DATA_DIR, "coinalyze_alt", ep.replace("-history", ""), sym, iv)
+    step = CZ_INTERVALS[iv] * 1000
+    lt = last_ts(base)
+    prim = last_ts(os.path.join(DATA_DIR, "coinalyze", ep.replace("-history", ""), sym, iv))
+    start = max(lt, prim) + 1 if max(lt, prim) else now_ms - 1000 * step
+    if ep == "ohlcv-history":
+        path, label = "/fapi/v1/klines", "binance_fapi_klines"
+        lim = 1500
+    elif ep == "open-interest-history" and iv in ALT_FUTDATA_IV:
+        path, label = "/futures/data/openInterestHist", "binance_fapi_openInterestHist"
+        lim = 500
+    elif ep == "long-short-ratio-history" and iv in ALT_FUTDATA_IV:
+        path, label = "/futures/data/globalLongShortAccountRatio", "binance_fapi_globalLongShortAccountRatio"
+        lim = 500
+    else:
+        return 0
+    total = 0
+    try:
+        while start < now_ms:
+            if path == "/fapi/v1/klines":
+                prm = {"symbol": bs, "interval": ALT_IV[iv], "startTime": start, "limit": lim}
+            else:
+                prm = {"symbol": bs, "period": ALT_IV[iv], "startTime": start, "endTime": min(start + lim * step, now_ms), "limit": lim}
+            r = safe_get(FAPI + path, prm)
+            if r.status_code != 200:
+                log("ALT FAIL", label, sym, iv, r.status_code)
+                break
+            data = r.json()
+            rows = []
+            for d in data:
+                if path == "/fapi/v1/klines":
+                    if int(d[6]) >= now_ms:      # کندل هنوز بسته نشده
+                        continue
+                    rows.append({"t": int(d[0]), "o": float(d[1]), "h": float(d[2]), "l": float(d[3]), "c": float(d[4]),
+                                 "v": float(d[5]), "bv": float(d[9]), "tx": int(d[8]), "_alt": label})
+                elif "openInterest" in path:
+                    rows.append({"t": int(d["timestamp"]), "c": float(d["sumOpenInterestValue"]), "coin": float(d["sumOpenInterest"]), "_alt": label})
+                else:
+                    rows.append({"t": int(d["timestamp"]), "r": float(d["longShortRatio"]), "l": float(d["longAccount"]),
+                                 "s": float(d["shortAccount"]), "_alt": label})
+            total += append_rows(base, rows)
+            if not data:
+                break
+            last_t = int(data[-1][0]) if path == "/fapi/v1/klines" else int(data[-1]["timestamp"])
+            if last_t < start:
+                break
+            start = last_t + 1
+            time.sleep(0.3)
+    except Blocked as e:
+        log("ALT blocked:", e)
+    if total:
+        log("ALT +%d" % total, label, sym, iv)
+    return total
+
+
 def gap_sweep(max_req=80):
     """
-    تلاش مجدد کوتاه‌فاصله برای حفره‌های باز Coinalyze، به ترتیب «فوریت» (سن آخرین دادهٔ ذخیره‌شده ÷ مدت نگه‌داری منبع).
-    در حلقهٔ fast بین دورها هر چند دقیقه صدا زده می‌شود تا قبل از پاک شدن دادهٔ منبع بارها امتحان شود.
+    تلاش مجدد کوتاه‌فاصله برای حفره‌های باز Coinalyze؛ اولویت با «زمان باقی‌ماندهٔ تا پاک شدن از منبع» (کمترین باقی‌مانده اول).
+    اگر حفره هنوز باز بود و کمتر از ALT_FRACTION (پیش‌فرض ۰٫۵) از مدت نگه‌داری منبع مانده باشد، از Binance fapi پر می‌شود (برچسب Alt).
     """
     key = os.environ.get("COINALYZE_API_KEY")
     if not key:
@@ -2117,22 +2184,30 @@ def gap_sweep(max_req=80):
     if not cz:
         return 0
     now_ms, now_s = int(time.time() * 1000), int(time.time())
+    alt_frac = float(os.environ.get("ALT_FRACTION", "0.5"))
 
-    def urg(k):
+    def remaining(k):
         _p, ep, sym, iv = k.split(":", 3)
         ret = _retention_s("coinalyze", iv)
         lt = last_ts(os.path.join(DATA_DIR, "coinalyze", ep.replace("-history", ""), sym, iv))
-        return ((now_ms - lt) / 1000.0 / ret) if (ret and lt) else 0.0
+        if not ret or not lt:
+            return 1e12, ret or 0
+        return ret - (now_ms - lt) / 1000.0, ret
 
-    cz.sort(key=urg, reverse=True)
-    done = 0
+    cz.sort(key=lambda k: remaining(k)[0])     # کمترین زمان باقی‌مانده اول
+    done = alt = 0
     for k in cz[:max_req]:
         _p, ep, sym, iv = k.split(":", 3)
-        if iv in CZ_INTERVALS:
-            _cz_fetch(key, ep, sym, iv, now_s, os.environ.get("COINALYZE_USD", "true"))
-            done += 1
+        if iv not in CZ_INTERVALS:
+            continue
+        _cz_fetch(key, ep, sym, iv, now_s, os.environ.get("COINALYZE_USD", "true"))
+        done += 1
+        if k in gap_load():
+            rem, ret = remaining(k)
+            if ret and rem < alt_frac * ret:
+                alt += 1 if alt_fill(ep, sym, iv, now_ms) else 0
     left = len([1 for k in cz if k in gap_load()])
-    log("gap-sweep: %d حفره امتحان شد، %d هنوز باز" % (done, left))
+    log("gap-sweep: %d حفره امتحان شد، %d با Alt پر شد، %d هنوز باز" % (done, alt, left))
     return done
 
 
@@ -2965,25 +3040,35 @@ def bulk_download(argv):
             break
         rels += part
         page += 1
-    pre = src + "-"
-    todo = sorted((x["tag_name"][len(pre):], x) for x in rels if x["tag_name"].startswith(pre))
-    todo = [(day, x) for day, x in todo if d_from <= day <= d_to]
-    print("releases:", len(todo))
+    days = {}
+    for x in rels:
+        for pre in (src + "-", src + "_alt-"):
+            if x["tag_name"].startswith(pre):
+                day = x["tag_name"][len(pre):]
+                if d_from <= day <= d_to:
+                    days.setdefault(day, []).append(x)
+    todo = sorted(days.items())
+    print("days:", len(todo))
     last_written = {}
-    for day, rel in todo:
+    for day, rel_list in todo:
         rows = {}
-        for a in rel.get("assets", []):
-            if not a["name"].endswith(".jsonl.gz"):
-                continue
-            blob = requests.get(a["browser_download_url"], headers=UA, timeout=300).content
-            for line in gzip.decompress(blob).decode("utf-8").splitlines():
-                if not line.strip():
+        for rel in rel_list:
+            for a in rel.get("assets", []):
+                if not a["name"].endswith(".jsonl.gz"):
                     continue
-                d = json.loads(line)
-                p = d.pop("_p")
-                if coins and _coin_of(p.split("/")[2]) not in coins:
-                    continue
-                rows.setdefault(p, {})[d["t"]] = d
+                blob = requests.get(a["browser_download_url"], headers=UA, timeout=300).content
+                for line in gzip.decompress(blob).decode("utf-8").splitlines():
+                    if not line.strip():
+                        continue
+                    d = json.loads(line)
+                    p = d.pop("_p")
+                    if p.startswith(src + "_alt/"):
+                        p = src + p[len(src + "_alt"):]
+                    if coins and _coin_of(p.split("/")[2]) not in coins:
+                        continue
+                    cur = rows.setdefault(p, {}).get(d["t"])
+                    if cur is None or ("_alt" in cur and "_alt" not in d):   # دادهٔ اصلی بر Alt ارجحیت دارد
+                        rows[p][d["t"]] = d
         n = 0
         for p, byt in rows.items():
             base = os.path.join(dest, p)
