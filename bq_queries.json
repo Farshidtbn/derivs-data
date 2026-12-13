@@ -1,0 +1,130 @@
+[
+ {
+  "name": "bitcoin_tx",
+  "label": "1h",
+  "step_ms": 3600000,
+  "start_days": 60,
+  "max_gb": 150,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, HOUR)) AS t, COUNT(*) AS tx_count, COUNTIF(is_coinbase) AS coinbase_tx, SUM(fee) AS fees, SUM(input_value) AS input_value, SUM(output_value) AS output_value, SUM(size) AS bytes FROM `bigquery-public-data.crypto_bitcoin.transactions` WHERE block_timestamp_month >= DATE_TRUNC(DATE(TIMESTAMP_MILLIS(@since)), MONTH) AND block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), HOUR) GROUP BY t ORDER BY t"
+ },
+ {
+  "name": "bitcoin_tx",
+  "label": "day",
+  "step_ms": 86400000,
+  "start_days": 365,
+  "max_gb": 150,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, DAY)) AS t, COUNT(*) AS tx_count, COUNTIF(is_coinbase) AS coinbase_tx, SUM(fee) AS fees, SUM(input_value) AS input_value, SUM(output_value) AS output_value, SUM(size) AS bytes FROM `bigquery-public-data.crypto_bitcoin.transactions` WHERE block_timestamp_month >= DATE_TRUNC(DATE(TIMESTAMP_MILLIS(@since)), MONTH) AND block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), DAY) GROUP BY t ORDER BY t"
+ },
+ {
+  "name": "bitcoin_cash_tx",
+  "label": "1h",
+  "step_ms": 3600000,
+  "start_days": 60,
+  "max_gb": 150,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, HOUR)) AS t, COUNT(*) AS tx_count, COUNTIF(is_coinbase) AS coinbase_tx, SUM(fee) AS fees, SUM(input_value) AS input_value, SUM(output_value) AS output_value, SUM(size) AS bytes FROM `bigquery-public-data.crypto_bitcoin_cash.transactions` WHERE block_timestamp_month >= DATE_TRUNC(DATE(TIMESTAMP_MILLIS(@since)), MONTH) AND block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), HOUR) GROUP BY t ORDER BY t"
+ },
+ {
+  "name": "bitcoin_cash_tx",
+  "label": "day",
+  "step_ms": 86400000,
+  "start_days": 365,
+  "max_gb": 150,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, DAY)) AS t, COUNT(*) AS tx_count, COUNTIF(is_coinbase) AS coinbase_tx, SUM(fee) AS fees, SUM(input_value) AS input_value, SUM(output_value) AS output_value, SUM(size) AS bytes FROM `bigquery-public-data.crypto_bitcoin_cash.transactions` WHERE block_timestamp_month >= DATE_TRUNC(DATE(TIMESTAMP_MILLIS(@since)), MONTH) AND block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), DAY) GROUP BY t ORDER BY t"
+ },
+ {
+  "name": "dash_tx",
+  "label": "1h",
+  "step_ms": 3600000,
+  "start_days": 60,
+  "max_gb": 150,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, HOUR)) AS t, COUNT(*) AS tx_count, COUNTIF(is_coinbase) AS coinbase_tx, SUM(fee) AS fees, SUM(input_value) AS input_value, SUM(output_value) AS output_value, SUM(size) AS bytes FROM `bigquery-public-data.crypto_dash.transactions` WHERE block_timestamp_month >= DATE_TRUNC(DATE(TIMESTAMP_MILLIS(@since)), MONTH) AND block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), HOUR) GROUP BY t ORDER BY t"
+ },
+ {
+  "name": "dash_tx",
+  "label": "day",
+  "step_ms": 86400000,
+  "start_days": 365,
+  "max_gb": 150,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, DAY)) AS t, COUNT(*) AS tx_count, COUNTIF(is_coinbase) AS coinbase_tx, SUM(fee) AS fees, SUM(input_value) AS input_value, SUM(output_value) AS output_value, SUM(size) AS bytes FROM `bigquery-public-data.crypto_dash.transactions` WHERE block_timestamp_month >= DATE_TRUNC(DATE(TIMESTAMP_MILLIS(@since)), MONTH) AND block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), DAY) GROUP BY t ORDER BY t"
+ },
+ {
+  "name": "dogecoin_tx",
+  "label": "1h",
+  "step_ms": 3600000,
+  "start_days": 60,
+  "max_gb": 150,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, HOUR)) AS t, COUNT(*) AS tx_count, COUNTIF(is_coinbase) AS coinbase_tx, SUM(fee) AS fees, SUM(input_value) AS input_value, SUM(output_value) AS output_value, SUM(size) AS bytes FROM `bigquery-public-data.crypto_dogecoin.transactions` WHERE block_timestamp_month >= DATE_TRUNC(DATE(TIMESTAMP_MILLIS(@since)), MONTH) AND block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), HOUR) GROUP BY t ORDER BY t"
+ },
+ {
+  "name": "dogecoin_tx",
+  "label": "day",
+  "step_ms": 86400000,
+  "start_days": 365,
+  "max_gb": 150,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, DAY)) AS t, COUNT(*) AS tx_count, COUNTIF(is_coinbase) AS coinbase_tx, SUM(fee) AS fees, SUM(input_value) AS input_value, SUM(output_value) AS output_value, SUM(size) AS bytes FROM `bigquery-public-data.crypto_dogecoin.transactions` WHERE block_timestamp_month >= DATE_TRUNC(DATE(TIMESTAMP_MILLIS(@since)), MONTH) AND block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), DAY) GROUP BY t ORDER BY t"
+ },
+ {
+  "name": "litecoin_tx",
+  "label": "1h",
+  "step_ms": 3600000,
+  "start_days": 60,
+  "max_gb": 150,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, HOUR)) AS t, COUNT(*) AS tx_count, COUNTIF(is_coinbase) AS coinbase_tx, SUM(fee) AS fees, SUM(input_value) AS input_value, SUM(output_value) AS output_value, SUM(size) AS bytes FROM `bigquery-public-data.crypto_litecoin.transactions` WHERE block_timestamp_month >= DATE_TRUNC(DATE(TIMESTAMP_MILLIS(@since)), MONTH) AND block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), HOUR) GROUP BY t ORDER BY t"
+ },
+ {
+  "name": "litecoin_tx",
+  "label": "day",
+  "step_ms": 86400000,
+  "start_days": 365,
+  "max_gb": 150,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, DAY)) AS t, COUNT(*) AS tx_count, COUNTIF(is_coinbase) AS coinbase_tx, SUM(fee) AS fees, SUM(input_value) AS input_value, SUM(output_value) AS output_value, SUM(size) AS bytes FROM `bigquery-public-data.crypto_litecoin.transactions` WHERE block_timestamp_month >= DATE_TRUNC(DATE(TIMESTAMP_MILLIS(@since)), MONTH) AND block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), DAY) GROUP BY t ORDER BY t"
+ },
+ {
+  "name": "zcash_tx",
+  "label": "1h",
+  "step_ms": 3600000,
+  "start_days": 60,
+  "max_gb": 150,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, HOUR)) AS t, COUNT(*) AS tx_count, COUNTIF(is_coinbase) AS coinbase_tx, SUM(fee) AS fees, SUM(input_value) AS input_value, SUM(output_value) AS output_value, SUM(size) AS bytes FROM `bigquery-public-data.crypto_zcash.transactions` WHERE block_timestamp_month >= DATE_TRUNC(DATE(TIMESTAMP_MILLIS(@since)), MONTH) AND block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), HOUR) GROUP BY t ORDER BY t"
+ },
+ {
+  "name": "zcash_tx",
+  "label": "day",
+  "step_ms": 86400000,
+  "start_days": 365,
+  "max_gb": 150,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, DAY)) AS t, COUNT(*) AS tx_count, COUNTIF(is_coinbase) AS coinbase_tx, SUM(fee) AS fees, SUM(input_value) AS input_value, SUM(output_value) AS output_value, SUM(size) AS bytes FROM `bigquery-public-data.crypto_zcash.transactions` WHERE block_timestamp_month >= DATE_TRUNC(DATE(TIMESTAMP_MILLIS(@since)), MONTH) AND block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), DAY) GROUP BY t ORDER BY t"
+ },
+ {
+  "name": "ethereum_tx",
+  "label": "1h",
+  "step_ms": 3600000,
+  "start_days": 30,
+  "max_gb": 300,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, HOUR)) AS t, COUNT(*) AS tx_count, COUNTIF(receipt_status = 0) AS failed_tx, SUM(receipt_gas_used) AS gas_used, AVG(gas_price) AS avg_gas_price_wei, SUM(CAST(value AS FLOAT64)) / 1e18 AS value_native FROM `bigquery-public-data.crypto_ethereum.transactions` WHERE block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), HOUR) GROUP BY t ORDER BY t"
+ },
+ {
+  "name": "ethereum_tx",
+  "label": "day",
+  "step_ms": 86400000,
+  "start_days": 120,
+  "max_gb": 300,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, DAY)) AS t, COUNT(*) AS tx_count, COUNTIF(receipt_status = 0) AS failed_tx, SUM(receipt_gas_used) AS gas_used, AVG(gas_price) AS avg_gas_price_wei, SUM(CAST(value AS FLOAT64)) / 1e18 AS value_native FROM `bigquery-public-data.crypto_ethereum.transactions` WHERE block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), DAY) GROUP BY t ORDER BY t"
+ },
+ {
+  "name": "ethereum_classic_tx",
+  "label": "1h",
+  "step_ms": 3600000,
+  "start_days": 30,
+  "max_gb": 300,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, HOUR)) AS t, COUNT(*) AS tx_count, COUNTIF(receipt_status = 0) AS failed_tx, SUM(receipt_gas_used) AS gas_used, AVG(gas_price) AS avg_gas_price_wei, SUM(CAST(value AS FLOAT64)) / 1e18 AS value_native FROM `bigquery-public-data.crypto_ethereum_classic.transactions` WHERE block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), HOUR) GROUP BY t ORDER BY t"
+ },
+ {
+  "name": "ethereum_classic_tx",
+  "label": "day",
+  "step_ms": 86400000,
+  "start_days": 120,
+  "max_gb": 300,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, DAY)) AS t, COUNT(*) AS tx_count, COUNTIF(receipt_status = 0) AS failed_tx, SUM(receipt_gas_used) AS gas_used, AVG(gas_price) AS avg_gas_price_wei, SUM(CAST(value AS FLOAT64)) / 1e18 AS value_native FROM `bigquery-public-data.crypto_ethereum_classic.transactions` WHERE block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), DAY) GROUP BY t ORDER BY t"
+ }
+]
