@@ -128,6 +128,12 @@ jobs:
           COINALYZE_SYMBOLS: "auto"           # auto = همهٔ USDT-پرپ‌های Binance در Coinalyze (مهم‌ها اول)
           COINALYZE_MAX_SYMBOLS: "1000"       # همهٔ ارزها برای ۱۵ دقیقه به بالا
           COINALYZE_FAST_MAX: "1000"          # همهٔ ارزها برای ۱ و ۵ دقیقه (ارزهای غیر BTC/ETH فشرده در GitHub Release ذخیره می‌شوند)
+          WS_COLLECT: "1"                     # وب‌سوکت Binance Futures (بدون پروکسی): کندل ۱m، mark/funding، لیکویدیشن همهٔ نمادها
+          PROXY_ALWAYS: "1"                   # fapi/Bybit همیشه از طریق پروکسی (۴۵۱ هدر نمی‌رود)
+          PROXY_TEST_MAX: "1500"              # تعداد نامزدهایی که آزمایش می‌شوند
+          PROXY_KEEP: "80"                    # تعداد پروکسی سالم نگه‌داری‌شده
+          PROXY_MIN: "20"                     # زیر این تعداد، استخر دوباره ساخته می‌شود
+          PROXY_REFILL_MIN: "5"
           BULK_GIT_COINS: "BTC,ETH"           # فقط این ارزها در خود git؛ بقیه bulk/ → Release
           FAST_LOOP_MINUTES: ${{ steps.m.outputs.mode == 'fast' && '325' || '0' }}   # حلقهٔ پیوستهٔ fast
           FAST_CYCLE_MINUTES: "120"           # حداقل فاصلهٔ شروع دو دور (سقف ۴۰ درخواست/دقیقهٔ Coinalyze بین همهٔ اجراها مشترک است)
