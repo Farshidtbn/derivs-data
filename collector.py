@@ -1114,76 +1114,106 @@ def iso_to_ms(s):
     return int(datetime.strptime(str(s)[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=UTC).timestamp() * 1000)
 
 
-def _walk_metrics(obj, out):
-    """از هر شکل کاتالوگ، نام متریک‌هایی را که فرکانس 1d دارند بیرون می‌کشد."""
+def _walk_metrics(obj, out, freq="1d"):
+    """از هر شکل کاتالوگ، نام متریک‌هایی را که فرکانس freq دارند بیرون می‌کشد."""
     if isinstance(obj, dict):
         if "metric" in obj and isinstance(obj.get("frequencies"), list):
             fr = [f.get("frequency") if isinstance(f, dict) else f for f in obj["frequencies"]]
-            if "1d" in fr:
+            if freq in fr:
                 out.append(obj["metric"])
         for v in obj.values():
-            _walk_metrics(v, out)
+            _walk_metrics(v, out, freq)
     elif isinstance(obj, list):
         for v in obj:
-            _walk_metrics(v, out)
+            _walk_metrics(v, out, freq)
+
+
+def _cm_assets():
+    assets = env_list("CM_ASSETS", "btc,eth")
+    if assets != ["auto"]:
+        return assets
+    found = []
+    for path in ("/catalog/assets", "/catalog-v2/assets"):
+        r = safe_get(CM_BASE + path, {})
+        time.sleep(0.7)
+        if r.status_code == 200:
+            try:
+                for it in r.json().get("data", []):
+                    a_ = it.get("asset") if isinstance(it, dict) else None
+                    if a_ and it.get("metrics", True):
+                        found.append(a_)
+            except Exception:
+                pass
+            if found:
+                break
+    mx = int(os.environ.get("CM_MAX_ASSETS", "400"))
+    pri = [a_ for a_ in ("btc", "eth", "usdt", "usdc", "bnb", "sol", "xrp", "ada", "doge", "trx") if a_ in found]
+    found = pri + sorted(a_ for a_ in set(found) if a_ not in pri)
+    log("coinmetrics: دارایی‌های کاتالوگ:", len(found))
+    return (found or ["btc", "eth"])[:mx]
 
 
 def coinmetrics(_argv=None):
-    assets = env_list("CM_ASSETS", "btc,eth")
     chunk_n = 40
-    for asset in assets:
-        metrics = env_list("CM_METRICS", "")
-        if not metrics:
-            found = []
-            for path in ("/catalog-v2/asset-metrics", "/catalog/asset-metrics"):
-                r = safe_get(CM_BASE + path, {"assets": asset})
-                time.sleep(0.7)
-                if r.status_code == 200:
-                    _walk_metrics(r.json(), found)
-                    if found:
+    dl = time.time() + 60 * float(os.environ.get("CM_MAX_MINUTES", "150"))
+    for asset in _cm_assets():
+        if time.time() > dl:
+            log("coinmetrics: زمان تمام شد؛ اجرای بعدی ادامه می‌دهد")
+            break
+        cat_json = None
+        for freq in env_list("CM_FREQS", "1d,1h"):
+            metrics = env_list("CM_METRICS", "")
+            if not metrics:
+                found = []
+                for path in ("/catalog-v2/asset-metrics", "/catalog/asset-metrics"):
+                    r = safe_get(CM_BASE + path, {"assets": asset})
+                    time.sleep(0.7)
+                    if r.status_code == 200:
+                        cat_json = r.json()
+                        _walk_metrics(cat_json, found, freq)
+                        if found:
+                            break
+                metrics = sorted(set(found))
+            if freq == "1d" and cat_json is not None:
+                try:  # کاتالوگ خام (شامل min_time/max_time هر متریک)
+                    os.makedirs(os.path.join(DATA_DIR, "coinmetrics"), exist_ok=True)
+                    with open(os.path.join(DATA_DIR, "coinmetrics", "_catalog_%s.json" % asset), "w", encoding="utf-8") as f:
+                        json.dump(cat_json, f)
+                except Exception:
+                    pass
+            if not metrics:
+                continue
+            base = os.path.join(DATA_DIR, "coinmetrics", "asset-metrics", asset, freq)
+            lt = last_ts(base)
+            start = (datetime.fromtimestamp(lt / 1000, UTC) - timedelta(days=1)).strftime("%Y-%m-%d") if lt else None
+            merged = {}
+            for i in range(0, len(metrics), chunk_n):
+                params = {"assets": asset, "metrics": ",".join(metrics[i:i + chunk_n]), "frequency": freq, "page_size": 10000}
+                if start:
+                    params["start_time"] = start
+                url, first = CM_BASE + "/timeseries/asset-metrics", True
+                while url:
+                    r = safe_get(url, params if first else None)
+                    first = False
+                    time.sleep(0.7)  # سقف: ۱۰ درخواست در ۶ ثانیه برای هر IP
+                    if r.status_code != 200:
+                        log("FAIL coinmetrics", asset, freq, r.status_code, r.text[:160])
+                        gap_add("coinmetrics", "coinmetrics:%s:%s" % (asset, freq), "HTTP %s" % r.status_code)
                         break
-            metrics = sorted(set(found))
-            try:  # کاتالوگ خام (شامل min_time/max_time هر متریک) برای اینکه ببینید از چه تاریخی هست
-                os.makedirs(os.path.join(DATA_DIR, "coinmetrics"), exist_ok=True)
-                with open(os.path.join(DATA_DIR, "coinmetrics", "_catalog_%s.json" % asset), "w", encoding="utf-8") as f:
-                    json.dump(r.json(), f)
-            except Exception:
-                pass
-        if not metrics:
-            log("coinmetrics: کاتالوگ خالی برای", asset)
-            continue
-        base = os.path.join(DATA_DIR, "coinmetrics", "asset-metrics", asset, "1d")
-        lt = last_ts(base)
-        start = (datetime.fromtimestamp(lt / 1000, UTC) - timedelta(days=1)).strftime("%Y-%m-%d") if lt else None
-        merged = {}
-        for i in range(0, len(metrics), chunk_n):
-            params = {"assets": asset, "metrics": ",".join(metrics[i:i + chunk_n]),
-                      "frequency": "1d", "page_size": 10000}
-            if start:
-                params["start_time"] = start
-            url, first = CM_BASE + "/timeseries/asset-metrics", True
-            while url:
-                r = safe_get(url, params if first else None)
-                first = False
-                time.sleep(0.7)  # سقف: ۱۰ درخواست در ۶ ثانیه برای هر IP
-                if r.status_code != 200:
-                    log("FAIL coinmetrics", asset, r.status_code, r.text[:160])
-                    gap_add("coinmetrics", "coinmetrics:" + asset, "HTTP %s" % r.status_code)
-                    break
-                j = r.json()
-                for row in j.get("data", []):
-                    t = iso_to_ms(row["time"])
-                    d = merged.setdefault(t, {"t": t})
-                    for k, v in row.items():
-                        if k in ("time", "asset"):
-                            continue
-                        try:
-                            d[k] = float(v)
-                        except (ValueError, TypeError):
-                            d[k] = v
-                url = j.get("next_page_url")
-        n = append_rows(base, list(merged.values()))
-        log("coinmetrics", asset, "metrics=%d new_rows=%d" % (len(metrics), n))
+                    j = r.json()
+                    for row in j.get("data", []):
+                        t = iso_to_ms(row["time"])
+                        d = merged.setdefault(t, {"t": t})
+                        for k, v in row.items():
+                            if k in ("time", "asset"):
+                                continue
+                            try:
+                                d[k] = float(v)
+                            except (ValueError, TypeError):
+                                d[k] = v
+                    url = j.get("next_page_url")
+            n = append_rows(base, list(merged.values()))
+            log("coinmetrics", asset, freq, "metrics=%d new_rows=%d" % (len(metrics), n))
 
 
 # --------------------------------------------------------------- BGeometrics (آنچین BTC)
@@ -1661,6 +1691,19 @@ PROBE_TARGETS = [
     ("bitget", "https://api.bitget.com/api/v2/public/time"),
     ("coinalyze", "https://api.coinalyze.net/v1/exchanges"),          # 401 یعنی در دسترس (کلید ندارد)
     ("coinmetrics", "https://community-api.coinmetrics.io/v4/reference-data/assets?assets=btc"),
+    ("coingecko", "https://api.coingecko.com/api/v3/ping"),
+    ("geckoterminal", "https://api.geckoterminal.com/api/v2/networks"),
+    ("dexscreener", "https://api.dexscreener.com/latest/dex/search?q=WETH"),
+    ("llama-dexs", "https://api.llama.fi/overview/dexs?excludeTotalDataChart=true"),
+    ("llama-fees", "https://api.llama.fi/overview/fees?excludeTotalDataChart=true"),
+    ("llama-yields", "https://yields.llama.fi/pools"),
+    ("llama-stables", "https://stablecoins.llama.fi/stablecoins?includePrices=false"),
+    ("blockchain-info", "https://api.blockchain.info/charts/n-transactions?timespan=5days&format=json"),
+    ("blockchair", "https://api.blockchair.com/stats"),
+    ("hyperliquid", "https://api.hyperliquid.xyz/info"),
+    ("bitget-oi", "https://api.bitget.com/api/v2/mix/market/open-interest?symbol=BTCUSDT&productType=USDT-FUTURES"),
+    ("gate-futures", "https://api.gateio.ws/api/v4/futures/usdt/contract_stats?contract=BTC_USDT&interval=5m&limit=5"),
+    ("deribit", "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=future"),
     ("tradingview", "https://www.tradingview.com/"),
     ("coinglass_site", "https://www.coinglass.com/"),
 ]
@@ -1924,7 +1967,7 @@ def _bq_run_queries(client, bq):
             if since + step > time.time() * 1000:
                 continue   # هنوز دورهٔ کاملی نگذشته
             cfg = bq.QueryJobConfig(query_parameters=[bq.ScalarQueryParameter("since", "INT64", since)],
-                                    maximum_bytes_billed=int(float(os.environ.get("BQ_MAX_GB", "50")) * 1e9))
+                                    maximum_bytes_billed=int(float(q.get("max_gb", os.environ.get("BQ_MAX_GB", "50"))) * 1e9))
             rows = [dict(r) for r in client.query(q["sql"], job_config=cfg).result()]
             for r in rows:
                 r["t"] = int(r["t"])
@@ -2279,6 +2322,11 @@ async def _ws_session(t_end, buf, state):
             if raw:
                 msg = json.loads(raw)
                 stream, d = msg.get("stream", ""), msg.get("data")
+                st = state.setdefault("stats", {"messages": 0, "mark_arrays": 0, "kline_closed": 0, "liquidations": 0, "reconnects": 0, "errors": []})
+                st["messages"] += 1
+                st["mark_arrays"] += stream.startswith("!markPrice")
+                st["liquidations"] += stream.startswith("!forceOrder")
+                st["kline_closed"] += stream.endswith("@kline_1m") and isinstance(d, dict) and bool(d.get("k", {}).get("x"))
                 if stream.startswith("!markPrice@arr") and isinstance(d, list):
                     for it in d:
                         sym = it.get("s", "")
@@ -2326,13 +2374,41 @@ def ws_collect(argv=None, t_end=None):
             backoff = 2
         except Exception as e:
             log("ws error:", repr(e)[:150])
+            st = state.setdefault("stats", {"messages": 0, "mark_arrays": 0, "kline_closed": 0, "liquidations": 0, "reconnects": 0, "errors": []})
+            st["reconnects"] += 1
+            if len(st["errors"]) < 10:
+                st["errors"].append(repr(e)[:150])
             state["subscribed"] = set()   # بعد از قطع اتصال، دوباره همه subscribe می‌شوند
             state["pending"] = []
             time.sleep(min(backoff, 60))
             backoff *= 2
         _ws_flush(buf)
     _ws_flush(buf)
+    try:
+        diag = dict(state.get("stats", {}), symbols_subscribed=len(state.get("subscribed", ())), utc=datetime.now(UTC).strftime("%Y-%m-%d %H:%M:%S"))
+        os.makedirs(DATA_DIR, exist_ok=True)
+        with open(os.path.join(DATA_DIR, "_ws_diag_%s.json" % (os.environ.get("MODE") or "local")), "w", encoding="utf-8") as f:
+            json.dump(diag, f, indent=1)
+        log("ws diag:", diag)
+    except Exception:
+        pass
     log("ws-collect تمام شد")
+
+
+def run_ws(_argv=None):
+    """
+    زنجیرهٔ وب‌سوکت (mode=wsa یا wsb). هر لینک تا «مرز زمانی» خودش اجرا می‌شود: مرزها هر WS_PERIOD_MINUTES (۳۰۰) دقیقه‌اند؛
+    مرز wsa روی ضریب‌های دوره و مرز wsb نیمه‌دوره جلوتر است؛ پس همیشه حداقل یکی از دو زنجیره در حال اجراست و بین لینک‌ها حفره نمی‌ماند
+    (داده‌های تکراری هنگام ادغام حذف می‌شوند). هر زمان که شروع شوند، خودشان هم‌فاز می‌شوند.
+    """
+    mode = os.environ.get("MODE", "wsa")
+    period = float(os.environ.get("WS_PERIOD_MINUTES", "300"))
+    phase = 0.0 if mode != "wsb" else period / 2
+    now_m = time.time() / 60.0
+    k = int((now_m + 20 - phase) // period) + 1
+    t_end = (k * period + phase) * 60 - 30
+    log("ws link تا", datetime.fromtimestamp(t_end, UTC).strftime("%H:%M:%S UTC"), "(%.0f دقیقه)" % ((t_end - time.time()) / 60))
+    ws_collect(t_end=t_end)
 
 
 # ------------------------------------------------ منبع جایگزین (Alt): Binance fapi برای حفره‌های Coinalyze (نمادهای USDT_PERP.A)
@@ -3401,7 +3477,7 @@ MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision
          "mempool": mempool, "defillama": defillama, "probe-count": probe_count, "tvdemo": tvdemo,
          "okx": okx, "webhtml": webhtml, "webocr": webocr, "mempool-extra": mempool_extra,
          "bybit": bybit, "snowflake": snowflake, "coinalyze-exchanges": coinalyze_exchanges,
-         "watchdog": watchdog, "gap-sweep": gap_sweep, "ws-collect": ws_collect, "vision-bulk": vision_bulk, "bulk-download": bulk_download,
+         "watchdog": watchdog, "gap-sweep": gap_sweep, "ws-collect": ws_collect, "wsa": run_ws, "wsb": run_ws, "wstest": lambda _a=None: ws_collect(["3"]), "vision-bulk": vision_bulk, "bulk-download": bulk_download,
          "coinalyze-fast": coinalyze_fast, "coinalyze-mid": coinalyze_mid, "coinalyze-slow": coinalyze_slow,
          "fast": run_fast, "slow": run_slow,
          "daily": run_daily, "all": run_all}
