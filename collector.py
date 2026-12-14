@@ -187,9 +187,9 @@ def _bulk_parts(base):
     if rel.startswith(".."):
         return None
     parts = rel.replace(os.sep, "/").split("/")
-    if len(parts) != 4 or parts[0] not in BULK_SOURCES:
+    if len(parts) != 4 or not (parts[0] in BULK_SOURCES or parts[0].startswith("spot_")):
         return None
-    if _coin_of(parts[2]) in BULK_GIT_COINS:
+    if _coin_of(parts[2]) in BULK_GIT_COINS and not parts[0].startswith("spot_"):
         return None
     return parts[0], "/".join(parts)
 
@@ -198,8 +198,40 @@ def _lt_key(src, rel):
     return "%s.%s" % (src, rel.split("/")[3])
 
 
+SPOT_STATE_FILE = os.path.join(os.environ.get("BULK_STATE_DIR", "bulk_state"), "spot_lt.json.gz")
+_SPOT_LT = {}
+_SPOT_LOADED = [False]
+
+
+def _spot_state_load():
+    """وضعیت «آخرین زمان» دادهٔ Spot (حجیم) بیرون از git و در Release با برچسب state نگه‌داری می‌شود."""
+    if _SPOT_LOADED[0]:
+        return
+    _SPOT_LOADED[0] = True
+    blob = None
+    if os.path.exists(SPOT_STATE_FILE):
+        blob = open(SPOT_STATE_FILE, "rb").read()
+    else:
+        repo = os.environ.get("GITHUB_REPOSITORY", "Farshidtbn/derivs-data")
+        try:
+            r = requests.get("https://github.com/%s/releases/download/state/spot_lt.json.gz" % repo, timeout=120, headers=UA)
+            if r.status_code == 200:
+                blob = r.content
+        except Exception as e:
+            log("spot state download failed:", str(e)[:100])
+    if blob:
+        try:
+            _SPOT_LT.update(json.loads(gzip.decompress(blob).decode("utf-8")))
+            log("spot state loaded:", len(_SPOT_LT), "keys")
+        except Exception as e:
+            log("spot state corrupt:", str(e)[:100])
+
+
 def _lt_map(src):
     with _BULK_LOCK:
+        if src.startswith("spot_"):
+            _spot_state_load()
+            return _SPOT_LT.setdefault(src, {})
         if src not in _LT:
             try:
                 with open(os.path.join(LT_DIR, src + ".json"), encoding="utf-8") as f:
@@ -209,7 +241,7 @@ def _lt_map(src):
         return _LT[src]
 
 
-def lt_all():
+def lt_all(include_spot=False):
     """همهٔ رجیستری‌های lt، به‌تفکیک منبع (برای report/watchdog). فایل‌ها به‌ازای (منبع، تایم‌فریم) جدا هستند تا اجراهای هم‌زمان روی هم ننویسند."""
     out = {}
     keys = set(_LT)
@@ -217,19 +249,28 @@ def lt_all():
         keys |= set(fn[:-5] for fn in os.listdir(LT_DIR) if fn.endswith(".json"))
     for k in sorted(keys):
         out.setdefault(k.split(".")[0], {}).update(_lt_map(k))
+    if include_spot:
+        _spot_state_load()
+        for k in sorted(_SPOT_LT):
+            out.setdefault(k.split(".")[0], {}).update(_SPOT_LT[k])
     return out
 
 
 def lt_save():
     with _BULK_LOCK:
-        if not _LT:
-            return
-        os.makedirs(LT_DIR, exist_ok=True)
-        for src, m in _LT.items():
-            tmp = os.path.join(LT_DIR, src + ".json.tmp")
-            with open(tmp, "w", encoding="utf-8") as f:
-                json.dump(m, f, separators=(",", ":"), sort_keys=True)
-            os.replace(tmp, os.path.join(LT_DIR, src + ".json"))
+        if _LT:
+            os.makedirs(LT_DIR, exist_ok=True)
+            for src, m in _LT.items():
+                tmp = os.path.join(LT_DIR, src + ".json.tmp")
+                with open(tmp, "w", encoding="utf-8") as f:
+                    json.dump(m, f, separators=(",", ":"), sort_keys=True)
+                os.replace(tmp, os.path.join(LT_DIR, src + ".json"))
+        if _SPOT_LT and _SPOT_LOADED[0]:
+            os.makedirs(os.path.dirname(SPOT_STATE_FILE), exist_ok=True)
+            tmp = SPOT_STATE_FILE + ".tmp"
+            with open(tmp, "wb") as f:
+                f.write(gzip.compress(json.dumps(_SPOT_LT, separators=(",", ":")).encode("utf-8"), 6))
+            os.replace(tmp, SPOT_STATE_FILE)
         _LT_DIRTY[0] = 0
 
 
@@ -1441,7 +1482,21 @@ def report(_argv=None):
         out.append({"path": os.path.relpath(root, DATA_DIR), "rows": len(ts), "first": fmt_ms(ts[0]),
                     "last": fmt_ms(ts[-1]), "age_hours": round(age_h, 1), "gaps": gaps,
                     "missing_points": missing, "first_gaps": first_gaps, "status": status})
-    for src, m in sorted(lt_all().items()):   # دیتاست‌های Bulk (در Release)؛ آخرین زمان از رجیستری data/_lt
+    for src, m in sorted(lt_all(include_spot=True).items()):   # دیتاست‌های Bulk (در Release)؛ آخرین زمان از رجیستری data/_lt
+        if src.startswith("spot_"):   # Spot: خلاصهٔ هر (صرافی، تایم‌فریم) به‌جای هزاران ردیف
+            agg = {}
+            for rel, (l_, f_, n_) in m.items():
+                a_ = agg.setdefault(rel.split("/")[3], [0, 0, 0, 1e18, 0])
+                a_[0] += 1
+                a_[1] += n_
+                a_[3] = min(a_[3], f_)
+                a_[4] = max(a_[4], l_)
+            for tf_, (cnt, rows_, _x, f_, l_) in sorted(agg.items()):
+                age_h = (now_ms - l_) / 3600000.0
+                out.append({"path": "%s/ohlcv/*/%s  [bulk, %d pairs]" % (src, tf_, cnt), "rows": rows_, "first": fmt_ms(f_), "last": fmt_ms(l_),
+                            "age_hours": round(age_h, 1), "gaps": 0, "missing_points": 0, "first_gaps": [],
+                            "status": "STALE" if age_h > max(stale_h, 24 * 3) else "OK"})
+            continue
         for rel, (l_, f_, n_) in sorted(m.items()):
             age_h = (now_ms - l_) / 3600000.0
             out.append({"path": rel + "  [bulk]", "rows": n_, "first": fmt_ms(f_), "last": fmt_ms(l_),
@@ -1455,7 +1510,7 @@ def report(_argv=None):
     for o in out:
         s = by.setdefault(o["path"].split(os.sep)[0], {"n": 0, "OK": 0, "GAPS": 0, "STALE": 0, "rows": 0, "age": 1e9})
         s["n"] += 1
-        s[o["status"]] += 1
+        s[o["status"]] = s.get(o["status"], 0) + 1
         s["rows"] += o["rows"]
         s["age"] = min(s["age"], o["age_hours"])
     sumlines = ["| source | datasets | rows | OK | GAPS | STALE | newest row age (h) |", "|---|---|---|---|---|---|---|"]
@@ -2494,6 +2549,83 @@ def alt_fill(ep, sym, iv, now_ms):
     return total
 
 
+def _read_ts(base):
+    out = set()
+    if os.path.isdir(base):
+        for fn in os.listdir(base):
+            if fn.endswith(".jsonl"):
+                with open(os.path.join(base, fn), "rb") as f:
+                    for line in f:
+                        if line.strip():
+                            try:
+                                out.add(int(json.loads(line)["t"]))
+                            except Exception:
+                                pass
+    return out
+
+
+def fill_gaps_vision(_argv=None):
+    """
+    حفره‌های قدیمی (خارج از مدت نگه‌داری Coinalyze) را در کندل‌های git از Binance Vision (فایل روزانهٔ klines فیوچرز USDT) پر می‌کند.
+    خروجی جدا و برچسب‌دار: coinalyze_alt/ohlcv/<نماد>/<تایم‌فریم> با "_alt": "binance_vision_klines"؛ دادهٔ اصلی دست نمی‌خورد.
+    """
+    root = os.path.join(DATA_DIR, "coinalyze", "ohlcv")
+    if not os.path.isdir(root):
+        return
+    today = int(time.time()) // 86400 * 86400
+    dl = time.time() + 60 * float(os.environ.get("FILL_MAX_MINUTES", "40"))
+    total = 0
+    for sym in sorted(os.listdir(root)):
+        if not sym.endswith("_PERP.A") or not sym[:-7].endswith("USDT"):
+            continue
+        bs = sym[:-7]
+        for iv in ("1min", "5min", "15min", "30min", "1hour"):
+            base = os.path.join(root, sym, iv)
+            if not os.path.isdir(base) or time.time() > dl:
+                continue
+            step = CZ_INTERVALS[iv] * 1000
+            ts = sorted(_read_ts(base))
+            holes = set()
+            for a_, b_ in zip(ts, ts[1:]):
+                if b_ - a_ > 1.5 * step:
+                    t = a_ + step
+                    while t < b_ and len(holes) < 2000000:
+                        holes.add(t)
+                        t += step
+            if not holes:
+                continue
+            alt_base = os.path.join(DATA_DIR, "coinalyze_alt", "ohlcv", sym, iv)
+            have = _read_ts(alt_base) if _bulk_parts(alt_base) is None else set()
+            days = sorted(set(t // 86400000 * 86400 for t in holes if t // 86400000 * 86400 < today - 86400))
+            for dsec in days:
+                day = datetime.fromtimestamp(dsec, UTC).strftime("%Y-%m-%d")
+                url = "https://data.binance.vision/data/futures/um/daily/klines/%s/%s/%s-%s-%s.zip" % (bs, ALT_IV[iv], bs, ALT_IV[iv], day)
+                r = safe_get(url, {})
+                time.sleep(0.15)
+                if r.status_code != 200:
+                    continue
+                try:
+                    z = zipfile.ZipFile(io.BytesIO(r.content))
+                    text = z.read(z.namelist()[0]).decode("utf-8")
+                except Exception:
+                    continue
+                rows = []
+                for ln in text.splitlines():
+                    p = ln.split(",")
+                    try:
+                        t = int(p[0])
+                    except ValueError:
+                        continue
+                    if t in holes and t not in have:
+                        rows.append({"t": t, "o": float(p[1]), "h": float(p[2]), "l": float(p[3]), "c": float(p[4]), "v": float(p[5]),
+                                     "bv": float(p[9]), "tx": int(p[8]), "_alt": "binance_vision_klines"})
+                if rows:
+                    total += append_rows(alt_base, rows, dedupe=False)
+                    have.update(r_["t"] for r_ in rows)
+            log("fill-gaps", sym, iv, "holes=%d" % len(holes))
+    log("fill-gaps: %d ردیف Alt اضافه شد" % total)
+
+
 def gap_sweep(max_req=80):
     """
     تلاش مجدد کوتاه‌فاصله برای حفره‌های باز Coinalyze؛ اولویت با «زمان باقی‌ماندهٔ تا پاک شدن از منبع» (کمترین باقی‌مانده اول).
@@ -2681,6 +2813,126 @@ def mempool_extra(_argv=None):
 
 
 # -------------------------------------------------------------- DefiLlama (رایگان، بدون کلید)
+# ------------------------------------------------ Spot: همهٔ جفت‌ارزها × همهٔ تایم‌فریم‌ها از چند صرافی (Binance مستقیم از data-api.binance.vision، بقیه با ccxt)
+SPOT_TF_MS = {"1m": 60000, "3m": 180000, "5m": 300000, "15m": 900000, "30m": 1800000, "1h": 3600000, "2h": 7200000, "4h": 14400000,
+              "6h": 21600000, "8h": 28800000, "12h": 43200000, "1d": 86400000, "3d": 259200000, "1w": 604800000, "1M": 2592000000}
+SPOT_DEFAULT_BACKFILL = "1m:30,3m:60,5m:90,15m:180,30m:365,1h:730,2h:1460,4h:1460,6h:3650,8h:3650,12h:3650,1d:36500,3d:36500,1w:36500,1M:36500"
+
+
+def _spot_backfill_days(tf):
+    cfg = dict(x.split(":") for x in os.environ.get("SPOT_BACKFILL_DAYS", SPOT_DEFAULT_BACKFILL).split(",") if ":" in x)
+    return float(cfg.get(tf, 365))
+
+
+def _spot_pull(exid, markets, fetch, tfs, deadline, st, limit_hint):
+    """markets: [(نماد نمایشی, شناسهٔ صرافی)]، fetch(شناسه, tf, since_ms) -> [[t,o,h,l,c,v,...]]"""
+    now_ms = int(time.time() * 1000)
+    fails_in_row = 0
+    max_pages = int(os.environ.get("SPOT_MAX_PAGES", "40"))
+    for shown, mid in markets:
+        if time.time() > deadline:
+            st["stopped_by_deadline"] = True
+            return
+        for tf in tfs:
+            base = os.path.join(DATA_DIR, "spot_" + exid, "ohlcv", shown.replace("/", "-").replace(" ", ""), tf)
+            lt = last_ts(base)
+            since = lt + 1 if lt else now_ms - int(_spot_backfill_days(tf) * 86400000)
+            for _ in range(max_pages):
+                if since + SPOT_TF_MS[tf] > now_ms or time.time() > deadline:
+                    break
+                try:
+                    rows = fetch(mid, tf, since)
+                    fails_in_row = 0
+                except Exception as e:
+                    st["errors_n"] = st.get("errors_n", 0) + 1
+                    if len(st["errors"]) < 5:
+                        st["errors"].append("%s %s: %s" % (shown, tf, str(e)[:100]))
+                    fails_in_row += 1
+                    if fails_in_row >= 12 and not st["rows"]:
+                        st["dead"] = True
+                        return
+                    break
+                st["calls"] += 1
+                good = [{"t": int(r[0]), "o": float(r[1]), "h": float(r[2]), "l": float(r[3]), "c": float(r[4]), "v": float(r[5])}
+                        for r in rows if r and r[0] is not None and int(r[0]) + SPOT_TF_MS[tf] <= now_ms and None not in r[1:6]]
+                st["rows"] += append_rows(base, good)
+                if not rows or len(rows) < max(2, limit_hint // 2):
+                    break
+                since = int(rows[-1][0]) + 1
+
+
+def _spot_binance(deadline, st):
+    base_url = "https://data-api.binance.vision/api/v3"
+    r = safe_get(base_url + "/exchangeInfo", {})
+    if r.status_code != 200:
+        raise RuntimeError("exchangeInfo HTTP %s" % r.status_code)
+    syms = [x["symbol"] for x in r.json().get("symbols", []) if x.get("status") == "TRADING"]
+    quotes = env_list("SPOT_QUOTES", "")
+    if quotes:
+        syms = [x for x in syms if any(x.endswith(q) for q in quotes)]
+    st["markets"] = len(syms)
+    tfs = [t for t in env_list("SPOT_TIMEFRAMES", ",".join(SPOT_TF_MS)) if t in SPOT_TF_MS]
+    k = int(time.time() // 3600) % max(len(syms), 1)
+    syms = syms[k:] + syms[:k]
+
+    def fetch(mid, tf, since):
+        rr = safe_get(base_url + "/klines", {"symbol": mid, "interval": tf, "startTime": since, "limit": 1000})
+        time.sleep(0.05)
+        if rr.status_code != 200:
+            raise RuntimeError("HTTP %s" % rr.status_code)
+        return rr.json()
+    _spot_pull("binance", [(x, x) for x in syms], fetch, tfs, deadline, st, 1000)
+
+
+def _spot_ccxt(exid, deadline, st):
+    import ccxt
+    ex = getattr(ccxt, exid)({"enableRateLimit": True, "timeout": 25000})
+    ex.load_markets()
+    mk = [m for m in ex.markets.values() if m.get("spot") and m.get("active") is not False]
+    quotes = env_list("SPOT_QUOTES", "")
+    if quotes:
+        mk = [m for m in mk if m.get("quote") in quotes]
+    st["markets"] = len(mk)
+    tfs = [t for t in env_list("SPOT_TIMEFRAMES", ",".join(SPOT_TF_MS)) if t in SPOT_TF_MS and t in (ex.timeframes or {})]
+    st["timeframes"] = tfs
+    if not tfs:
+        raise RuntimeError("fetchOHLCV/timeframes پشتیبانی نمی‌شود")
+    k = int(time.time() // 3600) % max(len(mk), 1)
+    mk = mk[k:] + mk[:k]
+
+    def fetch(mid, tf, since):
+        return ex.fetch_ohlcv(mid, tf, since, 1000)
+    _spot_pull(exid, [(m["symbol"], m["symbol"]) for m in mk], fetch, tfs, deadline, st, 100)
+
+
+def spot(_argv=None):
+    """
+    Spot همهٔ جفت‌ارزها و تایم‌فریم‌ها. صرافی‌ها: SPOT_EXCHANGES (پیش‌فرض: binance, okx, bitget, gateio, kucoin, kraken, coinbase, bitstamp, htx, mexc, cryptocom, bitfinex, gemini, whitebit, poloniex, bingx, lbank, bitmart).
+    هر صرافی در thread جدا؛ صرافی‌ای که از GitHub بلاک باشد در data/_spot_diag.json با علت ثبت و رد می‌شود. خروجی در Bulk: spot_<صرافی>/ohlcv/<جفت>/<تایم‌فریم>.
+    """
+    exs = env_list("SPOT_EXCHANGES", "binance,okx,bitget,gateio,kucoin,kraken,coinbase,bitstamp,htx,mexc,cryptocom,bitfinex,gemini,whitebit,poloniex,bingx,lbank,bitmart")
+    deadline = time.time() + 60 * float(os.environ.get("SPOT_MAX_MINUTES", "100"))
+    diag = {}
+
+    def work(exid):
+        st = diag.setdefault(exid, {"markets": 0, "calls": 0, "rows": 0, "errors": []})
+        try:
+            if exid == "binance":
+                _spot_binance(deadline, st)
+            else:
+                _spot_ccxt(exid, deadline, st)
+        except Exception as e:
+            st["errors"].append("fatal: %s" % str(e)[:160])
+            log("spot", exid, "FAIL", str(e)[:120])
+        log("spot", exid, {k: v for k, v in st.items() if k != "errors"})
+    with ThreadPoolExecutor(max_workers=max(1, len(exs))) as pool:
+        list(pool.map(work, exs))
+    diag["utc"] = datetime.now(UTC).strftime("%Y-%m-%d %H:%M")
+    os.makedirs(DATA_DIR, exist_ok=True)
+    with open(os.path.join(DATA_DIR, "_spot_diag.json"), "w", encoding="utf-8") as f:
+        json.dump(diag, f, indent=1, ensure_ascii=False)
+
+
 def gate(_argv=None):
     """
     Gate.io Futures (USDT): آمار قرارداد (OI، نسبت Long/Short، لیکویدیشن‌ها) — منبع جایگزین/مکمل Coinglass؛ API عمومی و رایگان.
@@ -3649,6 +3901,20 @@ def run_fast(_argv=None):
     cap_ok = float(os.environ.get("OKX_MAX_MINUTES", "120"))
     cap_by = float(os.environ.get("BYBIT_MAX_MINUTES", "120"))
     cycle = 0
+    spot_thread = None
+    if loop_s and os.environ.get("SPOT_ENABLE", "1") != "0":
+        def _spot_loop():
+            cap = float(os.environ.get("SPOT_MAX_MINUTES", "100"))
+            while time.time() < t_end - 120:
+                os.environ["SPOT_MAX_MINUTES"] = str(max(1.0, min(cap, (t_end - time.time()) / 60.0 - 1)))
+                try:
+                    spot()
+                except Exception as e:
+                    log("spot loop error:", repr(e)[:150])
+                time.sleep(120)
+            os.environ["SPOT_MAX_MINUTES"] = str(cap)
+        spot_thread = threading.Thread(target=_spot_loop, daemon=True)
+        spot_thread.start()
     ws_thread = None
     if loop_s and os.environ.get("WS_COLLECT", "0") == "1":
         ws_thread = threading.Thread(target=ws_collect, kwargs={"t_end": t_end}, daemon=True)
@@ -3677,12 +3943,14 @@ def run_fast(_argv=None):
             lt_save()
     if ws_thread:
         ws_thread.join(timeout=120)
+    if spot_thread:
+        spot_thread.join(timeout=240)
     _run_list((report,))
 
 
 def run_daily(_argv=None):
     """روزانه: تایم‌فریم ۱۵ دقیقه تا ۲ ساعت Coinalyze (همهٔ ارزها) + منبع‌های روزانه."""
-    _run_list((coinalyze_mid, vision, coinmetrics, kote, fred, cryptoquant, defillama, mempool, ccdata,
+    _run_list((coinalyze_mid, vision, fill_gaps_vision, coinmetrics, kote, fred, cryptoquant, defillama, mempool, ccdata,
                bigquery, snowflake, _web_if_configured, report))
 
 
@@ -3705,7 +3973,7 @@ MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision
          "mempool": mempool, "defillama": defillama, "probe-count": probe_count, "tvdemo": tvdemo,
          "okx": okx, "webhtml": webhtml, "webocr": webocr, "mempool-extra": mempool_extra,
          "bybit": bybit, "snowflake": snowflake, "coinalyze-exchanges": coinalyze_exchanges,
-         "watchdog": watchdog, "gate": gate, "gap-sweep": gap_sweep, "ws-collect": ws_collect, "wsa": run_ws, "wsb": run_ws, "wstest": lambda _a=None: ws_collect(["3"]), "vision-bulk": vision_bulk, "bulk-download": bulk_download,
+         "watchdog": watchdog, "fill-gaps": fill_gaps_vision, "gate": gate, "spot": spot, "gap-sweep": gap_sweep, "ws-collect": ws_collect, "wsa": run_ws, "wsb": run_ws, "wstest": lambda _a=None: ws_collect(["3"]), "vision-bulk": vision_bulk, "bulk-download": bulk_download,
          "coinalyze-fast": coinalyze_fast, "coinalyze-mid": coinalyze_mid, "coinalyze-slow": coinalyze_slow,
          "fast": run_fast, "slow": run_slow,
          "daily": run_daily, "all": run_all}
