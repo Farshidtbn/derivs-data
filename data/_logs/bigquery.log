@@ -1,0 +1,17 @@
+08:03:39 bigquery bitcoin_tx +1389
+08:03:43 bigquery bitcoin_tx +363
+08:03:44 bigquery bitcoin_cash_tx +0
+08:03:45 bigquery bitcoin_cash_tx +0
+08:03:46 bigquery dash_tx +0
+08:03:47 bigquery dash_tx +0
+08:03:48 bigquery dogecoin_tx +0
+08:03:48 bigquery dogecoin_tx +0
+08:03:49 bigquery litecoin_tx +0
+08:03:52 bigquery litecoin_tx +190
+08:03:53 bigquery zcash_tx +0
+08:03:54 bigquery zcash_tx +0
+08:03:57 bigquery ethereum_tx +672
+08:03:59 bigquery ethereum_tx +118
+08:04:00 bigquery ethereum_classic_tx +0
+08:04:01 bigquery ethereum_classic_tx +0
+08:04:18 bigquery +156241
