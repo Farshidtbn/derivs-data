@@ -1,0 +1,4 @@
+06:48:37 ws link تا 10:59:30 UTC (251 دقیقه)
+06:48:37 ws: متصل شد
+10:59:39 ws diag: {'messages': 2969211, 'mark_arrays': 10030, 'kline_closed': 229163, 'liquidations': 5465, 'reconnects': 0, 'errors': [], 'symbols_subscribed': 921, 'utc': '2026-12-14 10:59:39'}
+10:59:39 ws-collect تمام شد
