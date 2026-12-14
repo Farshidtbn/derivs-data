@@ -7,6 +7,8 @@ on:
       - "run-mode.txt"          # از گوشی: این فایل را ویرایش و Commit کنید تا اجرا شود
       - "run/*.txt"             # یا یک فایل جدید run/<mode>.txt بسازید (نام فایل = mode؛ مثلاً run/kote.txt)
   schedule:
+    - cron: "20 */5 * * *"      # نگهبان زنجیرهٔ وب‌سوکت A (wsa)
+    - cron: "50 */5 * * *"      # نگهبان زنجیرهٔ وب‌سوکت B (wsb)
     - cron: "5 */6 * * *"       # نگهبان زنجیرهٔ fast (اگر زنجیره قطع شده باشد دوباره راهش می‌اندازد؛ وگرنه صف می‌شود و چیزی تکرار نمی‌شود)
     - cron: "11 7 * * *"        # روزانه:       daily (۱۵ دقیقه تا ۲ ساعت + منبع‌های روزانه)
     - cron: "7 12 * * 0"        # یکشنبه‌ها:    slow  (۴ ساعت تا روزانه)
@@ -17,7 +19,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "fast | daily | slow | watchdog | vision-bulk | all | retry | coinalyze-fast | coinalyze-mid | coinalyze-slow | vision | binance | okx | bybit | coinmetrics | kote | bgeometrics | mempool | defillama | fred | cryptoquant | ccdata | coinglass | snowflake | dune | bigquery | liq | webchart | webhtml | webocr | webcrawl | report"
+        description: "wsa | wsb | wstest | fast | daily | slow | watchdog | vision-bulk | all | retry | coinalyze-fast | coinalyze-mid | coinalyze-slow | vision | binance | okx | bybit | coinmetrics | kote | bgeometrics | mempool | defillama | fred | cryptoquant | ccdata | coinglass | snowflake | dune | bigquery | liq | webchart | webhtml | webocr | webcrawl | report"
         default: "daily"
       url:
         description: "فقط برای webchart/webhtml/webocr: آدرس صفحه (چند آدرس با کاما)"
@@ -30,7 +32,7 @@ permissions:
 
 concurrency:
   # fast (چه از cron، چه از زنجیره، چه دستی) همیشه در یک گروه است تا هیچ‌وقت دو fast هم‌زمان اجرا نشوند
-  group: derivs-${{ github.event.inputs.mode || (github.event.schedule == '5 */6 * * *' && 'fast') || github.event.schedule || github.run_id }}
+  group: derivs-${{ github.event.inputs.mode || (github.event.schedule == '5 */6 * * *' && 'fast') || (github.event.schedule == '20 */5 * * *' && 'wsa') || (github.event.schedule == '50 */5 * * *' && 'wsb') || github.event.schedule || github.run_id }}
   cancel-in-progress: false
 
 jobs:
@@ -75,6 +77,8 @@ jobs:
           elif [ "$SCHEDULE" = "7 12 * * 0" ]; then M="slow"
           elif [ "$SCHEDULE" = "17 19 * * *" ]; then M="vision-bulk"
           elif [ "$SCHEDULE" = "37 * * * *" ]; then M="watchdog"
+          elif [ "$SCHEDULE" = "20 */5 * * *" ]; then M="wsa"
+          elif [ "$SCHEDULE" = "50 */5 * * *" ]; then M="wsb"
           elif [ "$SCHEDULE" = "5 */6 * * *" ]; then M="fast"
           else M="fast"; fi
           echo "mode=$M" >> "$GITHUB_OUTPUT"
@@ -128,7 +132,10 @@ jobs:
           COINALYZE_SYMBOLS: "auto"           # auto = همهٔ USDT-پرپ‌های Binance در Coinalyze (مهم‌ها اول)
           COINALYZE_MAX_SYMBOLS: "1000"       # همهٔ ارزها برای ۱۵ دقیقه به بالا
           COINALYZE_FAST_MAX: "1000"          # همهٔ ارزها برای ۱ و ۵ دقیقه (ارزهای غیر BTC/ETH فشرده در GitHub Release ذخیره می‌شوند)
-          WS_COLLECT: "1"                     # وب‌سوکت Binance Futures (بدون پروکسی): کندل ۱m، mark/funding، لیکویدیشن همهٔ نمادها
+          WS_COLLECT: "0"                     # وب‌سوکت حالا در زنجیره‌های جدا (wsa/wsb) اجرا می‌شود
+          WS_PERIOD_MINUTES: "300"            # مرز لینک‌های وب‌سوکت؛ wsb نیمه‌دوره جلوتر از wsa
+          HTTP_TRIES: "10"                    # تلاش‌های هر درخواست (قبلاً ۶)
+          PROXY_TRIES: "30"                   # برای Binance/Bybit: تا ۳۰ پروکسی مختلف پشت‌سرهم
           PROXY_ALWAYS: "1"                   # fapi/Bybit همیشه از طریق پروکسی (۴۵۱ هدر نمی‌رود)
           PROXY_TEST_MAX: "1500"              # تعداد نامزدهایی که آزمایش می‌شوند
           PROXY_KEEP: "80"                    # تعداد پروکسی سالم نگه‌داری‌شده
@@ -148,7 +155,8 @@ jobs:
           BYBIT_SYMBOLS: "auto"
           BYBIT_MAX_SYMBOLS: "1000"
           OKX_MAX_COINS: "1000"
-          CM_ASSETS: "btc,eth"
+          CM_ASSETS: "auto"                  # همهٔ دارایی‌های Coin Metrics Community
+          CM_FREQS: "1d,1h"
           LIQ_DURATION: "20400"
         run: |
           case "$MODE" in
@@ -233,9 +241,9 @@ jobs:
           done
 
       - name: chain next fast link (زنجیرهٔ پیوستهٔ fast)
-        if: always() && steps.m.outputs.mode == 'fast' && vars.FAST_CHAIN != 'off'
+        if: always() && contains(fromJSON('["fast","wsa","wsb"]'), steps.m.outputs.mode) && vars.FAST_CHAIN != 'off'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           sleep 20
-          gh workflow run data.yml --ref "${{ github.ref_name }}" -f mode=fast
+          gh workflow run data.yml --ref "${{ github.ref_name }}" -f mode=${{ steps.m.outputs.mode }}
