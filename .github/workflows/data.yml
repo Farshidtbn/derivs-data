@@ -119,6 +119,7 @@ jobs:
           DUNE_API_KEY: ${{ secrets.DUNE_API_KEY }}
           DUNE_QUERY_IDS: ${{ secrets.DUNE_QUERY_IDS }}
           GCP_SA_JSON: ${{ secrets.GCP_SA_JSON }}
+          DEFILLAMA_API_KEY: ${{ secrets.DEFILLAMA_API_KEY }}   # اختیاری (API پولی DefiLlama)
           SNOWFLAKE_ACCOUNT: ${{ secrets.SNOWFLAKE_ACCOUNT }}
           SNOWFLAKE_USER: ${{ secrets.SNOWFLAKE_USER }}
           SNOWFLAKE_PASSWORD: ${{ secrets.SNOWFLAKE_PASSWORD }}
