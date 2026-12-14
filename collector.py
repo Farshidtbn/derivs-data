@@ -1434,6 +1434,10 @@ def report(_argv=None):
         if rel.startswith("mempool" + os.sep + "blocks"):
             limit_h = 1e9  # تا وقتی بک‌فیل به سر بلوک نرسیده «STALE» معنی ندارد  # فایل ماهانه است و بعد از پایان ماه منتشر می‌شود
         status = "STALE" if age_h > limit_h else ("GAPS" if gaps else "OK")
+        if status != "OK" and _bulk_parts(root):
+            e_ = _lt_map(_lt_key(*_bulk_parts(root))).get(_bulk_parts(root)[1])
+            if e_ and (now_ms - e_[0]) / 3600000.0 <= limit_h:
+                status = "FROZEN"   # تاریخچهٔ قدیمی در git؛ ادامه‌اش در Bulk (Release) تازه است
         out.append({"path": os.path.relpath(root, DATA_DIR), "rows": len(ts), "first": fmt_ms(ts[0]),
                     "last": fmt_ms(ts[-1]), "age_hours": round(age_h, 1), "gaps": gaps,
                     "missing_points": missing, "first_gaps": first_gaps, "status": status})
@@ -2287,7 +2291,7 @@ webchart = webscan  # نام قدیمی (در run-mode.txt و data.yml)
 # ------------------------------------------------ وب‌سوکت Binance Futures (بدون پروکسی؛ از GitHub باز است)
 # کندل ۱ دقیقه‌ای بسته‌شدهٔ همهٔ نمادهای USDT، نمونهٔ دقیقه‌ای mark price/funding، و لیکویدیشن‌ها (!forceOrder@arr).
 # مسیرها: binance_ws/kline/<SYM>/1m ، binance_ws/mark/<SYM>/1m ، binance_ws/liquidation/<SYM>/event
-WS_URL = os.environ.get("WS_URL", "wss://fstream.binance.com/stream?streams=!markPrice@arr/!forceOrder@arr")
+WS_URL = os.environ.get("WS_URL", "wss://fstream.binance.com/market/stream?streams=!markPrice@arr/!forceOrder@arr")   # از ۲۰۲۶-۰۴-۲۳ آدرس قدیمی (/stream) داده نمی‌فرستد؛ مسیر /market لازم است
 
 
 def _ws_flush(buf):
@@ -2320,12 +2324,17 @@ async def _ws_session(t_end, buf, state):
         log("ws: متصل شد")
         subscribed = state.setdefault("subscribed", set())
         last_flush = time.time()
+        last_msg = time.time()
         sub_id = 1
         while time.time() < t_end:
             try:
                 raw = await asyncio.wait_for(ws.recv(), timeout=30)
             except asyncio.TimeoutError:
                 raw = None
+            if raw:
+                last_msg = time.time()
+            elif time.time() - last_msg > float(os.environ.get("WS_NODATA_SECONDS", "90")):
+                raise RuntimeError("اتصال برقرار است ولی %ss داده نیامد (آدرس/مسیر وب‌سوکت را بررسی کنید)" % os.environ.get("WS_NODATA_SECONDS", "90"))
             if raw:
                 msg = json.loads(raw)
                 stream, d = msg.get("stream", ""), msg.get("data")
@@ -2373,7 +2382,7 @@ def ws_collect(argv=None, t_end=None):
     """python collector.py ws-collect <دقیقه>   (در حلقهٔ fast به‌صورت خودکار در یک thread اجرا می‌شود)"""
     if t_end is None:
         t_end = time.time() + 60 * float((argv or ["10"])[0])
-    buf, state = {}, {"mark_min": {}}
+    buf, state = {}, {"mark_min": {}, "stats": {"messages": 0, "mark_arrays": 0, "kline_closed": 0, "liquidations": 0, "reconnects": 0, "errors": []}}
     backoff = 2
     while time.time() < t_end:
         try:
@@ -2719,8 +2728,18 @@ def gate(_argv=None):
 
 
 # ------------------------------------------------ DefiLlama (API رسمی و رایگان؛ تمام بخش‌های سری‌زمانی)
+DL_KEY = os.environ.get("DEFILLAMA_API_KEY", "")
+
+
+def _dl_url(url):
+    """با کلید Pro (DEFILLAMA_API_KEY)، مسیرهای api.llama.fi از pro-api.llama.fi/<کلید>/api/... می‌روند (سقف نرخ بالاتر + بخش‌های فقط‌Pro)."""
+    if DL_KEY and url.startswith("https://api.llama.fi/"):
+        return "https://pro-api.llama.fi/%s/api/%s" % (DL_KEY, url[len("https://api.llama.fi/"):])
+    return url
+
+
 def _dl_get(url, params=None):
-    r = safe_get(url, params or {})
+    r = safe_get(_dl_url(url), params or {})
     time.sleep(float(os.environ.get("DL_SLEEP", "0.25")))
     return r
 
@@ -2834,6 +2853,8 @@ def defillama(_argv=None):
 
     # ۴) حجم DEX، کارمزد، آپشن، مشتقه، open-interest: مجموع + هر پروتکل
     for kind, dtype in (("dexs", "dailyVolume"), ("fees", "dailyFees"), ("options", "dailyNotionalVolume"), ("derivatives", "dailyVolume"), ("open-interest", "openInterestAtEnd")):
+        if kind == "derivatives" and not DL_KEY:
+            continue   # فقط API پولی
         r = _dl_get("https://api.llama.fi/overview/" + kind, {"excludeTotalDataChart": "false", "excludeTotalDataChartBreakdown": "true"})
         if not ok(r, "overview:" + kind):
             continue
@@ -2889,8 +2910,11 @@ def defillama(_argv=None):
 
     # ۷) فهرست‌های رویدادی (کوچک): کامل بازنویسی می‌شوند
     os.makedirs(os.path.join(DATA_DIR, "defillama", "_snapshots"), exist_ok=True)
-    for name, url in (("raises", "https://api.llama.fi/raises"), ("hacks", "https://api.llama.fi/hacks"), ("oracles", "https://api.llama.fi/oracles"),
-                      ("categories", "https://api.llama.fi/categories"), ("treasuries", "https://api.llama.fi/treasuries")):
+    snaps = [("raises", "https://api.llama.fi/raises"), ("hacks", "https://api.llama.fi/hacks"), ("oracles", "https://api.llama.fi/oracles"),
+             ("categories", "https://api.llama.fi/categories"), ("treasuries", "https://api.llama.fi/treasuries"), ("emissions", "https://api.llama.fi/emissions")] if DL_KEY else []
+    if DL_KEY:
+        snaps.append(("etfs", "https://pro-api.llama.fi/%s/etfs/snapshot" % DL_KEY))
+    for name, url in snaps:
         rr = _dl_get(url)
         if ok(rr, "snapshot:" + name):
             with open(os.path.join(DATA_DIR, "defillama", "_snapshots", name + ".json"), "w", encoding="utf-8") as f:
