@@ -161,7 +161,7 @@ def gap_ok(key):
 # «آخرین زمان» هر دیتاست در data/_lt/<منبع>.json نگه داشته می‌شود تا اجرای بعدی از همان‌جا ادامه دهد.
 BULK_ON = os.environ.get("BULK", "1") != "0"
 BULK_DIR = os.environ.get("BULK_DIR", "bulk")
-BULK_SOURCES = ("coinalyze", "coinalyze_alt", "binance_fapi", "binance_ws", "okx", "bybit")
+BULK_SOURCES = ("coinalyze", "coinalyze_alt", "binance_fapi", "binance_ws", "okx", "bybit", "gate", "defillama")
 BULK_GIT_COINS = set(c.upper() for c in env_list("BULK_GIT_COINS", "BTC,ETH"))
 LT_DIR = os.path.join(DATA_DIR, "_lt")
 _LT = {}
@@ -265,9 +265,11 @@ def last_ts(base):
 def _bulk_write_multi(src, pairs):
     """pairs = [(rel, rows)]: همهٔ ردیف‌ها به‌ازای هر روز در «یک» عضو gzip نوشته می‌شود (فشرده‌سازی بهتر برای فلاش‌های پرتکرار)."""
     by_day = {}
+    cutoff = (time.time() - 7 * 86400) * 1000   # ردیف‌های قدیمی (بک‌فیل) ماهانه، ردیف‌های ۷ روز اخیر روزانه: تعداد Releaseها کم می‌ماند
     for rel, rows in pairs:
         for r in rows:
-            by_day.setdefault(datetime.fromtimestamp(r["t"] / 1000, UTC).strftime("%Y-%m-%d"), []).append((rel, r))
+            dt = datetime.fromtimestamp(r["t"] / 1000, UTC)
+            by_day.setdefault(dt.strftime("%Y-%m-%d") if r["t"] >= cutoff else dt.strftime("%Y-%m"), []).append((rel, r))
     with _BULK_LOCK:
         for day, items in by_day.items():
             d = os.path.join(BULK_DIR, src, day)
@@ -465,8 +467,11 @@ def _drop_proxy(px):
             _POOL.remove(px)
 
 
-def http_get(url, params=None, headers=None, tries=6, timeout=40):
+def http_get(url, params=None, headers=None, tries=None, timeout=40):
     global _USE_PROXY
+    tries = tries or int(os.environ.get("HTTP_TRIES", "10"))
+    if any(h_ in url for h_ in PROXY_HOSTS) and (PROXY_ALWAYS or PROXY_FALLBACK):
+        tries = max(tries, int(os.environ.get("PROXY_TRIES", "30")))   # هر تلاش با پروکسی دیگری؛ پروکسی مرده خیلی سریع کنار می‌رود
     h = dict(UA)
     h.update(headers or {})
     r = None
@@ -477,9 +482,9 @@ def http_get(url, params=None, headers=None, tries=6, timeout=40):
             r = requests.get(url, params=params, headers=h, timeout=timeout,
                              proxies={"http": px, "https": px} if px else None)
         except requests.RequestException as e:
-            log("network error:", e)
+            log("network error:", str(e)[:100])
             _drop_proxy(px)
-            time.sleep(min(5 * 2 ** i, 60))
+            time.sleep(0.3 if px else min(5 * 2 ** i, 60))
             continue
         if r.status_code in (451, 403) and ("binance.com" in url or "bybit.com" in url):
             if px:
@@ -499,7 +504,9 @@ def http_get(url, params=None, headers=None, tries=6, timeout=40):
             time.sleep(min(max(wait, 5), 300))
             continue
         if r.status_code >= 500:
-            time.sleep(min(5 * 2 ** i, 60))
+            if px:
+                _drop_proxy(px)
+            time.sleep(0.5 if px else min(5 * 2 ** i, 60))
             continue
         _proxy_note(px, True, time.time() - _t0)
         return r
@@ -2536,7 +2543,7 @@ def retry(_argv=None):
     fns = {"coinalyze": coinalyze, "vision": vision, "binance": binance, "coinmetrics": coinmetrics, "kote": kote,
            "bgeometrics": bgeometrics, "ccdata": ccdata, "coinglass": coinglass, "fred": fred,
            "cryptoquant": cryptoquant, "dune": dune, "bigquery": bigquery, "defillama": defillama, "mempool": mempool,
-           "okx": okx, "bybit": bybit, "snowflake": snowflake}
+           "okx": okx, "bybit": bybit, "gate": gate, "snowflake": snowflake}
     _run_list([fns[s] for s in srcs if s in fns] + [report])
 
 
@@ -2665,30 +2672,234 @@ def mempool_extra(_argv=None):
 
 
 # -------------------------------------------------------------- DefiLlama (رایگان، بدون کلید)
+def gate(_argv=None):
+    """
+    Gate.io Futures (USDT): آمار قرارداد (OI، نسبت Long/Short، لیکویدیشن‌ها) — منبع جایگزین/مکمل Coinglass؛ API عمومی و رایگان.
+    مسیر: gate/contract_stats/<CONTRACT>/<interval>. ساختار پاسخ تأییدنشده است؛ هر خطا در gaps و لاگ ثبت می‌شود.
+    """
+    base_url = "https://api.gateio.ws/api/v4/futures/usdt"
+    r = safe_get(base_url + "/contracts", {})
+    if r.status_code != 200:
+        log("FAIL gate contracts", r.status_code, r.text[:120])
+        gap_add("gate", "gate:contracts", "HTTP %s" % r.status_code)
+        return
+    names = [c["name"] for c in r.json() if isinstance(c, dict) and c.get("name")]
+    mx = int(os.environ.get("GATE_MAX_CONTRACTS", "1000"))
+    names = names[:mx]
+    if names:
+        k = int(time.time() // 43200) % len(names)
+        names = names[k:] + names[:k]
+    dl = time.time() + 60 * float(os.environ.get("GATE_MAX_MINUTES", "90"))
+    ivs = env_list("GATE_INTERVALS", "5m,15m,30m,1h,4h,1d")
+    step = {"5m": 300, "15m": 900, "30m": 1800, "1h": 3600, "4h": 14400, "1d": 86400}
+    for nm in names:
+        if time.time() > dl:
+            log("gate: زمان تمام شد؛ اجرای بعدی ادامه می‌دهد")
+            break
+        for iv in ivs:
+            base = os.path.join(DATA_DIR, "gate", "contract_stats", nm, iv)
+            lt = last_ts(base)
+            now = int(time.time())
+            frm = int(lt / 1000) - step[iv] if lt else now - 100 * step[iv]
+            rr = safe_get(base_url + "/contract_stats", {"contract": nm, "interval": iv, "from": max(frm, 0), "limit": 100})
+            time.sleep(0.25)
+            if rr.status_code != 200:
+                gap_add("gate", "gate:%s:%s" % (nm, iv), "HTTP %s" % rr.status_code)
+                continue
+            rows = []
+            for d in rr.json():
+                if isinstance(d, dict) and "time" in d:
+                    d = dict(d)
+                    d["t"] = int(d.pop("time")) * 1000
+                    rows.append(d)
+            n = append_rows(base, rows)
+            gap_ok("gate:%s:%s" % (nm, iv))
+            if n:
+                log("gate", nm, iv, "+%d" % n)
+
+
+# ------------------------------------------------ DefiLlama (API رسمی و رایگان؛ تمام بخش‌های سری‌زمانی)
+def _dl_get(url, params=None):
+    r = safe_get(url, params or {})
+    time.sleep(float(os.environ.get("DL_SLEEP", "0.25")))
+    return r
+
+
+def _dl_put(diag, group, base, rows):
+    n = append_rows(base, rows)
+    diag[group] = diag.get(group, 0) + n
+    return n
+
+
 def defillama(_argv=None):
-    chains = env_list("DL_CHAINS", "Ethereum,Solana,Tron,BSC,Arbitrum,Base")
-    sets = [("stablecoins_total", "https://stablecoins.llama.fi/stablecoincharts/all"),
-            ("tvl_all", "https://api.llama.fi/v2/historicalChainTvl")]
-    sets += [("tvl_" + c, "https://api.llama.fi/v2/historicalChainTvl/" + c) for c in chains]
-    for name, url in sets:
-        r = safe_get(url)
-        time.sleep(0.6)
+    """
+    همهٔ سری‌های زمانی DefiLlama از API رسمی: TVL زنجیره‌ها و پروتکل‌ها، استیبل‌کوین‌ها، حجم DEX، کارمزد، آپشن، مشتقه، Yield، پل‌ها.
+    (وب‌سایت اسکرپ/OCR نمی‌شود؛ همین داده‌ها دقیقاً از همین API می‌آیند.) خروجی: data/defillama/<نوع>/<شناسه>/1d ؛ تشخیص: data/defillama/_diag.json
+    اگر از این داده منتشر می‌کنید، منبع را ذکر کنید: DefiLlama.
+    """
+    dl = time.time() + 60 * float(os.environ.get("DL_MAX_MINUTES", "120"))
+    diag, errors = {}, []
+
+    def ok(r, what):
         if r.status_code != 200:
-            log("FAIL defillama", name, r.status_code, r.text[:120])
-            gap_add("defillama", "defillama:" + name, "HTTP %s" % r.status_code)
+            if len(errors) < 15:
+                errors.append("%s: HTTP %s" % (what, r.status_code))
+            gap_add("defillama", "defillama:" + what, "HTTP %s" % r.status_code)
+            return False
+        gap_ok("defillama:" + what)
+        return True
+
+    def rot(lst):
+        if lst:
+            k = int(time.time() // 43200) % len(lst)
+            return lst[k:] + lst[:k]
+        return lst
+
+    # ۱) مجموع و زنجیره‌ها (مسیرهای قدیمی ۳‌بخشی حفظ شد)
+    base_sets = [("stablecoins_total", "https://stablecoins.llama.fi/stablecoincharts/all"),
+                 ("tvl_all", "https://api.llama.fi/v2/historicalChainTvl")]
+    chains = env_list("DL_CHAINS", "auto")
+    if chains == ["auto"]:
+        r = _dl_get("https://api.llama.fi/v2/chains")
+        chains = [c["name"] for c in r.json() if isinstance(c, dict) and c.get("name")] if ok(r, "chains") else ["Ethereum", "Solana", "Tron", "BSC", "Arbitrum", "Base"]
+    diag["chains"] = len(chains)
+    for name, url in base_sets + [("tvl_" + c, "https://api.llama.fi/v2/historicalChainTvl/" + c) for c in chains]:
+        r = _dl_get(url)
+        if not ok(r, name):
             continue
         rows = []
         for d in r.json():
             if isinstance(d, dict) and "date" in d:
-                d = dict(d)
                 try:
-                    d["t"] = int(float(d["date"])) * 1000
-                    rows.append(d)
+                    rows.append(dict(d, t=int(float(d["date"])) * 1000))
                 except ValueError:
                     pass
-        n = append_rows(os.path.join(DATA_DIR, "defillama", name, "1d"), rows)
-        gap_ok("defillama:" + name)
-        log("defillama", name, "+%d" % n)
+        _dl_put(diag, "chains_tvl", os.path.join(DATA_DIR, "defillama", name, "1d"), rows)
+
+    # ۲) استیبل‌کوین‌ها: کل هر زنجیره + تک‌تک استیبل‌ها
+    r = _dl_get("https://stablecoins.llama.fi/stablecoinchains")
+    if ok(r, "stablecoinchains"):
+        for c in rot([x["name"] for x in r.json() if isinstance(x, dict) and x.get("name")]):
+            if time.time() > dl:
+                break
+            rr = _dl_get("https://stablecoins.llama.fi/stablecoincharts/" + c)
+            if ok(rr, "stablecoincharts:" + c):
+                rows = []
+                for d in rr.json():
+                    try:
+                        v = d.get("totalCirculatingUSD") or {}
+                        rows.append({"t": int(float(d["date"])) * 1000, "usd": float(sum(v.values())) if v else None})
+                    except Exception:
+                        pass
+                _dl_put(diag, "stablecoin_chain", os.path.join(DATA_DIR, "defillama", "stablecoin_chain", c, "1d"), rows)
+    r = _dl_get("https://stablecoins.llama.fi/stablecoins", {"includePrices": "false"})
+    if ok(r, "stablecoins"):
+        assets = [x for x in r.json().get("peggedAssets", []) if isinstance(x, dict) and x.get("id") is not None]
+        for x in rot(assets):
+            if time.time() > dl:
+                break
+            rr = _dl_get("https://stablecoins.llama.fi/stablecoin/%s" % x["id"])
+            if not ok(rr, "stablecoin:%s" % x["id"]):
+                continue
+            for chain, cb in (rr.json().get("chainBalances") or {}).items():
+                rows = []
+                for tk in (cb.get("tokens") or []):
+                    try:
+                        circ = tk.get("circulating") or {}
+                        rows.append({"t": int(float(tk["date"])) * 1000, "circ": float(sum(circ.values())) if circ else None})
+                    except Exception:
+                        pass
+                sid = "%s_%s" % (str(x.get("symbol") or x["id"]).replace("/", "-"), chain.replace("/", "-").replace(" ", "-"))
+                _dl_put(diag, "stablecoin_asset", os.path.join(DATA_DIR, "defillama", "stablecoin", sid, "1d"), rows)
+
+    # ۳) TVL تک‌تک پروتکل‌ها
+    r = _dl_get("https://api.llama.fi/protocols")
+    if ok(r, "protocols"):
+        slugs = [p["slug"] for p in r.json() if isinstance(p, dict) and p.get("slug")]
+        diag["protocols_listed"] = len(slugs)
+        for sl in rot(slugs):
+            if time.time() > dl:
+                log("defillama: زمان تمام شد؛ اجرای بعدی از جای دیگری ادامه می‌دهد")
+                break
+            rr = _dl_get("https://api.llama.fi/protocol/" + sl)
+            if not ok(rr, "protocol:" + sl):
+                continue
+            rows = []
+            for d in (rr.json().get("tvl") or []):
+                try:
+                    rows.append({"t": int(float(d["date"])) * 1000, "tvl": float(d["totalLiquidityUSD"])})
+                except Exception:
+                    pass
+            _dl_put(diag, "protocol_tvl", os.path.join(DATA_DIR, "defillama", "protocol_tvl", sl, "1d"), rows)
+
+    # ۴) حجم DEX، کارمزد، آپشن، مشتقه، open-interest: مجموع + هر پروتکل
+    for kind, dtype in (("dexs", "dailyVolume"), ("fees", "dailyFees"), ("options", "dailyNotionalVolume"), ("derivatives", "dailyVolume"), ("open-interest", "openInterestAtEnd")):
+        r = _dl_get("https://api.llama.fi/overview/" + kind, {"excludeTotalDataChart": "false", "excludeTotalDataChartBreakdown": "true"})
+        if not ok(r, "overview:" + kind):
+            continue
+        j = r.json()
+        rows = [{"t": int(p[0]) * 1000, "v": float(p[1])} for p in (j.get("totalDataChart") or []) if isinstance(p, list) and len(p) >= 2 and p[1] is not None]
+        _dl_put(diag, "overview_" + kind, os.path.join(DATA_DIR, "defillama", "overview", kind, "1d"), rows)
+        for sl in rot([p.get("slug") or p.get("module") for p in (j.get("protocols") or []) if isinstance(p, dict) and (p.get("slug") or p.get("module"))]):
+            if time.time() > dl:
+                break
+            rr = _dl_get("https://api.llama.fi/summary/%s/%s" % (kind, sl), {"excludeTotalDataChart": "false", "excludeTotalDataChartBreakdown": "true", "dataType": dtype})
+            if not ok(rr, "summary:%s:%s" % (kind, sl)):
+                continue
+            rows = [{"t": int(p[0]) * 1000, "v": float(p[1])} for p in (rr.json().get("totalDataChart") or []) if isinstance(p, list) and len(p) >= 2 and p[1] is not None]
+            _dl_put(diag, "summary_" + kind, os.path.join(DATA_DIR, "defillama", kind.replace("-", "_"), str(sl).replace("/", "-"), "1d"), rows)
+
+    # ۵) Yield (بزرگ‌ترین استخرها از نظر TVL)
+    r = _dl_get("https://yields.llama.fi/pools")
+    if ok(r, "yields:pools"):
+        pools = sorted([p for p in r.json().get("data", []) if isinstance(p, dict) and p.get("pool")], key=lambda p: -(p.get("tvlUsd") or 0))
+        pools = pools[:int(os.environ.get("DL_YIELD_TOP", "3000"))]
+        diag["yield_pools"] = len(pools)
+        for p in rot(pools):
+            if time.time() > dl:
+                break
+            rr = _dl_get("https://yields.llama.fi/chart/" + p["pool"])
+            if not ok(rr, "yield:" + p["pool"]):
+                continue
+            rows = []
+            for d in rr.json().get("data", []):
+                try:
+                    row = {"t": iso_to_ms(d["timestamp"])}
+                    for k in ("tvlUsd", "apy", "apyBase", "apyReward", "il7d"):
+                        if d.get(k) is not None:
+                            row[k] = float(d[k])
+                    rows.append(row)
+                except Exception:
+                    pass
+            _dl_put(diag, "yield", os.path.join(DATA_DIR, "defillama", "yield", p["pool"], "1d"), rows)
+
+    # ۶) حجم پل‌ها
+    for name, url in [("all", "https://bridges.llama.fi/bridgevolume/all")] + [(c, "https://bridges.llama.fi/bridgevolume/" + c) for c in rot(chains)[:60]]:
+        if time.time() > dl:
+            break
+        rr = _dl_get(url)
+        if ok(rr, "bridgevolume:" + name):
+            rows = []
+            for d in rr.json():
+                try:
+                    rows.append({"t": int(float(d["date"])) * 1000, "deposit": float(d.get("depositUSD") or 0), "withdraw": float(d.get("withdrawUSD") or 0)})
+                except Exception:
+                    pass
+            _dl_put(diag, "bridge_volume", os.path.join(DATA_DIR, "defillama", "bridge_volume", str(name).replace(" ", "-"), "1d"), rows)
+
+    # ۷) فهرست‌های رویدادی (کوچک): کامل بازنویسی می‌شوند
+    os.makedirs(os.path.join(DATA_DIR, "defillama", "_snapshots"), exist_ok=True)
+    for name, url in (("raises", "https://api.llama.fi/raises"), ("hacks", "https://api.llama.fi/hacks"), ("oracles", "https://api.llama.fi/oracles"),
+                      ("categories", "https://api.llama.fi/categories"), ("treasuries", "https://api.llama.fi/treasuries")):
+        rr = _dl_get(url)
+        if ok(rr, "snapshot:" + name):
+            with open(os.path.join(DATA_DIR, "defillama", "_snapshots", name + ".json"), "w", encoding="utf-8") as f:
+                json.dump(rr.json(), f, separators=(",", ":"))
+    diag["errors"] = errors
+    diag["utc"] = datetime.now(UTC).strftime("%Y-%m-%d %H:%M")
+    with open(os.path.join(DATA_DIR, "defillama", "_diag.json"), "w", encoding="utf-8") as f:
+        json.dump(diag, f, indent=1)
+    log("defillama diag:", diag)
 
 
 def probe_count(_argv=None):
@@ -3346,17 +3557,15 @@ def bulk_download(argv):
             break
         rels += part
         page += 1
-    days = {}
+    months = {}
     for x in rels:
         for pre in (src + "-", src + "_alt-"):
             if x["tag_name"].startswith(pre):
-                day = x["tag_name"][len(pre):]
-                if d_from <= day <= d_to:
-                    days.setdefault(day, []).append(x)
-    todo = sorted(days.items())
-    print("days:", len(todo))
-    last_written = {}
-    for day, rel_list in todo:
+                tag = x["tag_name"][len(pre):]
+                if d_from[:len(tag)] <= tag <= d_to[:len(tag)] or (len(tag) == 10 and d_from <= tag <= d_to) or (len(tag) == 7 and d_from[:7] <= tag <= d_to[:7]):
+                    months.setdefault(tag[:7], []).append(x)
+    print("months:", len(months))
+    for mon, rel_list in sorted(months.items()):
         rows = {}
         for rel in rel_list:
             for a in rel.get("assets", []):
@@ -3372,6 +3581,8 @@ def bulk_download(argv):
                         p = src + p[len(src + "_alt"):]
                     if coins and _coin_of(p.split("/")[2]) not in coins:
                         continue
+                    if month_key(d["t"]) != mon:
+                        continue
                     cur = rows.setdefault(p, {}).get(d["t"])
                     if cur is None or ("_alt" in cur and "_alt" not in d):   # دادهٔ اصلی بر Alt ارجحیت دارد
                         rows[p][d["t"]] = d
@@ -3379,18 +3590,11 @@ def bulk_download(argv):
         for p, byt in rows.items():
             base = os.path.join(dest, p)
             os.makedirs(base, exist_ok=True)
-            by_m = {}
-            for t in sorted(byt):
-                if t <= last_written.get(p, 0):
-                    continue
-                by_m.setdefault(month_key(t), []).append(byt[t])
-                last_written[p] = t
-            for mk, rs in by_m.items():
-                with open(os.path.join(base, mk + ".jsonl"), "a", encoding="utf-8") as f:
-                    for d in rs:
-                        f.write(json.dumps(d, separators=(",", ":")) + "\n")
-                n += len(rs)
-        print(day, "rows written:", n)
+            with open(os.path.join(base, mon + ".jsonl"), "w", encoding="utf-8") as f:   # هر ماه از نو نوشته می‌شود؛ اجرای دوباره بی‌خطر است
+                for t in sorted(byt):
+                    f.write(json.dumps(byt[t], separators=(",", ":")) + "\n")
+            n += len(byt)
+        print(mon, "rows written:", n)
 
 
 # ----------------------------------------------------------------------- main
@@ -3435,7 +3639,7 @@ def run_fast(_argv=None):
             os.environ["OKX_MAX_MINUTES"] = str(min(cap_ok, rem))
             os.environ["BYBIT_MAX_MINUTES"] = str(min(cap_by, rem))
         log("fast cycle %d" % cycle)
-        _run_list((coinalyze_fast, binance, okx, bybit, gap_sweep))
+        _run_list((coinalyze_fast, binance, okx, bybit, gate, gap_sweep))
         lt_save()
         if not loop_s:
             break
@@ -3477,7 +3681,7 @@ MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision
          "mempool": mempool, "defillama": defillama, "probe-count": probe_count, "tvdemo": tvdemo,
          "okx": okx, "webhtml": webhtml, "webocr": webocr, "mempool-extra": mempool_extra,
          "bybit": bybit, "snowflake": snowflake, "coinalyze-exchanges": coinalyze_exchanges,
-         "watchdog": watchdog, "gap-sweep": gap_sweep, "ws-collect": ws_collect, "wsa": run_ws, "wsb": run_ws, "wstest": lambda _a=None: ws_collect(["3"]), "vision-bulk": vision_bulk, "bulk-download": bulk_download,
+         "watchdog": watchdog, "gate": gate, "gap-sweep": gap_sweep, "ws-collect": ws_collect, "wsa": run_ws, "wsb": run_ws, "wstest": lambda _a=None: ws_collect(["3"]), "vision-bulk": vision_bulk, "bulk-download": bulk_download,
          "coinalyze-fast": coinalyze_fast, "coinalyze-mid": coinalyze_mid, "coinalyze-slow": coinalyze_slow,
          "fast": run_fast, "slow": run_slow,
          "daily": run_daily, "all": run_all}
