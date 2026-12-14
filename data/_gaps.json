@@ -40,5 +40,47 @@
   "first_seen": "2026-12-10 19:30",
   "last_seen": "2026-12-12 15:43",
   "source": "bybit"
+ },
+ "defillama:overview:derivatives": {
+  "attempts": 1,
+  "detail": "HTTP 402",
+  "first_seen": "2026-12-14 08:22",
+  "last_seen": "2026-12-14 08:22",
+  "source": "defillama"
+ },
+ "defillama:snapshot:categories": {
+  "attempts": 1,
+  "detail": "HTTP 402",
+  "first_seen": "2026-12-14 08:22",
+  "last_seen": "2026-12-14 08:22",
+  "source": "defillama"
+ },
+ "defillama:snapshot:oracles": {
+  "attempts": 1,
+  "detail": "HTTP 402",
+  "first_seen": "2026-12-14 08:22",
+  "last_seen": "2026-12-14 08:22",
+  "source": "defillama"
+ },
+ "defillama:snapshot:raises": {
+  "attempts": 1,
+  "detail": "HTTP 402",
+  "first_seen": "2026-12-14 08:22",
+  "last_seen": "2026-12-14 08:22",
+  "source": "defillama"
+ },
+ "defillama:snapshot:treasuries": {
+  "attempts": 1,
+  "detail": "HTTP 402",
+  "first_seen": "2026-12-14 08:22",
+  "last_seen": "2026-12-14 08:22",
+  "source": "defillama"
+ },
+ "defillama:tvl_XO": {
+  "attempts": 1,
+  "detail": "HTTP 404",
+  "first_seen": "2026-12-14 06:28",
+  "last_seen": "2026-12-14 06:28",
+  "source": "defillama"
  }
 }

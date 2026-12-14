@@ -1,0 +1,23 @@
+{
+ "chains": 426,
+ "chains_tvl": 454871,
+ "stablecoin_chain": 202087,
+ "stablecoin_asset": 1253649,
+ "protocols_listed": 9242,
+ "protocol_tvl": 7258947,
+ "overview_dexs": 4684,
+ "summary_dexs": 878254,
+ "overview_fees": 3186,
+ "overview_options": 1858,
+ "overview_open-interest": 2119,
+ "yield_pools": 3000,
+ "errors": [
+  "tvl_XO: HTTP 404",
+  "overview:derivatives: HTTP 402",
+  "snapshot:raises: HTTP 402",
+  "snapshot:oracles: HTTP 402",
+  "snapshot:categories: HTTP 402",
+  "snapshot:treasuries: HTTP 402"
+ ],
+ "utc": "2026-12-14 08:22"
+}
