@@ -19,7 +19,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "wsa | wsb | wstest | fast | daily | slow | watchdog | vision-bulk | all | retry | coinalyze-fast | coinalyze-mid | coinalyze-slow | vision | binance | okx | bybit | coinmetrics | kote | bgeometrics | mempool | defillama | fred | cryptoquant | ccdata | coinglass | snowflake | dune | bigquery | liq | webchart | webhtml | webocr | webcrawl | report"
+        description: "wsa | wsb | wstest | spot | fast | daily | slow | watchdog | vision-bulk | all | retry | coinalyze-fast | coinalyze-mid | coinalyze-slow | vision | binance | okx | bybit | coinmetrics | kote | bgeometrics | mempool | defillama | fred | cryptoquant | ccdata | coinglass | snowflake | dune | bigquery | liq | webchart | webhtml | webocr | webcrawl | report"
         default: "daily"
       url:
         description: "فقط برای webchart/webhtml/webocr: آدرس صفحه (چند آدرس با کاما)"
@@ -85,7 +85,7 @@ jobs:
           echo "url=$U" >> "$GITHUB_OUTPUT"
           echo "mode = $M  url = $U"
 
-      - run: pip install -U requests websockets python-socks google-cloud-bigquery
+      - run: pip install -U requests websockets python-socks google-cloud-bigquery ccxt
 
       - name: install playwright (فقط برای webchart/webocr)
         if: steps.m.outputs.mode == 'webprobe' || steps.m.outputs.mode == 'webchart' || steps.m.outputs.mode == 'webocr'
@@ -142,6 +142,8 @@ jobs:
           PROXY_KEEP: "80"                    # تعداد پروکسی سالم نگه‌داری‌شده
           PROXY_MIN: "20"                     # زیر این تعداد، استخر دوباره ساخته می‌شود
           PROXY_REFILL_MIN: "5"
+          SPOT_ENABLE: "1"                    # Spot همهٔ جفت‌ها و تایم‌فریم‌ها (thread جدا در حلقهٔ fast)
+          SPOT_MAX_MINUTES: "100"
           BULK_GIT_COINS: "BTC,ETH"           # فقط این ارزها در خود git؛ بقیه bulk/ → Release
           FAST_LOOP_MINUTES: ${{ steps.m.outputs.mode == 'fast' && '325' || '0' }}   # حلقهٔ پیوستهٔ fast
           FAST_CYCLE_MINUTES: "120"           # حداقل فاصلهٔ شروع دو دور (سقف ۴۰ درخواست/دقیقهٔ Coinalyze بین همهٔ اجراها مشترک است)
@@ -208,6 +210,16 @@ jobs:
                 [ "$up" = 1 ] || { echo "UPLOAD FAILED $tag"; ok=0; }
               done
             done
+          fi
+          if [ "$ok" = 1 ] && [ -f bulk_state/spot_lt.json.gz ]; then
+            # وضعیت «آخرین زمان» دادهٔ Spot (بیرون از git)؛ فقط بعد از آپلود موفق دادهٔ اصلی
+            gh release view state >/dev/null 2>&1 || gh release create state --title state --notes "internal state for spot collector" >/dev/null 2>&1 || true
+            sp=0
+            for i in 1 2 3 4; do
+              if gh release upload state bulk_state/spot_lt.json.gz --clobber; then sp=1; break; fi
+              sleep $((i*15))
+            done
+            [ "$sp" = 1 ] || { echo "STATE UPLOAD FAILED"; ok=0; }
           fi
           echo "ok=$ok" >> "$GITHUB_OUTPUT"
           if [ "$ok" != 1 ]; then
