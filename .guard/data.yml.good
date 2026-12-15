@@ -130,9 +130,12 @@ jobs:
           COINGLASS_API_KEY: ${{ secrets.COINGLASS_API_KEY }}
           PROXY_LIST_URL: ${{ secrets.PROXY_LIST_URL }}
           # --- تنظیمات (قابل‌ویرایش) ---
+          COINALYZE_BATCH: "auto"             # تا ۲۰ نماد در یک درخواست (خودش آزمایش می‌کند)
+          COINALYZE_MID_SUFFIXES: "all"       # ۱۵ دقیقه به بالا: همهٔ صرافی‌های Coinalyze
+          COINALYZE_SLOW_SUFFIXES: "all"
           COINALYZE_SYMBOLS: "auto"           # auto = همهٔ USDT-پرپ‌های Binance در Coinalyze (مهم‌ها اول)
-          COINALYZE_MAX_SYMBOLS: "1000"       # همهٔ ارزها برای ۱۵ دقیقه به بالا
-          COINALYZE_FAST_MAX: "1000"          # همهٔ ارزها برای ۱ و ۵ دقیقه (ارزهای غیر BTC/ETH فشرده در GitHub Release ذخیره می‌شوند)
+          COINALYZE_MAX_SYMBOLS: "6000"       # همهٔ ارزها برای ۱۵ دقیقه به بالا
+          COINALYZE_FAST_MAX: "6000"          # همهٔ ارزها برای ۱ و ۵ دقیقه (ارزهای غیر BTC/ETH فشرده در GitHub Release ذخیره می‌شوند)
           WS_COLLECT: "0"                     # وب‌سوکت حالا در زنجیره‌های جدا (wsa/wsb) اجرا می‌شود
           WS_PERIOD_MINUTES: "300"            # مرز لینک‌های وب‌سوکت؛ wsb نیمه‌دوره جلوتر از wsa
           HTTP_TRIES: "10"                    # تلاش‌های هر درخواست (قبلاً ۶)
