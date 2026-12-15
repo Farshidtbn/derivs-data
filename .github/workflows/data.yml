@@ -7,9 +7,9 @@ on:
       - "run-mode.txt"          # از گوشی: این فایل را ویرایش و Commit کنید تا اجرا شود
       - "run/*.txt"             # یا یک فایل جدید run/<mode>.txt بسازید (نام فایل = mode؛ مثلاً run/kote.txt)
   schedule:
-    - cron: "20 */5 * * *"      # نگهبان زنجیرهٔ وب‌سوکت A (wsa)
-    - cron: "50 */5 * * *"      # نگهبان زنجیرهٔ وب‌سوکت B (wsb)
-    - cron: "5 */6 * * *"       # نگهبان زنجیرهٔ fast (اگر زنجیره قطع شده باشد دوباره راهش می‌اندازد؛ وگرنه صف می‌شود و چیزی تکرار نمی‌شود)
+    - cron: "20 * * * *"      # نگهبان ساعتی زنجیرهٔ وب‌سوکت A (wsa)
+    - cron: "50 * * * *"      # نگهبان ساعتی زنجیرهٔ وب‌سوکت B (wsb)
+    - cron: "5 * * * *"       # نگهبان زنجیرهٔ fast (اگر زنجیره قطع شده باشد دوباره راهش می‌اندازد؛ وگرنه صف می‌شود و چیزی تکرار نمی‌شود)
     - cron: "11 7 * * *"        # روزانه:       daily (۱۵ دقیقه تا ۲ ساعت + منبع‌های روزانه)
     - cron: "7 12 * * 0"        # یکشنبه‌ها:    slow  (۴ ساعت تا روزانه)
     - cron: "17 19 * * *"       # روزانه:       vision-bulk (نمادهای Binance Vision در GitHub Release)
@@ -32,7 +32,7 @@ permissions:
 
 concurrency:
   # fast (چه از cron، چه از زنجیره، چه دستی) همیشه در یک گروه است تا هیچ‌وقت دو fast هم‌زمان اجرا نشوند
-  group: derivs-${{ github.event.inputs.mode || (github.event.schedule == '5 */6 * * *' && 'fast') || (github.event.schedule == '20 */5 * * *' && 'wsa') || (github.event.schedule == '50 */5 * * *' && 'wsb') || github.event.schedule || github.run_id }}
+  group: derivs-${{ github.event.inputs.mode || (github.event.schedule == '5 * * * *' && 'fast') || (github.event.schedule == '20 * * * *' && 'wsa') || (github.event.schedule == '50 * * * *' && 'wsb') || github.event.schedule || github.run_id }}
   cancel-in-progress: false
 
 jobs:
@@ -77,9 +77,9 @@ jobs:
           elif [ "$SCHEDULE" = "7 12 * * 0" ]; then M="slow"
           elif [ "$SCHEDULE" = "17 19 * * *" ]; then M="vision-bulk"
           elif [ "$SCHEDULE" = "37 * * * *" ]; then M="watchdog"
-          elif [ "$SCHEDULE" = "20 */5 * * *" ]; then M="wsa"
-          elif [ "$SCHEDULE" = "50 */5 * * *" ]; then M="wsb"
-          elif [ "$SCHEDULE" = "5 */6 * * *" ]; then M="fast"
+          elif [ "$SCHEDULE" = "20 * * * *" ]; then M="wsa"
+          elif [ "$SCHEDULE" = "50 * * * *" ]; then M="wsb"
+          elif [ "$SCHEDULE" = "5 * * * *" ]; then M="fast"
           else M="fast"; fi
           echo "mode=$M" >> "$GITHUB_OUTPUT"
           echo "url=$U" >> "$GITHUB_OUTPUT"
@@ -143,6 +143,8 @@ jobs:
           PROXY_MIN: "20"                     # زیر این تعداد، استخر دوباره ساخته می‌شود
           PROXY_REFILL_MIN: "5"
           BG_REPAIR: "1"                      # یک دور کامل برای پر کردن حفره‌های قدیمی BGeometrics؛ بعد از چند روز "0"
+          DERIBIT_HISTORY: "1"                # تاریخچهٔ کامل معاملات آپشن Deribit (از ۲۰۱۶)
+          BQ_DISCOVER: "1"                    # کشف خودکار همهٔ دیتاست‌های crypto در BigQuery
           POLL_ENABLE: "1"                    # OI دقیقه‌ای همهٔ SWAPهای OKX + آپشن‌های Deribit
           SPOT_ENABLE: "1"                    # Spot همهٔ جفت‌ها و تایم‌فریم‌ها (thread جدا در حلقهٔ fast)
           SPOT_MAX_MINUTES: "100"
