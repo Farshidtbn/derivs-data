@@ -161,7 +161,7 @@ def gap_ok(key):
 # «آخرین زمان» هر دیتاست در data/_lt/<منبع>.json نگه داشته می‌شود تا اجرای بعدی از همان‌جا ادامه دهد.
 BULK_ON = os.environ.get("BULK", "1") != "0"
 BULK_DIR = os.environ.get("BULK_DIR", "bulk")
-BULK_SOURCES = ("coinalyze", "coinalyze_alt", "binance_fapi", "binance_ws", "okx", "bybit", "gate", "defillama")
+BULK_SOURCES = ("coinalyze", "coinalyze_alt", "binance_fapi", "binance_ws", "okx", "bybit", "gate", "defillama", "okx_poll", "deribit")
 BULK_GIT_COINS = set(c.upper() for c in env_list("BULK_GIT_COINS", "BTC,ETH"))
 LT_DIR = os.path.join(DATA_DIR, "_lt")
 _LT = {}
@@ -301,6 +301,42 @@ def last_ts(base):
             except Exception:
                 continue
     return best
+
+
+def merge_rows(base, rows):
+    """ردیف‌هایی را که t آن‌ها در فایل‌ها نیست «در جای درست» اضافه می‌کند (حتی قدیمی‌تر از آخرین زمان). برای ترمیم حفره‌های تاریخچه. تعداد ردیف جدید را برمی‌گرداند."""
+    if not rows:
+        return 0
+    if _bulk_parts(base):
+        return append_rows(base, rows)
+    by = {}
+    for r in rows:
+        by.setdefault(month_key(r["t"]), {})[r["t"]] = r
+    added = 0
+    os.makedirs(base, exist_ok=True)
+    for mk, new in by.items():
+        fp = os.path.join(base, mk + ".jsonl")
+        cur = {}
+        if os.path.exists(fp):
+            with open(fp, encoding="utf-8") as f:
+                for line in f:
+                    if line.strip():
+                        try:
+                            d = json.loads(line)
+                            cur[int(d["t"])] = d
+                        except Exception:
+                            pass
+        miss = {t: r for t, r in new.items() if t not in cur}
+        if not miss:
+            continue
+        cur.update(miss)
+        tmp = fp + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            for t in sorted(cur):
+                f.write(json.dumps(cur[t], separators=(",", ":")) + "\n")
+        os.replace(tmp, fp)
+        added += len(miss)
+    return added
 
 
 def _bulk_write_multi(src, pairs):
@@ -1298,8 +1334,8 @@ def bgeometrics(_argv=None):
         base = os.path.join(DATA_DIR, "bgeometrics", ep, "1d")
         lt = last_ts(base)
         params = {}
-        if lt:
-            params["startday"] = datetime.fromtimestamp(lt / 1000, UTC).strftime("%Y-%m-%d")
+        if lt and os.environ.get("BG_REPAIR", "0") != "1":   # BG_REPAIR=1: کل تاریخچه برای پر کردن حفره‌های قدیمی
+            params["startday"] = (datetime.fromtimestamp(lt / 1000, UTC) - timedelta(days=30)).strftime("%Y-%m-%d")
         r = safe_get(BG_BASE + "/" + ep, params)
         if r.status_code == 429:
             log("BGeometrics: سقف ساعتی/روزانه پر شد؛ بقیه در اجرای بعدی")
@@ -1319,7 +1355,7 @@ def bgeometrics(_argv=None):
                 except Exception:
                     continue
                 rows.append(d)
-            n = append_rows(base, rows)
+            n = merge_rows(base, rows)   # حفره‌های قدیمی هم پر می‌شوند، نه فقط ردیف‌های جدید
             log("bgeometrics", ep, "+%d" % n)
         done += 1
         st["bg_cursor"] = (cur + k + 1) % len(eps)
@@ -2343,6 +2379,81 @@ webchart = webscan  # نام قدیمی (در run-mode.txt و data.yml)
 
 
 # --------------------------------------------------------------------- retry
+# ------------------------------------------------ Pollerهای دقیقه‌ای/۵ دقیقه‌ای: OI همهٔ قراردادهای OKX و خلاصهٔ آپشن‌های Deribit
+_POLL_LAST = {}
+
+
+def _poll_write(src, items):
+    """items: [(rel, row)]؛ هر rel در هر t فقط یک بار نوشته می‌شود."""
+    pairs = []
+    for rel, row in items:
+        if _POLL_LAST.get(rel, 0) < row["t"]:
+            _POLL_LAST[rel] = row["t"]
+            pairs.append((rel, [row]))
+    if pairs:
+        _bulk_write_multi(src, pairs)
+    return len(pairs)
+
+
+def _poll_okx_oi():
+    r = safe_get("https://www.okx.com/api/v5/public/open-interest", {"instType": "SWAP"})
+    if r.status_code != 200:
+        return 0
+    items = []
+    for d in r.json().get("data", []):
+        try:
+            t = int(d["ts"]) // 60000 * 60000
+            row = {"t": t, "oi": float(d["oi"]), "oi_ccy": float(d["oiCcy"])}
+            if d.get("oiUsd") not in (None, ""):
+                row["oi_usd"] = float(d["oiUsd"])
+            items.append(("okx_poll/open_interest/%s/1m" % d["instId"], row))
+        except Exception:
+            pass
+    return _poll_write("okx_poll", items)
+
+
+def _poll_deribit():
+    n = 0
+    for cur in env_list("DERIBIT_CURRENCIES", "BTC,ETH,SOL,XRP"):
+        r = safe_get("https://www.deribit.com/api/v2/public/get_book_summary_by_currency", {"currency": cur, "kind": "option"})
+        time.sleep(0.3)
+        if r.status_code != 200:
+            continue
+        items = []
+        t = int(time.time()) // 300 * 300 * 1000
+        for d in r.json().get("result", []):
+            try:
+                row = {"t": t}
+                for k in ("mark_price", "mark_iv", "open_interest", "volume", "volume_usd", "underlying_price", "bid_price", "ask_price", "interest_rate"):
+                    if d.get(k) is not None:
+                        row[k] = float(d[k])
+                items.append(("deribit/option_%s/%s/5m" % (cur.lower(), d["instrument_name"]), row))
+            except Exception:
+                pass
+        n += _poll_write("deribit", items)
+    return n
+
+
+def poll_loop(t_end):
+    """هر ۶۰ ثانیه OI همهٔ SWAPهای OKX؛ هر ۵ دقیقه خلاصهٔ همهٔ آپشن‌های Deribit. (ساختار پاسخ‌ها فقط با ماک تست شده؛ خطاها در لاگ.)"""
+    next_okx = next_der = 0.0
+    cnt = {"okx": 0, "deribit": 0, "errors": 0}
+    while time.time() < t_end:
+        now = time.time()
+        try:
+            if now >= next_okx:
+                cnt["okx"] += _poll_okx_oi()
+                next_okx = now // 60 * 60 + 60
+            if now >= next_der:
+                cnt["deribit"] += _poll_deribit()
+                next_der = now // 300 * 300 + 300
+        except Exception as e:
+            cnt["errors"] += 1
+            log("poll error:", repr(e)[:120])
+        time.sleep(2)
+    log("poll-loop تمام شد:", cnt)
+
+
 # ------------------------------------------------ وب‌سوکت Binance Futures (بدون پروکسی؛ از GitHub باز است)
 # کندل ۱ دقیقه‌ای بسته‌شدهٔ همهٔ نمادهای USDT، نمونهٔ دقیقه‌ای mark price/funding، و لیکویدیشن‌ها (!forceOrder@arr).
 # مسیرها: binance_ws/kline/<SYM>/1m ، binance_ws/mark/<SYM>/1m ، binance_ws/liquidation/<SYM>/event
@@ -2816,7 +2927,7 @@ def mempool_extra(_argv=None):
 # ------------------------------------------------ Spot: همهٔ جفت‌ارزها × همهٔ تایم‌فریم‌ها از چند صرافی (Binance مستقیم از data-api.binance.vision، بقیه با ccxt)
 SPOT_TF_MS = {"1m": 60000, "3m": 180000, "5m": 300000, "15m": 900000, "30m": 1800000, "1h": 3600000, "2h": 7200000, "4h": 14400000,
               "6h": 21600000, "8h": 28800000, "12h": 43200000, "1d": 86400000, "3d": 259200000, "1w": 604800000, "1M": 2592000000}
-SPOT_DEFAULT_BACKFILL = "1m:30,3m:60,5m:90,15m:180,30m:365,1h:730,2h:1460,4h:1460,6h:3650,8h:3650,12h:3650,1d:36500,3d:36500,1w:36500,1M:36500"
+SPOT_DEFAULT_BACKFILL = "1m:36500,3m:36500,5m:36500,15m:36500,30m:36500,1h:36500,2h:36500,4h:36500,6h:36500,8h:36500,12h:36500,1d:36500,3d:36500,1w:36500,1M:36500"
 
 
 def _spot_backfill_days(tf):
@@ -3915,6 +4026,10 @@ def run_fast(_argv=None):
             os.environ["SPOT_MAX_MINUTES"] = str(cap)
         spot_thread = threading.Thread(target=_spot_loop, daemon=True)
         spot_thread.start()
+    poll_thread = None
+    if loop_s and os.environ.get("POLL_ENABLE", "1") != "0":
+        poll_thread = threading.Thread(target=poll_loop, args=(t_end,), daemon=True)
+        poll_thread.start()
     ws_thread = None
     if loop_s and os.environ.get("WS_COLLECT", "0") == "1":
         ws_thread = threading.Thread(target=ws_collect, kwargs={"t_end": t_end}, daemon=True)
@@ -3945,6 +4060,8 @@ def run_fast(_argv=None):
         ws_thread.join(timeout=120)
     if spot_thread:
         spot_thread.join(timeout=240)
+    if poll_thread:
+        poll_thread.join(timeout=120)
     _run_list((report,))
 
 
