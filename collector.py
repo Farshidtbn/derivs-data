@@ -161,7 +161,7 @@ def gap_ok(key):
 # «آخرین زمان» هر دیتاست در data/_lt/<منبع>.json نگه داشته می‌شود تا اجرای بعدی از همان‌جا ادامه دهد.
 BULK_ON = os.environ.get("BULK", "1") != "0"
 BULK_DIR = os.environ.get("BULK_DIR", "bulk")
-BULK_SOURCES = ("coinalyze", "coinalyze_alt", "binance_fapi", "binance_ws", "okx", "bybit", "gate", "defillama", "okx_poll", "deribit")
+BULK_SOURCES = ("coinalyze", "coinalyze_alt", "binance_fapi", "binance_ws", "okx", "bybit", "gate", "defillama", "okx_poll", "deribit", "deribit_trades")
 BULK_GIT_COINS = set(c.upper() for c in env_list("BULK_GIT_COINS", "BTC,ETH"))
 LT_DIR = os.path.join(DATA_DIR, "_lt")
 _LT = {}
@@ -2048,6 +2048,43 @@ GROUP BY t ORDER BY t
 """
 
 
+def _bq_discover(client, bq):
+    """
+    همهٔ دیتاست‌های crypto_* و goog_blockchain_* در bigquery-public-data را پیدا می‌کند، «تازگی» هر جدول را (metadata رایگان) در
+    data/bigquery/_catalog.json می‌نویسد و برای جدول‌های پارتیشن‌شده با block_timestamp که در ۴۰۰ روز اخیر به‌روز شده‌اند، کوئری شمارش
+    روزانه و ساعتی می‌سازد. (کپی خام همهٔ جدول‌ها ده‌ها ترابایت است و عملی نیست؛ برای یک جدول خاص کوئری دلخواه به bq_queries.json اضافه کنید.)
+    """
+    if os.environ.get("BQ_DISCOVER", "1") != "1":
+        return []
+    cat, qs = {}, []
+    now = datetime.now(UTC)
+    for ds in client.list_datasets(project="bigquery-public-data"):
+        did = ds.dataset_id
+        if not (did.startswith("crypto_") or did.startswith("goog_blockchain_")):
+            continue
+        for tb in client.list_tables("bigquery-public-data.%s" % did):
+            try:
+                t = client.get_table(tb.reference)
+            except Exception as e:
+                cat.setdefault(did, {})[tb.table_id] = {"error": repr(e)[:80]}
+                continue
+            cols = [f.name for f in t.schema]
+            part = getattr(getattr(t, "time_partitioning", None), "field", None)
+            age_d = (now - t.modified).days if t.modified else None
+            cat.setdefault(did, {})[t.table_id] = {"rows": t.num_rows, "gb": round((t.num_bytes or 0) / 1e9, 2),
+                                                  "modified": t.modified.isoformat() if t.modified else None, "age_days": age_d,
+                                                  "has_block_timestamp": "block_timestamp" in cols, "partition_field": part}
+            if "block_timestamp" in cols and part == "block_timestamp" and age_d is not None and age_d <= 400:
+                for label, unit, step, sd in (("day", "DAY", 86400000, 365), ("1h", "HOUR", 3600000, 30)):
+                    qs.append({"name": "%s__%s" % (did, t.table_id), "label": label, "step_ms": step, "start_days": sd, "max_gb": float(os.environ.get("BQ_DISCOVER_MAX_GB", "30")),
+                               "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, %s)) AS t, COUNT(*) AS n FROM `bigquery-public-data.%s.%s` WHERE block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), %s) GROUP BY t ORDER BY t" % (unit, did, t.table_id, unit)})
+    os.makedirs(os.path.join(DATA_DIR, "bigquery"), exist_ok=True)
+    with open(os.path.join(DATA_DIR, "bigquery", "_catalog.json"), "w", encoding="utf-8") as f:
+        json.dump({"utc": now.strftime("%Y-%m-%d %H:%M"), "datasets": cat}, f, indent=1)
+    log("bigquery discover: %d دیتاست، %d کوئری خودکار" % (len(cat), len(qs)))
+    return qs
+
+
 def _bq_run_queries(client, bq):
     """
     کوئری‌های دلخواه از bq_queries.json (BQ_QUERIES_FILE): لیست {name, sql, step_ms=86400000, label="day", start_days=365}.
@@ -2055,11 +2092,19 @@ def _bq_run_queries(client, bq):
     خروجی: data/bigquery/<name>/<label>/ .  دادهٔ عمومی BigQuery برای هر ماه ۱ ترابایت کوئری رایگان دارد.
     """
     path = os.environ.get("BQ_QUERIES_FILE", "bq_queries.json")
-    if not os.path.exists(path):
-        return
-    with open(path, encoding="utf-8") as f:
-        queries = json.load(f)
+    queries = []
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            queries = json.load(f)
+    try:
+        queries += _bq_discover(client, bq)
+    except Exception as e:
+        log("FAIL bigquery discover:", repr(e)[:200])
+    dl = time.time() + 60 * float(os.environ.get("BQ_MAX_MINUTES", "60"))
     for q in queries:
+        if time.time() > dl:
+            log("bigquery: زمان تمام شد؛ اجرای بعدی ادامه می‌دهد")
+            break
         try:
             name, label = q["name"], q.get("label", "day")
             step = int(q.get("step_ms", 86400000))
@@ -2434,6 +2479,61 @@ def _poll_deribit():
     return n
 
 
+def deribit_history_loop(t_end):
+    """
+    تاریخچهٔ کامل معاملات آپشن Deribit (API عمومی رایگان) از DERIBIT_START (پیش‌فرض ۲۰۱۶-۰۳-۰۱) تا امروز و ادامه تا آینده.
+    مسیر: deribit_trades/option_<cur>/<ابزار>/trade ؛ مکان‌نما (آخرین timestamp هر ارز) در data/_lt/deribit_trades.cur.json
+    """
+    cur_m = _lt_map("deribit_trades.cur")
+    start_default = int(datetime.strptime(os.environ.get("DERIBIT_START", "2016-03-01"), "%Y-%m-%d").replace(tzinfo=UTC).timestamp() * 1000)
+    window = int(float(os.environ.get("DERIBIT_WINDOW_HOURS", "24")) * 3600 * 1000)
+    total = 0
+    while time.time() < t_end:
+        progressed = False
+        for cur in env_list("DERIBIT_CURRENCIES", "BTC,ETH,SOL,XRP"):
+            if time.time() > t_end:
+                break
+            e = cur_m.get(cur)
+            frm = (int(e[0]) + 1) if e else start_default
+            now_ms = int(time.time() * 1000)
+            if frm >= now_ms - 60000:
+                continue
+            to = min(frm + window, now_ms)
+            r = safe_get("https://www.deribit.com/api/v2/public/get_last_trades_by_currency_and_time",
+                         {"currency": cur, "kind": "option", "start_timestamp": frm, "end_timestamp": to, "count": 1000, "sorting": "asc", "include_old": "true"})
+            time.sleep(0.15)
+            if r.status_code != 200:
+                continue
+            res = r.json().get("result") or {}
+            trades = res.get("trades") or []
+            pairs = {}
+            for d in trades:
+                try:
+                    row = {"t": int(d["timestamp"]), "trade_id": d["trade_id"], "p": float(d["price"]), "amt": float(d["amount"]), "dir": d["direction"]}
+                    for k in ("iv", "index_price", "mark_price", "underlying_price"):
+                        if d.get(k) is not None:
+                            row[k] = float(d[k])
+                    pairs.setdefault("deribit_trades/option_%s/%s/trade" % (cur.lower(), d["instrument_name"]), []).append(row)
+                except Exception:
+                    pass
+            if pairs:
+                _bulk_write_multi("deribit_trades", list(pairs.items()))
+                total += sum(len(v) for v in pairs.values())
+            last = max((int(d["timestamp"]) for d in trades), default=None)
+            if res.get("has_more") and last is not None:
+                new_last = last - 1 if last > frm else last   # ادامه از همان میلی‌ثانیه؛ تکراری‌ها با trade_id هنگام ادغام حذف می‌شوند
+            else:
+                new_last = to
+            with _BULK_LOCK:
+                m = cur_m.get(cur)
+                cur_m[cur] = [new_last, m[1] if m else frm, (m[2] if m else 0) + len(trades)]
+                _LT_DIRTY[0] += 1
+            progressed = True
+        if not progressed:
+            time.sleep(60)
+    log("deribit-history تمام شد، ردیف:", total)
+
+
 def poll_loop(t_end):
     """هر ۶۰ ثانیه OI همهٔ SWAPهای OKX؛ هر ۵ دقیقه خلاصهٔ همهٔ آپشن‌های Deribit. (ساختار پاسخ‌ها فقط با ماک تست شده؛ خطاها در لاگ.)"""
     next_okx = next_der = 0.0
@@ -2735,6 +2835,57 @@ def fill_gaps_vision(_argv=None):
                     have.update(r_["t"] for r_ in rows)
             log("fill-gaps", sym, iv, "holes=%d" % len(holes))
     log("fill-gaps: %d ردیف Alt اضافه شد" % total)
+
+
+def unlock_infer(_argv=None):
+    """
+    استنتاج آن‌لاک توکن‌ها از تغییر عرضهٔ در گردش (Coin Metrics: SplyCur) برای همهٔ دارایی‌هایی که این سری را دارند.
+    خروجی: data/derived/unlocks_inferred/<asset>/1d : t، supply، delta_pct، event (جهش غیرعادی)، و برای رویدادهای تکرارشونده next_expected.
+    «تخمینی» است، نه جدول رسمی vesting.
+    """
+    root = os.path.join(DATA_DIR, "coinmetrics", "asset-metrics")
+    if not os.path.isdir(root):
+        return
+    n_assets = 0
+    for asset in sorted(os.listdir(root)):
+        base_in = os.path.join(root, asset, "1d")
+        if not os.path.isdir(base_in):
+            continue
+        ser = {}
+        for fn in sorted(os.listdir(base_in)):
+            if fn.endswith(".jsonl"):
+                with open(os.path.join(base_in, fn), encoding="utf-8") as f:
+                    for line in f:
+                        try:
+                            d = json.loads(line)
+                            if isinstance(d.get("SplyCur"), (int, float)) and d["SplyCur"] > 0:
+                                ser[int(d["t"])] = float(d["SplyCur"])
+                        except Exception:
+                            pass
+        ts = sorted(ser)
+        if len(ts) < 60:
+            continue
+        deltas = [(ser[b] - ser[a_]) / ser[a_] * 100.0 for a_, b in zip(ts, ts[1:])]
+        absd = sorted(abs(x) for x in deltas)
+        med = absd[len(absd) // 2] or 1e-9
+        thr = max(0.2, 8 * med)    # جهش: حداقل ۰٫۲٪ و ۸ برابر تغییر معمول روزانه
+        rows, ev_t = [], []
+        for (a_, b), dp in zip(zip(ts, ts[1:]), deltas):
+            ev = dp >= thr
+            if ev:
+                ev_t.append(b)
+            row = {"t": b, "supply": ser[b], "delta_pct": round(dp, 5), "event": ev}
+            if ev and len(ev_t) >= 4:
+                gaps = [(y - x) / 86400000 for x, y in zip(ev_t[-4:], ev_t[-3:])] + [(ev_t[-1] - ev_t[-2]) / 86400000]
+                g = sorted(gaps)[len(gaps) // 2]
+                if g >= 25 and max(gaps) - min(gaps) <= max(4, 0.15 * g):
+                    row["recurrence_days"] = round(g, 1)
+                    row["next_expected"] = datetime.fromtimestamp((b + g * 86400000) / 1000, UTC).strftime("%Y-%m-%d")
+            rows.append(row)
+        n_assets += 1
+        out = os.path.join(DATA_DIR, "derived", "unlocks_inferred", asset, "1d")
+        merge_rows(out, rows)
+    log("unlock-infer: %d دارایی" % n_assets)
 
 
 def gap_sweep(max_req=80):
@@ -3970,9 +4121,10 @@ def bulk_download(argv):
                         continue
                     if month_key(d["t"]) != mon:
                         continue
-                    cur = rows.setdefault(p, {}).get(d["t"])
+                    key = (d["t"], str(d.get("trade_id", "")))
+                    cur = rows.setdefault(p, {}).get(key)
                     if cur is None or ("_alt" in cur and "_alt" not in d):   # دادهٔ اصلی بر Alt ارجحیت دارد
-                        rows[p][d["t"]] = d
+                        rows[p][key] = d
         n = 0
         for p, byt in rows.items():
             base = os.path.join(dest, p)
@@ -4030,6 +4182,10 @@ def run_fast(_argv=None):
     if loop_s and os.environ.get("POLL_ENABLE", "1") != "0":
         poll_thread = threading.Thread(target=poll_loop, args=(t_end,), daemon=True)
         poll_thread.start()
+    deribit_thread = None
+    if loop_s and os.environ.get("DERIBIT_HISTORY", "1") != "0":
+        deribit_thread = threading.Thread(target=deribit_history_loop, args=(t_end,), daemon=True)
+        deribit_thread.start()
     ws_thread = None
     if loop_s and os.environ.get("WS_COLLECT", "0") == "1":
         ws_thread = threading.Thread(target=ws_collect, kwargs={"t_end": t_end}, daemon=True)
@@ -4062,12 +4218,14 @@ def run_fast(_argv=None):
         spot_thread.join(timeout=240)
     if poll_thread:
         poll_thread.join(timeout=120)
+    if deribit_thread:
+        deribit_thread.join(timeout=120)
     _run_list((report,))
 
 
 def run_daily(_argv=None):
     """روزانه: تایم‌فریم ۱۵ دقیقه تا ۲ ساعت Coinalyze (همهٔ ارزها) + منبع‌های روزانه."""
-    _run_list((coinalyze_mid, vision, fill_gaps_vision, coinmetrics, kote, fred, cryptoquant, defillama, mempool, ccdata,
+    _run_list((coinalyze_mid, vision, fill_gaps_vision, coinmetrics, unlock_infer, kote, fred, cryptoquant, defillama, mempool, ccdata,
                bigquery, snowflake, _web_if_configured, report))
 
 
@@ -4090,7 +4248,7 @@ MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision
          "mempool": mempool, "defillama": defillama, "probe-count": probe_count, "tvdemo": tvdemo,
          "okx": okx, "webhtml": webhtml, "webocr": webocr, "mempool-extra": mempool_extra,
          "bybit": bybit, "snowflake": snowflake, "coinalyze-exchanges": coinalyze_exchanges,
-         "watchdog": watchdog, "fill-gaps": fill_gaps_vision, "gate": gate, "spot": spot, "gap-sweep": gap_sweep, "ws-collect": ws_collect, "wsa": run_ws, "wsb": run_ws, "wstest": lambda _a=None: ws_collect(["3"]), "vision-bulk": vision_bulk, "bulk-download": bulk_download,
+         "watchdog": watchdog, "unlock-infer": unlock_infer, "fill-gaps": fill_gaps_vision, "gate": gate, "spot": spot, "gap-sweep": gap_sweep, "ws-collect": ws_collect, "wsa": run_ws, "wsb": run_ws, "wstest": lambda _a=None: ws_collect(["3"]), "vision-bulk": vision_bulk, "bulk-download": bulk_download,
          "coinalyze-fast": coinalyze_fast, "coinalyze-mid": coinalyze_mid, "coinalyze-slow": coinalyze_slow,
          "fast": run_fast, "slow": run_slow,
          "daily": run_daily, "all": run_all}
