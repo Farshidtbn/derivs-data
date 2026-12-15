@@ -1,17 +1,18 @@
-08:03:39 bigquery bitcoin_tx +1389
-08:03:43 bigquery bitcoin_tx +363
-08:03:44 bigquery bitcoin_cash_tx +0
-08:03:45 bigquery bitcoin_cash_tx +0
-08:03:46 bigquery dash_tx +0
-08:03:47 bigquery dash_tx +0
-08:03:48 bigquery dogecoin_tx +0
-08:03:48 bigquery dogecoin_tx +0
-08:03:49 bigquery litecoin_tx +0
-08:03:52 bigquery litecoin_tx +190
-08:03:53 bigquery zcash_tx +0
-08:03:54 bigquery zcash_tx +0
-08:03:57 bigquery ethereum_tx +672
-08:03:59 bigquery ethereum_tx +118
-08:04:00 bigquery ethereum_classic_tx +0
-08:04:01 bigquery ethereum_classic_tx +0
-08:04:18 bigquery +156241
+17:26:44 FAIL bigquery discover: BadRequest('GET https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_kusama/tables?prettyPrint=false: Linked dataset bigquery-public-data:crypto_kusama is unlinked
+17:26:46 bigquery bitcoin_tx +33
+17:26:47 bigquery bitcoin_tx +1
+17:26:48 bigquery bitcoin_cash_tx +0
+17:26:48 bigquery bitcoin_cash_tx +0
+17:26:50 bigquery dash_tx +0
+17:26:50 bigquery dash_tx +0
+17:26:51 bigquery dogecoin_tx +0
+17:26:52 bigquery dogecoin_tx +0
+17:26:53 bigquery litecoin_tx +0
+17:26:54 bigquery litecoin_tx +0
+17:26:54 bigquery zcash_tx +0
+17:26:55 bigquery zcash_tx +0
+17:26:57 bigquery ethereum_tx +33
+17:26:59 bigquery ethereum_tx +1
+17:27:00 bigquery ethereum_classic_tx +0
+17:27:00 bigquery ethereum_classic_tx +0
+17:27:06 bigquery +33
