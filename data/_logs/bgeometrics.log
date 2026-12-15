@@ -1,8 +1,12 @@
-08:18:46 bgeometrics coins-addr-10K-BTC +7
-08:26:32 bgeometrics bitcoin-dominance +7
-08:34:17 bgeometrics stablecoin-supply +7
-08:42:03 bgeometrics etf-btc-total +5
-08:49:49 bgeometrics etf-flow-btc +7
-08:57:34 bgeometrics technical-indicators +6
-09:05:20 bgeometrics btc-price +0
-09:05:20 bgeometrics finished, requests: 7
+16:51:32 bgeometrics delta-price-usd +7
+16:59:17 bgeometrics delta-price-pct +7
+17:07:03 bgeometrics true-market-mean +7
+17:14:49 bgeometrics cap-real-usd +7
+17:22:35 bgeometrics realized-price-delta +7
+17:32:37 rate limited, sleeping 60 s
+17:33:38 rate limited, sleeping 60 s
+17:34:38 rate limited, sleeping 60 s
+17:35:39 rate limited, sleeping 60 s
+17:36:39 rate limited, sleeping 60 s
+17:37:39 BGeometrics: سقف ساعتی/روزانه پر شد؛ بقیه در اجرای بعدی
+17:37:39 bgeometrics finished, requests: 5
