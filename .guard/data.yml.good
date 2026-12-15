@@ -1,0 +1,266 @@
+# مسیر در ریپو: .github/workflows/data.yml   (فایل اصلی؛ همهٔ کارها از اینجا اجرا می‌شود)
+name: derivs-data
+
+on:
+  push:
+    paths:
+      - "run-mode.txt"          # از گوشی: این فایل را ویرایش و Commit کنید تا اجرا شود
+      - "run/*.txt"             # یا یک فایل جدید run/<mode>.txt بسازید (نام فایل = mode؛ مثلاً run/kote.txt)
+  schedule:
+    - cron: "20 * * * *"      # نگهبان ساعتی زنجیرهٔ وب‌سوکت A (wsa)
+    - cron: "50 * * * *"      # نگهبان ساعتی زنجیرهٔ وب‌سوکت B (wsb)
+    - cron: "5 * * * *"       # نگهبان زنجیرهٔ fast (اگر زنجیره قطع شده باشد دوباره راهش می‌اندازد؛ وگرنه صف می‌شود و چیزی تکرار نمی‌شود)
+    - cron: "11 7 * * *"        # روزانه:       daily (۱۵ دقیقه تا ۲ ساعت + منبع‌های روزانه)
+    - cron: "7 12 * * 0"        # یکشنبه‌ها:    slow  (۴ ساعت تا روزانه)
+    - cron: "17 19 * * *"       # روزانه:       vision-bulk (نمادهای Binance Vision در GitHub Release)
+    - cron: "41 5,17 * * *"     # روزی دو بار: bgeometrics
+    - cron: "13 */3 * * *"      # هر ۳ ساعت:   retry (حفره‌های باز)
+    - cron: "37 * * * *"        # هر ساعت:      watchdog (دادهٔ نزدیک به انقضا)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "wsa | wsb | wstest | spot | fast | daily | slow | watchdog | vision-bulk | all | retry | coinalyze-fast | coinalyze-mid | coinalyze-slow | vision | binance | okx | bybit | coinmetrics | kote | bgeometrics | mempool | defillama | fred | cryptoquant | ccdata | coinglass | snowflake | dune | bigquery | liq | webchart | webhtml | webocr | webcrawl | report"
+        default: "daily"
+      url:
+        description: "فقط برای webchart/webhtml/webocr: آدرس صفحه (چند آدرس با کاما)"
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+  actions: write     # برای صدا زدن لینک بعدی زنجیرهٔ fast
+
+concurrency:
+  # fast (چه از cron، چه از زنجیره، چه دستی) همیشه در یک گروه است تا هیچ‌وقت دو fast هم‌زمان اجرا نشوند
+  group: derivs-${{ github.event.inputs.mode || (github.event.schedule == '5 * * * *' && 'fast') || (github.event.schedule == '20 * * * *' && 'wsa') || (github.event.schedule == '50 * * * *' && 'wsb') || github.event.schedule || github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: measure data size (محافظ دیسک)
+        run: echo "DATA_SIZE_MB=$(du -sm data 2>/dev/null | cut -f1)" >> "$GITHUB_ENV"
+
+      - name: pick mode
+        id: m
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          INPUT_MODE: ${{ github.event.inputs.mode }}
+          INPUT_URL: ${{ github.event.inputs.url }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          U="$INPUT_URL"
+          if [ "$EVENT" = "workflow_dispatch" ]; then M="$INPUT_MODE"
+          elif [ "$EVENT" = "push" ]; then
+            FILES=$(gh api "repos/${{ github.repository }}/commits/${{ github.sha }}" --jq '.files[].filename' || true)
+            if echo "$FILES" | grep -qx 'run-mode.txt'; then
+              M=$(sed -n 1p run-mode.txt | tr -d '\r ')
+              U=$(sed -n 2p run-mode.txt | tr -d '\r ')
+            else
+              F=$(echo "$FILES" | grep -E '^run/.*\.txt$' | head -1)
+              B=$(basename "$F" .txt)
+              M="${B%%-*}"
+              U=$(sed -n 1p "$F" | tr -d '\r ')
+            fi
+          elif [ "$SCHEDULE" = "41 5,17 * * *" ]; then M="bgeometrics"
+          elif [ "$SCHEDULE" = "13 */3 * * *" ]; then M="retry"
+          elif [ "$SCHEDULE" = "11 7 * * *" ]; then M="daily"
+          elif [ "$SCHEDULE" = "7 12 * * 0" ]; then M="slow"
+          elif [ "$SCHEDULE" = "17 19 * * *" ]; then M="vision-bulk"
+          elif [ "$SCHEDULE" = "37 * * * *" ]; then M="watchdog"
+          elif [ "$SCHEDULE" = "20 * * * *" ]; then M="wsa"
+          elif [ "$SCHEDULE" = "50 * * * *" ]; then M="wsb"
+          elif [ "$SCHEDULE" = "5 * * * *" ]; then M="fast"
+          else M="fast"; fi
+          echo "mode=$M" >> "$GITHUB_OUTPUT"
+          echo "url=$U" >> "$GITHUB_OUTPUT"
+          echo "mode = $M  url = $U"
+
+      - run: pip install -U requests websockets python-socks google-cloud-bigquery ccxt
+
+      - name: install playwright (فقط برای webchart/webocr)
+        if: steps.m.outputs.mode == 'webprobe' || steps.m.outputs.mode == 'webchart' || steps.m.outputs.mode == 'webocr'
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+
+      - name: install tesseract (فقط برای webocr)
+        if: steps.m.outputs.mode == 'webocr'
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y tesseract-ocr
+          pip install pytesseract pillow
+
+      - name: install snowflake connector (فقط اگر Secret ها تنظیم شده)
+        env:
+          SNOWFLAKE_ACCOUNT: ${{ secrets.SNOWFLAKE_ACCOUNT }}
+        run: |
+          if [ -n "$SNOWFLAKE_ACCOUNT" ]; then pip install snowflake-connector-python cryptography; fi
+
+      - name: run
+        env:
+          MODE: ${{ steps.m.outputs.mode }}
+          URL: ${{ steps.m.outputs.url }}
+          # --- کلیدها فقط از Secrets (هر کدام را نداشتید، همان مرحله خودکار رد می‌شود) ---
+          COINALYZE_API_KEY: ${{ secrets.COINALYZE_API_KEY }}
+          KOTE_API_KEY: ${{ secrets.KOTE_API_KEY }}
+          CCDATA_API_KEY: ${{ secrets.CCDATA_API_KEY }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          CQ_API_KEY: ${{ secrets.CQ_API_KEY }}
+          DUNE_API_KEY: ${{ secrets.DUNE_API_KEY }}
+          DUNE_QUERY_IDS: ${{ secrets.DUNE_QUERY_IDS }}
+          GCP_SA_JSON: ${{ secrets.GCP_SA_JSON }}
+          DEFILLAMA_API_KEY: ${{ secrets.DEFILLAMA_API_KEY }}   # اختیاری (API پولی DefiLlama)
+          SNOWFLAKE_ACCOUNT: ${{ secrets.SNOWFLAKE_ACCOUNT }}
+          SNOWFLAKE_USER: ${{ secrets.SNOWFLAKE_USER }}
+          SNOWFLAKE_PASSWORD: ${{ secrets.SNOWFLAKE_PASSWORD }}
+          SNOWFLAKE_TOKEN: ${{ secrets.SNOWFLAKE_TOKEN }}
+          SNOWFLAKE_PRIVATE_KEY: ${{ secrets.SNOWFLAKE_PRIVATE_KEY }}
+          SNOWFLAKE_WAREHOUSE: ${{ secrets.SNOWFLAKE_WAREHOUSE }}
+          SNOWFLAKE_ROLE: ${{ secrets.SNOWFLAKE_ROLE }}
+          COINGLASS_API_KEY: ${{ secrets.COINGLASS_API_KEY }}
+          PROXY_LIST_URL: ${{ secrets.PROXY_LIST_URL }}
+          # --- تنظیمات (قابل‌ویرایش) ---
+          COINALYZE_SYMBOLS: "auto"           # auto = همهٔ USDT-پرپ‌های Binance در Coinalyze (مهم‌ها اول)
+          COINALYZE_MAX_SYMBOLS: "1000"       # همهٔ ارزها برای ۱۵ دقیقه به بالا
+          COINALYZE_FAST_MAX: "1000"          # همهٔ ارزها برای ۱ و ۵ دقیقه (ارزهای غیر BTC/ETH فشرده در GitHub Release ذخیره می‌شوند)
+          WS_COLLECT: "0"                     # وب‌سوکت حالا در زنجیره‌های جدا (wsa/wsb) اجرا می‌شود
+          WS_PERIOD_MINUTES: "300"            # مرز لینک‌های وب‌سوکت؛ wsb نیمه‌دوره جلوتر از wsa
+          HTTP_TRIES: "10"                    # تلاش‌های هر درخواست (قبلاً ۶)
+          PROXY_TRIES: "30"                   # برای Binance/Bybit: تا ۳۰ پروکسی مختلف پشت‌سرهم
+          PROXY_ALWAYS: "1"                   # fapi/Bybit همیشه از طریق پروکسی (۴۵۱ هدر نمی‌رود)
+          PROXY_TEST_MAX: "1500"              # تعداد نامزدهایی که آزمایش می‌شوند
+          PROXY_KEEP: "80"                    # تعداد پروکسی سالم نگه‌داری‌شده
+          PROXY_MIN: "20"                     # زیر این تعداد، استخر دوباره ساخته می‌شود
+          PROXY_REFILL_MIN: "5"
+          BG_REPAIR: "1"                      # یک دور کامل برای پر کردن حفره‌های قدیمی BGeometrics؛ بعد از چند روز "0"
+          DERIBIT_HISTORY: "1"                # تاریخچهٔ کامل معاملات آپشن Deribit (از ۲۰۱۶)
+          BQ_DISCOVER: "1"                    # کشف خودکار همهٔ دیتاست‌های crypto در BigQuery
+          POLL_ENABLE: "1"                    # OI دقیقه‌ای همهٔ SWAPهای OKX + آپشن‌های Deribit
+          SPOT_ENABLE: "1"                    # Spot همهٔ جفت‌ها و تایم‌فریم‌ها (thread جدا در حلقهٔ fast)
+          SPOT_MAX_MINUTES: "100"
+          BULK_GIT_COINS: "BTC,ETH"           # فقط این ارزها در خود git؛ بقیه bulk/ → Release
+          FAST_LOOP_MINUTES: ${{ steps.m.outputs.mode == 'fast' && '325' || '0' }}   # حلقهٔ پیوستهٔ fast
+          FAST_CYCLE_MINUTES: "120"           # حداقل فاصلهٔ شروع دو دور (سقف ۴۰ درخواست/دقیقهٔ Coinalyze بین همهٔ اجراها مشترک است)
+          COINALYZE_MAX_MINUTES: "200"
+          BINANCE_SYMBOLS: "auto"             # Binance Vision ۵ دقیقه‌ای: همهٔ USDT-پرپ‌ها
+          BINANCE_MAX_SYMBOLS: "1000"
+          VISION_GIT_SYMBOLS: "30"            # ۳۰ نماد اول داخل git؛ بقیه فایل ماهانهٔ فشرده در GitHub Release
+          VISION_START: "2023-01-01"
+          BINANCE_FAPI_SYMBOLS: "auto"        # همهٔ ارزها (۳۰ روز اخیر، با پروکسی)
+          BINANCE_FAPI_MAX: "1000"
+          BINANCE_WORKERS: "8"
+          BYBIT_SYMBOLS: "auto"
+          BYBIT_MAX_SYMBOLS: "1000"
+          OKX_MAX_COINS: "1000"
+          CM_ASSETS: "auto"                  # همهٔ دارایی‌های Coin Metrics Community
+          CM_FREQS: "1d,1h"
+          LIQ_DURATION: "20400"
+        run: |
+          case "$MODE" in
+            webprobe|webchart|webscan|webhtml|webocr) python collector.py "$MODE" "$URL" ;;
+            *) python collector.py "$MODE" ;;
+          esac
+
+      - name: health report
+        if: always() && steps.m.outputs.mode != 'webprobe' && steps.m.outputs.mode != 'webchart' && steps.m.outputs.mode != 'webocr'
+        run: python collector.py report
+
+      - name: upload page screenshots (برای دیدن اینکه صفحه چه شکلی دیده شد)
+        if: always() && (steps.m.outputs.mode == 'webchart' || steps.m.outputs.mode == 'webocr')
+        uses: actions/upload-artifact@v4
+        with:
+          name: webshots
+          path: webshots
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: weekly report issue (دوشنبه‌ها؛ برای شما اعلان GitHub می‌آید)
+        if: always() && github.event_name == 'schedule' && steps.m.outputs.mode == 'daily'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(date -u +%u)" = "1" ] && [ "$(date -u +%H)" -lt 12 ]; then
+            python collector.py report | head -c 60000 > weekly_report.md
+            gh issue create --title "Weekly data report $(date -u +%F)" --body-file weekly_report.md || true
+          fi
+
+      - name: upload bulk archives to GitHub Releases
+        id: upload
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ok=1
+          if [ -d bulk ]; then
+            for kind in bulk/*; do
+              for mdir in "$kind"/*; do
+                tag="$(basename "$kind")-$(basename "$mdir")"
+                gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "$tag" --notes "auto-generated archive" >/dev/null 2>&1 || gh release view "$tag" >/dev/null 2>&1 || { echo "cannot create release $tag"; ok=0; continue; }
+                up=0
+                for i in 1 2 3 4; do
+                  if gh release upload "$tag" "$mdir"/* --clobber; then up=1; break; fi
+                  sleep $((i*20))
+                done
+                [ "$up" = 1 ] || { echo "UPLOAD FAILED $tag"; ok=0; }
+              done
+            done
+          fi
+          if [ "$ok" = 1 ] && [ -f bulk_state/spot_lt.json.gz ]; then
+            # وضعیت «آخرین زمان» دادهٔ Spot (بیرون از git)؛ فقط بعد از آپلود موفق دادهٔ اصلی
+            gh release view state >/dev/null 2>&1 || gh release create state --title state --notes "internal state for spot collector" >/dev/null 2>&1 || true
+            sp=0
+            for i in 1 2 3 4; do
+              if gh release upload state bulk_state/spot_lt.json.gz --clobber; then sp=1; break; fi
+              sleep $((i*15))
+            done
+            [ "$sp" = 1 ] || { echo "STATE UPLOAD FAILED"; ok=0; }
+          fi
+          echo "ok=$ok" >> "$GITHUB_OUTPUT"
+          if [ "$ok" != 1 ]; then
+            # آپلود ناقص: «آخرین زمان» جلو نرود تا اجرای بعد همان ردیف‌ها را دوباره بگیرد (هیچ حفره‌ای ساخته نشود)
+            git checkout -- data/_lt data/_state.json 2>/dev/null || true
+            git clean -fdq data/_lt 2>/dev/null || true
+          fi
+
+      - name: alert issue if data is about to expire
+        if: always() && steps.m.outputs.mode == 'watchdog'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -s data/_alerts.txt ]; then
+            if ! gh issue list --state open --search "Data gap risk in:title" --json number --jq '.[0].number' | grep -q .; then
+              gh issue create --title "Data gap risk $(date -u +%F_%H%M)" --body-file data/_alerts.txt || true
+            fi
+          fi
+
+      - name: commit data
+        if: always()
+        run: |
+          git config user.name "data-bot"
+          git config user.email "data-bot@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "data $(date -u +%F_%H%M)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs && git push && break
+            git rebase --abort 2>/dev/null || true
+            sleep $((RANDOM % 20 + 5))
+          done
+
+      - name: chain next fast link (زنجیرهٔ پیوستهٔ fast)
+        if: always() && contains(fromJSON('["fast","wsa","wsb"]'), steps.m.outputs.mode) && vars.FAST_CHAIN != 'off'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 20
+          gh workflow run data.yml --ref "${{ github.ref_name }}" -f mode=${{ steps.m.outputs.mode }}
