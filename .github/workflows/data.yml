@@ -142,6 +142,8 @@ jobs:
           PROXY_KEEP: "80"                    # تعداد پروکسی سالم نگه‌داری‌شده
           PROXY_MIN: "20"                     # زیر این تعداد، استخر دوباره ساخته می‌شود
           PROXY_REFILL_MIN: "5"
+          BG_REPAIR: "1"                      # یک دور کامل برای پر کردن حفره‌های قدیمی BGeometrics؛ بعد از چند روز "0"
+          POLL_ENABLE: "1"                    # OI دقیقه‌ای همهٔ SWAPهای OKX + آپشن‌های Deribit
           SPOT_ENABLE: "1"                    # Spot همهٔ جفت‌ها و تایم‌فریم‌ها (thread جدا در حلقهٔ fast)
           SPOT_MAX_MINUTES: "100"
           BULK_GIT_COINS: "BTC,ETH"           # فقط این ارزها در خود git؛ بقیه bulk/ → Release
