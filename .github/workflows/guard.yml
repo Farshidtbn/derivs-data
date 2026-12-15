@@ -1,0 +1,87 @@
+# مسیر در ریپو: .github/workflows/guard.yml  (فایل جداست و به data.yml وابسته نیست)
+# هر بار data.yml یا collector.py عوض شود، درستی‌شان را می‌سنجد. اگر خراب بود، خودکار «آخرین نسخهٔ سالم» را برمی‌گرداند و Issue باز می‌کند.
+name: guard
+on:
+  push:
+    paths:
+      - ".github/workflows/data.yml"
+      - "collector.py"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: guard
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: install tools
+        run: pip install pyyaml actionlint-py
+      - name: validate, remember last good, or restore
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import os, re, subprocess, shutil, sys, yaml
+          WF = ".github/workflows/data.yml"
+          PY = "collector.py"
+          GOOD = ".guard"
+          os.makedirs(GOOD, exist_ok=True)
+
+          def wf_ok(path):
+              try:
+                  txt = open(path, encoding="utf-8").read()
+                  first = next((l for l in txt.splitlines() if l.strip() and not l.lstrip().startswith("#")), "")
+                  if first.startswith(("import ", "from ", "def ", "class ")) or "#!/usr/bin/env python" in txt[:200]:
+                      return False, "محتوای پایتون داخل فایل workflow است"
+                  d = yaml.safe_load(txt)
+                  if not isinstance(d, dict) or "jobs" not in d or ("on" not in d and True not in d):
+                      return False, "ساختار workflow ناقص است"
+                  r = subprocess.run(["actionlint", "-shellcheck=", "-pyflakes=", path], capture_output=True, text=True)
+                  if r.returncode != 0:
+                      return False, "actionlint: " + (r.stdout + r.stderr)[:600]
+                  return True, ""
+              except Exception as e:
+                  return False, "خطای خواندن: %r" % e
+
+          def py_ok(path):
+              r = subprocess.run([sys.executable, "-m", "py_compile", path], capture_output=True, text=True)
+              if r.returncode != 0:
+                  return False, (r.stderr or r.stdout)[:600]
+              t = open(path, encoding="utf-8").read()
+              if "MODES = {" not in t or "def main" not in t and "__main__" not in t:
+                  return False, "فایل collector ناقص به نظر می‌رسد"
+              return True, ""
+
+          problems, changed = [], False
+          for path, check, good in ((WF, wf_ok, GOOD + "/data.yml.good"), (PY, py_ok, GOOD + "/collector.py.good")):
+              ok, why = check(path)
+              if ok:
+                  if not os.path.exists(good) or open(good, "rb").read() != open(path, "rb").read():
+                      shutil.copy(path, good); changed = True
+              else:
+                  problems.append("%s: %s" % (path, why))
+                  if os.path.exists(good):
+                      shutil.copy(good, path); changed = True
+                      problems.append("%s به آخرین نسخهٔ سالم برگردانده شد" % path)
+                  else:
+                      problems.append("نسخهٔ سالم قبلی برای %s وجود ندارد؛ دستی اصلاح کنید" % path)
+          if changed:
+              subprocess.run(["git", "config", "user.name", "guard-bot"], check=True)
+              subprocess.run(["git", "config", "user.email", "guard-bot@users.noreply.github.com"], check=True)
+              subprocess.run(["git", "add", "-A", WF, PY, GOOD], check=False)
+              msg = "guard: restore last good" if problems else "guard: remember last good"
+              subprocess.run(["git", "commit", "-m", msg], check=False)
+              subprocess.run(["git", "pull", "--rebase", "-X", "theirs"], check=False)
+              subprocess.run(["git", "push"], check=False)
+          if problems:
+              body = "\n".join("- " + p for p in problems)
+              subprocess.run(["gh", "issue", "create", "--title", "guard: فایل خراب پیدا شد", "--body", body], check=False)
+              print(body)
+              sys.exit(1)
+          print("guard: همه‌چیز سالم است")
+          PY
