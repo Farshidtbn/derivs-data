@@ -667,21 +667,101 @@ def _size_guard(name):
     return False
 
 
-def _cz_symbols(key, mx):
+def _cz_symbols(key, mx, group=None):
     symbols = env_list("COINALYZE_SYMBOLS", "BTCUSDT_PERP.A,ETHUSDT_PERP.A")
     if symbols != ["auto"]:
         return symbols[:mx] if mx else symbols
-    suff = tuple(env_list("COINALYZE_AUTO_SUFFIXES", ".A"))
-    cand = sorted(m["symbol"] for m in cz_markets(key)
-                  if m.get("is_perpetual") and m.get("margined") == "STABLE"
-                  and str(m.get("symbol", "")).endswith(suff))
+    suff_cfg = env_list("COINALYZE_%s_SUFFIXES" % (group or "all").upper(), "") or env_list("COINALYZE_AUTO_SUFFIXES", ".A")
+    allx = suff_cfg == ["all"]
+    suff = tuple(suff_cfg)
+    mk = [m for m in cz_markets(key) if m.get("is_perpetual") and str(m.get("symbol", ""))]
+    if allx:   # همهٔ صرافی‌های Coinalyze (هم USDT/USDC‌مارجین هم کوین‌مارجین)
+        cand = sorted(m["symbol"] for m in mk)
+    else:
+        cand = sorted(m["symbol"] for m in mk if m.get("margined") == "STABLE" and str(m["symbol"]).endswith(suff))
     prio = env_list("COINALYZE_PRIORITY", ",".join(AUTO_PRIORITY))
     first = []
-    for base in prio:  # اول ارزهای مهم، بعد بقیه الفبایی
-        for s in cand:
-            if s.startswith(base + "USDT_PERP.") and s not in first:
-                first.append(s)
-    return (first + [s for s in cand if s not in first])[:mx]
+    for base in prio:  # اول ارزهای مهم Binance، بعد بقیهٔ Binance، بعد بقیهٔ صرافی‌ها
+        for s_ in cand:
+            if s_.endswith(".A") and s_.startswith(base + "USDT_PERP.") and s_ not in first:
+                first.append(s_)
+    rest_a = [s_ for s_ in cand if s_.endswith(".A") and s_ not in first]
+    others = [s_ for s_ in cand if not s_.endswith(".A")]
+    return (first + rest_a + others)[:mx] if mx else (first + rest_a + others)
+
+
+_CZ_BATCH = [None]
+
+
+def _cz_batch_size(key):
+    """COINALYZE_BATCH=auto|عدد. در حالت auto یک بار آزمایش می‌کند که API چند نماد در یک درخواست می‌دهد یا نه (حداکثر ۲۰)."""
+    if _CZ_BATCH[0] is not None:
+        return _CZ_BATCH[0]
+    cfg = os.environ.get("COINALYZE_BATCH", "auto")
+    n = 1
+    if cfg != "auto":
+        n = max(1, min(20, int(cfg)))
+    else:
+        try:
+            now = int(time.time())
+            r = safe_get(CZ_BASE + "/ohlcv-history", {"symbols": "BTCUSDT_PERP.A,ETHUSDT_PERP.A", "interval": "daily", "from": now - 5 * 86400, "to": now}, {"api_key": key})
+            time.sleep(1.6)
+            if r.status_code == 200 and isinstance(r.json(), list) and len({it.get("symbol") for it in r.json()}) >= 2:
+                n = 20
+        except Exception as e:
+            log("batch test failed:", repr(e)[:100])
+    _CZ_BATCH[0] = n
+    log("coinalyze batch size:", n)
+    try:
+        os.makedirs(os.path.join(DATA_DIR, "coinalyze"), exist_ok=True)
+        with open(os.path.join(DATA_DIR, "coinalyze", "_batch_diag.json"), "w", encoding="utf-8") as f:
+            json.dump({"batch": n, "config": cfg, "utc": datetime.now(UTC).strftime("%Y-%m-%d %H:%M")}, f)
+    except Exception:
+        pass
+    return n
+
+
+def _cz_fetch_batch(key, ep, syms, iv, now, usd="true"):
+    """چند نماد در یک درخواست. اگر درخواست شکست بخورد، همان نمادها یکی‌یکی (برای جدا کردن نماد خراب) گرفته می‌شوند."""
+    sec = CZ_INTERVALS[iv]
+    bases = {s_: os.path.join(DATA_DIR, "coinalyze", ep.replace("-history", ""), s_, iv) for s_ in syms}
+    starts = []
+    for s_, base in bases.items():
+        lt = last_ts(base) // 1000
+        starts.append(lt - sec if lt else (int(datetime(2019, 1, 1, tzinfo=UTC).timestamp()) if iv == "daily" else now - 2000 * sec))
+    start = min(starts)
+    span = 1500 * sec
+    got = {s_: [] for s_ in syms}
+    t0, failed = start, False
+    while t0 < now:
+        t1 = min(t0 + span, now)
+        params = {"symbols": ",".join(syms), "interval": iv, "from": t0, "to": t1}
+        if usd == "true" and ep in ("open-interest-history", "liquidation-history"):
+            params["convert_to_usd"] = "true"
+        r = safe_get(CZ_BASE + "/" + ep, params, {"api_key": key})
+        time.sleep(1.6)
+        if r.status_code != 200:
+            failed = True
+            break
+        for item in r.json():
+            sy = item.get("symbol")
+            if sy in got:
+                for h in item.get("history", []):
+                    h = dict(h)
+                    h["t"] = int(h["t"]) * 1000
+                    got[sy].append(h)
+        t0 = t1
+    if failed:
+        total = 0
+        for s_ in syms:
+            n_, _f = _cz_fetch(key, ep, s_, iv, now, usd)
+            total += n_
+        return total
+    total = 0
+    for s_, rows in got.items():
+        total += append_rows(bases[s_], rows)
+        gap_ok("coinalyze:%s:%s:%s" % (ep, s_, iv))
+    return total
 
 
 def _cz_fetch(key, ep, sym, iv, now, usd="true"):
@@ -732,7 +812,10 @@ def coinalyze(_argv=None, group=None):
         log("COINALYZE_API_KEY تنظیم نشده؛ coinalyze رد شد")
         return
     mx = int(os.environ.get("COINALYZE_FAST_MAX", "60")) if group == "fast" else int(os.environ.get("COINALYZE_MAX_SYMBOLS", "50"))
-    symbols = _cz_symbols(key, mx)
+    batch = _cz_batch_size(key)
+    if group == "fast" and batch > 1 and not os.environ.get("COINALYZE_FAST_SUFFIXES") and os.environ.get("COINALYZE_FAST_ALL_IF_BATCH", "1") == "1":
+        os.environ["COINALYZE_FAST_SUFFIXES"] = "all"   # با batch، ۱ و ۵ دقیقه برای همهٔ صرافی‌ها در سقف نرخ جا می‌شود
+    symbols = _cz_symbols(key, mx, group)
     if not symbols:
         log("coinalyze: فهرست نماد خالی")
         return
@@ -749,6 +832,27 @@ def coinalyze(_argv=None, group=None):
     order = symbols[start_idx:] + symbols[:start_idx]
     log("coinalyze group=%s symbols=%d intervals=%s start_idx=%d" % (group, len(symbols), ",".join(intervals), start_idx))
     total = 0
+    if batch > 1:
+        for ci in range(0, len(order), batch):
+            chunk = order[ci:ci + batch]
+            for ep in endpoints:
+                for iv in intervals:
+                    if iv not in CZ_INTERVALS:
+                        continue
+                    if time.time() > deadline:
+                        st[ckey] = (start_idx + ci) % len(symbols)
+                        save_state(st)
+                        log("زمان تمام شد؛ اجرای بعدی از نماد شمارهٔ %d ادامه می‌دهد" % st[ckey])
+                        return
+                    n = _cz_fetch_batch(key, ep, chunk, iv, now, usd)
+                    total += n
+                    if n:
+                        log("coinalyze batch", ep, iv, "%d symbols" % len(chunk), "+%d" % n)
+            st[ckey] = (start_idx + ci + len(chunk)) % len(symbols)
+            save_state(st)
+        save_state(st)
+        log("coinalyze done (batch=%d), new rows:" % batch, total)
+        return
     for si, sym in enumerate(order):
         for ep in endpoints:
             for iv in intervals:
@@ -1794,6 +1898,17 @@ PROBE_TARGETS = [
     ("coinalyze", "https://api.coinalyze.net/v1/exchanges"),          # 401 یعنی در دسترس (کلید ندارد)
     ("coinmetrics", "https://community-api.coinmetrics.io/v4/reference-data/assets?assets=btc"),
     ("coingecko", "https://api.coingecko.com/api/v3/ping"),
+    ("bybit_bytick", "https://api.bytick.com/v5/market/time"),
+    ("bybit_public_files", "https://public.bybit.com/"),
+    ("binance_vision_option", "https://data.binance.vision/?prefix=data/option/daily/"),
+    ("aevo", "https://api.aevo.xyz/time"),
+    ("okx_options", "https://www.okx.com/api/v5/public/instruments?instType=OPTION&uly=BTC-USD"),
+    ("kraken_futures", "https://futures.kraken.com/derivatives/api/v3/instruments"),
+    ("bitmex", "https://www.bitmex.com/api/v1/instrument/active"),
+    ("htx_futures", "https://api.hbdm.com/linear-swap-api/v1/swap_contract_info"),
+    ("mexc_futures", "https://contract.mexc.com/api/v1/contract/detail"),
+    ("bitget_contracts", "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES"),
+    ("kucoin_futures", "https://api-futures.kucoin.com/api/v1/contracts/active"),
     ("geckoterminal", "https://api.geckoterminal.com/api/v2/networks"),
     ("dexscreener", "https://api.dexscreener.com/latest/dex/search?q=WETH"),
     ("llama-dexs", "https://api.llama.fi/overview/dexs?excludeTotalDataChart=true"),
@@ -4269,12 +4384,22 @@ if __name__ == "__main__":
     if mode not in MODES:
         print(__doc__)
         sys.exit(1)
+    err = None
     try:
         MODES[mode](sys.argv[2:])
-    finally:
-        try:
-            lt_save()
-        except Exception as _e:
-            print("lt_save error:", _e)
-        if mode not in ("report", "probe", "probe-count", "probe-report"):
-            _write_run_log(mode)
+    except BaseException as e:   # خطا را نگه می‌داریم تا بعد از ذخیرهٔ lt و لاگ دوباره بالا برود
+        err = e
+        import traceback
+        traceback.print_exc()
+    try:
+        lt_save()
+    except Exception as _e:
+        print("lt_save error:", _e)
+    if mode not in ("report", "probe", "probe-count", "probe-report"):
+        _write_run_log(mode)
+    if mode in ("fast", "wsa", "wsb", "spot"):   # threadهای پس‌زمینه نباید پایان اجرا را (تا ساعت‌ها) نگه دارند
+        sys.stdout.flush()
+        sys.stderr.flush()
+        os._exit(1 if err else 0)
+    if err is not None:
+        raise err
