@@ -136,6 +136,9 @@ jobs:
           COINALYZE_SYMBOLS: "auto"           # auto = همهٔ USDT-پرپ‌های Binance در Coinalyze (مهم‌ها اول)
           COINALYZE_MAX_SYMBOLS: "6000"       # همهٔ ارزها برای ۱۵ دقیقه به بالا
           COINALYZE_FAST_MAX: "6000"          # همهٔ ارزها برای ۱ و ۵ دقیقه (ارزهای غیر BTC/ETH فشرده در GitHub Release ذخیره می‌شوند)
+          CHECKPOINT: "1"                     # میان‌راه هر ۴۵ دقیقه: آپلود Release + commit (اگر لینک کشته شود همه‌چیز از دست نمی‌رود)
+          CHECKPOINT_MINUTES: "45"
+          GH_TOKEN: ${{ github.token }}
           WS_COLLECT: "0"                     # وب‌سوکت حالا در زنجیره‌های جدا (wsa/wsb) اجرا می‌شود
           WS_PERIOD_MINUTES: "300"            # مرز لینک‌های وب‌سوکت؛ wsb نیمه‌دوره جلوتر از wsa
           HTTP_TRIES: "10"                    # تلاش‌های هر درخواست (قبلاً ۶)
@@ -152,7 +155,7 @@ jobs:
           SPOT_ENABLE: "1"                    # Spot همهٔ جفت‌ها و تایم‌فریم‌ها (thread جدا در حلقهٔ fast)
           SPOT_MAX_MINUTES: "100"
           BULK_GIT_COINS: "BTC,ETH"           # فقط این ارزها در خود git؛ بقیه bulk/ → Release
-          FAST_LOOP_MINUTES: ${{ steps.m.outputs.mode == 'fast' && '325' || '0' }}   # حلقهٔ پیوستهٔ fast
+          FAST_LOOP_MINUTES: ${{ steps.m.outputs.mode == 'fast' && '290' || '0' }}   # حلقهٔ پیوستهٔ fast
           FAST_CYCLE_MINUTES: "120"           # حداقل فاصلهٔ شروع دو دور (سقف ۴۰ درخواست/دقیقهٔ Coinalyze بین همهٔ اجراها مشترک است)
           COINALYZE_MAX_MINUTES: "200"
           BINANCE_SYMBOLS: "auto"             # Binance Vision ۵ دقیقه‌ای: همهٔ USDT-پرپ‌ها
@@ -204,8 +207,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           ok=1
-          if [ -d bulk ]; then
-            for kind in bulk/*; do
+          if compgen -G "bulk*" > /dev/null; then
+            for kind in bulk/* bulk_ckpt_*/*; do
+              [ -d "$kind" ] || continue
               for mdir in "$kind"/*; do
                 tag="$(basename "$kind")-$(basename "$mdir")"
                 gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "$tag" --notes "auto-generated archive" >/dev/null 2>&1 || gh release view "$tag" >/dev/null 2>&1 || { echo "cannot create release $tag"; ok=0; continue; }
