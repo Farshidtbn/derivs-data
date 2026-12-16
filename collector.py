@@ -917,24 +917,29 @@ def coinalyze(_argv=None, group=None):
     log("coinalyze group=%s symbols=%d intervals=%s start_idx=%d" % (group, len(symbols), ",".join(intervals), start_idx))
     total = 0
     if batch > 1:
-        for ci in range(0, len(order), batch):
-            chunk = order[ci:ci + batch]
-            for ep in endpoints:
-                for iv in intervals:
-                    if iv not in CZ_INTERVALS:
-                        continue
+        # اولویت با دادهٔ کوتاه‌ترین ماند: ابتدا کوتاه‌ترین تایم‌فریم برای همهٔ نمادها، بعد بعدی (۱ دقیقه ← ۵ دقیقه ← ...)
+        ivs = sorted([iv for iv in intervals if iv in CZ_INTERVALS], key=lambda x: CZ_INTERVALS[x])
+        for iv in ivs:
+            ikey = "%s:%s" % (ckey, iv)
+            i0 = int(st.get(ikey, 0)) % max(len(order), 1)
+            idxs = list(range(i0, len(order), batch)) + list(range(0, i0, batch))
+            for pos, ci in enumerate(idxs):
+                chunk = order[ci:ci + batch]
+                for ep in endpoints:
                     if time.time() > deadline:
-                        st[ckey] = (start_idx + ci) % len(symbols)
+                        st[ikey] = ci
                         save_state(st)
-                        log("زمان تمام شد؛ اجرای بعدی از نماد شمارهٔ %d ادامه می‌دهد" % st[ckey])
+                        log("زمان تمام شد؛ %s از نماد شمارهٔ %d ادامه می‌دهد" % (iv, ci))
                         return
                     n = _cz_fetch_batch(key, ep, chunk, iv, now, usd)
                     total += n
                     if n:
                         log("coinalyze batch", ep, iv, "%d symbols" % len(chunk), "+%d" % n)
-            st[ckey] = (start_idx + ci + len(chunk)) % len(symbols)
+                st[ikey] = (ci + batch) % max(len(order), 1)
+                if pos % 10 == 9:
+                    save_state(st)
+            st[ikey] = 0
             save_state(st)
-        save_state(st)
         log("coinalyze done (batch=%d), new rows:" % batch, total)
         return
     for si, sym in enumerate(order):
@@ -1760,8 +1765,9 @@ def report(_argv=None):
     sp = os.environ.get("GITHUB_STEP_SUMMARY")
     if sp:
         with open(sp, "a", encoding="utf-8") as f:
-            f.write("## Data report (UTC %s)\n\n### Sources\n\n%s\n%s\n\n### All datasets\n\n%s\n" % (
-                fmt_ms(now_ms), "\n".join(sumlines), gtxt, text))
+            body = "## Data report (UTC %s)\n\n### Sources\n\n%s\n%s\n\n### Datasets (فقط مشکل‌دارها؛ همه در data/_report.json)\n\n%s\n" % (
+                fmt_ms(now_ms), "\n".join(sumlines), gtxt, "\n".join(l for l in text.splitlines() if "| OK |" not in l and "[bulk]" not in l))
+            f.write(body[:900000])   # سقف GitHub برای خلاصهٔ هر مرحله ۱ مگابایت است
 
 
 
@@ -2261,7 +2267,12 @@ def _bq_discover(client, bq):
         did = ds.dataset_id
         if not (did.startswith("crypto_") or did.startswith("goog_blockchain_")):
             continue
-        for tb in client.list_tables("bigquery-public-data.%s" % did):
+        try:
+            tbs = list(client.list_tables("bigquery-public-data.%s" % did))
+        except Exception as e:   # یک دیتاست خراب (مثلاً بدون دسترسی) نباید کل کشف را متوقف کند
+            cat.setdefault(did, {})["_error"] = repr(e)[:120]
+            continue
+        for tb in tbs:
             try:
                 t = client.get_table(tb.reference)
             except Exception as e:
@@ -3036,18 +3047,87 @@ def fill_gaps_vision(_argv=None):
     log("fill-gaps: %d ردیف Alt اضافه شد" % total)
 
 
+def coingecko(_argv=None):
+    """
+    CoinGecko (API عمومی رایگان؛ اختیاری: COINGECKO_API_KEY از نوع Demo): عرضهٔ در گردش/کل/حداکثر، قیمت، ارزش بازار، حجم، FDV
+    ← coingecko_markets/<id>/1d (عکس روزانه) و تاریخچهٔ ۳۶۵ روزه ← coingecko_chart/<id>/1d (price, mcap, volume, supply_implied=mcap/price).
+    برای استنتاج آن‌لاک توکن (unlock-infer) و داده‌ی عرضه‌ی هزاران سکه استفاده می‌شود. ساختار پاسخ با ماک تست شده؛ خطاها در لاگ.
+    """
+    base = "https://api.coingecko.com/api/v3"
+    hdr = {"x-cg-demo-api-key": os.environ["COINGECKO_API_KEY"]} if os.environ.get("COINGECKO_API_KEY") else None
+    slp = float(os.environ.get("COINGECKO_SLEEP", "6"))
+    dl = time.time() + 60 * float(os.environ.get("COINGECKO_MAX_MINUTES", "120"))
+    today = int(time.time()) // 86400 * 86400 * 1000
+    ids = []
+    for pg in range(1, int(os.environ.get("COINGECKO_PAGES", "8")) + 1):
+        r = safe_get(base + "/coins/markets", {"vs_currency": "usd", "order": "market_cap_desc", "per_page": 250, "page": pg, "sparkline": "false"}, hdr)
+        time.sleep(slp)
+        if r.status_code != 200:
+            gap_add("coingecko", "coingecko:markets:%d" % pg, "HTTP %s" % r.status_code)
+            break
+        for c_ in r.json():
+            try:
+                cid = str(c_["id"]).replace("/", "-")
+                ids.append(cid)
+                row = {"t": today}
+                for k in ("current_price", "market_cap", "fully_diluted_valuation", "total_volume", "circulating_supply", "total_supply", "max_supply", "ath", "market_cap_rank"):
+                    if c_.get(k) is not None:
+                        row[k] = float(c_[k])
+                append_rows(os.path.join(DATA_DIR, "coingecko_markets", cid, "1d"), [row])
+            except Exception:
+                pass
+    log("coingecko markets: %d coins" % len(ids))
+    top = ids[:int(os.environ.get("COINGECKO_HISTORY_TOP", "500"))]
+    if top:
+        k = int(time.time() // 43200) % len(top)
+        top = top[k:] + top[:k]
+    n_done = 0
+    for cid in top:
+        if time.time() > dl:
+            break
+        base_dir = os.path.join(DATA_DIR, "coingecko_chart", cid, "1d")
+        lt = last_ts(base_dir)
+        days = 365 if not lt else min(365, int((time.time() * 1000 - lt) / 86400000) + 3)
+        if lt and days <= 3:
+            continue
+        r = safe_get(base + "/coins/%s/market_chart" % cid, {"vs_currency": "usd", "days": days, "interval": "daily"}, hdr)
+        time.sleep(slp)
+        if r.status_code != 200:
+            gap_add("coingecko", "coingecko:chart:%s" % cid, "HTTP %s" % r.status_code)
+            if r.status_code == 429:
+                time.sleep(60)
+            continue
+        j = r.json()
+        by = {}
+        for key_, name in (("prices", "price"), ("market_caps", "mcap"), ("total_volumes", "volume")):
+            for p in j.get(key_, []):
+                if isinstance(p, list) and len(p) == 2 and p[1] is not None:
+                    t = int(p[0]) // 86400000 * 86400000
+                    by.setdefault(t, {"t": t})[name] = float(p[1])
+        rows = []
+        for t, d in by.items():
+            if d.get("price") and d.get("mcap"):
+                d["supply_implied"] = d["mcap"] / d["price"]
+            rows.append(d)
+        n_done += 1 if append_rows(base_dir, rows) else 0
+    log("coingecko charts updated:", n_done)
+
+
 def unlock_infer(_argv=None):
     """
     استنتاج آن‌لاک توکن‌ها از تغییر عرضهٔ در گردش (Coin Metrics: SplyCur) برای همهٔ دارایی‌هایی که این سری را دارند.
     خروجی: data/derived/unlocks_inferred/<asset>/1d : t، supply، delta_pct، event (جهش غیرعادی)، و برای رویدادهای تکرارشونده next_expected.
     «تخمینی» است، نه جدول رسمی vesting.
     """
-    root = os.path.join(DATA_DIR, "coinmetrics", "asset-metrics")
-    if not os.path.isdir(root):
-        return
+    sources = []
+    cm = os.path.join(DATA_DIR, "coinmetrics", "asset-metrics")
+    if os.path.isdir(cm):
+        sources += [("cm_" + a_, os.path.join(cm, a_, "1d"), "SplyCur") for a_ in sorted(os.listdir(cm))]
+    cgd = os.path.join(DATA_DIR, "coingecko_chart")
+    if os.path.isdir(cgd):
+        sources += [("cg_" + a_, os.path.join(cgd, a_, "1d"), "supply_implied") for a_ in sorted(os.listdir(cgd))]
     n_assets = 0
-    for asset in sorted(os.listdir(root)):
-        base_in = os.path.join(root, asset, "1d")
+    for asset, base_in, field in sources:
         if not os.path.isdir(base_in):
             continue
         ser = {}
@@ -3057,8 +3137,8 @@ def unlock_infer(_argv=None):
                     for line in f:
                         try:
                             d = json.loads(line)
-                            if isinstance(d.get("SplyCur"), (int, float)) and d["SplyCur"] > 0:
-                                ser[int(d["t"])] = float(d["SplyCur"])
+                            if isinstance(d.get(field), (int, float)) and d[field] > 0:
+                                ser[int(d["t"])] = float(d[field])
                         except Exception:
                             pass
         ts = sorted(ser)
@@ -4424,7 +4504,7 @@ def run_fast(_argv=None):
 
 def run_daily(_argv=None):
     """روزانه: تایم‌فریم ۱۵ دقیقه تا ۲ ساعت Coinalyze (همهٔ ارزها) + منبع‌های روزانه."""
-    _run_list((coinalyze_mid, vision, fill_gaps_vision, coinmetrics, unlock_infer, kote, fred, cryptoquant, defillama, mempool, ccdata,
+    _run_list((coinalyze_mid, vision, fill_gaps_vision, coinmetrics, coingecko, unlock_infer, kote, fred, cryptoquant, defillama, mempool, ccdata,
                bigquery, snowflake, _web_if_configured, report))
 
 
@@ -4447,7 +4527,7 @@ MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision
          "mempool": mempool, "defillama": defillama, "probe-count": probe_count, "tvdemo": tvdemo,
          "okx": okx, "webhtml": webhtml, "webocr": webocr, "mempool-extra": mempool_extra,
          "bybit": bybit, "snowflake": snowflake, "coinalyze-exchanges": coinalyze_exchanges,
-         "watchdog": watchdog, "unlock-infer": unlock_infer, "fill-gaps": fill_gaps_vision, "gate": gate, "spot": spot, "gap-sweep": gap_sweep, "ws-collect": ws_collect, "wsa": run_ws, "wsb": run_ws, "wstest": lambda _a=None: ws_collect(["3"]), "vision-bulk": vision_bulk, "bulk-download": bulk_download,
+         "watchdog": watchdog, "coingecko": coingecko, "unlock-infer": unlock_infer, "fill-gaps": fill_gaps_vision, "gate": gate, "spot": spot, "gap-sweep": gap_sweep, "ws-collect": ws_collect, "wsa": run_ws, "wsb": run_ws, "wstest": lambda _a=None: ws_collect(["3"]), "vision-bulk": vision_bulk, "bulk-download": bulk_download,
          "coinalyze-fast": coinalyze_fast, "coinalyze-mid": coinalyze_mid, "coinalyze-slow": coinalyze_slow,
          "fast": run_fast, "slow": run_slow,
          "daily": run_daily, "all": run_all}
