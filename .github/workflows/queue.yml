@@ -1,0 +1,69 @@
+# مسیر در ریپو: .github/workflows/queue.yml
+# هر ۱۵ دقیقه (و هر وقت اجرا شد) وضعیت صف GitHub Actions را ثبت می‌کند: چند job در حال اجرا، چند job در صف، قدیمی‌ترین صف چند دقیقه، و میانهٔ تأخیر شروع اجراهای اخیر.
+# خروجی: data/_queue_log.jsonl  (برای فهمیدن سقف هم‌زمانی و علت صف). اگر قدیمی‌ترین صف > ۱۸۰ دقیقه شود، یک Issue باز می‌کند (حداکثر روزی یک بار).
+name: queue-monitor
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+  actions: read
+concurrency:
+  group: queue-monitor
+  cancel-in-progress: false
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: record queue state
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, datetime as dt, statistics
+          repo = os.environ["REPO"]
+          def gh(path):
+              r = subprocess.run(["gh", "api", path], capture_output=True, text=True)
+              try:
+                  return json.loads(r.stdout)
+              except Exception:
+                  return {}
+          def parse(s):
+              return dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+          now = dt.datetime.now(dt.timezone.utc)
+          q = gh("repos/%s/actions/runs?status=queued&per_page=50" % repo).get("workflow_runs", [])
+          ip = gh("repos/%s/actions/runs?status=in_progress&per_page=50" % repo).get("workflow_runs", [])
+          done = gh("repos/%s/actions/runs?status=completed&per_page=30" % repo).get("workflow_runs", [])
+          delays = []
+          for r in done:
+              try:
+                  delays.append((parse(r["run_started_at"]) - parse(r["created_at"])).total_seconds() / 60.0)
+              except Exception:
+                  pass
+          oldest = max([(now - parse(r["created_at"])).total_seconds() / 60.0 for r in q] or [0])
+          rec = {"utc": now.strftime("%Y-%m-%d %H:%M"), "queued": len(q), "running": len(ip), "oldest_queued_min": round(oldest),
+                 "median_start_delay_min": round(statistics.median(delays), 1) if delays else None,
+                 "running_runs": [("%s#%s %s" % (r["name"], r["run_number"], r["event"])) for r in ip],
+                 "queued_runs": [("%s#%s %s" % (r["name"], r["run_number"], r["event"])) for r in q][:12]}
+          os.makedirs("data", exist_ok=True)
+          with open("data/_queue_log.jsonl", "a", encoding="utf-8") as f:
+              f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+          print(rec)
+          if oldest > 180:
+              title = "queue: قدیمی‌ترین job در صف %d دقیقه است" % oldest
+              existing = subprocess.run(["gh", "issue", "list", "--state", "open", "--search", "queue: in:title", "--json", "number"], capture_output=True, text=True).stdout
+              if existing.strip() in ("", "[]"):
+                  subprocess.run(["gh", "issue", "create", "--title", title, "--body", json.dumps(rec, ensure_ascii=False, indent=1)])
+          PY
+      - name: commit
+        run: |
+          git config user.name data-bot
+          git config user.email data-bot@users.noreply.github.com
+          git add data/_queue_log.jsonl
+          git diff --cached --quiet || git commit -m "queue log" -q
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && break; sleep $((RANDOM % 20 + 5)); done
