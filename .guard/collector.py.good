@@ -64,7 +64,7 @@ collector.py  --  یک فایل یکپارچه برای جمع‌آوری داد
 
 نیازمندی‌ها: pip install requests websockets
 """
-import os, sys, io, csv, json, time, zipfile, asyncio, random, threading, gzip
+import os, sys, io, csv, json, time, zipfile, asyncio, random, threading, gzip, subprocess, shutil
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta, date
 
@@ -166,6 +166,8 @@ BULK_GIT_COINS = set(c.upper() for c in env_list("BULK_GIT_COINS", "BTC,ETH"))
 LT_DIR = os.path.join(DATA_DIR, "_lt")
 _LT = {}
 _BULK_LOCK = threading.RLock()
+_CKPT_N = [0]
+_CKPT_LOCK = threading.Lock()
 _LT_DIRTY = [0]
 _RUN_TAG = "%s-%s" % (os.environ.get("GITHUB_RUN_ID") or datetime.now(UTC).strftime("%Y%m%dT%H%M%S"),
                       (os.environ.get("MODE") or "local").replace("/", "_"))
@@ -274,6 +276,88 @@ def lt_save():
         _LT_DIRTY[0] = 0
 
 
+def _sh(args, timeout=300):
+    try:
+        r = subprocess.run(args, capture_output=True, text=True, timeout=timeout)
+        return r.returncode, (r.stdout + r.stderr)[-300:]
+    except Exception as e:
+        return 99, repr(e)[:200]
+
+
+def checkpoint():
+    """
+    میان‌راه (هر CHECKPOINT_MINUTES): Bulk تا این لحظه را به Release می‌فرستد، وضعیت Spot را آپلود و داده/_lt را commit می‌کند.
+    اگر لینکِ ۵ ساعته کشته یا لغو شود، فقط آخرین بازه از دست می‌رود، نه کل لینک. فقط وقتی CHECKPOINT=1 و GH_TOKEN هست کار می‌کند.
+    """
+    if os.environ.get("CHECKPOINT", "0") != "1" or not os.environ.get("GH_TOKEN"):
+        return False
+    with _CKPT_LOCK:
+        moved = None
+        with _BULK_LOCK:
+            lt_save()
+            if os.path.isdir(BULK_DIR) and any(fs for _r, _d, fs in os.walk(BULK_DIR)):
+                moved = "bulk_ckpt_%s_%d" % (_RUN_TAG.replace("-", "_"), _CKPT_N[0])
+                os.rename(BULK_DIR, moved)
+                _CKPT_N[0] += 1
+        ok = True
+        if moved:
+            for kind in sorted(os.listdir(moved)):
+                for mdir in sorted(os.listdir(os.path.join(moved, kind))):
+                    tag = "%s-%s" % (kind, mdir)
+                    files = [os.path.join(moved, kind, mdir, f) for f in os.listdir(os.path.join(moved, kind, mdir))]
+                    if _sh(["gh", "release", "view", tag])[0] != 0:
+                        if _sh(["gh", "release", "create", tag, "--title", tag, "--notes", "auto-generated archive"])[0] != 0 and _sh(["gh", "release", "view", tag])[0] != 0:
+                            ok = False
+                            continue
+                    up = False
+                    for i in range(4):
+                        if _sh(["gh", "release", "upload", tag] + files + ["--clobber"], 600)[0] == 0:
+                            up = True
+                            break
+                        time.sleep(15 * (i + 1))
+                    ok = ok and up
+            if ok:
+                shutil.rmtree(moved, ignore_errors=True)
+            else:   # شکست: فایل‌ها را به bulk/ برمی‌گردانیم تا گام نهایی workflow یا checkpoint بعدی دوباره بفرستد (نام‌ها یکتا هستند)
+                with _BULK_LOCK:
+                    for root, _d, fs in os.walk(moved):
+                        for f in fs:
+                            rel = os.path.relpath(root, moved)
+                            dst = os.path.join(BULK_DIR, rel)
+                            os.makedirs(dst, exist_ok=True)
+                            os.replace(os.path.join(root, f), os.path.join(dst, f))
+                shutil.rmtree(moved, ignore_errors=True)
+        if ok and os.path.exists(SPOT_STATE_FILE):
+            if _sh(["gh", "release", "view", "state"])[0] != 0:
+                _sh(["gh", "release", "create", "state", "--title", "state", "--notes", "internal state for spot collector"])
+            if _sh(["gh", "release", "upload", "state", SPOT_STATE_FILE, "--clobber"], 600)[0] != 0:
+                ok = False
+        _sh(["git", "config", "user.name", "data-bot"])
+        _sh(["git", "config", "user.email", "data-bot@users.noreply.github.com"])
+        _sh(["git", "add", "data"])
+        if not ok:
+            _sh(["git", "reset", "-q", "data/_lt"])   # «آخرین زمان» جلو نرود تا آپلود ناقص دوباره گرفته شود
+        if _sh(["git", "diff", "--cached", "--quiet"])[0] != 0:
+            _sh(["git", "commit", "-m", "data checkpoint %s" % datetime.now(UTC).strftime("%F_%H%M")])
+            for _i in range(5):
+                if _sh(["git", "pull", "--rebase", "-X", "theirs"], 300)[0] == 0 and _sh(["git", "push"], 300)[0] == 0:
+                    break
+                _sh(["git", "rebase", "--abort"])
+                time.sleep(random.randint(5, 25))
+        log("checkpoint:", "ok" if ok else "ناقص (بعداً دوباره)")
+        return ok
+
+
+def checkpoint_loop():
+    period = 60 * float(os.environ.get("CHECKPOINT_MINUTES", "45"))
+    while True:
+        time.sleep(period)
+        try:
+            checkpoint()
+        except Exception as e:
+            log("checkpoint error:", repr(e)[:150])
+
+
 def month_key(ms):
     return datetime.fromtimestamp(ms / 1000, UTC).strftime("%Y-%m")
 
@@ -352,7 +436,7 @@ def _bulk_write_multi(src, pairs):
             d = os.path.join(BULK_DIR, src, day)
             os.makedirs(d, exist_ok=True)
             blob = "".join(json.dumps(dict(r, _p=rel), separators=(",", ":")) + "\n" for rel, r in items).encode("utf-8")
-            with gzip.open(os.path.join(d, _RUN_TAG + ".jsonl.gz"), "ab") as f:  # هر append یک «عضو gzip» کامل است؛ قطع شدن وسط کار فایل را خراب نمی‌کند
+            with gzip.open(os.path.join(d, "%s-c%d.jsonl.gz" % (_RUN_TAG, _CKPT_N[0])), "ab") as f:  # هر append یک «عضو gzip» کامل است؛ قطع شدن وسط کار فایل را خراب نمی‌کند
                 f.write(blob)
         for rel, rows in pairs:
             if not rows:
@@ -4385,6 +4469,8 @@ if __name__ == "__main__":
         print(__doc__)
         sys.exit(1)
     err = None
+    if mode in ("fast", "wsa", "wsb") and os.environ.get("CHECKPOINT", "0") == "1":
+        threading.Thread(target=checkpoint_loop, daemon=True).start()
     try:
         MODES[mode](sys.argv[2:])
     except BaseException as e:   # خطا را نگه می‌داریم تا بعد از ذخیرهٔ lt و لاگ دوباره بالا برود
@@ -4397,6 +4483,8 @@ if __name__ == "__main__":
         print("lt_save error:", _e)
     if mode not in ("report", "probe", "probe-count", "probe-report"):
         _write_run_log(mode)
+    if _CKPT_LOCK.acquire(timeout=600):   # اگر checkpoint در جریان است صبر کن تا نیمه‌کاره قطع نشود
+        _CKPT_LOCK.release()
     if mode in ("fast", "wsa", "wsb", "spot"):   # threadهای پس‌زمینه نباید پایان اجرا را (تا ساعت‌ها) نگه دارند
         sys.stdout.flush()
         sys.stderr.flush()
