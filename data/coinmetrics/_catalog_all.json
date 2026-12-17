@@ -1,0 +1,1 @@
+{"data": [{"asset": "all", "metrics": [{"metric": "volume_reported_spot_usd_1d", "frequencies": [{"frequency": "1d", "min_time": "2017-05-13T00:00:00.000000000Z", "max_time": "2022-04-05T00:00:00.000000000Z", "community": true}]}]}]}
