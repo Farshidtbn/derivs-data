@@ -1,13 +1,8 @@
-15:05:51 FAIL bgeometrics delta-cap 500 {"status":500,"code":"INTERNAL_ERROR","message":"An unexpected error occurred. Please try again later."}
-15:13:36 rate limited, sleeping 60 s
-15:14:37 rate limited, sleeping 60 s
-15:15:37 rate limited, sleeping 60 s
-15:16:38 rate limited, sleeping 60 s
-15:17:39 rate limited, sleeping 60 s
-15:18:39 rate limited, sleeping 60 s
-15:19:40 rate limited, sleeping 60 s
-15:20:40 rate limited, sleeping 60 s
-15:21:41 rate limited, sleeping 60 s
-15:22:41 rate limited, sleeping 60 s
-15:23:41 BGeometrics: سقف ساعتی/روزانه پر شد؛ بقیه در اجرای بعدی
-15:23:41 bgeometrics finished, requests: 1
+11:39:29 bgeometrics investor-price +9
+11:47:15 bgeometrics investor-cap +9
+11:55:01 bgeometrics thermo-cap +9
+12:02:47 bgeometrics thermo-price +9
+12:10:33 bgeometrics terminal-price +9
+12:18:20 bgeometrics funding-rate +17
+12:26:06 bgeometrics open-interest-futures +9
+12:26:06 bgeometrics finished, requests: 7
