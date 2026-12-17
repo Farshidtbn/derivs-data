@@ -1,6 +1,6 @@
 دیتاست‌هایی که نزدیک انقضای دادهٔ منبع‌اند (باید فوراً گرفته شوند):
 
-okx | taker-volume/TEST15/5m | urgency 1.72 | آخرین داده 2026-12-13 16:45 UTC
-okx | taker-volume/PNUT/5m | urgency 1.55 | آخرین داده 2026-12-14 01:20 UTC
-okx | long-short-account-ratio/PNUT/5m | urgency 1.54 | آخرین داده 2026-12-14 01:25 UTC
-okx | open-interest-volume/PNUT/5m | urgency 1.54 | آخرین داده 2026-12-14 01:25 UTC
+okx | taker-volume/TEST15/5m | urgency 2.04 | آخرین داده 2026-12-13 16:45 UTC
+okx | taker-volume/PNUT/5m | urgency 1.86 | آخرین داده 2026-12-14 01:20 UTC
+okx | long-short-account-ratio/PNUT/5m | urgency 1.86 | آخرین داده 2026-12-14 01:25 UTC
+okx | open-interest-volume/PNUT/5m | urgency 1.86 | آخرین داده 2026-12-14 01:25 UTC
