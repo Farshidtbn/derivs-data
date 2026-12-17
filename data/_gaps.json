@@ -13,6 +13,27 @@
   "last_seen": "2026-12-11 22:38",
   "source": "bgeometrics"
  },
+ "bigquery:crypto_solana_mainnet_us__Instructions": {
+  "attempts": 2,
+  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 123455143936 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000",
+  "first_seen": "2026-12-17 05:37",
+  "last_seen": "2026-12-17 05:37",
+  "source": "bigquery"
+ },
+ "bigquery:crypto_solana_mainnet_us__Transactions": {
+  "attempts": 2,
+  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 32559333376 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000.",
+  "first_seen": "2026-12-17 05:37",
+  "last_seen": "2026-12-17 05:37",
+  "source": "bigquery"
+ },
+ "binance:blocked": {
+  "attempts": 24,
+  "detail": "HTTP 451 from https://fapi.binance.com/futures/data/globalLongShortAccountRatio (احتمالاً IP آمریکا/محدودیت منطقه‌ای)",
+  "first_seen": "2026-12-01 06:11",
+  "last_seen": "2026-12-12 15:43",
+  "source": "binance"
+ },
  "binance:globalLongShortAccountRatio:BTCUSDT:1h": {
   "attempts": 1,
   "detail": "HTTP 599",

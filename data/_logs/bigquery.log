@@ -1,18 +1,32 @@
-17:26:44 FAIL bigquery discover: BadRequest('GET https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-public-data/datasets/crypto_kusama/tables?prettyPrint=false: Linked dataset bigquery-public-data:crypto_kusama is unlinked
-17:26:46 bigquery bitcoin_tx +33
-17:26:47 bigquery bitcoin_tx +1
-17:26:48 bigquery bitcoin_cash_tx +0
-17:26:48 bigquery bitcoin_cash_tx +0
-17:26:50 bigquery dash_tx +0
-17:26:50 bigquery dash_tx +0
-17:26:51 bigquery dogecoin_tx +0
-17:26:52 bigquery dogecoin_tx +0
-17:26:53 bigquery litecoin_tx +0
-17:26:54 bigquery litecoin_tx +0
-17:26:54 bigquery zcash_tx +0
-17:26:55 bigquery zcash_tx +0
-17:26:57 bigquery ethereum_tx +33
-17:26:59 bigquery ethereum_tx +1
-17:27:00 bigquery ethereum_classic_tx +0
-17:27:00 bigquery ethereum_classic_tx +0
-17:27:06 bigquery +33
+05:36:43 bigquery discover: 29 دیتاست، 14 کوئری خودکار
+05:36:44 bigquery bitcoin_tx +36
+05:36:46 bigquery bitcoin_tx +2
+05:36:47 bigquery bitcoin_cash_tx +0
+05:36:48 bigquery bitcoin_cash_tx +0
+05:36:49 bigquery dash_tx +0
+05:36:50 bigquery dash_tx +0
+05:36:51 bigquery dogecoin_tx +0
+05:36:52 bigquery dogecoin_tx +0
+05:36:53 bigquery litecoin_tx +0
+05:36:54 bigquery litecoin_tx +0
+05:36:55 bigquery zcash_tx +0
+05:36:56 bigquery zcash_tx +0
+05:36:58 bigquery ethereum_tx +36
+05:36:59 bigquery ethereum_tx +2
+05:37:00 bigquery ethereum_classic_tx +0
+05:37:01 bigquery ethereum_classic_tx +0
+05:37:04 bigquery crypto_solana_mainnet_us__Accounts +363
+05:37:05 bigquery crypto_solana_mainnet_us__Accounts +650
+05:37:07 bigquery crypto_solana_mainnet_us__Block Rewards +363
+05:37:08 bigquery crypto_solana_mainnet_us__Block Rewards +650
+05:37:10 bigquery crypto_solana_mainnet_us__Blocks +363
+05:37:11 bigquery crypto_solana_mainnet_us__Blocks +650
+05:37:13 FAIL bigquery crypto_solana_mainnet_us__Instructions InternalServerError('Query exceeded limit for bytes billed: 30000000000. 2217134260224 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 3000000000
+05:37:14 FAIL bigquery crypto_solana_mainnet_us__Instructions InternalServerError('Query exceeded limit for bytes billed: 30000000000. 123455143936 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000
+05:37:15 FAIL bigquery crypto_solana_mainnet_us__Token Transfers InternalServerError('Query exceeded limit for bytes billed: 30000000000. 265575989248 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000
+05:37:17 bigquery crypto_solana_mainnet_us__Token Transfers +650
+05:37:18 bigquery crypto_solana_mainnet_us__Tokens +363
+05:37:19 bigquery crypto_solana_mainnet_us__Tokens +650
+05:37:22 FAIL bigquery crypto_solana_mainnet_us__Transactions BadRequest('GET https://bigquery.googleapis.com/bigquery/v2/projects/genial-theory-517213-a6/queries/fda234de-d236-4454-b1e5-4867c58465f8?maxResults=0&location=us-central1&prettyPrint=false: Query exc
+05:37:23 FAIL bigquery crypto_solana_mainnet_us__Transactions InternalServerError('Query exceeded limit for bytes billed: 30000000000. 32559333376 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000.
+05:37:30 bigquery +36
