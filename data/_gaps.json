@@ -48,6 +48,13 @@
   "last_seen": "2026-12-12 15:43",
   "source": "bybit"
  },
+ "coinalyze:open-interest-history:SHELLUSDT_PERP.A:1min": {
+  "attempts": 1,
+  "detail": "HTTP 599 no response",
+  "first_seen": "2026-12-17 22:30",
+  "last_seen": "2026-12-17 22:30",
+  "source": "coinalyze"
+ },
  "defillama:overview:derivatives": {
   "attempts": 1,
   "detail": "HTTP 402",
