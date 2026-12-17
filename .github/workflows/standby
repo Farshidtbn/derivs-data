@@ -1,0 +1,77 @@
+# مسیر در ریپوی «حساب دوم» (مثلاً ریپوی عمومی standby در حساب برادر): .github/workflows/standby.yml
+# هر ۳۰ دقیقه: تازگی دادهٔ ۱ دقیقهٔ BTC را در ریپوی اصلی (Farshidtbn/derivs-data) می‌خواند.
+# اگر بیشتر از ۱۲۰ دقیقه کهنه بود، یک لینک fast ۶۰ دقیقه‌ای را روی runner «همین حساب» اجرا می‌کند و داده را به ریپوی اصلی می‌فرستد.
+# Secretها (در همین ریپو): GH_TOKEN (توکن classic با repo+workflow از حساب Farshidtbn) و COINALYZE_API_KEY
+name: standby
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: standby
+  cancel-in-progress: false
+jobs:
+  standby:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - name: checkout main repo
+        uses: actions/checkout@v4
+        with:
+          repository: Farshidtbn/derivs-data
+          token: ${{ secrets.GH_TOKEN }}
+          path: repo
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: install
+        run: pip install -U requests websockets python-socks ccxt
+      - name: freshness
+        id: f
+        working-directory: repo
+        run: |
+          python - <<'PY'
+          import os, time
+          import collector as c
+          last = c._repo_btc_1m_last("Farshidtbn/derivs-data")
+          age = (time.time() * 1000 - last) / 60000 if last else 1e9
+          print("age minutes:", round(age))
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("stale=%s\n" % ("1" if age > 120 else "0"))
+          PY
+      - name: run fast link (only if stale)
+        if: steps.f.outputs.stale == '1'
+        working-directory: repo
+        env:
+          MODE: fast
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          COINALYZE_API_KEY: ${{ secrets.COINALYZE_API_KEY }}
+          COINALYZE_SYMBOLS: auto
+          COINALYZE_AUTO_SUFFIXES: ".A"
+          COINALYZE_FAST_MAX: "6000"
+          COINALYZE_BATCH: auto
+          BULK_GIT_COINS: "BTC,ETH"
+          FAST_LOOP_MINUTES: "60"
+          CHECKPOINT: "1"
+          CHECKPOINT_MINUTES: "15"
+          POLL_ENABLE: "1"
+          WS_COLLECT: "1"
+          SPOT_ENABLE: "0"
+          DERIBIT_HISTORY: "0"
+          PROXY_ALWAYS: "1"
+          HTTP_TRIES: "10"
+          PROXY_TRIES: "30"
+        run: |
+          git config user.name standby-bot
+          git config user.email standby-bot@users.noreply.github.com
+          python collector.py fast
+      - name: final upload and commit
+        if: always() && steps.f.outputs.stale == '1'
+        working-directory: repo
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          CHECKPOINT: "1"
+          MODE: fast
+        run: python -c "import collector; collector.checkpoint()"
