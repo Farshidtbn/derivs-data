@@ -126,5 +126,29 @@
   "start_days": 120,
   "max_gb": 300,
   "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, DAY)) AS t, COUNT(*) AS tx_count, COUNTIF(receipt_status = 0) AS failed_tx, SUM(receipt_gas_used) AS gas_used, AVG(gas_price) AS avg_gas_price_wei, SUM(CAST(value AS FLOAT64)) / 1e18 AS value_native FROM `bigquery-public-data.crypto_ethereum_classic.transactions` WHERE block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), DAY) GROUP BY t ORDER BY t"
+ },
+ {
+  "name": "eth_usdt_transfers",
+  "label": "1h",
+  "step_ms": 3600000,
+  "start_days": 30,
+  "max_gb": 150,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, HOUR)) AS t, COUNT(*) AS n, SUM(SAFE_CAST(value AS NUMERIC)) / 1000000 AS volume, COUNTIF(SAFE_CAST(value AS NUMERIC) >= 1000000 * 1000000) AS large_n, SUM(IF(SAFE_CAST(value AS NUMERIC) >= 1000000 * 1000000, SAFE_CAST(value AS NUMERIC), 0)) / 1000000 AS large_volume FROM `bigquery-public-data.crypto_ethereum.token_transfers` WHERE block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), HOUR) AND token_address = '0xdac17f958d2ee523a2206206994597c13d831ec7' GROUP BY t ORDER BY t"
+ },
+ {
+  "name": "eth_usdc_transfers",
+  "label": "1h",
+  "step_ms": 3600000,
+  "start_days": 30,
+  "max_gb": 150,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, HOUR)) AS t, COUNT(*) AS n, SUM(SAFE_CAST(value AS NUMERIC)) / 1000000 AS volume, COUNTIF(SAFE_CAST(value AS NUMERIC) >= 1000000 * 1000000) AS large_n, SUM(IF(SAFE_CAST(value AS NUMERIC) >= 1000000 * 1000000, SAFE_CAST(value AS NUMERIC), 0)) / 1000000 AS large_volume FROM `bigquery-public-data.crypto_ethereum.token_transfers` WHERE block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), HOUR) AND token_address = '0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48' GROUP BY t ORDER BY t"
+ },
+ {
+  "name": "eth_dai_transfers",
+  "label": "1h",
+  "step_ms": 3600000,
+  "start_days": 30,
+  "max_gb": 150,
+  "sql": "SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, HOUR)) AS t, COUNT(*) AS n, SUM(SAFE_CAST(value AS NUMERIC)) / 1000000000000000000 AS volume, COUNTIF(SAFE_CAST(value AS NUMERIC) >= 1000000 * 1000000000000000000) AS large_n, SUM(IF(SAFE_CAST(value AS NUMERIC) >= 1000000 * 1000000000000000000, SAFE_CAST(value AS NUMERIC), 0)) / 1000000000000000000 AS large_volume FROM `bigquery-public-data.crypto_ethereum.token_transfers` WHERE block_timestamp >= TIMESTAMP_MILLIS(@since) AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), HOUR) AND token_address = '0x6b175474e89094c44da98b954eedeac495271d0f' GROUP BY t ORDER BY t"
  }
 ]
