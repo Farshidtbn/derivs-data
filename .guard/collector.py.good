@@ -2746,8 +2746,8 @@ def deribit_history_loop(t_end):
 
 def poll_loop(t_end):
     """هر ۶۰ ثانیه OI همهٔ SWAPهای OKX؛ هر ۵ دقیقه خلاصهٔ همهٔ آپشن‌های Deribit. (ساختار پاسخ‌ها فقط با ماک تست شده؛ خطاها در لاگ.)"""
-    next_okx = next_der = 0.0
-    cnt = {"okx": 0, "deribit": 0, "errors": 0}
+    next_okx = next_der = next_bc = 0.0
+    cnt = {"okx": 0, "deribit": 0, "blockchair": 0, "errors": 0}
     while time.time() < t_end:
         now = time.time()
         try:
@@ -2757,6 +2757,9 @@ def poll_loop(t_end):
             if now >= next_der:
                 cnt["deribit"] += _poll_deribit()
                 next_der = now // 300 * 300 + 300
+            if now >= next_bc and os.environ.get("BLOCKCHAIR_POLL", "1") == "1":
+                cnt["blockchair"] += blockchair() or 0
+                next_bc = now // 600 * 600 + 600
         except Exception as e:
             cnt["errors"] += 1
             log("poll error:", repr(e)[:120])
@@ -3111,6 +3114,121 @@ def coingecko(_argv=None):
             rows.append(d)
         n_done += 1 if append_rows(base_dir, rows) else 0
     log("coingecko charts updated:", n_done)
+
+
+def _flat_numeric(d, prefix="", out=None, depth=0):
+    out = {} if out is None else out
+    if isinstance(d, dict) and depth < 3:
+        for k, v in d.items():
+            _flat_numeric(v, prefix + str(k) + "_", out, depth + 1)
+    elif isinstance(d, bool):
+        pass
+    elif isinstance(d, (int, float)):
+        out[prefix.rstrip("_")] = float(d)
+    return out
+
+
+def blockchair(_argv=None):
+    """
+    Blockchair stats (API عمومی بدون کلید؛ ~۳۰ درخواست در دقیقه): عکس لحظه‌ای آمار هر زنجیره (بلوک، تراکنش، mempool، کارمزد، سختی، عرضه، قیمت ...)
+    ← blockchair_stats/<زنجیره>/10m  (هر ۱۰ دقیقه یک ردیف؛ تاریخچه از لحظهٔ شروع ساخته می‌شود). ساختار پاسخ با ماک تست شده.
+    """
+    chains = env_list("BLOCKCHAIR_CHAINS", "bitcoin,ethereum,bitcoin-cash,litecoin,bitcoin-sv,dogecoin,dash,groestlcoin,zcash,ecash,ripple,stellar,monero,cardano,tezos,eos,polkadot,solana,tron")
+    t = int(time.time()) // 600 * 600 * 1000
+    n = 0
+    for ch in chains:
+        r = safe_get("https://api.blockchair.com/%s/stats" % ch, {})
+        time.sleep(2.2)
+        if r.status_code != 200:
+            gap_add("blockchair", "blockchair:%s" % ch, "HTTP %s" % r.status_code)
+            continue
+        try:
+            row = _flat_numeric(r.json().get("data", {}))
+            row["t"] = t
+            n += append_rows(os.path.join(DATA_DIR, "blockchair_stats", ch, "10m"), [row])
+            gap_ok("blockchair:%s" % ch)
+        except Exception as e:
+            log("blockchair parse", ch, repr(e)[:80])
+    return n
+
+
+BLOCKCHAIN_INFO_CHARTS = ["total-bitcoins", "market-price", "market-cap", "trade-volume", "avg-block-size", "blocks-size", "n-transactions-per-block",
+                          "median-confirmation-time", "avg-confirmation-time", "difficulty", "hash-rate", "miners-revenue", "transaction-fees", "transaction-fees-usd",
+                          "cost-per-transaction", "cost-per-transaction-percent", "n-unique-addresses", "n-transactions", "n-transactions-total",
+                          "output-volume", "estimated-transaction-volume", "estimated-transaction-volume-usd", "mempool-count", "mempool-growth", "mempool-size",
+                          "utxo-count", "n-payments", "n-orphaned-blocks"]
+
+
+def blockchain_info(_argv=None):
+    """Blockchain.com charts (API عمومی رایگان): ~۲۸ سری بیت‌کوین از آغاز ← blockchain_info/<chart>/1d  (حفره‌ها هم پر می‌شوند)."""
+    for ch in BLOCKCHAIN_INFO_CHARTS:
+        r = safe_get("https://api.blockchain.info/charts/%s" % ch, {"timespan": "all", "sampled": "false", "metadata": "false", "cors": "true", "format": "json"})
+        time.sleep(1.5)
+        if r.status_code != 200:
+            gap_add("blockchain_info", "blockchain_info:%s" % ch, "HTTP %s" % r.status_code)
+            continue
+        try:
+            rows = [{"t": int(p["x"]) * 1000, "v": float(p["y"])} for p in r.json().get("values", []) if p.get("y") is not None]
+            n = merge_rows(os.path.join(DATA_DIR, "blockchain_info", ch, "1d"), rows)
+            gap_ok("blockchain_info:%s" % ch)
+            if n:
+                log("blockchain_info", ch, "+%d" % n)
+        except Exception as e:
+            log("blockchain_info parse", ch, repr(e)[:80])
+
+
+def _repo_btc_1m_last(repo):
+    """آخرین زمان ۱ دقیقه‌ای BTC در ریپوی عمومی (بدون توکن؛ فقط انتهای فایل)."""
+    now = datetime.now(UTC)
+    for back in (0, 1):
+        m = datetime(now.year, now.month, 1, tzinfo=UTC) - timedelta(days=back * 3)
+        url = "https://raw.githubusercontent.com/%s/main/data/coinalyze/ohlcv/BTCUSDT_PERP.A/1min/%s.jsonl" % (repo, m.strftime("%Y-%m"))
+        try:
+            r = requests.get(url, headers=dict(UA, Range="bytes=-4096"), timeout=60)
+            if r.status_code in (200, 206):
+                lines = [x for x in r.text.splitlines() if x.strip().startswith("{")]
+                if lines:
+                    return int(json.loads(lines[-1])["t"])
+        except Exception as e:
+            log("standby read failed:", str(e)[:100])
+    return 0
+
+
+def standby(_argv=None):
+    """
+    حالت «آماده‌باش» برای یک منبع دوم مستقل از صف GitHub (مثلاً Hugging Face Space): هر ۵ دقیقه تازگی دادهٔ ۱ دقیقه‌ای BTC را در ریپو می‌خواند؛
+    اگر بیشتر از STANDBY_STALE_MIN (پیش‌فرض ۱۲۰) دقیقه کهنه بود، خودش یک لینک `fast` به طول STANDBY_LINK_MINUTES (۶۰) اجرا می‌کند
+    (همراه checkpoint که داده را به Release و git می‌فرستد). وقتی زنجیرهٔ GitHub سالم است، کاری نمی‌کند (درخواست مضاعف به Coinalyze نمی‌زند).
+    یک سرور HTTP کوچک روی PORT (۷۸۶۰) هم دارد تا cron-job.org بتواند Space را بیدار نگه دارد.
+    """
+    import http.server
+    repo = os.environ.get("GITHUB_REPOSITORY", "Farshidtbn/derivs-data")
+    stale = float(os.environ.get("STANDBY_STALE_MIN", "120"))
+    link = float(os.environ.get("STANDBY_LINK_MINUTES", "60"))
+
+    class H(http.server.BaseHTTPRequestHandler):
+        def do_GET(self):
+            self.send_response(200)
+            self.end_headers()
+            self.wfile.write(b"standby ok")
+
+        def log_message(self, *a):
+            pass
+    threading.Thread(target=lambda: http.server.ThreadingHTTPServer(("0.0.0.0", int(os.environ.get("PORT", "7860"))), H).serve_forever(), daemon=True).start()
+    while True:
+        last = _repo_btc_1m_last(repo)
+        age = (time.time() * 1000 - last) / 60000 if last else 1e9
+        if age > stale:
+            log("standby: داده %.0f دقیقه کهنه است؛ یک لینک fast اجرا می‌شود" % age)
+            _sh(["git", "pull", "--rebase", "-X", "theirs"], 300)
+            env = dict(os.environ, FAST_LOOP_MINUTES=str(link), CHECKPOINT="1", CHECKPOINT_MINUTES="15", MODE="fast")
+            try:
+                subprocess.run([sys.executable, "collector.py", "fast"], env=env, timeout=int((link + 25) * 60))
+            except Exception as e:
+                log("standby link error:", repr(e)[:120])
+        else:
+            log("standby: داده %.0f دقیقه کهنه (سالم)" % age)
+        time.sleep(300)
 
 
 def unlock_infer(_argv=None):
@@ -4504,7 +4622,7 @@ def run_fast(_argv=None):
 
 def run_daily(_argv=None):
     """روزانه: تایم‌فریم ۱۵ دقیقه تا ۲ ساعت Coinalyze (همهٔ ارزها) + منبع‌های روزانه."""
-    _run_list((coinalyze_mid, vision, fill_gaps_vision, coinmetrics, coingecko, unlock_infer, kote, fred, cryptoquant, defillama, mempool, ccdata,
+    _run_list((coinalyze_mid, vision, fill_gaps_vision, coinmetrics, coingecko, blockchain_info, unlock_infer, kote, fred, cryptoquant, defillama, mempool, ccdata,
                bigquery, snowflake, _web_if_configured, report))
 
 
@@ -4527,7 +4645,7 @@ MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision
          "mempool": mempool, "defillama": defillama, "probe-count": probe_count, "tvdemo": tvdemo,
          "okx": okx, "webhtml": webhtml, "webocr": webocr, "mempool-extra": mempool_extra,
          "bybit": bybit, "snowflake": snowflake, "coinalyze-exchanges": coinalyze_exchanges,
-         "watchdog": watchdog, "coingecko": coingecko, "unlock-infer": unlock_infer, "fill-gaps": fill_gaps_vision, "gate": gate, "spot": spot, "gap-sweep": gap_sweep, "ws-collect": ws_collect, "wsa": run_ws, "wsb": run_ws, "wstest": lambda _a=None: ws_collect(["3"]), "vision-bulk": vision_bulk, "bulk-download": bulk_download,
+         "watchdog": watchdog, "standby": standby, "blockchair": blockchair, "blockchain-info": blockchain_info, "coingecko": coingecko, "unlock-infer": unlock_infer, "fill-gaps": fill_gaps_vision, "gate": gate, "spot": spot, "gap-sweep": gap_sweep, "ws-collect": ws_collect, "wsa": run_ws, "wsb": run_ws, "wstest": lambda _a=None: ws_collect(["3"]), "vision-bulk": vision_bulk, "bulk-download": bulk_download,
          "coinalyze-fast": coinalyze_fast, "coinalyze-mid": coinalyze_mid, "coinalyze-slow": coinalyze_slow,
          "fast": run_fast, "slow": run_slow,
          "daily": run_daily, "all": run_all}
