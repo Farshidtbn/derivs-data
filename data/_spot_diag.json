@@ -4,11 +4,11 @@
   "calls": 0,
   "rows": 0,
   "errors": [
-   "ALABBUSDT 1m: HTTP 400",
-   "ALABBUSDT 3m: HTTP 400",
-   "ALABBUSDT 5m: HTTP 400",
-   "ALABBUSDT 15m: HTTP 400",
-   "ALABBUSDT 30m: HTTP 400"
+   "GMEBUSDT 1m: HTTP 400",
+   "GMEBUSDT 3m: HTTP 400",
+   "GMEBUSDT 5m: HTTP 400",
+   "GMEBUSDT 15m: HTTP 400",
+   "GMEBUSDT 30m: HTTP 400"
   ],
   "errors_n": 12,
   "dead": true
@@ -39,11 +39,11 @@
   "calls": 0,
   "rows": 0,
   "errors": [
-   "RLMRI/USDT 1m: bitget {\"code\":\"40020\",\"msg\":\"Parameter limit error\",\"requestTime\":1797541231740,\"data\":null}",
-   "RLMRI/USDT 3m: bitget {\"code\":\"40020\",\"msg\":\"Parameter limit error\",\"requestTime\":1797541231888,\"data\":null}",
-   "RLMRI/USDT 5m: bitget {\"code\":\"40020\",\"msg\":\"Parameter limit error\",\"requestTime\":1797541232013,\"data\":null}",
-   "RLMRI/USDT 15m: bitget {\"code\":\"40020\",\"msg\":\"Parameter limit error\",\"requestTime\":1797541232156,\"data\":null}",
-   "RLMRI/USDT 30m: bitget {\"code\":\"40020\",\"msg\":\"Parameter 30m error\",\"requestTime\":1797541232307,\"data\":null}"
+   "RIGIC/USDT 1m: bitget {\"code\":\"40020\",\"msg\":\"Parameter limit error\",\"requestTime\":1797547353588,\"data\":null}",
+   "RIGIC/USDT 3m: bitget {\"code\":\"40020\",\"msg\":\"Parameter limit error\",\"requestTime\":1797547353733,\"data\":null}",
+   "RIGIC/USDT 5m: bitget {\"code\":\"40020\",\"msg\":\"Parameter limit error\",\"requestTime\":1797547353910,\"data\":null}",
+   "RIGIC/USDT 15m: bitget {\"code\":\"40020\",\"msg\":\"Parameter limit error\",\"requestTime\":1797547354042,\"data\":null}",
+   "RIGIC/USDT 30m: bitget {\"code\":\"40020\",\"msg\":\"Parameter 30m error\",\"requestTime\":1797547354185,\"data\":null}"
   ],
   "timeframes": [
    "1m",
@@ -99,11 +99,11 @@
   "calls": 0,
   "rows": 0,
   "errors": [
-   "QUID/USD 1m: kraken {\"error\":[\"EGeneral:Invalid arguments\"]}",
-   "QUID/USD 5m: kraken {\"error\":[\"EGeneral:Invalid arguments\"]}",
-   "QUID/USD 15m: kraken {\"error\":[\"EGeneral:Invalid arguments\"]}",
-   "QUID/USD 30m: kraken {\"error\":[\"EGeneral:Invalid arguments\"]}",
-   "QUID/USD 1h: kraken {\"error\":[\"EGeneral:Invalid arguments\"]}"
+   "Q/USD 1m: kraken {\"error\":[\"EGeneral:Invalid arguments\"]}",
+   "Q/USD 5m: kraken {\"error\":[\"EGeneral:Invalid arguments\"]}",
+   "Q/USD 15m: kraken {\"error\":[\"EGeneral:Invalid arguments\"]}",
+   "Q/USD 30m: kraken {\"error\":[\"EGeneral:Invalid arguments\"]}",
+   "Q/USD 1h: kraken {\"error\":[\"EGeneral:Invalid arguments\"]}"
   ],
   "timeframes": [
    "1m",
@@ -120,9 +120,15 @@
  },
  "coinbase": {
   "markets": 900,
-  "calls": 8475,
-  "rows": 397640,
-  "errors": [],
+  "calls": 4558,
+  "rows": 11205,
+  "errors": [
+   "PERP/USD 30m: coinbase {\"error\":\"INTERNAL\",\"error_details\":\"Something went wrong\",\"message\":\"Something went wrong\"",
+   "PERP/USD 2h: coinbase {\"error\":\"INTERNAL\",\"error_details\":\"Something went wrong\",\"message\":\"Something went wrong\"",
+   "PERP/USD 6h: coinbase {\"error\":\"INTERNAL\",\"error_details\":\"Something went wrong\",\"message\":\"Something went wrong\"",
+   "PERP/USDC 30m: coinbase {\"error\":\"INTERNAL\",\"error_details\":\"Something went wrong\",\"message\":\"Something went wrong\"",
+   "PERP/USDC 2h: coinbase {\"error\":\"INTERNAL\",\"error_details\":\"Something went wrong\",\"message\":\"Something went wrong\""
+  ],
   "timeframes": [
    "1m",
    "5m",
@@ -132,18 +138,19 @@
    "2h",
    "6h",
    "1d"
-  ]
+  ],
+  "errors_n": 2653
  },
  "bitstamp": {
   "markets": 252,
   "calls": 0,
   "rows": 0,
   "errors": [
-   "EURCV/USDC 1m: bitstamp GET https://www.bitstamp.net/api/v2/ohlc/eurcvusdc/?step=60&start=-1356058771&end=-13559987",
-   "EURCV/USDC 3m: bitstamp GET https://www.bitstamp.net/api/v2/ohlc/eurcvusdc/?step=180&start=-1356058771&end=-1355878",
-   "EURCV/USDC 5m: bitstamp GET https://www.bitstamp.net/api/v2/ohlc/eurcvusdc/?step=300&start=-1356058771&end=-1355758",
-   "EURCV/USDC 15m: bitstamp GET https://www.bitstamp.net/api/v2/ohlc/eurcvusdc/?step=900&start=-1356058771&end=-1355158",
-   "EURCV/USDC 30m: bitstamp GET https://www.bitstamp.net/api/v2/ohlc/eurcvusdc/?step=1800&start=-1356058771&end=-135425"
+   "PYUSD/USD 1m: bitstamp GET https://www.bitstamp.net/api/v2/ohlc/pyusdusd/?step=60&start=-1356052649&end=-135599265",
+   "PYUSD/USD 3m: bitstamp GET https://www.bitstamp.net/api/v2/ohlc/pyusdusd/?step=180&start=-1356052649&end=-13558726",
+   "PYUSD/USD 5m: bitstamp GET https://www.bitstamp.net/api/v2/ohlc/pyusdusd/?step=300&start=-1356052649&end=-13557526",
+   "PYUSD/USD 15m: bitstamp GET https://www.bitstamp.net/api/v2/ohlc/pyusdusd/?step=900&start=-1356052649&end=-13551526",
+   "PYUSD/USD 30m: bitstamp GET https://www.bitstamp.net/api/v2/ohlc/pyusdusd/?step=1800&start=-1356052649&end=-1354252"
   ],
   "timeframes": [
    "1m",
@@ -167,11 +174,11 @@
   "calls": 0,
   "rows": 0,
   "errors": [
-   "AVNT/USDT 1m: htx {\"ts\":1797541231350,\"status\":\"error\",\"err-code\":\"invalid-parameter\",\"err-msg\":\"invalid from:-135",
-   "AVNT/USDT 5m: htx {\"ts\":1797541231497,\"status\":\"error\",\"err-code\":\"invalid-parameter\",\"err-msg\":\"invalid from:-135",
-   "AVNT/USDT 15m: htx {\"ts\":1797541231634,\"status\":\"error\",\"err-code\":\"invalid-parameter\",\"err-msg\":\"invalid from:-135",
-   "AVNT/USDT 30m: htx {\"ts\":1797541231751,\"status\":\"error\",\"err-code\":\"invalid-parameter\",\"err-msg\":\"invalid from:-135",
-   "AVNT/USDT 1h: htx {\"ts\":1797541231883,\"status\":\"error\",\"err-code\":\"invalid-parameter\",\"err-msg\":\"invalid from:-135"
+   "SKR/USDT 1m: htx {\"ts\":1797547353926,\"status\":\"error\",\"err-code\":\"invalid-parameter\",\"err-msg\":\"invalid from:-135",
+   "SKR/USDT 5m: htx {\"ts\":1797547354087,\"status\":\"error\",\"err-code\":\"invalid-parameter\",\"err-msg\":\"invalid from:-135",
+   "SKR/USDT 15m: htx {\"ts\":1797547354202,\"status\":\"error\",\"err-code\":\"invalid-parameter\",\"err-msg\":\"invalid from:-135",
+   "SKR/USDT 30m: htx {\"ts\":1797547354319,\"status\":\"error\",\"err-code\":\"invalid-parameter\",\"err-msg\":\"invalid from:-135",
+   "SKR/USDT 1h: htx {\"ts\":1797547354667,\"status\":\"error\",\"err-code\":\"invalid-parameter\",\"err-msg\":\"invalid from:-135"
   ],
   "timeframes": [
    "1m",
@@ -192,11 +199,11 @@
   "calls": 13491,
   "rows": 0,
   "errors": [
-   "PAAL/USDT 8h: mexc {\"msg\":\"Invalid interval.\",\"code\":-1121,\"_extend\":null}",
    "MON/USDT 8h: mexc {\"msg\":\"Invalid interval.\",\"code\":-1121,\"_extend\":null}",
    "GFSON/USDT 8h: mexc {\"msg\":\"Invalid interval.\",\"code\":-1121,\"_extend\":null}",
    "ARX/USDC 8h: mexc {\"msg\":\"Invalid interval.\",\"code\":-1121,\"_extend\":null}",
-   "HIMSON/USDT 8h: mexc {\"msg\":\"Invalid interval.\",\"code\":-1121,\"_extend\":null}"
+   "HIMSON/USDT 8h: mexc {\"msg\":\"Invalid interval.\",\"code\":-1121,\"_extend\":null}",
+   "FOREST/USDT 8h: mexc {\"msg\":\"Invalid interval.\",\"code\":-1121,\"_extend\":null}"
   ],
   "timeframes": [
    "1m",
@@ -233,14 +240,14 @@
  },
  "bitfinex": {
   "markets": 196,
-  "calls": 156,
-  "rows": 90389,
+  "calls": 155,
+  "rows": 88804,
   "errors": [
-   "PNK/USD 1m: bitfinex [\"error\", 11010, \"ratelimit: error\"]",
-   "PNK/USD 5m: bitfinex [\"error\", 11010, \"ratelimit: error\"]",
-   "PNK/USD 15m: bitfinex [\"error\", 11010, \"ratelimit: error\"]",
-   "PNK/USD 30m: bitfinex [\"error\", 11010, \"ratelimit: error\"]",
-   "PNK/USD 1h: bitfinex [\"error\", 11010, \"ratelimit: error\"]"
+   "POL/USD 1m: bitfinex [\"error\", 11010, \"ratelimit: error\"]",
+   "POL/USD 5m: bitfinex [\"error\", 11010, \"ratelimit: error\"]",
+   "POL/USD 15m: bitfinex [\"error\", 11010, \"ratelimit: error\"]",
+   "POL/USD 30m: bitfinex [\"error\", 11010, \"ratelimit: error\"]",
+   "POL/USD 1h: bitfinex [\"error\", 11010, \"ratelimit: error\"]"
   ],
   "timeframes": [
    "1m",
@@ -255,12 +262,12 @@
    "1w",
    "1M"
   ],
-  "errors_n": 2098
+  "errors_n": 2088
  },
  "gemini": {
   "markets": 333,
-  "calls": 2601,
-  "rows": 401388,
+  "calls": 2332,
+  "rows": 43824,
   "errors": [
    "GUSD/USD 1m: gemini Candles are empty for given symbol or time_frame",
    "GUSD/USD 5m: gemini Candles are empty for given symbol or time_frame",
@@ -284,11 +291,11 @@
   "calls": 0,
   "rows": 0,
   "errors": [
-   "BCH/UAH 1m: whitebit {\"success\":false,\"message\":{\"end\":[\"End field must be greater then 0.\"],\"start\":[\"Start fie",
-   "BCH/UAH 3m: whitebit {\"success\":false,\"message\":{\"end\":[\"End field must be greater then 0.\"],\"start\":[\"Start fie",
-   "BCH/UAH 5m: whitebit {\"success\":false,\"message\":{\"end\":[\"End field must be greater then 0.\"],\"start\":[\"Start fie",
-   "BCH/UAH 15m: whitebit {\"success\":false,\"message\":{\"end\":[\"End field must be greater then 0.\"],\"start\":[\"Start fie",
-   "BCH/UAH 30m: whitebit {\"success\":false,\"message\":{\"end\":[\"End field must be greater then 0.\"],\"start\":[\"Start fie"
+   "USDT/UAH 1m: whitebit {\"success\":false,\"message\":{\"end\":[\"End field must be greater then 0.\"],\"start\":[\"Start fie",
+   "USDT/UAH 3m: whitebit {\"success\":false,\"message\":{\"end\":[\"End field must be greater then 0.\"],\"start\":[\"Start fie",
+   "USDT/UAH 5m: whitebit {\"success\":false,\"message\":{\"end\":[\"End field must be greater then 0.\"],\"start\":[\"Start fie",
+   "USDT/UAH 15m: whitebit {\"success\":false,\"message\":{\"end\":[\"End field must be greater then 0.\"],\"start\":[\"Start fie",
+   "USDT/UAH 30m: whitebit {\"success\":false,\"message\":{\"end\":[\"End field must be greater then 0.\"],\"start\":[\"Start fie"
   ],
   "timeframes": [
    "1m",
@@ -312,15 +319,9 @@
  },
  "poloniex": {
   "markets": 872,
-  "calls": 11209,
+  "calls": 11336,
   "rows": 0,
-  "errors": [
-   "LANLAN/USDT 4h: poloniex GET https://api.poloniex.com/markets/LANLAN_USDT/candles?interval=HOUR_4&startTime=-1356058",
-   "LANLAN/USDT 1w: poloniex GET https://api.poloniex.com/markets/LANLAN_USDT/candles?interval=WEEK_1&startTime=-1356058",
-   "SOONSOL/USDT 2h: poloniex GET https://api.poloniex.com/markets/SOONSOL_USDT/candles?interval=HOUR_2&startTime=-135605",
-   "SOONSOL/USDT 4h: poloniex GET https://api.poloniex.com/markets/SOONSOL_USDT/candles?interval=HOUR_4&startTime=-135605",
-   "SOONSOL/USDT 12h: poloniex GET https://api.poloniex.com/markets/SOONSOL_USDT/candles?interval=HOUR_12&startTime=-13560"
-  ],
+  "errors": [],
   "timeframes": [
    "1m",
    "5m",
@@ -335,19 +336,18 @@
    "3d",
    "1w",
    "1M"
-  ],
-  "errors_n": 127
+  ]
  },
  "bingx": {
   "markets": 562,
   "calls": 0,
   "rows": 0,
   "errors": [
-   "BELDEX/USDT 1m: bingx {\"code\":100204,\"msg\":\"No K-line data found for BELDEX_USDT with 1min interval.\",\"timestamp\":17",
-   "BELDEX/USDT 3m: bingx {\"code\":100204,\"msg\":\"No K-line data found for BELDEX_USDT with 3min interval.\",\"timestamp\":17",
-   "BELDEX/USDT 5m: bingx {\"code\":100204,\"msg\":\"No K-line data found for BELDEX_USDT with 5min interval.\",\"timestamp\":17",
-   "BELDEX/USDT 15m: bingx {\"code\":100204,\"msg\":\"No K-line data found for BELDEX_USDT with 15min interval.\",\"timestamp\":1",
-   "BELDEX/USDT 30m: bingx {\"code\":100204,\"msg\":\"No K-line data found for BELDEX_USDT with 30min interval.\",\"timestamp\":1"
+   "DEOD/USDT 1m: bingx {\"code\":100204,\"msg\":\"No K-line data found for DEOD_USDT with 1min interval.\",\"timestamp\":1797",
+   "DEOD/USDT 3m: bingx {\"code\":100204,\"msg\":\"No K-line data found for DEOD_USDT with 3min interval.\",\"timestamp\":1797",
+   "DEOD/USDT 5m: bingx {\"code\":100204,\"msg\":\"No K-line data found for DEOD_USDT with 5min interval.\",\"timestamp\":1797",
+   "DEOD/USDT 15m: bingx {\"code\":100204,\"msg\":\"No K-line data found for DEOD_USDT with 15min interval.\",\"timestamp\":179",
+   "DEOD/USDT 30m: bingx {\"code\":100204,\"msg\":\"No K-line data found for DEOD_USDT with 30min interval.\",\"timestamp\":179"
   ],
   "timeframes": [
    "1m",
@@ -370,14 +370,14 @@
  },
  "lbank": {
   "markets": 1324,
-  "calls": 3054,
-  "rows": 3019640,
+  "calls": 3147,
+  "rows": 3086428,
   "errors": [
-   "CRV5S/USDT 1m: lbank GET https://api.lbank.info/v2/kline.do?size=1001&symbol=crv5s_usdt&time=1618353000&type=minute",
-   "CRV5S/USDT 30m: lbank GET https://api.lbank.info/v2/kline.do?size=1001&symbol=crv5s_usdt&time=1655670600&type=minute",
-   "CRV5S/USDT 2h: Internal error",
-   "CRV5S/USDT 6h: Internal error",
-   "CRV5S/USDT 8h: Internal error"
+   "1INCH5L/USDT 1m: lbank GET https://api.lbank.info/v2/kline.do?size=1001&symbol=1inch5l_usdt&time=1622322180&type=minu",
+   "1INCH5L/USDT 5m: lbank GET https://api.lbank.info/v2/kline.do?size=1001&symbol=1inch5l_usdt&time=1630481700&type=minu",
+   "1INCH5L/USDT 2h: Internal error",
+   "1INCH5L/USDT 6h: Internal error",
+   "1INCH5L/USDT 8h: Internal error"
   ],
   "timeframes": [
    "1m",
@@ -393,7 +393,7 @@
    "1d",
    "1w"
   ],
-  "errors_n": 102,
+  "errors_n": 124,
   "stopped_by_deadline": true
  },
  "bitmart": {
@@ -404,5 +404,5 @@
    "fatal: module 'ccxt' has no attribute 'bitmart'"
   ]
  },
- "utc": "2026-12-17 22:40"
+ "utc": "2026-12-18 00:22"
 }
