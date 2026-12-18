@@ -1,600 +1,570 @@
-20:04:05 okx funding CSCO +4
-20:04:06 okx long-short-account-ratio CSOPSAMSUNG2L 5m +358
-20:04:07 okx open-interest-volume CSOPSAMSUNG2L 5m +359
-20:04:08 okx taker-volume CSOPSAMSUNG2L 5m +72
-20:04:08 okx long-short-account-ratio CSOPSAMSUNG2L 1H +30
-20:04:09 okx open-interest-volume CSOPSAMSUNG2L 1H +30
-20:04:10 okx taker-volume CSOPSAMSUNG2L 1H +30
-20:04:10 okx long-short-account-ratio CSOPSAMSUNG2L 1D +2
-20:04:11 okx open-interest-volume CSOPSAMSUNG2L 1D +2
-20:04:12 okx taker-volume CSOPSAMSUNG2L 1D +2
-20:04:12 okx funding CSOPSAMSUNG2L +4
-20:04:14 okx long-short-account-ratio CSOPSKHYNIX2L 5m +358
-20:04:14 okx open-interest-volume CSOPSKHYNIX2L 5m +360
-20:04:15 okx taker-volume CSOPSKHYNIX2L 5m +72
-20:04:16 okx long-short-account-ratio CSOPSKHYNIX2L 1H +30
-20:04:16 okx open-interest-volume CSOPSKHYNIX2L 1H +30
-20:04:17 okx taker-volume CSOPSKHYNIX2L 1H +30
-20:04:18 okx long-short-account-ratio CSOPSKHYNIX2L 1D +2
-20:04:18 okx open-interest-volume CSOPSKHYNIX2L 1D +2
-20:04:19 okx taker-volume CSOPSKHYNIX2L 1D +2
-20:04:20 okx funding CSOPSKHYNIX2L +4
-20:04:20 okx liquidation CSOPSKHYNIX2L +4
-20:04:21 okx long-short-account-ratio CVNA 5m +358
-20:04:22 okx open-interest-volume CVNA 5m +357
-20:04:22 okx taker-volume CVNA 5m +72
-20:04:23 okx long-short-account-ratio CVNA 1H +30
-20:04:24 okx open-interest-volume CVNA 1H +30
-20:04:25 okx taker-volume CVNA 1H +30
-20:04:25 okx long-short-account-ratio CVNA 1D +2
-20:04:26 okx open-interest-volume CVNA 1D +2
-20:04:26 okx taker-volume CVNA 1D +2
-20:04:27 okx funding CVNA +4
-20:04:28 okx long-short-account-ratio CVX 5m +358
-20:04:29 okx open-interest-volume CVX 5m +357
-20:04:30 okx taker-volume CVX 5m +72
-20:04:30 okx long-short-account-ratio CVX 1H +30
-20:04:31 okx open-interest-volume CVX 1H +31
-20:04:32 okx taker-volume CVX 1H +30
-20:04:32 okx long-short-account-ratio CVX 1D +2
-20:04:33 okx open-interest-volume CVX 1D +2
-20:04:34 okx taker-volume CVX 1D +2
-20:04:34 okx funding CVX +8
-20:04:36 okx long-short-account-ratio CXMT 5m +358
-20:04:36 okx open-interest-volume CXMT 5m +356
-20:04:37 okx taker-volume CXMT 5m +72
-20:04:38 okx long-short-account-ratio CXMT 1H +30
-20:04:38 okx open-interest-volume CXMT 1H +29
-20:04:39 okx taker-volume CXMT 1H +29
-20:04:40 okx long-short-account-ratio CXMT 1D +2
-20:04:40 okx open-interest-volume CXMT 1D +2
-20:04:41 okx taker-volume CXMT 1D +2
-20:04:42 okx funding CXMT +4
-20:04:42 okx liquidation CXMT +3
-20:04:43 okx long-short-account-ratio CYPH 5m +358
-20:04:44 okx open-interest-volume CYPH 5m +371
-20:04:44 okx taker-volume CYPH 5m +72
-20:04:45 okx long-short-account-ratio CYPH 1H +30
-20:04:46 okx open-interest-volume CYPH 1H +30
-20:04:47 okx taker-volume CYPH 1H +30
-20:04:47 okx long-short-account-ratio CYPH 1D +2
-20:04:48 okx open-interest-volume CYPH 1D +2
-20:04:49 okx taker-volume CYPH 1D +2
-20:04:49 okx funding CYPH +4
-20:04:50 okx liquidation CYPH +1
-20:04:51 okx long-short-account-ratio DAMD 5m +358
-20:04:51 okx open-interest-volume DAMD 5m +371
-20:04:52 okx taker-volume DAMD 5m +72
-20:04:53 okx long-short-account-ratio DAMD 1H +30
-20:04:53 okx open-interest-volume DAMD 1H +30
-20:04:54 okx taker-volume DAMD 1H +30
-20:04:55 okx long-short-account-ratio DAMD 1D +2
-20:04:55 okx open-interest-volume DAMD 1D +2
-20:04:56 okx taker-volume DAMD 1D +2
-20:04:57 okx funding DAMD +4
-20:04:57 okx liquidation DAMD +12
-20:04:58 okx long-short-account-ratio DASH 5m +358
-20:04:59 okx open-interest-volume DASH 5m +359
-20:05:00 okx taker-volume DASH 5m +72
-20:05:00 okx long-short-account-ratio DASH 1H +30
-20:05:01 okx open-interest-volume DASH 1H +29
-20:05:02 okx taker-volume DASH 1H +29
-20:05:02 okx long-short-account-ratio DASH 1D +2
-20:05:03 okx open-interest-volume DASH 1D +2
-20:05:04 okx taker-volume DASH 1D +2
-20:05:04 okx funding DASH +8
-20:05:05 okx liquidation DASH +15
-20:05:06 okx long-short-account-ratio DATA 5m +358
-20:05:06 okx open-interest-volume DATA 5m +360
-20:05:07 okx taker-volume DATA 5m +72
-20:05:08 okx long-short-account-ratio DATA 1H +30
-20:05:08 okx open-interest-volume DATA 1H +29
-20:05:09 okx taker-volume DATA 1H +30
-20:05:10 okx long-short-account-ratio DATA 1D +2
-20:05:10 okx open-interest-volume DATA 1D +2
-20:05:11 okx taker-volume DATA 1D +2
-20:05:12 okx funding DATA +8
-20:05:12 okx liquidation DATA +7
-20:05:13 okx long-short-account-ratio DDOG 5m +359
-20:05:14 okx open-interest-volume DDOG 5m +359
-20:05:14 okx taker-volume DDOG 5m +72
-20:05:15 okx long-short-account-ratio DDOG 1H +30
-20:05:16 okx open-interest-volume DDOG 1H +30
-20:05:16 okx taker-volume DDOG 1H +30
-20:05:17 okx long-short-account-ratio DDOG 1D +2
-20:05:18 okx open-interest-volume DDOG 1D +2
-20:05:18 okx taker-volume DDOG 1D +2
-20:05:19 okx funding DDOG +4
-20:05:20 okx liquidation DDOG +1
-20:05:20 okx long-short-account-ratio DELL 5m +359
-20:05:21 okx open-interest-volume DELL 5m +359
-20:05:22 okx taker-volume DELL 5m +72
-20:05:22 okx long-short-account-ratio DELL 1H +30
-20:05:23 okx open-interest-volume DELL 1H +30
-20:05:24 okx taker-volume DELL 1H +30
-20:05:24 okx long-short-account-ratio DELL 1D +2
-20:05:25 okx open-interest-volume DELL 1D +2
-20:05:26 okx taker-volume DELL 1D +2
-20:05:26 okx funding DELL +4
-20:05:27 okx liquidation DELL +4
-20:05:28 okx long-short-account-ratio DGAI 5m +358
-20:05:28 okx open-interest-volume DGAI 5m +357
-20:05:29 okx taker-volume DGAI 5m +72
-20:05:30 okx long-short-account-ratio DGAI 1H +30
-20:05:30 okx open-interest-volume DGAI 1H +30
-20:05:31 okx taker-volume DGAI 1H +29
-20:05:32 okx long-short-account-ratio DGAI 1D +2
-20:05:32 okx open-interest-volume DGAI 1D +2
-20:05:33 okx taker-volume DGAI 1D +2
-20:05:34 okx funding DGAI +8
-20:05:34 okx liquidation DGAI +3
-20:05:35 okx long-short-account-ratio DIS 5m +358
-20:05:36 okx open-interest-volume DIS 5m +358
-20:05:36 okx taker-volume DIS 5m +72
-20:05:37 okx long-short-account-ratio DIS 1H +30
-20:05:38 okx open-interest-volume DIS 1H +30
-20:05:38 okx taker-volume DIS 1H +30
-20:05:39 okx long-short-account-ratio DIS 1D +2
-20:05:40 okx open-interest-volume DIS 1D +2
-20:05:40 okx taker-volume DIS 1D +2
-20:05:41 okx funding DIS +4
-20:05:42 okx liquidation DIS +1
-20:05:42 okx long-short-account-ratio DJT 5m +359
-20:05:43 okx open-interest-volume DJT 5m +358
-20:05:44 okx taker-volume DJT 5m +72
-20:05:44 okx long-short-account-ratio DJT 1H +30
-20:05:45 okx open-interest-volume DJT 1H +30
-20:05:46 okx taker-volume DJT 1H +30
-20:05:46 okx long-short-account-ratio DJT 1D +2
-20:05:47 okx open-interest-volume DJT 1D +2
-20:05:48 okx taker-volume DJT 1D +2
-20:05:48 okx funding DJT +4
-20:05:49 okx liquidation DJT +3
-20:05:50 okx long-short-account-ratio DKNG 5m +357
-20:05:50 okx open-interest-volume DKNG 5m +358
-20:05:51 okx taker-volume DKNG 5m +72
-20:05:52 okx long-short-account-ratio DKNG 1H +30
-20:05:53 okx open-interest-volume DKNG 1H +30
-20:05:53 okx taker-volume DKNG 1H +30
-20:05:54 okx long-short-account-ratio DKNG 1D +2
-20:05:55 okx open-interest-volume DKNG 1D +2
-20:05:55 okx taker-volume DKNG 1D +2
-20:05:56 okx funding DKNG +4
-20:05:57 okx long-short-account-ratio DOOD 5m +359
-20:05:58 okx open-interest-volume DOOD 5m +358
-20:05:59 okx taker-volume DOOD 5m +72
-20:05:59 okx long-short-account-ratio DOOD 1H +30
-20:06:00 okx open-interest-volume DOOD 1H +30
-20:06:01 okx taker-volume DOOD 1H +31
-20:06:01 okx long-short-account-ratio DOOD 1D +2
-20:06:02 okx open-interest-volume DOOD 1D +2
-20:06:03 okx taker-volume DOOD 1D +2
-20:06:03 okx funding DOOD +8
-20:06:04 okx liquidation DOOD +1
-20:06:05 okx long-short-account-ratio DOS 5m +359
-20:06:05 okx open-interest-volume DOS 5m +358
-20:06:06 okx taker-volume DOS 5m +72
-20:06:06 okx long-short-account-ratio DOS 1H +30
-20:06:07 okx open-interest-volume DOS 1H +30
-20:06:08 okx taker-volume DOS 1H +30
-20:06:08 okx long-short-account-ratio DOS 1D +2
-20:06:09 okx open-interest-volume DOS 1D +2
-20:06:10 okx taker-volume DOS 1D +2
-20:06:10 okx funding DOS +8
-20:06:12 okx long-short-account-ratio DRAM 5m +359
-20:06:12 okx open-interest-volume DRAM 5m +358
-20:06:13 okx taker-volume DRAM 5m +72
-20:06:14 okx long-short-account-ratio DRAM 1H +30
-20:06:15 okx open-interest-volume DRAM 1H +29
-20:06:15 okx taker-volume DRAM 1H +30
-20:06:16 okx long-short-account-ratio DRAM 1D +2
-20:06:16 okx open-interest-volume DRAM 1D +2
-20:06:17 okx taker-volume DRAM 1D +2
-20:06:18 okx funding DRAM +4
-20:06:18 okx liquidation DRAM +1
-20:06:19 okx long-short-account-ratio DYDX 5m +358
-20:06:20 okx open-interest-volume DYDX 5m +359
-20:06:20 okx taker-volume DYDX 5m +72
-20:06:21 okx long-short-account-ratio DYDX 1H +30
-20:06:22 okx open-interest-volume DYDX 1H +30
-20:06:22 okx taker-volume DYDX 1H +30
-20:06:23 okx long-short-account-ratio DYDX 1D +2
-20:06:24 okx open-interest-volume DYDX 1D +2
-20:06:24 okx taker-volume DYDX 1D +2
-20:06:25 okx funding DYDX +4
-20:06:26 okx liquidation DYDX +3
-20:06:27 okx long-short-account-ratio EDEN 5m +359
-20:06:27 okx open-interest-volume EDEN 5m +358
-20:06:28 okx taker-volume EDEN 5m +72
-20:06:29 okx long-short-account-ratio EDEN 1H +30
-20:06:29 okx open-interest-volume EDEN 1H +29
-20:06:30 okx taker-volume EDEN 1H +30
-20:06:31 okx long-short-account-ratio EDEN 1D +2
-20:06:31 okx open-interest-volume EDEN 1D +2
-20:06:32 okx taker-volume EDEN 1D +2
-20:06:32 okx funding EDEN +12
-20:06:33 okx liquidation EDEN +55
-20:06:34 okx long-short-account-ratio EDGE 5m +359
-20:06:34 okx open-interest-volume EDGE 5m +358
-20:06:35 okx taker-volume EDGE 5m +72
-20:06:36 okx long-short-account-ratio EDGE 1H +30
-20:06:36 okx open-interest-volume EDGE 1H +30
-20:06:37 okx taker-volume EDGE 1H +30
-20:06:38 okx long-short-account-ratio EDGE 1D +2
-20:06:38 okx open-interest-volume EDGE 1D +2
-20:06:39 okx taker-volume EDGE 1D +2
-20:06:40 okx funding EDGE +8
-20:06:40 okx liquidation EDGE +7
-20:06:41 okx long-short-account-ratio EGLD 5m +359
-20:06:42 okx open-interest-volume EGLD 5m +358
-20:06:42 okx taker-volume EGLD 5m +72
-20:06:43 okx long-short-account-ratio EGLD 1H +30
-20:06:44 okx open-interest-volume EGLD 1H +29
-20:06:44 okx taker-volume EGLD 1H +30
-20:06:45 okx long-short-account-ratio EGLD 1D +2
-20:06:46 okx open-interest-volume EGLD 1D +2
-20:06:46 okx taker-volume EGLD 1D +2
-20:06:47 okx funding EGLD +5
-20:06:48 okx liquidation EGLD +74
-20:06:48 okx long-short-account-ratio EIDO 5m +359
-20:06:49 okx open-interest-volume EIDO 5m +359
-20:06:50 okx taker-volume EIDO 5m +72
-20:06:51 okx long-short-account-ratio EIDO 1H +30
-20:06:51 okx open-interest-volume EIDO 1H +30
-20:06:52 okx taker-volume EIDO 1H +29
-20:06:53 okx long-short-account-ratio EIDO 1D +2
-20:06:53 okx open-interest-volume EIDO 1D +2
-20:06:54 okx taker-volume EIDO 1D +2
-20:06:55 okx funding EIDO +4
-20:06:56 okx long-short-account-ratio EIGEN 5m +359
-20:06:57 okx open-interest-volume EIGEN 5m +359
-20:06:57 okx taker-volume EIGEN 5m +72
-20:06:58 okx long-short-account-ratio EIGEN 1H +29
-20:06:59 okx open-interest-volume EIGEN 1H +29
-20:06:59 okx taker-volume EIGEN 1H +30
-20:07:00 okx long-short-account-ratio EIGEN 1D +2
-20:07:01 okx open-interest-volume EIGEN 1D +2
-20:07:01 okx taker-volume EIGEN 1D +2
-20:07:02 okx funding EIGEN +8
-20:07:03 okx liquidation EIGEN +2
-20:07:03 okx long-short-account-ratio ENJ 5m +359
-20:07:04 okx open-interest-volume ENJ 5m +363
-20:07:05 okx taker-volume ENJ 5m +72
-20:07:05 okx long-short-account-ratio ENJ 1H +30
-20:07:06 okx open-interest-volume ENJ 1H +30
-20:07:06 okx taker-volume ENJ 1H +30
-20:07:07 okx long-short-account-ratio ENJ 1D +2
-20:07:08 okx open-interest-volume ENJ 1D +2
-20:07:09 okx taker-volume ENJ 1D +2
-20:07:09 okx funding ENJ +8
-20:07:10 okx long-short-account-ratio ENS 5m +359
-20:07:11 okx open-interest-volume ENS 5m +359
-20:07:12 okx taker-volume ENS 5m +72
-20:07:12 okx long-short-account-ratio ENS 1H +30
-20:07:13 okx open-interest-volume ENS 1H +30
-20:07:14 okx taker-volume ENS 1H +30
-20:07:14 okx long-short-account-ratio ENS 1D +2
-20:07:15 okx open-interest-volume ENS 1D +2
-20:07:16 okx taker-volume ENS 1D +2
-20:07:16 okx funding ENS +4
-20:07:17 okx liquidation ENS +4
-20:07:18 okx long-short-account-ratio ENSO 5m +359
-20:07:19 okx open-interest-volume ENSO 5m +360
-20:07:19 okx taker-volume ENSO 5m +72
-20:07:20 okx long-short-account-ratio ENSO 1H +30
-20:07:21 okx open-interest-volume ENSO 1H +30
-20:07:21 okx taker-volume ENSO 1H +30
-20:07:22 okx long-short-account-ratio ENSO 1D +2
-20:07:23 okx open-interest-volume ENSO 1D +2
-20:07:23 okx taker-volume ENSO 1D +2
-20:07:24 okx funding ENSO +8
-20:07:24 okx liquidation ENSO +2
-20:07:25 okx long-short-account-ratio EQT 5m +359
-20:07:26 okx open-interest-volume EQT 5m +356
-20:07:26 okx taker-volume EQT 5m +71
-20:07:27 okx long-short-account-ratio EQT 1H +30
-20:07:28 okx open-interest-volume EQT 1H +29
-20:07:28 okx taker-volume EQT 1H +27
-20:07:29 okx long-short-account-ratio EQT 1D +2
-20:07:30 okx open-interest-volume EQT 1D +1
-20:07:30 okx taker-volume EQT 1D +2
-20:07:31 okx funding EQT +4
-20:07:32 okx long-short-account-ratio ESP 5m +359
-20:07:33 okx open-interest-volume ESP 5m +361
-20:07:34 okx taker-volume ESP 5m +72
-20:07:35 okx long-short-account-ratio ESP 1H +30
-20:07:35 okx open-interest-volume ESP 1H +30
-20:07:36 okx taker-volume ESP 1H +30
-20:07:37 okx long-short-account-ratio ESP 1D +2
-20:07:37 okx open-interest-volume ESP 1D +2
-20:07:38 okx taker-volume ESP 1D +2
-20:07:39 okx funding ESP +8
-20:07:40 okx long-short-account-ratio ETHFI 5m +358
-20:07:41 okx open-interest-volume ETHFI 5m +359
-20:07:41 okx taker-volume ETHFI 5m +72
-20:07:42 okx long-short-account-ratio ETHFI 1H +30
-20:07:43 okx open-interest-volume ETHFI 1H +29
-20:07:43 okx taker-volume ETHFI 1H +30
-20:07:44 okx long-short-account-ratio ETHFI 1D +2
-20:07:45 okx open-interest-volume ETHFI 1D +2
-20:07:45 okx taker-volume ETHFI 1D +2
-20:07:46 okx funding ETHFI +8
-20:07:47 okx liquidation ETHFI +2
-20:07:47 okx long-short-account-ratio ETHW 5m +358
-20:07:48 okx open-interest-volume ETHW 5m +348
-20:07:49 okx taker-volume ETHW 5m +72
-20:07:49 okx long-short-account-ratio ETHW 1H +30
-20:07:50 okx open-interest-volume ETHW 1H +30
-20:07:51 okx taker-volume ETHW 1H +30
-20:07:51 okx long-short-account-ratio ETHW 1D +2
-20:07:52 okx open-interest-volume ETHW 1D +2
-20:07:53 okx taker-volume ETHW 1D +2
-20:07:53 okx funding ETHW +8
-20:07:54 okx long-short-account-ratio EWJ 5m +358
-20:07:55 okx open-interest-volume EWJ 5m +359
-20:07:56 okx taker-volume EWJ 5m +72
-20:07:57 okx long-short-account-ratio EWJ 1H +30
-20:07:57 okx open-interest-volume EWJ 1H +30
-20:07:58 okx taker-volume EWJ 1H +30
-20:07:59 okx long-short-account-ratio EWJ 1D +2
-20:07:59 okx open-interest-volume EWJ 1D +2
-20:08:00 okx taker-volume EWJ 1D +2
-20:08:01 okx funding EWJ +4
-20:08:02 okx long-short-account-ratio EWT 5m +358
-20:08:03 okx open-interest-volume EWT 5m +359
-20:08:03 okx taker-volume EWT 5m +72
-20:08:04 okx long-short-account-ratio EWT 1H +30
-20:08:05 okx open-interest-volume EWT 1H +30
-20:08:05 okx taker-volume EWT 1H +30
-20:08:06 okx long-short-account-ratio EWT 1D +2
-20:08:07 okx open-interest-volume EWT 1D +2
-20:08:07 okx taker-volume EWT 1D +2
-20:08:08 okx funding EWT +4
-20:08:09 okx long-short-account-ratio EWY 5m +359
-20:08:10 okx open-interest-volume EWY 5m +359
-20:08:11 okx taker-volume EWY 5m +72
-20:08:11 okx long-short-account-ratio EWY 1H +30
-20:08:12 okx open-interest-volume EWY 1H +30
-20:08:13 okx taker-volume EWY 1H +30
-20:08:13 okx long-short-account-ratio EWY 1D +2
-20:08:14 okx open-interest-volume EWY 1D +2
-20:08:15 okx taker-volume EWY 1D +2
-20:08:15 okx funding EWY +4
-20:08:16 okx liquidation EWY +1
-20:08:17 okx long-short-account-ratio EWZ 5m +358
-20:08:17 okx open-interest-volume EWZ 5m +361
-20:08:18 okx taker-volume EWZ 5m +72
-20:08:19 okx long-short-account-ratio EWZ 1H +30
-20:08:19 okx open-interest-volume EWZ 1H +30
-20:08:20 okx taker-volume EWZ 1H +30
-20:08:21 okx long-short-account-ratio EWZ 1D +2
-20:08:21 okx open-interest-volume EWZ 1D +2
-20:08:22 okx taker-volume EWZ 1D +2
-20:08:23 okx funding EWZ +4
-20:08:24 okx long-short-account-ratio EWZS 5m +358
-20:08:25 okx open-interest-volume EWZS 5m +353
-20:08:25 okx taker-volume EWZS 5m +72
-20:08:26 okx long-short-account-ratio EWZS 1H +30
-20:08:27 okx open-interest-volume EWZS 1H +30
-20:08:27 okx taker-volume EWZS 1H +30
-20:08:28 okx long-short-account-ratio EWZS 1D +2
-20:08:29 okx open-interest-volume EWZS 1D +2
-20:08:29 okx taker-volume EWZS 1D +2
-20:08:30 okx funding EWZS +4
-20:08:31 okx long-short-account-ratio F 5m +358
-20:08:32 okx open-interest-volume F 5m +358
-20:08:33 okx taker-volume F 5m +72
-20:08:33 okx long-short-account-ratio F 1H +30
-20:08:34 okx open-interest-volume F 1H +30
-20:08:35 okx taker-volume F 1H +30
-20:08:35 okx long-short-account-ratio F 1D +2
-20:08:36 okx open-interest-volume F 1D +2
-20:08:37 okx taker-volume F 1D +2
-20:08:37 okx funding F +8
-20:08:39 okx long-short-account-ratio FARTCOIN 5m +358
-20:08:39 okx open-interest-volume FARTCOIN 5m +359
-20:08:40 okx taker-volume FARTCOIN 5m +72
-20:08:41 okx long-short-account-ratio FARTCOIN 1H +30
-20:08:41 okx open-interest-volume FARTCOIN 1H +30
-20:08:42 okx taker-volume FARTCOIN 1H +30
-20:08:43 okx long-short-account-ratio FARTCOIN 1D +2
-20:08:43 okx open-interest-volume FARTCOIN 1D +2
-20:08:44 okx taker-volume FARTCOIN 1D +2
-20:08:45 okx funding FARTCOIN +8
-20:08:45 okx liquidation FARTCOIN +36
-20:08:46 okx long-short-account-ratio FLEX 5m +358
-20:08:47 okx open-interest-volume FLEX 5m +358
-20:08:47 okx taker-volume FLEX 5m +72
-20:08:48 okx long-short-account-ratio FLEX 1H +30
-20:08:49 okx open-interest-volume FLEX 1H +30
-20:08:50 okx taker-volume FLEX 1H +30
-20:08:50 okx long-short-account-ratio FLEX 1D +2
-20:08:51 okx open-interest-volume FLEX 1D +2
-20:08:52 okx taker-volume FLEX 1D +2
-20:08:52 okx funding FLEX +4
-20:08:53 okx long-short-account-ratio FLNC 5m +358
-20:08:54 okx open-interest-volume FLNC 5m +359
-20:08:55 okx taker-volume FLNC 5m +72
-20:08:56 okx long-short-account-ratio FLNC 1H +30
-20:08:56 okx open-interest-volume FLNC 1H +30
-20:08:57 okx taker-volume FLNC 1H +30
-20:08:58 okx long-short-account-ratio FLNC 1D +2
-20:08:58 okx open-interest-volume FLNC 1D +2
-20:08:59 okx taker-volume FLNC 1D +2
-20:09:00 okx funding FLNC +4
-20:09:00 okx liquidation FLNC +7
-20:09:01 okx long-short-account-ratio FLOCK 5m +358
-20:09:02 okx open-interest-volume FLOCK 5m +358
-20:09:02 okx taker-volume FLOCK 5m +72
-20:09:03 okx long-short-account-ratio FLOCK 1H +30
-20:09:04 okx open-interest-volume FLOCK 1H +30
-20:09:04 okx taker-volume FLOCK 1H +30
-20:09:05 okx long-short-account-ratio FLOCK 1D +2
-20:09:06 okx open-interest-volume FLOCK 1D +2
-20:09:06 okx taker-volume FLOCK 1D +2
-20:09:07 okx funding FLOCK +8
-20:09:08 okx long-short-account-ratio FLOKI 5m +358
-20:09:09 okx open-interest-volume FLOKI 5m +359
-20:09:10 okx taker-volume FLOKI 5m +72
-20:09:10 okx long-short-account-ratio FLOKI 1H +29
-20:09:11 okx open-interest-volume FLOKI 1H +30
-20:09:12 okx taker-volume FLOKI 1H +30
-20:09:12 okx long-short-account-ratio FLOKI 1D +2
-20:09:13 okx open-interest-volume FLOKI 1D +2
-20:09:14 okx taker-volume FLOKI 1D +2
-20:09:14 okx funding FLOKI +4
-20:09:15 okx liquidation FLOKI +3
-20:09:16 okx long-short-account-ratio FLOW 5m +358
-20:09:16 okx open-interest-volume FLOW 5m +360
-20:09:17 okx taker-volume FLOW 5m +72
-20:09:18 okx long-short-account-ratio FLOW 1H +30
-20:09:18 okx open-interest-volume FLOW 1H +30
-20:09:19 okx taker-volume FLOW 1H +30
-20:09:20 okx long-short-account-ratio FLOW 1D +2
-20:09:20 okx open-interest-volume FLOW 1D +2
-20:09:21 okx taker-volume FLOW 1D +2
-20:09:22 okx funding FLOW +8
-20:09:23 okx long-short-account-ratio FLY 5m +358
-20:09:24 okx open-interest-volume FLY 5m +358
-20:09:24 okx taker-volume FLY 5m +72
-20:09:25 okx long-short-account-ratio FLY 1H +30
-20:09:26 okx open-interest-volume FLY 1H +31
-20:09:26 okx taker-volume FLY 1H +31
-20:09:27 okx long-short-account-ratio FLY 1D +2
-20:09:28 okx open-interest-volume FLY 1D +2
-20:09:28 okx taker-volume FLY 1D +2
-20:09:29 okx funding FLY +4
-20:09:30 okx long-short-account-ratio FOGO 5m +358
-20:09:31 okx open-interest-volume FOGO 5m +358
-20:09:32 okx taker-volume FOGO 5m +72
-20:09:32 okx long-short-account-ratio FOGO 1H +30
-20:09:33 okx open-interest-volume FOGO 1H +30
-20:09:34 okx taker-volume FOGO 1H +30
-20:09:34 okx long-short-account-ratio FOGO 1D +2
-20:09:35 okx open-interest-volume FOGO 1D +2
-20:09:36 okx taker-volume FOGO 1D +2
-20:09:36 okx funding FOGO +8
-20:09:37 okx liquidation FOGO +1
-20:09:38 okx long-short-account-ratio FWDI 5m +358
-20:09:38 okx open-interest-volume FWDI 5m +357
-20:09:39 okx taker-volume FWDI 5m +72
-20:09:40 okx long-short-account-ratio FWDI 1H +30
-20:09:41 okx open-interest-volume FWDI 1H +30
-20:09:41 okx taker-volume FWDI 1H +30
-20:09:42 okx long-short-account-ratio FWDI 1D +2
-20:09:43 okx open-interest-volume FWDI 1D +2
-20:09:43 okx taker-volume FWDI 1D +2
-20:09:44 okx funding FWDI +4
-20:09:45 okx long-short-account-ratio GALA 5m +358
-20:09:46 okx open-interest-volume GALA 5m +359
-20:09:47 okx taker-volume GALA 5m +72
-20:09:47 okx long-short-account-ratio GALA 1H +30
-20:09:48 okx open-interest-volume GALA 1H +30
-20:09:49 okx taker-volume GALA 1H +30
-20:09:49 okx long-short-account-ratio GALA 1D +2
-20:09:50 okx open-interest-volume GALA 1D +2
-20:09:51 okx taker-volume GALA 1D +2
-20:09:51 okx funding GALA +4
-20:09:52 okx liquidation GALA +7
-20:09:52 okx long-short-account-ratio GAS 5m +359
-20:09:53 okx open-interest-volume GAS 5m +358
-20:09:54 okx taker-volume GAS 5m +72
-20:09:54 okx long-short-account-ratio GAS 1H +30
-20:09:55 okx open-interest-volume GAS 1H +30
-20:09:56 okx taker-volume GAS 1H +30
-20:09:56 okx long-short-account-ratio GAS 1D +2
-20:09:57 okx open-interest-volume GAS 1D +2
-20:09:58 okx taker-volume GAS 1D +2
-20:09:58 okx funding GAS +8
-20:10:00 okx long-short-account-ratio GE 5m +358
-20:10:00 okx open-interest-volume GE 5m +365
-20:10:01 okx taker-volume GE 5m +72
-20:10:02 okx long-short-account-ratio GE 1H +30
-20:10:03 okx open-interest-volume GE 1H +30
-20:10:03 okx taker-volume GE 1H +30
-20:10:04 okx long-short-account-ratio GE 1D +2
-20:10:05 okx open-interest-volume GE 1D +2
-20:10:05 okx taker-volume GE 1D +2
-20:10:06 okx funding GE +4
-20:10:07 okx long-short-account-ratio GEV 5m +358
-20:10:08 okx open-interest-volume GEV 5m +358
-20:10:09 okx taker-volume GEV 5m +72
-20:10:09 okx long-short-account-ratio GEV 1H +30
-20:10:10 okx open-interest-volume GEV 1H +30
-20:10:11 okx taker-volume GEV 1H +30
-20:10:11 okx long-short-account-ratio GEV 1D +2
-20:10:12 okx open-interest-volume GEV 1D +2
-20:10:13 okx taker-volume GEV 1D +2
-20:10:13 okx funding GEV +4
-20:10:15 okx long-short-account-ratio GIGADEV 5m +359
-20:10:15 okx open-interest-volume GIGADEV 5m +361
-20:10:16 okx taker-volume GIGADEV 5m +72
-20:10:17 okx long-short-account-ratio GIGADEV 1H +30
-20:10:18 okx open-interest-volume GIGADEV 1H +30
-20:10:18 okx taker-volume GIGADEV 1H +30
-20:10:19 okx long-short-account-ratio GIGADEV 1D +2
-20:10:20 okx open-interest-volume GIGADEV 1D +2
-20:10:20 okx taker-volume GIGADEV 1D +2
-20:10:21 okx funding GIGADEV +4
-20:10:22 okx liquidation GIGADEV +2
-20:10:22 okx long-short-account-ratio GIGGLE 5m +359
-20:10:23 okx open-interest-volume GIGGLE 5m +358
-20:10:24 okx taker-volume GIGGLE 5m +72
-20:10:24 okx long-short-account-ratio GIGGLE 1H +29
-20:10:25 okx open-interest-volume GIGGLE 1H +30
-20:10:26 okx taker-volume GIGGLE 1H +30
-20:10:26 okx long-short-account-ratio GIGGLE 1D +2
-20:10:27 okx open-interest-volume GIGGLE 1D +2
-20:10:28 okx taker-volume GIGGLE 1D +2
-20:10:28 okx funding GIGGLE +8
-20:10:29 okx liquidation GIGGLE +5
-20:10:30 okx long-short-account-ratio GILD 5m +360
-20:10:30 okx open-interest-volume GILD 5m +357
-20:10:31 okx taker-volume GILD 5m +72
-20:10:32 okx long-short-account-ratio GILD 1H +30
-20:10:32 okx open-interest-volume GILD 1H +30
-20:10:33 okx taker-volume GILD 1H +29
-20:10:34 okx long-short-account-ratio GILD 1D +2
-20:10:34 okx open-interest-volume GILD 1D +2
-20:10:35 okx taker-volume GILD 1D +2
-20:10:36 okx funding GILD +4
-20:10:37 okx long-short-account-ratio GLM 5m +359
-20:10:38 okx open-interest-volume GLM 5m +357
-20:10:38 okx taker-volume GLM 5m +72
-20:10:39 okx long-short-account-ratio GLM 1H +30
-20:10:40 okx open-interest-volume GLM 1H +30
-20:10:40 okx taker-volume GLM 1H +29
-20:10:41 okx long-short-account-ratio GLM 1D +2
-20:10:42 okx open-interest-volume GLM 1D +2
-20:10:42 okx taker-volume GLM 1D +2
-20:10:43 okx funding GLM +8
-20:10:44 okx long-short-account-ratio GLW 5m +358
-20:10:45 okx open-interest-volume GLW 5m +358
-20:10:46 okx taker-volume GLW 5m +72
-20:10:46 okx long-short-account-ratio GLW 1H +30
-20:10:47 okx open-interest-volume GLW 1H +30
-20:10:48 okx taker-volume GLW 1H +30
-20:10:48 okx long-short-account-ratio GLW 1D +2
-20:10:49 okx open-interest-volume GLW 1D +2
-20:10:50 okx taker-volume GLW 1D +2
-20:10:50 okx funding GLW +4
-20:10:52 okx long-short-account-ratio GME 5m +372
-20:10:52 okx open-interest-volume GME 5m +371
-20:10:53 okx taker-volume GME 5m +72
-20:10:54 okx long-short-account-ratio GME 1H +31
-20:10:54 okx open-interest-volume GME 1H +31
-20:10:55 okx taker-volume GME 1H +31
-20:10:56 okx long-short-account-ratio GME 1D +2
-20:10:56 okx open-interest-volume GME 1D +2
-20:10:57 okx taker-volume GME 1D +2
-20:10:58 okx funding GME +4
-20:10:59 okx long-short-account-ratio GMT 5m +370
-20:11:00 okx open-interest-volume GMT 5m +371
-20:11:00 okx taker-volume GMT 5m +72
-20:11:01 okx long-short-account-ratio GMT 1H +31
-20:11:02 okx open-interest-volume GMT 1H +32
-20:11:02 okx taker-volume GMT 1H +31
-20:11:03 okx long-short-account-ratio GMT 1D +2
-20:11:04 okx open-interest-volume GMT 1D +2
-20:11:04 okx taker-volume GMT 1D +2
-20:11:05 okx funding GMT +8
+10:59:44 watchdog: 15107 دیتاست پایش شد، 3829 فوری (≥0.35)، 2493 خطرناک (≥0.80)
+10:59:48 watchdog coinalyze ohlcv CCJUSDT_PERP.A 1min u=1.33 +533
+10:59:52 watchdog coinalyze open-interest CCJUSDT_PERP.A 1min u=1.33 +531
+10:59:56 watchdog coinalyze ohlcv IBKRUSDT_PERP.A 1min u=1.31 +642
+11:00:00 watchdog coinalyze open-interest IBKRUSDT_PERP.A 1min u=1.31 +637
+11:00:04 watchdog coinalyze ohlcv ETCUSD_PERP.A 1min u=1.31 +276
+11:00:08 watchdog coinalyze ohlcv HDUSDT_PERP.A 1min u=1.31 +808
+11:00:12 watchdog coinalyze open-interest ETCUSD_PERP.A 1min u=1.31 +275
+11:00:16 watchdog coinalyze open-interest HDUSDT_PERP.A 1min u=1.31 +807
+11:00:20 watchdog coinalyze ohlcv ABBVUSDT_PERP.A 1min u=1.31 +430
+11:00:23 watchdog coinalyze open-interest ABBVUSDT_PERP.A 1min u=1.31 +429
+11:00:27 watchdog coinalyze ohlcv CVNAUSDT_PERP.A 1min u=1.31 +559
+11:00:31 watchdog coinalyze ohlcv EQTUSDT_PERP.A 1min u=1.31 +405
+11:00:35 watchdog coinalyze open-interest CVNAUSDT_PERP.A 1min u=1.31 +557
+11:00:39 watchdog coinalyze open-interest EQTUSDT_PERP.A 1min u=1.31 +403
+11:00:43 watchdog coinalyze ohlcv AMGNUSDT_PERP.A 1min u=1.31 +318
+11:00:47 watchdog coinalyze ohlcv DKNGUSDT_PERP.A 1min u=1.31 +712
+11:00:50 watchdog coinalyze open-interest AMGNUSDT_PERP.A 1min u=1.31 +318
+11:00:54 watchdog coinalyze open-interest DKNGUSDT_PERP.A 1min u=1.31 +706
+11:00:58 watchdog coinalyze ohlcv ACNUSDT_PERP.A 1min u=1.31 +873
+11:01:02 watchdog coinalyze open-interest ACNUSDT_PERP.A 1min u=1.31 +870
+11:01:06 watchdog coinalyze ohlcv GSUSDT_PERP.A 1min u=1.31 +455
+11:01:10 watchdog coinalyze ohlcv KODEX200USDT_PERP.A 1min u=1.31 +308
+11:01:14 watchdog coinalyze open-interest GSUSDT_PERP.A 1min u=1.31 +453
+11:01:18 watchdog coinalyze open-interest KODEX200USDT_PERP.A 1min u=1.31 +307
+11:01:21 watchdog coinalyze ohlcv CRMLUSDT_PERP.A 1min u=1.31 +738
+11:01:25 watchdog coinalyze open-interest CRMLUSDT_PERP.A 1min u=1.31 +731
+11:01:29 watchdog coinalyze ohlcv CEGUSDT_PERP.A 1min u=1.31 +707
+11:01:33 watchdog coinalyze open-interest CEGUSDT_PERP.A 1min u=1.31 +703
+11:01:37 watchdog coinalyze ohlcv AKAMUSDT_PERP.A 1min u=1.31 +441
+11:01:41 watchdog coinalyze ohlcv APLDUSDT_PERP.A 1min u=1.31 +842
+11:01:45 watchdog coinalyze ohlcv GMEUSDT_PERP.A 1min u=1.31 +665
+11:01:49 watchdog coinalyze ohlcv HK0625USDT_PERP.A 1min u=1.31 +268
+11:01:53 watchdog coinalyze open-interest AKAMUSDT_PERP.A 1min u=1.31 +440
+11:01:57 watchdog coinalyze open-interest APLDUSDT_PERP.A 1min u=1.31 +841
+11:02:01 watchdog coinalyze open-interest GMEUSDT_PERP.A 1min u=1.31 +664
+11:02:05 watchdog coinalyze ohlcv ADAUSD_PERP.A 1min u=1.31 +1143
+11:02:09 watchdog coinalyze ohlcv ANETUSDT_PERP.A 1min u=1.31 +576
+11:02:13 watchdog coinalyze ohlcv BACUSDT_PERP.A 1min u=1.31 +740
+11:02:17 watchdog coinalyze ohlcv BXUSDT_PERP.A 1min u=1.31 +517
+11:02:21 watchdog coinalyze ohlcv CSCOUSDT_PERP.A 1min u=1.31 +815
+11:02:25 watchdog coinalyze open-interest ADAUSD_PERP.A 1min u=1.31 +1138
+11:02:29 watchdog coinalyze open-interest ANETUSDT_PERP.A 1min u=1.31 +572
+11:02:33 watchdog coinalyze open-interest BACUSDT_PERP.A 1min u=1.31 +735
+11:02:37 watchdog coinalyze open-interest BXUSDT_PERP.A 1min u=1.31 +516
+11:02:41 watchdog coinalyze open-interest CSCOUSDT_PERP.A 1min u=1.31 +809
+11:02:45 watchdog coinalyze ohlcv ASEUSDT_PERP.A 1min u=1.31 +523
+11:02:49 watchdog coinalyze ohlcv AVAXUSD_PERP.A 1min u=1.31 +573
+11:02:53 watchdog coinalyze ohlcv AXLUSDT_PERP.A 1min u=1.31 +1356
+11:02:57 watchdog coinalyze ohlcv BBXUSDT_PERP.A 1min u=1.31 +1038
+11:03:01 watchdog coinalyze ohlcv BWETUSDT_PERP.A 1min u=1.31 +1159
+11:03:05 watchdog coinalyze ohlcv DISUSDT_PERP.A 1min u=1.31 +701
+11:03:09 watchdog coinalyze ohlcv EBAYUSDT_PERP.A 1min u=1.31 +806
+11:03:13 watchdog coinalyze ohlcv EIDOUSDT_PERP.A 1min u=1.31 +939
+11:03:17 watchdog coinalyze ohlcv ETNUSDT_PERP.A 1min u=1.31 +425
+11:03:21 watchdog coinalyze ohlcv EWZSUSDT_PERP.A 1min u=1.31 +1210
+11:03:25 watchdog coinalyze ohlcv EWZUSDT_PERP.A 1min u=1.31 +1176
+11:03:29 watchdog coinalyze ohlcv FLEXUSDT_PERP.A 1min u=1.31 +1168
+11:03:34 watchdog coinalyze ohlcv GDXUSDT_PERP.A 1min u=1.31 +1471
+11:03:38 watchdog coinalyze ohlcv HPEUSDT_PERP.A 1min u=1.31 +1014
+11:03:42 watchdog coinalyze ohlcv HUTUSDT_PERP.A 1min u=1.31 +1267
+11:03:46 watchdog coinalyze ohlcv IGVUSDT_PERP.A 1min u=1.31 +361
+11:03:50 watchdog coinalyze ohlcv JPMUSDT_PERP.A 1min u=1.31 +1057
+11:03:54 watchdog coinalyze ohlcv KUAISHOUUSDT_PERP.A 1min u=1.31 +1068
+11:03:58 watchdog coinalyze open-interest ASEUSDT_PERP.A 1min u=1.31 +680
+11:04:02 watchdog coinalyze open-interest AVAXUSD_PERP.A 1min u=1.31 +772
+11:04:06 watchdog coinalyze open-interest AXLUSDT_PERP.A 1min u=1.31 +1939
+11:04:11 watchdog coinalyze open-interest BWETUSDT_PERP.A 1min u=1.31 +1572
+11:04:15 watchdog coinalyze open-interest DISUSDT_PERP.A 1min u=1.31 +988
+11:04:19 watchdog coinalyze open-interest EBAYUSDT_PERP.A 1min u=1.31 +999
+11:04:23 watchdog coinalyze open-interest EIDOUSDT_PERP.A 1min u=1.31 +1363
+11:04:27 watchdog coinalyze open-interest ETNUSDT_PERP.A 1min u=1.31 +527
+11:04:31 watchdog coinalyze open-interest EWZSUSDT_PERP.A 1min u=1.31 +1205
+11:04:35 watchdog coinalyze open-interest EWZUSDT_PERP.A 1min u=1.31 +1174
+11:04:39 watchdog coinalyze open-interest FLEXUSDT_PERP.A 1min u=1.31 +1160
+11:04:44 watchdog coinalyze open-interest GDXUSDT_PERP.A 1min u=1.31 +1466
+11:04:48 watchdog coinalyze open-interest HPEUSDT_PERP.A 1min u=1.31 +1009
+11:04:52 watchdog coinalyze open-interest HUTUSDT_PERP.A 1min u=1.31 +1262
+11:04:56 watchdog coinalyze open-interest IGVUSDT_PERP.A 1min u=1.31 +357
+11:05:00 watchdog coinalyze open-interest JPMUSDT_PERP.A 1min u=1.31 +1049
+11:05:04 watchdog coinalyze open-interest KUAISHOUUSDT_PERP.A 1min u=1.31 +1061
+11:05:08 watchdog coinalyze funding-rate 0GUSDT_PERP.A 1min u=1.31 +1958
+11:05:13 watchdog coinalyze funding-rate 1000000MOGUSDT_PERP.A 1min u=1.31 +1958
+11:05:17 watchdog coinalyze funding-rate 1000BONKUSDC_PERP.A 1min u=1.31 +1958
+11:05:21 watchdog coinalyze funding-rate 1000BONKUSDT_PERP.A 1min u=1.31 +1958
+11:05:25 watchdog coinalyze funding-rate 1000CATUSDT_PERP.A 1min u=1.31 +1958
+11:05:29 watchdog coinalyze funding-rate 1000CHEEMSUSDT_PERP.A 1min u=1.31 +1958
+11:05:34 watchdog coinalyze funding-rate 1000LUNCUSDT_PERP.A 1min u=1.31 +1958
+11:05:38 watchdog coinalyze funding-rate 1000PEPEUSDC_PERP.A 1min u=1.31 +1958
+11:05:42 watchdog coinalyze funding-rate 1000PEPEUSDT_PERP.A 1min u=1.31 +1958
+11:05:46 watchdog coinalyze funding-rate 1000RATSUSDT_PERP.A 1min u=1.31 +1958
+11:05:50 watchdog coinalyze funding-rate 1000SATSUSDT_PERP.A 1min u=1.31 +1958
+11:05:55 watchdog coinalyze funding-rate 1000SHIBUSDC_PERP.A 1min u=1.31 +1958
+11:05:59 watchdog coinalyze funding-rate 1000SHIBUSDT_PERP.A 1min u=1.31 +1958
+11:06:03 watchdog coinalyze funding-rate 1000XECUSDT_PERP.A 1min u=1.31 +1958
+11:06:07 watchdog coinalyze funding-rate 1INCHUSDT_PERP.A 1min u=1.31 +1958
+11:06:11 watchdog coinalyze funding-rate 1MBABYDOGEUSDT_PERP.A 1min u=1.31 +1958
+11:06:15 watchdog coinalyze funding-rate 2ZUSDT_PERP.A 1min u=1.31 +1958
+11:06:19 watchdog coinalyze funding-rate 4USDT_PERP.A 1min u=1.31 +1958
+11:06:24 watchdog coinalyze funding-rate AAOIUSDT_PERP.A 1min u=1.31 +1958
+11:06:28 watchdog coinalyze funding-rate AAPLUSDT_PERP.A 1min u=1.31 +1958
+11:06:32 watchdog coinalyze funding-rate AAVEUSDC_PERP.A 1min u=1.31 +1958
+11:06:36 watchdog coinalyze funding-rate AAVEUSDT_PERP.A 1min u=1.31 +1958
+11:06:40 watchdog coinalyze funding-rate ABBVUSDT_PERP.A 1min u=1.31 +1958
+11:06:45 watchdog coinalyze funding-rate ACEUSDT_PERP.A 1min u=1.31 +1958
+11:06:49 watchdog coinalyze funding-rate ACHUSDT_PERP.A 1min u=1.31 +1958
+11:06:53 watchdog coinalyze funding-rate ACNUSDT_PERP.A 1min u=1.31 +1958
+11:06:57 watchdog coinalyze funding-rate ACTUSDT_PERP.A 1min u=1.31 +1958
+11:07:01 watchdog coinalyze funding-rate ACUUSDT_PERP.A 1min u=1.31 +1958
+11:07:05 watchdog coinalyze funding-rate ADAUSDT_PERP.A 1min u=1.31 +1958
+11:07:10 watchdog coinalyze funding-rate APTUSDT_PERP.A 1min u=1.31 +1958
+11:07:14 watchdog coinalyze funding-rate ARBUSDT_PERP.A 1min u=1.31 +1958
+11:07:18 watchdog coinalyze funding-rate ATOMUSDT_PERP.A 1min u=1.31 +1958
+11:07:22 watchdog coinalyze funding-rate AVAXUSDT_PERP.A 1min u=1.31 +1958
+11:07:26 watchdog coinalyze funding-rate BCHUSDT_PERP.A 1min u=1.31 +1958
+11:07:31 watchdog coinalyze funding-rate BNBUSDT_PERP.A 1min u=1.31 +1958
+11:07:35 watchdog coinalyze funding-rate BTCUSDC_PERP.A 1min u=1.31 +1958
+11:07:39 watchdog coinalyze funding-rate BTCUSD_PERP.A 1min u=1.31 +1958
+11:07:43 watchdog coinalyze funding-rate DOGEUSDT_PERP.A 1min u=1.31 +1958
+11:07:48 watchdog coinalyze funding-rate DOTUSDT_PERP.A 1min u=1.31 +1958
+11:07:52 watchdog coinalyze funding-rate ENAUSDT_PERP.A 1min u=1.31 +1958
+11:07:56 watchdog coinalyze funding-rate ETCUSDT_PERP.A 1min u=1.31 +1958
+11:08:00 watchdog coinalyze funding-rate ETHUSDC_PERP.A 1min u=1.31 +1958
+11:08:04 watchdog coinalyze funding-rate ETHUSD_PERP.A 1min u=1.31 +1958
+11:08:08 watchdog coinalyze funding-rate FETUSDT_PERP.A 1min u=1.31 +1958
+11:08:13 watchdog coinalyze funding-rate FILUSDT_PERP.A 1min u=1.31 +1958
+11:08:17 watchdog coinalyze funding-rate HBARUSDT_PERP.A 1min u=1.31 +1958
+11:08:21 watchdog coinalyze funding-rate ICPUSDT_PERP.A 1min u=1.31 +1958
+11:08:25 watchdog coinalyze funding-rate INJUSDT_PERP.A 1min u=1.31 +1958
+11:08:29 watchdog coinalyze funding-rate LINKUSDT_PERP.A 1min u=1.31 +1958
+11:08:34 watchdog coinalyze funding-rate LTCUSDT_PERP.A 1min u=1.31 +1958
+11:08:38 watchdog coinalyze funding-rate NEARUSDT_PERP.A 1min u=1.31 +1958
+11:08:42 watchdog coinalyze funding-rate OPUSDT_PERP.A 1min u=1.31 +1958
+11:08:46 watchdog coinalyze funding-rate RUNEUSDT_PERP.A 1min u=1.31 +1958
+11:08:51 watchdog coinalyze funding-rate SEIUSDT_PERP.A 1min u=1.31 +1958
+11:08:55 watchdog coinalyze funding-rate SOLUSDT_PERP.A 1min u=1.31 +1958
+11:08:59 watchdog coinalyze funding-rate SUIUSDT_PERP.A 1min u=1.31 +1958
+11:09:03 watchdog coinalyze funding-rate TIAUSDT_PERP.A 1min u=1.31 +1958
+11:09:07 watchdog coinalyze funding-rate TRXUSDT_PERP.A 1min u=1.31 +1958
+11:09:11 watchdog coinalyze funding-rate UNIUSDT_PERP.A 1min u=1.31 +1958
+11:09:16 watchdog coinalyze funding-rate WIFUSDT_PERP.A 1min u=1.31 +1958
+11:09:20 watchdog coinalyze funding-rate WLDUSDT_PERP.A 1min u=1.31 +1958
+11:09:24 watchdog coinalyze funding-rate XRPUSDT_PERP.A 1min u=1.31 +1958
+11:09:29 watchdog coinalyze ohlcv 0GUSDT_PERP.A 1min u=1.31 +1957
+11:09:33 watchdog coinalyze ohlcv 1000000MOGUSDT_PERP.A 1min u=1.31 +1957
+11:09:38 watchdog coinalyze ohlcv 1000BONKUSDC_PERP.A 1min u=1.31 +1823
+11:09:42 watchdog coinalyze ohlcv 1000BONKUSDT_PERP.A 1min u=1.31 +1958
+11:09:47 watchdog coinalyze ohlcv 1000CATUSDT_PERP.A 1min u=1.31 +1838
+11:09:51 watchdog coinalyze ohlcv 1000CHEEMSUSDT_PERP.A 1min u=1.31 +1958
+11:09:56 watchdog coinalyze ohlcv 1000LUNCUSDT_PERP.A 1min u=1.31 +1957
+11:10:00 watchdog coinalyze ohlcv 1000PEPEUSDC_PERP.A 1min u=1.31 +1958
+11:10:05 watchdog coinalyze ohlcv 1000PEPEUSDT_PERP.A 1min u=1.31 +1958
+11:10:09 watchdog coinalyze ohlcv 1000RATSUSDT_PERP.A 1min u=1.31 +1860
+11:10:13 watchdog coinalyze ohlcv 1000SATSUSDT_PERP.A 1min u=1.31 +1808
+11:10:18 watchdog coinalyze ohlcv 1000SHIBUSDC_PERP.A 1min u=1.31 +1873
+11:10:22 watchdog coinalyze ohlcv 1000SHIBUSDT_PERP.A 1min u=1.31 +1958
+11:10:27 watchdog coinalyze ohlcv 1000XECUSDT_PERP.A 1min u=1.31 +1950
+11:10:31 watchdog coinalyze ohlcv 1INCHUSDT_PERP.A 1min u=1.31 +1921
+11:10:36 watchdog coinalyze ohlcv 1MBABYDOGEUSDT_PERP.A 1min u=1.31 +1790
+11:10:40 watchdog coinalyze ohlcv 2ZUSDT_PERP.A 1min u=1.31 +1891
+11:10:45 watchdog coinalyze ohlcv 4USDT_PERP.A 1min u=1.31 +1951
+11:10:49 watchdog coinalyze ohlcv AAOIUSDT_PERP.A 1min u=1.31 +1957
+11:10:54 watchdog coinalyze ohlcv AAPLUSDT_PERP.A 1min u=1.31 +1954
+11:10:58 watchdog coinalyze ohlcv AAVEUSDC_PERP.A 1min u=1.31 +1958
+11:11:03 watchdog coinalyze ohlcv AAVEUSDT_PERP.A 1min u=1.31 +1958
+11:11:07 watchdog coinalyze ohlcv ACEUSDT_PERP.A 1min u=1.31 +1958
+11:11:12 watchdog coinalyze ohlcv ACHUSDT_PERP.A 1min u=1.31 +1927
+11:11:16 watchdog coinalyze ohlcv ACTUSDT_PERP.A 1min u=1.31 +1958
+11:11:21 watchdog coinalyze ohlcv ACUUSDT_PERP.A 1min u=1.31 +1852
+11:11:25 watchdog coinalyze ohlcv ADAUSDT_PERP.A 1min u=1.31 +1958
+11:11:30 watchdog coinalyze ohlcv APTUSDT_PERP.A 1min u=1.31 +1958
+11:11:34 watchdog coinalyze ohlcv ARBUSDT_PERP.A 1min u=1.31 +1958
+11:11:39 watchdog coinalyze ohlcv ATOMUSDT_PERP.A 1min u=1.31 +1958
+11:11:43 watchdog coinalyze ohlcv AVAXUSDT_PERP.A 1min u=1.31 +1958
+11:11:47 watchdog coinalyze ohlcv BCHUSDT_PERP.A 1min u=1.31 +1958
+11:11:52 watchdog coinalyze ohlcv BNBUSDT_PERP.A 1min u=1.31 +1958
+11:11:56 watchdog coinalyze ohlcv BTCUSDC_PERP.A 1min u=1.31 +1958
+11:12:01 watchdog coinalyze ohlcv BTCUSDT_PERP.A 1min u=1.31 +1958
+11:12:05 watchdog coinalyze ohlcv BTCUSD_PERP.A 1min u=1.31 +1958
+11:12:10 watchdog coinalyze ohlcv DOGEUSDT_PERP.A 1min u=1.31 +1958
+11:12:15 watchdog coinalyze ohlcv DOTUSDT_PERP.A 1min u=1.31 +1958
+11:12:19 watchdog coinalyze ohlcv ENAUSDT_PERP.A 1min u=1.31 +1958
+11:12:24 watchdog coinalyze ohlcv ETCUSDT_PERP.A 1min u=1.31 +1958
+11:12:28 watchdog coinalyze ohlcv ETHUSDC_PERP.A 1min u=1.31 +1958
+11:12:33 watchdog coinalyze ohlcv ETHUSDT_PERP.A 1min u=1.31 +1958
+11:12:37 watchdog coinalyze ohlcv ETHUSD_PERP.A 1min u=1.31 +1958
+11:12:42 watchdog coinalyze ohlcv FETUSDT_PERP.A 1min u=1.31 +1958
+11:12:46 watchdog coinalyze ohlcv FILUSDT_PERP.A 1min u=1.31 +1958
+11:12:51 watchdog coinalyze ohlcv HBARUSDT_PERP.A 1min u=1.31 +1958
+11:12:55 watchdog coinalyze ohlcv ICPUSDT_PERP.A 1min u=1.31 +1958
+11:13:00 watchdog coinalyze ohlcv INJUSDT_PERP.A 1min u=1.31 +1958
+11:13:04 watchdog coinalyze ohlcv LINKUSDT_PERP.A 1min u=1.31 +1958
+11:13:09 watchdog coinalyze ohlcv LTCUSDT_PERP.A 1min u=1.31 +1958
+11:13:13 watchdog coinalyze ohlcv NEARUSDT_PERP.A 1min u=1.31 +1958
+11:13:18 watchdog coinalyze ohlcv OPUSDT_PERP.A 1min u=1.31 +1958
+11:13:22 watchdog coinalyze ohlcv RUNEUSDT_PERP.A 1min u=1.31 +1958
+11:13:27 watchdog coinalyze ohlcv SEIUSDT_PERP.A 1min u=1.31 +1958
+11:13:31 watchdog coinalyze ohlcv SOLUSDT_PERP.A 1min u=1.31 +1958
+11:13:36 watchdog coinalyze ohlcv SUIUSDT_PERP.A 1min u=1.31 +1958
+11:13:40 watchdog coinalyze ohlcv TIAUSDT_PERP.A 1min u=1.31 +1958
+11:13:45 watchdog coinalyze ohlcv TRXUSDT_PERP.A 1min u=1.31 +1958
+11:13:49 watchdog coinalyze ohlcv UNIUSDT_PERP.A 1min u=1.31 +1958
+11:13:54 watchdog coinalyze ohlcv WIFUSDT_PERP.A 1min u=1.31 +1958
+11:13:58 watchdog coinalyze ohlcv WLDUSDT_PERP.A 1min u=1.31 +1958
+11:14:03 watchdog coinalyze ohlcv XRPUSDT_PERP.A 1min u=1.31 +1958
+11:14:07 watchdog coinalyze open-interest 0GUSDT_PERP.A 1min u=1.31 +1957
+11:14:12 watchdog coinalyze open-interest 1000000MOGUSDT_PERP.A 1min u=1.31 +1957
+11:14:16 watchdog coinalyze open-interest 1000BONKUSDC_PERP.A 1min u=1.31 +1819
+11:14:20 watchdog coinalyze open-interest 1000BONKUSDT_PERP.A 1min u=1.31 +1958
+11:14:25 watchdog coinalyze open-interest 1000CATUSDT_PERP.A 1min u=1.31 +1836
+11:14:29 watchdog coinalyze open-interest 1000CHEEMSUSDT_PERP.A 1min u=1.31 +1958
+11:14:34 watchdog coinalyze open-interest 1000LUNCUSDT_PERP.A 1min u=1.31 +1957
+11:14:38 watchdog coinalyze open-interest 1000PEPEUSDC_PERP.A 1min u=1.31 +1958
+11:14:43 watchdog coinalyze open-interest 1000PEPEUSDT_PERP.A 1min u=1.31 +1958
+11:14:47 watchdog coinalyze open-interest 1000RATSUSDT_PERP.A 1min u=1.31 +1860
+11:14:51 watchdog coinalyze open-interest 1000SATSUSDT_PERP.A 1min u=1.31 +1805
+11:14:56 watchdog coinalyze open-interest 1000SHIBUSDC_PERP.A 1min u=1.31 +1870
+11:15:00 watchdog coinalyze open-interest 1000SHIBUSDT_PERP.A 1min u=1.31 +1958
+11:15:05 watchdog coinalyze open-interest 1000XECUSDT_PERP.A 1min u=1.31 +1948
+11:15:09 watchdog coinalyze open-interest 1INCHUSDT_PERP.A 1min u=1.31 +1920
+11:15:13 watchdog coinalyze open-interest 1MBABYDOGEUSDT_PERP.A 1min u=1.31 +1788
+11:15:18 watchdog coinalyze open-interest 2ZUSDT_PERP.A 1min u=1.31 +1887
+11:15:22 watchdog coinalyze open-interest 4USDT_PERP.A 1min u=1.31 +1950
+11:15:27 watchdog coinalyze open-interest AAOIUSDT_PERP.A 1min u=1.31 +1957
+11:15:31 watchdog coinalyze open-interest AAPLUSDT_PERP.A 1min u=1.31 +1953
+11:15:35 watchdog coinalyze open-interest AAVEUSDC_PERP.A 1min u=1.31 +1958
+11:15:40 watchdog coinalyze open-interest AAVEUSDT_PERP.A 1min u=1.31 +1958
+11:15:44 watchdog coinalyze open-interest ACEUSDT_PERP.A 1min u=1.31 +1958
+11:15:49 watchdog coinalyze open-interest ACHUSDT_PERP.A 1min u=1.31 +1926
+11:15:53 watchdog coinalyze open-interest ACTUSDT_PERP.A 1min u=1.31 +1958
+11:15:57 watchdog coinalyze open-interest ACUUSDT_PERP.A 1min u=1.31 +1849
+11:16:02 watchdog coinalyze open-interest ADAUSDT_PERP.A 1min u=1.31 +1958
+11:16:06 watchdog coinalyze open-interest APTUSDT_PERP.A 1min u=1.31 +1958
+11:16:11 watchdog coinalyze open-interest ARBUSDT_PERP.A 1min u=1.31 +1958
+11:16:15 watchdog coinalyze open-interest ATOMUSDT_PERP.A 1min u=1.31 +1958
+11:16:20 watchdog coinalyze open-interest AVAXUSDT_PERP.A 1min u=1.31 +1958
+11:16:24 watchdog coinalyze open-interest BCHUSDT_PERP.A 1min u=1.31 +1958
+11:16:29 watchdog coinalyze open-interest BNBUSDT_PERP.A 1min u=1.31 +1958
+11:16:33 watchdog coinalyze open-interest BTCUSDC_PERP.A 1min u=1.31 +1958
+11:16:38 watchdog coinalyze open-interest BTCUSDT_PERP.A 1min u=1.31 +1958
+11:16:42 watchdog coinalyze open-interest BTCUSD_PERP.A 1min u=1.31 +1958
+11:16:46 watchdog coinalyze open-interest DOGEUSDT_PERP.A 1min u=1.31 +1958
+11:16:51 watchdog coinalyze open-interest DOTUSDT_PERP.A 1min u=1.31 +1958
+11:16:55 watchdog coinalyze open-interest ENAUSDT_PERP.A 1min u=1.31 +1958
+11:17:00 watchdog coinalyze open-interest ETCUSDT_PERP.A 1min u=1.31 +1958
+11:17:05 watchdog coinalyze open-interest ETHUSDC_PERP.A 1min u=1.31 +1958
+11:17:09 watchdog coinalyze open-interest ETHUSDT_PERP.A 1min u=1.31 +1958
+11:17:13 watchdog coinalyze open-interest ETHUSD_PERP.A 1min u=1.31 +1958
+11:17:18 watchdog coinalyze open-interest FETUSDT_PERP.A 1min u=1.31 +1958
+11:17:22 watchdog coinalyze open-interest FILUSDT_PERP.A 1min u=1.31 +1958
+11:17:27 watchdog coinalyze open-interest HBARUSDT_PERP.A 1min u=1.31 +1958
+11:17:31 watchdog coinalyze open-interest ICPUSDT_PERP.A 1min u=1.31 +1958
+11:17:36 watchdog coinalyze open-interest INJUSDT_PERP.A 1min u=1.31 +1958
+11:17:40 watchdog coinalyze open-interest LINKUSDT_PERP.A 1min u=1.31 +1958
+11:17:45 watchdog coinalyze open-interest LTCUSDT_PERP.A 1min u=1.31 +1958
+11:17:49 watchdog coinalyze open-interest NEARUSDT_PERP.A 1min u=1.31 +1958
+11:17:54 watchdog coinalyze open-interest OPUSDT_PERP.A 1min u=1.31 +1958
+11:17:58 watchdog coinalyze open-interest RUNEUSDT_PERP.A 1min u=1.31 +1957
+11:18:03 watchdog coinalyze open-interest SEIUSDT_PERP.A 1min u=1.31 +1958
+11:18:07 watchdog coinalyze open-interest SOLUSDT_PERP.A 1min u=1.31 +1958
+11:18:12 watchdog coinalyze open-interest SUIUSDT_PERP.A 1min u=1.31 +1958
+11:18:16 watchdog coinalyze open-interest TIAUSDT_PERP.A 1min u=1.31 +1958
+11:18:21 watchdog coinalyze open-interest TRXUSDT_PERP.A 1min u=1.31 +1958
+11:18:25 watchdog coinalyze open-interest UNIUSDT_PERP.A 1min u=1.31 +1958
+11:18:29 watchdog coinalyze open-interest WIFUSDT_PERP.A 1min u=1.31 +1958
+11:18:34 watchdog coinalyze open-interest WLDUSDT_PERP.A 1min u=1.31 +1958
+11:18:38 watchdog coinalyze open-interest XRPUSDT_PERP.A 1min u=1.31 +1958
+11:18:42 watchdog coinalyze predicted-funding-rate 0GUSDT_PERP.A 1min u=1.31 +1958
+11:18:47 watchdog coinalyze predicted-funding-rate 1000000MOGUSDT_PERP.A 1min u=1.31 +1958
+11:18:51 watchdog coinalyze predicted-funding-rate 1000BONKUSDC_PERP.A 1min u=1.31 +1958
+11:18:55 watchdog coinalyze predicted-funding-rate 1000BONKUSDT_PERP.A 1min u=1.31 +1958
+11:18:59 watchdog coinalyze predicted-funding-rate 1000CATUSDT_PERP.A 1min u=1.31 +1958
+11:19:03 watchdog coinalyze predicted-funding-rate 1000CHEEMSUSDT_PERP.A 1min u=1.31 +1958
+11:19:07 watchdog coinalyze predicted-funding-rate 1000LUNCUSDT_PERP.A 1min u=1.31 +1958
+11:19:12 watchdog coinalyze predicted-funding-rate 1000PEPEUSDC_PERP.A 1min u=1.31 +1958
+11:19:16 watchdog coinalyze predicted-funding-rate 1000PEPEUSDT_PERP.A 1min u=1.31 +1958
+11:19:20 watchdog coinalyze predicted-funding-rate 1000RATSUSDT_PERP.A 1min u=1.31 +1958
+11:19:24 watchdog coinalyze predicted-funding-rate 1000SATSUSDT_PERP.A 1min u=1.31 +1958
+11:19:28 watchdog coinalyze predicted-funding-rate 1000SHIBUSDC_PERP.A 1min u=1.31 +1958
+11:19:32 watchdog coinalyze predicted-funding-rate 1000SHIBUSDT_PERP.A 1min u=1.31 +1958
+11:19:36 watchdog coinalyze predicted-funding-rate 1000XECUSDT_PERP.A 1min u=1.31 +1958
+11:19:41 watchdog coinalyze predicted-funding-rate 1INCHUSDT_PERP.A 1min u=1.31 +1958
+11:19:45 watchdog coinalyze predicted-funding-rate 1MBABYDOGEUSDT_PERP.A 1min u=1.31 +1958
+11:19:49 watchdog coinalyze predicted-funding-rate 2ZUSDT_PERP.A 1min u=1.31 +1958
+11:19:53 watchdog coinalyze predicted-funding-rate 4USDT_PERP.A 1min u=1.31 +1958
+11:19:57 watchdog coinalyze predicted-funding-rate AAOIUSDT_PERP.A 1min u=1.31 +1958
+11:20:01 watchdog coinalyze predicted-funding-rate AAPLUSDT_PERP.A 1min u=1.31 +1958
+11:20:06 watchdog coinalyze predicted-funding-rate AAVEUSDC_PERP.A 1min u=1.31 +1958
+11:20:10 watchdog coinalyze predicted-funding-rate AAVEUSDT_PERP.A 1min u=1.31 +1958
+11:20:14 watchdog coinalyze predicted-funding-rate ABBVUSDT_PERP.A 1min u=1.31 +1958
+11:20:18 watchdog coinalyze predicted-funding-rate ACEUSDT_PERP.A 1min u=1.31 +1958
+11:20:22 watchdog coinalyze predicted-funding-rate ACHUSDT_PERP.A 1min u=1.31 +1958
+11:20:27 watchdog coinalyze predicted-funding-rate ACNUSDT_PERP.A 1min u=1.31 +1958
+11:20:31 watchdog coinalyze predicted-funding-rate ACTUSDT_PERP.A 1min u=1.31 +1958
+11:20:35 watchdog coinalyze predicted-funding-rate ACUUSDT_PERP.A 1min u=1.31 +1958
+11:20:39 watchdog coinalyze predicted-funding-rate ADAUSDT_PERP.A 1min u=1.31 +1958
+11:20:43 watchdog coinalyze predicted-funding-rate APTUSDT_PERP.A 1min u=1.31 +1958
+11:20:47 watchdog coinalyze predicted-funding-rate ARBUSDT_PERP.A 1min u=1.31 +1958
+11:20:51 watchdog coinalyze predicted-funding-rate ATOMUSDT_PERP.A 1min u=1.31 +1958
+11:20:56 watchdog coinalyze predicted-funding-rate AVAXUSDT_PERP.A 1min u=1.31 +1958
+11:21:00 watchdog coinalyze predicted-funding-rate BCHUSDT_PERP.A 1min u=1.31 +1958
+11:21:04 watchdog coinalyze predicted-funding-rate BNBUSDT_PERP.A 1min u=1.31 +1958
+11:21:08 watchdog coinalyze predicted-funding-rate BTCUSDC_PERP.A 1min u=1.31 +1958
+11:21:13 watchdog coinalyze predicted-funding-rate BTCUSDT_PERP.A 1min u=1.31 +1958
+11:21:17 watchdog coinalyze predicted-funding-rate BTCUSD_PERP.A 1min u=1.31 +1958
+11:21:21 watchdog coinalyze predicted-funding-rate DOGEUSDT_PERP.A 1min u=1.31 +1958
+11:21:25 watchdog coinalyze predicted-funding-rate DOTUSDT_PERP.A 1min u=1.31 +1958
+11:21:30 watchdog coinalyze predicted-funding-rate ENAUSDT_PERP.A 1min u=1.31 +1958
+11:21:34 watchdog coinalyze predicted-funding-rate ETCUSDT_PERP.A 1min u=1.31 +1958
+11:21:38 watchdog coinalyze predicted-funding-rate ETHUSDC_PERP.A 1min u=1.31 +1958
+11:21:42 watchdog coinalyze predicted-funding-rate ETHUSDT_PERP.A 1min u=1.31 +1958
+11:21:46 watchdog coinalyze predicted-funding-rate ETHUSD_PERP.A 1min u=1.31 +1958
+11:21:51 watchdog coinalyze predicted-funding-rate FETUSDT_PERP.A 1min u=1.31 +1958
+11:21:55 watchdog coinalyze predicted-funding-rate FILUSDT_PERP.A 1min u=1.31 +1958
+11:21:59 watchdog coinalyze predicted-funding-rate HBARUSDT_PERP.A 1min u=1.31 +1958
+11:22:03 watchdog coinalyze predicted-funding-rate ICPUSDT_PERP.A 1min u=1.31 +1958
+11:22:08 watchdog coinalyze predicted-funding-rate INJUSDT_PERP.A 1min u=1.31 +1958
+11:22:12 watchdog coinalyze predicted-funding-rate LINKUSDT_PERP.A 1min u=1.31 +1958
+11:22:16 watchdog coinalyze predicted-funding-rate LTCUSDT_PERP.A 1min u=1.31 +1958
+11:22:20 watchdog coinalyze predicted-funding-rate NEARUSDT_PERP.A 1min u=1.31 +1958
+11:22:24 watchdog coinalyze predicted-funding-rate OPUSDT_PERP.A 1min u=1.31 +1958
+11:22:29 watchdog coinalyze predicted-funding-rate RUNEUSDT_PERP.A 1min u=1.31 +1958
+11:22:33 watchdog coinalyze predicted-funding-rate SEIUSDT_PERP.A 1min u=1.31 +1958
+11:22:37 watchdog coinalyze predicted-funding-rate SOLUSDT_PERP.A 1min u=1.31 +1958
+11:22:41 watchdog coinalyze predicted-funding-rate SUIUSDT_PERP.A 1min u=1.31 +1958
+11:22:45 watchdog coinalyze predicted-funding-rate TIAUSDT_PERP.A 1min u=1.31 +1958
+11:22:49 watchdog coinalyze predicted-funding-rate TRXUSDT_PERP.A 1min u=1.31 +1958
+11:22:53 watchdog coinalyze predicted-funding-rate UNIUSDT_PERP.A 1min u=1.31 +1958
+11:22:58 watchdog coinalyze predicted-funding-rate WIFUSDT_PERP.A 1min u=1.31 +1958
+11:23:02 watchdog coinalyze predicted-funding-rate WLDUSDT_PERP.A 1min u=1.31 +1958
+11:23:06 watchdog coinalyze predicted-funding-rate XRPUSDT_PERP.A 1min u=1.31 +1958
+11:23:10 watchdog coinalyze funding-rate AAVEUSD_PERP.A 1min u=1.31 +1958
+11:23:14 watchdog coinalyze funding-rate ADAUSDC_PERP.A 1min u=1.31 +1958
+11:23:19 watchdog coinalyze funding-rate ADAUSD_PERP.A 1min u=1.31 +1958
+11:23:23 watchdog coinalyze funding-rate ADBEUSDT_PERP.A 1min u=1.31 +1958
+11:23:27 watchdog coinalyze funding-rate AEROUSDT_PERP.A 1min u=1.31 +1958
+11:23:31 watchdog coinalyze funding-rate AEVOUSDT_PERP.A 1min u=1.31 +1958
+11:23:35 watchdog coinalyze funding-rate AGLDUSDT_PERP.A 1min u=1.31 +1958
+11:23:39 watchdog coinalyze funding-rate AGPUUSDT_PERP.A 1min u=1.31 +1958
+11:23:44 watchdog coinalyze funding-rate AGTUSDT_PERP.A 1min u=1.31 +1958
+11:23:48 watchdog coinalyze funding-rate AIAUSDT_PERP.A 1min u=1.31 +1958
+11:23:52 watchdog coinalyze funding-rate AIGENSYNUSDT_PERP.A 1min u=1.31 +1958
+11:23:56 watchdog coinalyze funding-rate AINUSDT_PERP.A 1min u=1.31 +1958
+11:24:00 watchdog coinalyze funding-rate AIOTUSDT_PERP.A 1min u=1.31 +1958
+11:24:04 watchdog coinalyze funding-rate AIOUSDT_PERP.A 1min u=1.31 +1958
+11:24:09 watchdog coinalyze funding-rate AIXBTUSDT_PERP.A 1min u=1.31 +1958
+11:24:13 watchdog coinalyze funding-rate AKAMUSDT_PERP.A 1min u=1.31 +1958
+11:24:17 watchdog coinalyze funding-rate AKEUSDT_PERP.A 1min u=1.31 +1958
+11:24:21 watchdog coinalyze funding-rate AKTUSDT_PERP.A 1min u=1.31 +1958
+11:24:25 watchdog coinalyze funding-rate ALABUSDT_PERP.A 1min u=1.31 +1958
+11:24:29 watchdog coinalyze funding-rate ALCHUSDT_PERP.A 1min u=1.31 +1958
+11:24:34 watchdog coinalyze funding-rate ALGOUSDT_PERP.A 1min u=1.31 +1958
+11:24:38 watchdog coinalyze funding-rate ALICEUSDT_PERP.A 1min u=1.31 +1958
+11:24:42 watchdog coinalyze funding-rate ALLOUSDT_PERP.A 1min u=1.31 +1958
+11:24:46 watchdog coinalyze funding-rate ALLUSDT_PERP.A 1min u=1.31 +1958
+11:24:50 watchdog coinalyze funding-rate ALPINEUSDT_PERP.A 1min u=1.31 +1958
+11:24:55 watchdog coinalyze funding-rate ALTUSDT_PERP.A 1min u=1.31 +1958
+11:24:59 watchdog coinalyze funding-rate AMATUSDT_PERP.A 1min u=1.31 +1958
+11:25:03 watchdog coinalyze funding-rate AMCUSDT_PERP.A 1min u=1.31 +1958
+11:25:07 watchdog coinalyze funding-rate AMDLUSDT_PERP.A 1min u=1.31 +1958
+11:25:11 watchdog coinalyze funding-rate AMDUSDT_PERP.A 1min u=1.31 +1958
+11:25:15 watchdog coinalyze funding-rate AMGNUSDT_PERP.A 1min u=1.31 +1958
+11:25:20 watchdog coinalyze funding-rate AMZNUSDT_PERP.A 1min u=1.31 +1958
+11:25:24 watchdog coinalyze funding-rate ANDDUSDT_PERP.A 1min u=1.31 +1958
+11:25:28 watchdog coinalyze funding-rate ANETUSDT_PERP.A 1min u=1.31 +1958
+11:25:32 watchdog coinalyze funding-rate ANIMEUSDT_PERP.A 1min u=1.31 +1958
+11:25:36 watchdog coinalyze funding-rate ANKRUSDT_PERP.A 1min u=1.31 +1958
+11:25:40 watchdog coinalyze funding-rate ANTUSDT_PERP.A 1min u=1.31 +1958
+11:25:45 watchdog coinalyze funding-rate ANUUUSDT_PERP.A 1min u=1.31 +1958
+11:25:49 watchdog coinalyze funding-rate APEUSDT_PERP.A 1min u=1.31 +1958
+11:25:53 watchdog coinalyze funding-rate API3USDT_PERP.A 1min u=1.31 +1958
+11:25:57 watchdog coinalyze funding-rate APLDUSDT_PERP.A 1min u=1.31 +1958
+11:26:02 watchdog coinalyze funding-rate APPUSDT_PERP.A 1min u=1.31 +1958
+11:26:06 watchdog coinalyze funding-rate APRUSDT_PERP.A 1min u=1.31 +1958
+11:26:10 watchdog coinalyze funding-rate ARBUSDC_PERP.A 1min u=1.31 +1958
+11:26:14 watchdog coinalyze funding-rate ARCUSDT_PERP.A 1min u=1.31 +1958
+11:26:18 watchdog coinalyze funding-rate ARIAUSDT_PERP.A 1min u=1.31 +1958
+11:26:23 watchdog coinalyze funding-rate ARKMUSDT_PERP.A 1min u=1.31 +1958
+11:26:27 watchdog coinalyze funding-rate ARKUSDT_PERP.A 1min u=1.31 +1958
+11:26:31 watchdog coinalyze funding-rate ARMUSDT_PERP.A 1min u=1.31 +1958
+11:26:35 watchdog coinalyze funding-rate ARPAUSDT_PERP.A 1min u=1.31 +1958
+11:26:39 watchdog coinalyze funding-rate ARTYUSDT_PERP.A 1min u=1.31 +1958
+11:26:44 watchdog coinalyze funding-rate ARUSDT_PERP.A 1min u=1.31 +1958
+11:26:48 watchdog coinalyze funding-rate ARXUSDT_PERP.A 1min u=1.31 +1958
+11:26:52 watchdog coinalyze funding-rate ASEUSDT_PERP.A 1min u=1.31 +1958
+11:26:56 watchdog coinalyze funding-rate ASMLUSDT_PERP.A 1min u=1.31 +1958
+11:27:00 watchdog coinalyze funding-rate ASRUSDT_PERP.A 1min u=1.31 +1958
+11:27:04 watchdog coinalyze funding-rate ASTERUSDT_PERP.A 1min u=1.31 +1958
+11:27:09 watchdog coinalyze funding-rate ASTRUSDT_PERP.A 1min u=1.31 +1958
+11:27:13 watchdog coinalyze funding-rate ASTSUSDT_PERP.A 1min u=1.31 +1958
+11:27:17 watchdog coinalyze funding-rate ATHUSDT_PERP.A 1min u=1.31 +1958
+11:27:21 watchdog coinalyze funding-rate ATUSDT_PERP.A 1min u=1.31 +1958
+11:27:25 watchdog coinalyze funding-rate AUCTIONUSDT_PERP.A 1min u=1.31 +1958
+11:27:29 watchdog coinalyze funding-rate AUSDT_PERP.A 1min u=1.31 +1958
+11:27:33 watchdog coinalyze funding-rate AVAAIUSDT_PERP.A 1min u=1.31 +1958
+11:27:38 watchdog coinalyze funding-rate AVAUSDT_PERP.A 1min u=1.31 +1958
+11:27:42 watchdog coinalyze funding-rate AVAXUSDC_PERP.A 1min u=1.31 +1958
+11:27:46 watchdog coinalyze funding-rate AVAXUSD_PERP.A 1min u=1.31 +1958
+11:27:50 watchdog coinalyze funding-rate AVGOUSDT_PERP.A 1min u=1.31 +1958
+11:27:54 watchdog coinalyze funding-rate AVNTUSDT_PERP.A 1min u=1.31 +1958
+11:27:59 watchdog coinalyze funding-rate AWEUSDT_PERP.A 1min u=1.31 +1958
+11:28:03 watchdog coinalyze funding-rate AXLUSDT_PERP.A 1min u=1.31 +1958
+11:28:07 watchdog coinalyze funding-rate AXSUSDT_PERP.A 1min u=1.31 +1958
+11:28:11 watchdog coinalyze funding-rate AXTIUSDT_PERP.A 1min u=1.31 +1958
+11:28:15 watchdog coinalyze funding-rate AZTECUSDT_PERP.A 1min u=1.31 +1958
+11:28:19 watchdog coinalyze funding-rate B2USDT_PERP.A 1min u=1.31 +1958
+11:28:24 watchdog coinalyze funding-rate BABAUSDT_PERP.A 1min u=1.31 +1958
+11:28:28 watchdog coinalyze funding-rate BABYUSDT_PERP.A 1min u=1.31 +1958
+11:28:32 watchdog coinalyze funding-rate BACUSDT_PERP.A 1min u=1.31 +1958
+11:28:36 watchdog coinalyze funding-rate BANANAS31USDT_PERP.A 1min u=1.31 +1958
+11:28:40 watchdog coinalyze funding-rate BANANAUSDT_PERP.A 1min u=1.31 +1958
+11:28:44 watchdog coinalyze funding-rate BANDUSDT_PERP.A 1min u=1.31 +1958
+11:28:49 watchdog coinalyze funding-rate BANKUSDT_PERP.A 1min u=1.31 +1958
+11:28:53 watchdog coinalyze funding-rate BANUSDT_PERP.A 1min u=1.31 +1958
+11:28:57 watchdog coinalyze funding-rate BARDUSDT_PERP.A 1min u=1.31 +1958
+11:29:01 watchdog coinalyze funding-rate BASEDUSDT_PERP.A 1min u=1.31 +1958
+11:29:05 watchdog coinalyze funding-rate BASUSDT_PERP.A 1min u=1.31 +1958
+11:29:09 watchdog coinalyze funding-rate BATUSDT_PERP.A 1min u=1.31 +1958
+11:29:14 watchdog coinalyze funding-rate BBUSDT_PERP.A 1min u=1.31 +1958
+11:29:18 watchdog coinalyze funding-rate BBXUSDT_PERP.A 1min u=1.31 +1958
+11:29:22 watchdog coinalyze funding-rate BCHUSDC_PERP.A 1min u=1.31 +1958
+11:29:26 watchdog coinalyze funding-rate BCHUSD_PERP.A 1min u=1.31 +1958
+11:29:31 watchdog coinalyze funding-rate BEAMXUSDT_PERP.A 1min u=1.31 +1958
+11:29:35 watchdog coinalyze funding-rate BEATUSDT_PERP.A 1min u=1.31 +1958
+11:29:39 watchdog coinalyze funding-rate BELUSDT_PERP.A 1min u=1.31 +1958
+11:29:43 watchdog coinalyze funding-rate BERAUSDT_PERP.A 1min u=1.31 +1958
+11:29:47 watchdog coinalyze funding-rate BEUSDT_PERP.A 1min u=1.31 +1958
+11:29:52 watchdog coinalyze funding-rate BICOUSDT_PERP.A 1min u=1.31 +1958
+11:29:56 watchdog coinalyze funding-rate BIGTIMEUSDT_PERP.A 1min u=1.31 +1958
+11:30:00 watchdog coinalyze funding-rate BILLUSDT_PERP.A 1min u=1.31 +1958
+11:30:04 watchdog coinalyze funding-rate BIOUSDC_PERP.A 1min u=1.31 +1958
+11:30:08 watchdog coinalyze funding-rate BIOUSDT_PERP.A 1min u=1.31 +1958
+11:30:13 watchdog coinalyze funding-rate BIRBUSDT_PERP.A 1min u=1.31 +1958
+11:30:17 watchdog coinalyze funding-rate BITOUSDT_PERP.A 1min u=1.31 +1958
+11:30:21 watchdog coinalyze funding-rate BLESSUSDT_PERP.A 1min u=1.31 +1958
+11:30:25 watchdog coinalyze funding-rate BLUAIUSDT_PERP.A 1min u=1.31 +1958
+11:30:29 watchdog coinalyze funding-rate BLURUSDT_PERP.A 1min u=1.31 +1958
+11:30:33 watchdog coinalyze funding-rate BMNRUSDT_PERP.A 1min u=1.31 +1958
+11:30:37 watchdog coinalyze funding-rate BMTUSDT_PERP.A 1min u=1.31 +1958
+11:30:42 watchdog coinalyze funding-rate BNBUSDC_PERP.A 1min u=1.31 +1958
+11:30:46 watchdog coinalyze funding-rate BNBUSD_PERP.A 1min u=1.31 +1958
+11:30:50 watchdog coinalyze funding-rate BNCUSDT_PERP.A 1min u=1.31 +1958
+11:30:54 watchdog coinalyze funding-rate BNTUSDT_PERP.A 1min u=1.31 +1958
+11:30:58 watchdog coinalyze funding-rate BOMEUSDC_PERP.A 1min u=1.31 +1958
+11:31:02 watchdog coinalyze funding-rate BOMEUSDT_PERP.A 1min u=1.31 +1958
+11:31:07 watchdog coinalyze funding-rate BOTUSDT_PERP.A 1min u=1.31 +1958
+11:31:11 watchdog coinalyze funding-rate BRETTUSDT_PERP.A 1min u=1.31 +1958
+11:31:15 watchdog coinalyze funding-rate BREVUSDT_PERP.A 1min u=1.31 +1958
+11:31:19 watchdog coinalyze funding-rate BRKBUSDT_PERP.A 1min u=1.31 +1958
+11:31:23 watchdog coinalyze funding-rate BROCCOLI714USDT_PERP.A 1min u=1.31 +1958
+11:31:27 watchdog coinalyze funding-rate BROCCOLIF3BUSDT_PERP.A 1min u=1.31 +1958
+11:31:31 watchdog coinalyze funding-rate BRUSDT_PERP.A 1min u=1.31 +1958
+11:31:36 watchdog coinalyze funding-rate BSBUSDT_PERP.A 1min u=1.31 +1958
+11:31:40 watchdog coinalyze funding-rate BSPUSDT_PERP.A 1min u=1.31 +1958
+11:31:44 watchdog coinalyze funding-rate BSVUSDT_PERP.A 1min u=1.31 +1958
+11:31:48 watchdog coinalyze funding-rate BTCDOMUSDT_PERP.A 1min u=1.31 +1958
+11:31:52 watchdog coinalyze funding-rate BTCUSD1_PERP.A 1min u=1.31 +1958
+11:31:56 watchdog coinalyze funding-rate BTCU_PERP.A 1min u=1.31 +1958
+11:32:01 watchdog coinalyze funding-rate BTRUSDT_PERP.A 1min u=1.31 +1958
+11:32:05 watchdog coinalyze funding-rate BTWUSDT_PERP.A 1min u=1.31 +1958
+11:32:09 watchdog coinalyze funding-rate BULLAUSDT_PERP.A 1min u=1.31 +1958
+11:32:13 watchdog coinalyze funding-rate BUSDT_PERP.A 1min u=1.31 +1958
+11:32:18 watchdog coinalyze funding-rate BWETUSDT_PERP.A 1min u=1.31 +1958
+11:32:22 watchdog coinalyze funding-rate BXUSDT_PERP.A 1min u=1.31 +1958
+11:32:26 watchdog coinalyze funding-rate BYDUSDT_PERP.A 1min u=1.31 +1958
+11:32:30 watchdog coinalyze funding-rate BZUSDT_PERP.A 1min u=1.31 +1958
+11:32:34 watchdog coinalyze funding-rate C98USDT_PERP.A 1min u=1.31 +1958
+11:32:38 watchdog coinalyze funding-rate CAKEUSDT_PERP.A 1min u=1.31 +1958
+11:32:43 watchdog coinalyze funding-rate CAPUSDT_PERP.A 1min u=1.31 +1958
+11:32:47 watchdog coinalyze funding-rate CARVUSDT_PERP.A 1min u=1.31 +1958
+11:32:51 watchdog coinalyze funding-rate CATIUSDT_PERP.A 1min u=1.31 +1958
+11:32:55 watchdog coinalyze funding-rate CATUSDT_PERP.A 1min u=1.31 +1958
+11:32:59 watchdog coinalyze funding-rate CBRSUSDT_PERP.A 1min u=1.31 +1958
+11:33:03 watchdog coinalyze funding-rate CCJUSDT_PERP.A 1min u=1.31 +1958
+11:33:07 watchdog coinalyze funding-rate CCUSDT_PERP.A 1min u=1.31 +1958
+11:33:12 watchdog coinalyze funding-rate CEGUSDT_PERP.A 1min u=1.31 +1958
+11:33:16 watchdog coinalyze funding-rate CELOUSDT_PERP.A 1min u=1.31 +1958
+11:33:20 watchdog coinalyze funding-rate CELRUSDT_PERP.A 1min u=1.31 +1958
+11:33:24 watchdog coinalyze funding-rate CETUSUSDT_PERP.A 1min u=1.31 +1958
+11:33:28 watchdog coinalyze funding-rate CFGUSDT_PERP.A 1min u=1.31 +1958
+11:33:33 watchdog coinalyze funding-rate CFXUSDT_PERP.A 1min u=1.31 +1958
+11:33:37 watchdog coinalyze funding-rate CGPTUSDT_PERP.A 1min u=1.31 +1958
+11:33:41 watchdog coinalyze funding-rate CHILLGUYUSDT_PERP.A 1min u=1.31 +1958
+11:33:45 watchdog coinalyze funding-rate CHIPUSDT_PERP.A 1min u=1.31 +1958
+11:33:49 watchdog coinalyze funding-rate CHRUSDT_PERP.A 1min u=1.31 +1958
+11:33:53 watchdog coinalyze funding-rate CHZUSDT_PERP.A 1min u=1.31 +1958
+11:33:58 watchdog coinalyze funding-rate CIENUSDT_PERP.A 1min u=1.31 +1958
+11:34:02 watchdog coinalyze funding-rate CKBUSDT_PERP.A 1min u=1.31 +1958
+11:34:06 watchdog coinalyze funding-rate CLANKERUSDT_PERP.A 1min u=1.31 +1958
+11:34:10 watchdog coinalyze funding-rate CLOUSDT_PERP.A 1min u=1.31 +1958
+11:34:14 watchdog coinalyze funding-rate CLUSDT_PERP.A 1min u=1.31 +1958
+11:34:19 watchdog coinalyze funding-rate COAIUSDT_PERP.A 1min u=1.31 +1958
+11:34:23 watchdog coinalyze funding-rate COHRUSDT_PERP.A 1min u=1.31 +1958
+11:34:27 watchdog coinalyze funding-rate COINUSDT_PERP.A 1min u=1.31 +1958
+11:34:31 watchdog coinalyze funding-rate COLLECTUSDT_PERP.A 1min u=1.31 +1958
+11:34:35 watchdog coinalyze funding-rate COMPUSDT_PERP.A 1min u=1.31 +1958
+11:34:40 watchdog coinalyze funding-rate COOKIEUSDT_PERP.A 1min u=1.31 +1958
+11:34:44 watchdog coinalyze funding-rate COPPERUSDT_PERP.A 1min u=1.31 +1958
+11:34:48 watchdog coinalyze funding-rate COSTUSDT_PERP.A 1min u=1.31 +1958
+11:34:52 watchdog coinalyze funding-rate COTIUSDT_PERP.A 1min u=1.31 +1958
+11:34:56 watchdog coinalyze funding-rate COWUSDT_PERP.A 1min u=1.31 +1958
+11:35:00 watchdog coinalyze funding-rate CRCLUSDT_PERP.A 1min u=1.31 +1958
+11:35:05 watchdog coinalyze funding-rate CRDOUSDT_PERP.A 1min u=1.31 +1958
+11:35:09 watchdog coinalyze funding-rate CRMLUSDT_PERP.A 1min u=1.31 +1958
+11:35:13 watchdog coinalyze funding-rate CRMUSDT_PERP.A 1min u=1.31 +1958
+11:35:17 watchdog coinalyze funding-rate CROSSUSDT_PERP.A 1min u=1.31 +1958
+11:35:21 watchdog coinalyze funding-rate CRVUSDC_PERP.A 1min u=1.31 +1958
+11:35:25 watchdog coinalyze funding-rate CRVUSDT_PERP.A 1min u=1.31 +1958
+11:35:29 watchdog coinalyze funding-rate CRWDUSDT_PERP.A 1min u=1.31 +1958
+11:35:34 watchdog coinalyze funding-rate CRWVUSDT_PERP.A 1min u=1.31 +1958
+11:35:38 watchdog coinalyze funding-rate CSCOUSDT_PERP.A 1min u=1.31 +1958
+11:35:42 watchdog coinalyze funding-rate CSOPSAMSUNG2LUSDT_PERP.A 1min u=1.31 +1958
+11:35:46 watchdog coinalyze funding-rate CSOPSKHYNIX2LUSDT_PERP.A 1min u=1.31 +1958
+11:35:50 watchdog coinalyze funding-rate CTKUSDT_PERP.A 1min u=1.31 +1958
+11:35:54 watchdog coinalyze funding-rate CTRUSDT_PERP.A 1min u=1.31 +1958
+11:35:58 watchdog coinalyze funding-rate CTSIUSDT_PERP.A 1min u=1.31 +1958
+11:36:03 watchdog coinalyze funding-rate CTUSDT_PERP.A 1min u=1.31 +1958
+11:36:07 watchdog coinalyze funding-rate CUSDT_PERP.A 1min u=1.31 +1958
+11:36:11 watchdog coinalyze funding-rate CVCUSDT_PERP.A 1min u=1.31 +1958
+11:36:15 watchdog coinalyze funding-rate CVNAUSDT_PERP.A 1min u=1.31 +1958
+11:36:19 watchdog coinalyze funding-rate CVXUSDT_PERP.A 1min u=1.31 +1958
+11:36:23 watchdog coinalyze funding-rate CXMTUSDT_PERP.A 1min u=1.31 +1958
+11:36:28 watchdog coinalyze funding-rate CYBERUSDT_PERP.A 1min u=1.31 +1958
+11:36:32 watchdog coinalyze funding-rate CYPHUSDT_PERP.A 1min u=1.31 +1958
+11:36:36 watchdog coinalyze funding-rate CYSUSDT_PERP.A 1min u=1.31 +1958
+11:36:40 watchdog coinalyze funding-rate DAMDUSDT_PERP.A 1min u=1.31 +1958
+11:36:44 watchdog coinalyze funding-rate DASHUSDT_PERP.A 1min u=1.31 +1958
+11:36:48 watchdog coinalyze funding-rate DATAIPUSDC_PERP.A 1min u=1.31 +1958
+11:36:53 watchdog coinalyze funding-rate DATAIPUSDT_PERP.A 1min u=1.31 +1958
+11:36:57 watchdog coinalyze funding-rate DDOGUSDT_PERP.A 1min u=1.31 +1958
+11:37:01 watchdog coinalyze funding-rate DEEPUSDT_PERP.A 1min u=1.31 +1958
+11:37:05 watchdog coinalyze funding-rate DELLUSDT_PERP.A 1min u=1.31 +1958
+11:37:09 watchdog coinalyze funding-rate DEXEUSDT_PERP.A 1min u=1.31 +1958
+11:37:13 watchdog coinalyze funding-rate DIAUSDT_PERP.A 1min u=1.31 +1958
+11:37:17 watchdog coinalyze funding-rate DISUSDT_PERP.A 1min u=1.31 +1958
+11:37:22 watchdog coinalyze funding-rate DJTUSDT_PERP.A 1min u=1.31 +1958
+11:37:26 watchdog coinalyze funding-rate DKNGUSDT_PERP.A 1min u=1.31 +1958
+11:37:30 watchdog coinalyze funding-rate DODOXUSDT_PERP.A 1min u=1.31 +1958
+11:37:34 watchdog coinalyze funding-rate DOGEUSDC_PERP.A 1min u=1.31 +1958
+11:37:38 watchdog coinalyze funding-rate DOGEUSD_PERP.A 1min u=1.31 +1958
+11:37:43 watchdog coinalyze funding-rate DOGSUSDT_PERP.A 1min u=1.31 +1958
+11:37:47 watchdog coinalyze funding-rate DOLOUSDT_PERP.A 1min u=1.31 +1958
+11:37:51 watchdog coinalyze funding-rate DOODUSDT_PERP.A 1min u=1.31 +1958
+11:37:55 watchdog coinalyze funding-rate DOSUSDT_PERP.A 1min u=1.31 +1958
+11:38:00 watchdog coinalyze funding-rate DOTUSD_PERP.A 1min u=1.31 +1958
+11:38:04 watchdog coinalyze funding-rate DRAMUSDT_PERP.A 1min u=1.31 +1958
+11:38:08 watchdog coinalyze funding-rate DRIFTUSDT_PERP.A 1min u=1.31 +1958
+11:38:12 watchdog coinalyze funding-rate DUSKUSDT_PERP.A 1min u=1.31 +1958
+11:38:16 watchdog coinalyze funding-rate DYDXUSDT_PERP.A 1min u=1.31 +1958
+11:38:21 watchdog coinalyze funding-rate DYMUSDT_PERP.A 1min u=1.31 +1958
+11:38:25 watchdog coinalyze funding-rate EBAYUSDT_PERP.A 1min u=1.31 +1958
+11:38:29 watchdog coinalyze funding-rate EDENUSDT_PERP.A 1min u=1.31 +1958
+11:38:33 watchdog coinalyze funding-rate EDGEUSDT_PERP.A 1min u=1.31 +1958
+11:38:37 watchdog coinalyze funding-rate EDUUSDT_PERP.A 1min u=1.31 +1958
+11:38:41 watchdog coinalyze funding-rate EGLDUSDT_PERP.A 1min u=1.31 +1958
+11:38:46 watchdog coinalyze funding-rate EIDOUSDT_PERP.A 1min u=1.31 +1958
+11:38:50 watchdog coinalyze funding-rate EIGENUSDT_PERP.A 1min u=1.31 +1958
+11:38:54 watchdog coinalyze funding-rate ELSAUSDT_PERP.A 1min u=1.31 +1958
+11:38:58 watchdog coinalyze funding-rate ENAUSDC_PERP.A 1min u=1.31 +1958
+11:39:03 watchdog coinalyze funding-rate ENJUSDT_PERP.A 1min u=1.31 +1958
+11:39:07 watchdog coinalyze funding-rate ENSOUSDT_PERP.A 1min u=1.31 +1958
+11:39:11 watchdog coinalyze funding-rate ENSUSDT_PERP.A 1min u=1.31 +1958
+11:39:15 watchdog coinalyze funding-rate EQTUSDT_PERP.A 1min u=1.31 +1958
+11:39:19 watchdog coinalyze funding-rate ERAUSDT_PERP.A 1min u=1.31 +1958
+11:39:24 watchdog coinalyze funding-rate ESPORTSUSDT_PERP.A 1min u=1.31 +1958
+11:39:28 watchdog coinalyze funding-rate ESPUSDT_PERP.A 1min u=1.31 +1958
+11:39:32 watchdog coinalyze funding-rate ETCUSD_PERP.A 1min u=1.31 +1958
+11:39:36 watchdog coinalyze funding-rate ETHBTC_PERP.A 1min u=1.31 +1958
+11:39:40 watchdog coinalyze funding-rate ETHFIUSDC_PERP.A 1min u=1.31 +1958
+11:39:44 watchdog coinalyze funding-rate ETHFIUSDT_PERP.A 1min u=1.31 +1958
