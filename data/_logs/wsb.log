@@ -1,5 +1,5 @@
-11:02:02 ws link تا 12:29:30 UTC (87 دقیقه)
-11:02:02 ws: متصل شد
-11:47:12 checkpoint: ok
-12:29:40 ws diag: {'messages': 1019086, 'mark_arrays': 3498, 'kline_closed': 79866, 'liquidations': 1364, 'reconnects': 0, 'errors': [], 'symbols_subscribed': 926, 'utc': '2026-12-18 12:29:40'}
-12:29:40 ws-collect تمام شد
+16:28:50 ws link تا 17:29:30 UTC (61 دقیقه)
+16:28:50 ws: متصل شد
+17:13:57 checkpoint: ok
+17:29:38 ws diag: {'messages': 940311, 'mark_arrays': 2426, 'kline_closed': 55998, 'liquidations': 1882, 'reconnects': 0, 'errors': [], 'symbols_subscribed': 926, 'utc': '2026-12-18 17:29:38'}
+17:29:38 ws-collect تمام شد
