@@ -64,7 +64,7 @@ collector.py  --  یک فایل یکپارچه برای جمع‌آوری داد
 
 نیازمندی‌ها: pip install requests websockets
 """
-import os, sys, io, csv, json, time, zipfile, asyncio, random, threading, gzip, subprocess, shutil
+import os, sys, io, csv, json, time, zipfile, asyncio, random, threading, gzip, subprocess, shutil, re
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta, date
 
@@ -2295,6 +2295,36 @@ def _bq_discover(client, bq):
     return qs
 
 
+def _bq_usage(client):
+    """
+    مصرف ماه جاری BigQuery (بایت‌های «billed» همهٔ کوئری‌ها در این پروژه) را از INFORMATION_SCHEMA می‌خواند.
+    سهمیهٔ رایگان: ۱ ترابایت پردازش کوئری در ماه (هر ماه تقویمی تجدید می‌شود، نه یک‌بار برای همیشه؛ ذخیره‌سازی ۱۰ گیگ جدا).
+    خروجی: data/bigquery/_usage.json؛ اگر ≥ BQ_ALERT_PCT (۸۰٪) باشد Issue باز می‌کند؛ اگر ≥ BQ_STOP_PCT (۹۰٪) باشد کوئری‌ها اجرا نمی‌شوند.
+    """
+    limit_tb = float(os.environ.get("BQ_MONTHLY_TB", "1"))
+    loc = os.environ.get("BQ_REGION", "us")
+    sql = ("SELECT IFNULL(SUM(total_bytes_billed), 0) AS b, COUNT(*) AS n FROM `region-%s`.INFORMATION_SCHEMA.JOBS_BY_PROJECT "
+           "WHERE creation_time >= TIMESTAMP_TRUNC(CURRENT_TIMESTAMP(), MONTH) AND job_type = 'QUERY' AND state = 'DONE'" % loc)
+    try:
+        r = list(client.query(sql).result())[0]
+        used_tb = float(r["b"]) / 1024 ** 4
+        rec = {"utc": datetime.now(UTC).strftime("%Y-%m-%d %H:%M"), "month": datetime.now(UTC).strftime("%Y-%m"), "queries": int(r["n"]),
+               "billed_tb": round(used_tb, 4), "limit_tb": limit_tb, "percent": round(100.0 * used_tb / limit_tb, 1)}
+    except Exception as e:
+        log("bq usage unavailable:", repr(e)[:160])
+        return None
+    os.makedirs(os.path.join(DATA_DIR, "bigquery"), exist_ok=True)
+    with open(os.path.join(DATA_DIR, "bigquery", "_usage.json"), "w", encoding="utf-8") as f:
+        json.dump(rec, f, indent=1)
+    log("bigquery usage:", rec)
+    if rec["percent"] >= float(os.environ.get("BQ_ALERT_PCT", "80")) and os.environ.get("GH_TOKEN"):
+        title = "bigquery: مصرف سهمیهٔ ماه %s به %.0f٪ رسید" % (rec["month"], rec["percent"])
+        code, out = _sh(["gh", "issue", "list", "--state", "open", "--search", "bigquery: مصرف in:title", "--json", "title"])
+        if title not in out:
+            _sh(["gh", "issue", "create", "--title", title, "--body", json.dumps(rec, ensure_ascii=False, indent=1)])
+    return rec
+
+
 def _bq_run_queries(client, bq):
     """
     کوئری‌های دلخواه از bq_queries.json (BQ_QUERIES_FILE): لیست {name, sql, step_ms=86400000, label="day", start_days=365}.
@@ -2302,6 +2332,12 @@ def _bq_run_queries(client, bq):
     خروجی: data/bigquery/<name>/<label>/ .  دادهٔ عمومی BigQuery برای هر ماه ۱ ترابایت کوئری رایگان دارد.
     """
     path = os.environ.get("BQ_QUERIES_FILE", "bq_queries.json")
+    rec = _bq_usage(client)
+    if rec and rec["percent"] >= float(os.environ.get("BQ_STOP_PCT", "90")):
+        log("bigquery: سهمیهٔ ماه %.0f٪ مصرف شده؛ این دور اجرا نمی‌شود" % rec["percent"])
+        return
+    run_budget = float(os.environ.get("BQ_RUN_MAX_GB", "300")) * 1e9
+    spent = 0.0
     queries = []
     if os.path.exists(path):
         with open(path, encoding="utf-8") as f:
@@ -2325,7 +2361,12 @@ def _bq_run_queries(client, bq):
                 continue   # هنوز دورهٔ کاملی نگذشته
             cfg = bq.QueryJobConfig(query_parameters=[bq.ScalarQueryParameter("since", "INT64", since)],
                                     maximum_bytes_billed=int(float(q.get("max_gb", os.environ.get("BQ_MAX_GB", "50"))) * 1e9))
-            rows = [dict(r) for r in client.query(q["sql"], job_config=cfg).result()]
+            job = client.query(q["sql"], job_config=cfg)
+            rows = [dict(r) for r in job.result()]
+            spent += float(getattr(job, "total_bytes_billed", 0) or 0)
+            if spent > run_budget:
+                log("bigquery: سقف مصرف این دور (%.0f GB) رسید؛ ادامه در اجرای بعدی" % (run_budget / 1e9))
+                break
             for r in rows:
                 r["t"] = int(r["t"])
                 for k, v in list(r.items()):
@@ -3483,41 +3524,63 @@ def _spot_backfill_days(tf):
     return float(cfg.get(tf, 365))
 
 
+SPOT_EARLIEST_MS = 1230768000000   # ۲۰۰۹-۰۱-۰۱؛ since منفی/خیلی قدیمی را صرافی‌ها رد می‌کنند یا خالی برمی‌گردانند
+
+
 def _spot_pull(exid, markets, fetch, tfs, deadline, st, limit_hint):
     """markets: [(نماد نمایشی, شناسهٔ صرافی)]، fetch(شناسه, tf, since_ms) -> [[t,o,h,l,c,v,...]]"""
     now_ms = int(time.time() * 1000)
     fails_in_row = 0
     max_pages = int(os.environ.get("SPOT_MAX_PAGES", "40"))
+    bad_tf = set()
     for shown, mid in markets:
         if time.time() > deadline:
             st["stopped_by_deadline"] = True
             return
         for tf in tfs:
+            if tf in bad_tf:
+                continue
             base = os.path.join(DATA_DIR, "spot_" + exid, "ohlcv", shown.replace("/", "-").replace(" ", ""), tf)
             lt = last_ts(base)
-            since = lt + 1 if lt else now_ms - int(_spot_backfill_days(tf) * 86400000)
-            for _ in range(max_pages):
+            since = lt + 1 if lt else max(SPOT_EARLIEST_MS, now_ms - int(_spot_backfill_days(tf) * 86400000))
+            retries = 0
+            pages = 0
+            while pages < max_pages:
                 if since + SPOT_TF_MS[tf] > now_ms or time.time() > deadline:
                     break
                 try:
                     rows = fetch(mid, tf, since)
                     fails_in_row = 0
                 except Exception as e:
+                    msg = str(e)
                     st["errors_n"] = st.get("errors_n", 0) + 1
                     if len(st["errors"]) < 5:
-                        st["errors"].append("%s %s: %s" % (shown, tf, str(e)[:100]))
+                        st["errors"].append("%s %s: %s" % (shown, tf, msg[:100]))
+                    low = msg.lower()
+                    if re.search(r"invalid interval|unsupported (interval|timeframe)|granularity|invalid.*period|timeframe", low) and "rate" not in low:
+                        bad_tf.add(tf)          # این تایم‌فریم را این صرافی نمی‌پذیرد؛ بقیهٔ اجرا نادیده گرفته می‌شود
+                        st.setdefault("bad_timeframes", []).append(tf)
+                        break
+                    if ("429" in low or "rate" in low or "too many" in low) and retries < 2:
+                        retries += 1
+                        time.sleep(15 * retries)
+                        continue
                     fails_in_row += 1
                     if fails_in_row >= 12 and not st["rows"]:
                         st["dead"] = True
                         return
                     break
+                pages += 1
                 st["calls"] += 1
                 good = [{"t": int(r[0]), "o": float(r[1]), "h": float(r[2]), "l": float(r[3]), "c": float(r[4]), "v": float(r[5])}
                         for r in rows if r and r[0] is not None and int(r[0]) + SPOT_TF_MS[tf] <= now_ms and None not in r[1:6]]
                 st["rows"] += append_rows(base, good)
-                if not rows or len(rows) < max(2, limit_hint // 2):
+                if not rows:
                     break
-                since = int(rows[-1][0]) + 1
+                nxt = int(rows[-1][0]) + 1
+                if nxt <= since or len(rows) < 2:   # پیشرفتی نیست (به آخر رسیدیم)
+                    break
+                since = nxt
 
 
 def _spot_binance(deadline, st):
@@ -3545,7 +3608,10 @@ def _spot_binance(deadline, st):
 
 def _spot_ccxt(exid, deadline, st):
     import ccxt
-    ex = getattr(ccxt, exid)({"enableRateLimit": True, "timeout": 25000})
+    cls = getattr(ccxt, exid, None) or getattr(ccxt, {"gateio": "gate", "gate": "gateio", "huobi": "htx", "htx": "huobi"}.get(exid, exid), None)
+    if cls is None:
+        raise RuntimeError("ccxt این صرافی را ندارد (نسخهٔ ccxt را به‌روز کنید): %s" % exid)
+    ex = cls({"enableRateLimit": True, "timeout": 25000})
     ex.load_markets()
     mk = [m for m in ex.markets.values() if m.get("spot") and m.get("active") is not False]
     quotes = env_list("SPOT_QUOTES", "")
@@ -3560,7 +3626,7 @@ def _spot_ccxt(exid, deadline, st):
     mk = mk[k:] + mk[:k]
 
     def fetch(mid, tf, since):
-        return ex.fetch_ohlcv(mid, tf, since, 1000)
+        return ex.fetch_ohlcv(mid, tf, since)   # limit پیش‌فرض خود صرافی (هر صرافی سقف متفاوتی دارد؛ مثلاً Bitget ≤۲۰۰)
     _spot_pull(exid, [(m["symbol"], m["symbol"]) for m in mk], fetch, tfs, deadline, st, 100)
 
 
