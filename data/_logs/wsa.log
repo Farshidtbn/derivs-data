@@ -1,9 +1,7 @@
-04:55:37 ws link تا 08:59:30 UTC (244 دقیقه)
-04:55:37 ws: متصل شد
-05:40:44 checkpoint: ok
-06:25:49 checkpoint: ok
-07:10:53 checkpoint: ok
-07:55:57 checkpoint: ok
-08:41:02 checkpoint: ok
-08:59:40 ws diag: {'messages': 2749359, 'mark_arrays': 9754, 'kline_closed': 223260, 'liquidations': 4370, 'reconnects': 0, 'errors': [], 'symbols_subscribed': 926, 'utc': '2026-12-17 08:59:40'}
-08:59:40 ws-collect تمام شد
+21:14:05 ws link تا 23:59:30 UTC (165 دقیقه)
+21:14:06 ws: متصل شد
+21:59:32 checkpoint: ok
+22:44:37 checkpoint: ok
+23:29:42 checkpoint: ok
+23:59:40 ws diag: {'messages': 2052352, 'mark_arrays': 6614, 'kline_closed': 151470, 'liquidations': 4659, 'reconnects': 0, 'errors': [], 'symbols_subscribed': 926, 'utc': '2026-12-17 23:59:40'}
+23:59:40 ws-collect تمام شد
