@@ -48,6 +48,13 @@
   "last_seen": "2026-12-12 15:43",
   "source": "bybit"
  },
+ "coinalyze:long-short-ratio-history:ZENUSDT_PERP.A:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-17 23:56",
+  "last_seen": "2026-12-17 23:56",
+  "source": "coinalyze"
+ },
  "coinalyze:open-interest-history:SHELLUSDT_PERP.A:1min": {
   "attempts": 1,
   "detail": "HTTP 599 no response",
