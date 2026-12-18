@@ -1,9 +1,8 @@
 {
- "bg_cursor": 2,
+ "bg_cursor": 78,
  "cz_cursor:fast": 0,
- "cz_cursor:fast:1min": 900,
+ "cz_cursor:fast:1min": 1100,
  "cz_cursor:mid": 160,
- "cz_cursor:mid:15min": 1060,
  "mempool_next_height": 787500,
  "vision_funding:1000PEPEUSDT": "2026-12-01",
  "vision_funding:1000SHIBUSDT": "2026-12-01",

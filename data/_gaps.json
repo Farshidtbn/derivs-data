@@ -42,38 +42,38 @@
   "source": "binance"
  },
  "blockchair:bitcoin-sv": {
-  "attempts": 16,
+  "attempts": 20,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-18 18:50",
+  "last_seen": "2026-12-18 19:30",
   "source": "blockchair"
  },
  "blockchair:polkadot": {
-  "attempts": 16,
+  "attempts": 20,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-18 18:51",
+  "last_seen": "2026-12-18 19:31",
   "source": "blockchair"
  },
  "blockchair:solana": {
-  "attempts": 16,
+  "attempts": 20,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-18 18:51",
+  "last_seen": "2026-12-18 19:31",
   "source": "blockchair"
  },
  "blockchair:tezos": {
-  "attempts": 16,
+  "attempts": 20,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-18 18:50",
+  "last_seen": "2026-12-18 19:30",
   "source": "blockchair"
  },
  "blockchair:tron": {
-  "attempts": 16,
+  "attempts": 20,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-18 18:51",
+  "last_seen": "2026-12-18 19:31",
   "source": "blockchair"
  },
  "bybit:blocked": {
@@ -1054,6 +1054,13 @@
   "detail": "HTTP 429 {\"message\":\"Too Many Requests. See the \\\"Retry-After\\\" header.\"}",
   "first_seen": "2026-12-18 17:17",
   "last_seen": "2026-12-18 17:17",
+  "source": "coinalyze"
+ },
+ "coinalyze:open-interest-history:60.O:1min": {
+  "attempts": 1,
+  "detail": "HTTP 429 {\"message\":\"Too Many Requests. See the \\\"Retry-After\\\" header.\"}",
+  "first_seen": "2026-12-18 19:25",
+  "last_seen": "2026-12-18 19:25",
   "source": "coinalyze"
  },
  "coinalyze:open-interest-history:87.T:15min": {
