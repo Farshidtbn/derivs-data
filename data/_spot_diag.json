@@ -1,8 +1,8 @@
 {
  "binance": {
   "markets": 1393,
-  "calls": 7266,
-  "rows": 6704741,
+  "calls": 7357,
+  "rows": 6764736,
   "errors": [],
   "stopped_by_deadline": true
  },
@@ -29,14 +29,14 @@
  },
  "bitget": {
   "markets": 3647,
-  "calls": 26410,
-  "rows": 533321,
+  "calls": 26542,
+  "rows": 536093,
   "errors": [
-   "RCDNS/USDT 3m: bitget {\"code\":\"48001\",\"msg\":\"Parameter validation failed null\",\"requestTime\":1797675863931,\"data\":n",
-   "RCDNS/USDT 30m: bitget {\"code\":\"40020\",\"msg\":\"Parameter 30m error\",\"requestTime\":1797675864434,\"data\":null}",
-   "RCDNS/USDT 2h: bitget {\"code\":\"40020\",\"msg\":\"Parameter 2H error\",\"requestTime\":1797675871625,\"data\":null}",
-   "RCDNS/USDT 6h: bitget {\"code\":\"40020\",\"msg\":\"Parameter 6H error\",\"requestTime\":1797675878979,\"data\":null}",
-   "RCDNS/USDT 12h: bitget {\"code\":\"40020\",\"msg\":\"Parameter 12H error\",\"requestTime\":1797675879138,\"data\":null}"
+   "RSGOV/USDT 3m: bitget {\"code\":\"48001\",\"msg\":\"Parameter validation failed null\",\"requestTime\":1797682012376,\"data\":n",
+   "RSGOV/USDT 30m: bitget {\"code\":\"40020\",\"msg\":\"Parameter 30m error\",\"requestTime\":1797682012935,\"data\":null}",
+   "RSGOV/USDT 2h: bitget {\"code\":\"40020\",\"msg\":\"Parameter 2H error\",\"requestTime\":1797682013245,\"data\":null}",
+   "RSGOV/USDT 6h: bitget {\"code\":\"40020\",\"msg\":\"Parameter 6H error\",\"requestTime\":1797682013567,\"data\":null}",
+   "RSGOV/USDT 12h: bitget {\"code\":\"40020\",\"msg\":\"Parameter 12H error\",\"requestTime\":1797682013761,\"data\":null}"
   ],
   "timeframes": [
    "1m",
@@ -54,7 +54,7 @@
    "1w",
    "1M"
   ],
-  "errors_n": 6263,
+  "errors_n": 6294,
   "stopped_by_deadline": true
  },
  "gateio": {
@@ -62,11 +62,11 @@
   "calls": 4234,
   "rows": 0,
   "errors": [
-   "KAITO/USDT 1m: gate {\"label\":\"INVALID_PARAM_VALUE\",\"message\":\"Candlestick too long ago. Maximum 10000 points ago ar",
-   "KAITO/USDT 5m: gate {\"label\":\"INVALID_PARAM_VALUE\",\"message\":\"Candlestick too long ago. Maximum 10000 points ago ar",
-   "KAITO/USDT 15m: gate {\"label\":\"INVALID_PARAM_VALUE\",\"message\":\"Candlestick too long ago. Maximum 10000 points ago ar",
-   "KAITO/USDT 30m: gate {\"label\":\"INVALID_PARAM_VALUE\",\"message\":\"Candlestick too long ago. Maximum 10000 points ago ar",
-   "KAITO/USDT 1h: gate {\"label\":\"INVALID_PARAM_VALUE\",\"message\":\"Candlestick too long ago. Maximum 10000 points ago ar"
+   "MVLLG/USDT 1m: gate {\"label\":\"INVALID_PARAM_VALUE\",\"message\":\"Candlestick too long ago. Maximum 10000 points ago ar",
+   "MVLLG/USDT 5m: gate {\"label\":\"INVALID_PARAM_VALUE\",\"message\":\"Candlestick too long ago. Maximum 10000 points ago ar",
+   "MVLLG/USDT 15m: gate {\"label\":\"INVALID_PARAM_VALUE\",\"message\":\"Candlestick too long ago. Maximum 10000 points ago ar",
+   "MVLLG/USDT 30m: gate {\"label\":\"INVALID_PARAM_VALUE\",\"message\":\"Candlestick too long ago. Maximum 10000 points ago ar",
+   "MVLLG/USDT 1h: gate {\"label\":\"INVALID_PARAM_VALUE\",\"message\":\"Candlestick too long ago. Maximum 10000 points ago ar"
   ],
   "timeframes": [
    "1m",
@@ -105,9 +105,9 @@
   ]
  },
  "kraken": {
-  "markets": 1340,
-  "calls": 4997,
-  "rows": 154977,
+  "markets": 1339,
+  "calls": 4998,
+  "rows": 1858158,
   "errors": [],
   "timeframes": [
    "1m",
@@ -123,11 +123,9 @@
  },
  "coinbase": {
   "markets": 900,
-  "calls": 7751,
-  "rows": 63917,
-  "errors": [
-   "W/USDC 30m: coinbase GET https://api.coinbase.com/api/v3/brokerage/market/products/W-USDC/candles?granularity=TH"
-  ],
+  "calls": 8147,
+  "rows": 43388,
+  "errors": [],
   "timeframes": [
    "1m",
    "5m",
@@ -137,10 +135,6 @@
    "2h",
    "6h",
    "1d"
-  ],
-  "errors_n": 1,
-  "bad_timeframes": [
-   "30m"
   ]
  },
  "bitstamp": {
@@ -168,11 +162,11 @@
   "calls": 0,
   "rows": 0,
   "errors": [
-   "XVS/USDT 1m: htx {\"ts\":1797675864032,\"status\":\"error\",\"err-code\":\"bad-request\",\"err-msg\":\"history kline query wit",
-   "XVS/USDT 5m: htx {\"ts\":1797675864413,\"status\":\"error\",\"err-code\":\"bad-request\",\"err-msg\":\"history kline query wit",
-   "XVS/USDT 15m: htx {\"ts\":1797675864543,\"status\":\"error\",\"err-code\":\"bad-request\",\"err-msg\":\"history kline query wit",
-   "XVS/USDT 30m: htx {\"ts\":1797675864673,\"status\":\"error\",\"err-code\":\"bad-request\",\"err-msg\":\"history kline query wit",
-   "XVS/USDT 1h: htx {\"ts\":1797675865064,\"status\":\"error\",\"err-code\":\"bad-request\",\"err-msg\":\"history kline query wit"
+   "USDE/USDT 1m: htx {\"ts\":1797682012162,\"status\":\"error\",\"err-code\":\"bad-request\",\"err-msg\":\"history kline query wit",
+   "USDE/USDT 5m: htx {\"ts\":1797682012294,\"status\":\"error\",\"err-code\":\"bad-request\",\"err-msg\":\"history kline query wit",
+   "USDE/USDT 15m: htx {\"ts\":1797682012515,\"status\":\"error\",\"err-code\":\"bad-request\",\"err-msg\":\"history kline query wit",
+   "USDE/USDT 30m: htx {\"ts\":1797682012648,\"status\":\"error\",\"err-code\":\"bad-request\",\"err-msg\":\"history kline query wit",
+   "USDE/USDT 1h: htx {\"ts\":1797682012779,\"status\":\"error\",\"err-code\":\"bad-request\",\"err-msg\":\"history kline query wit"
   ],
   "timeframes": [
    "1m",
@@ -193,7 +187,7 @@
   "calls": 13446,
   "rows": 0,
   "errors": [
-   "VET/USDC 8h: mexc {\"msg\":\"Invalid interval.\",\"code\":-1121,\"_extend\":null}"
+   "MCDON/USDT 8h: mexc {\"msg\":\"Invalid interval.\",\"code\":-1121,\"_extend\":null}"
   ],
   "timeframes": [
    "1m",
@@ -215,7 +209,7 @@
  "cryptocom": {
   "markets": 520,
   "calls": 5720,
-  "rows": 29959,
+  "rows": 27394,
   "errors": [],
   "timeframes": [
    "1m",
@@ -233,14 +227,14 @@
  },
  "bitfinex": {
   "markets": 196,
-  "calls": 544,
-  "rows": 47409,
+  "calls": 557,
+  "rows": 49001,
   "errors": [
-   "TESTNEAR/TESTUSD 1m: bitfinex [\"error\", 11010, \"ratelimit: error\"]",
-   "TESTNEAR/TESTUSD 1m: bitfinex [\"error\", 11010, \"ratelimit: error\"]",
-   "TESTNEAR/TESTUSD 1m: bitfinex [\"error\", 11010, \"ratelimit: error\"]",
-   "TESTNEAR/TESTUSD 5m: bitfinex [\"error\", 11010, \"ratelimit: error\"]",
-   "TESTNEAR/TESTUSD 5m: bitfinex [\"error\", 11010, \"ratelimit: error\"]"
+   "TESTXAUT/TESTUSD 1m: bitfinex [\"error\", 11010, \"ratelimit: error\"]",
+   "TESTXAUT/TESTUSD 1m: bitfinex [\"error\", 11010, \"ratelimit: error\"]",
+   "TESTXAUT/TESTUSD 1m: bitfinex [\"error\", 11010, \"ratelimit: error\"]",
+   "TESTXAUT/TESTUSD 5m: bitfinex [\"error\", 11010, \"ratelimit: error\"]",
+   "TESTXAUT/TESTUSD 5m: bitfinex [\"error\", 11010, \"ratelimit: error\"]"
   ],
   "timeframes": [
    "1m",
@@ -255,13 +249,13 @@
    "1w",
    "1M"
   ],
-  "errors_n": 363,
+  "errors_n": 362,
   "stopped_by_deadline": true
  },
  "gemini": {
   "markets": 333,
-  "calls": 2804,
-  "rows": 68060,
+  "calls": 3082,
+  "rows": 45484,
   "errors": [
    "GUSD/USD 1m: gemini Candles are empty for given symbol or time_frame",
    "GUSD/USD 5m: gemini Candles are empty for given symbol or time_frame",
@@ -285,11 +279,11 @@
   "calls": 11060,
   "rows": 0,
   "errors": [
-   "DOT/BTC 1M: whitebit {\"success\":false,\"message\":{\"start\":[\"Start field must be greater then 0.\"]},\"result\":null}",
-   "DOT/USDT 1M: whitebit {\"success\":false,\"message\":{\"start\":[\"Start field must be greater then 0.\"]},\"result\":null}",
    "KSM/USDT 1M: whitebit {\"success\":false,\"message\":{\"start\":[\"Start field must be greater then 0.\"]},\"result\":null}",
    "1INCH/USDT 1M: whitebit {\"success\":false,\"message\":{\"start\":[\"Start field must be greater then 0.\"]},\"result\":null}",
-   "1INCH/BTC 1M: whitebit {\"success\":false,\"message\":{\"start\":[\"Start field must be greater then 0.\"]},\"result\":null}"
+   "1INCH/BTC 1M: whitebit {\"success\":false,\"message\":{\"start\":[\"Start field must be greater then 0.\"]},\"result\":null}",
+   "CHZ/USDT 1M: whitebit {\"success\":false,\"message\":{\"start\":[\"Start field must be greater then 0.\"]},\"result\":null}",
+   "CHZ/BTC 1M: whitebit {\"success\":false,\"message\":{\"start\":[\"Start field must be greater then 0.\"]},\"result\":null}"
   ],
   "timeframes": [
    "1m",
@@ -312,8 +306,8 @@
  },
  "poloniex": {
   "markets": 872,
-  "calls": 11337,
-  "rows": 111383,
+  "calls": 11336,
+  "rows": 101896,
   "errors": [],
   "timeframes": [
    "1m",
@@ -334,13 +328,13 @@
  "bingx": {
   "markets": 561,
   "calls": 1683,
-  "rows": 0,
+  "rows": 1122,
   "errors": [
-   "TST/USDT 1m: bingx {\"code\":100204,\"msg\":\"The maximum query range for TST_USDT K-lines is 7 days and 0 hours.\",\"ti",
-   "TST/USDT 3m: bingx {\"code\":100204,\"msg\":\"The maximum query range for TST_USDT K-lines is 63 days and 0 hours.\",\"t",
-   "TST/USDT 5m: bingx {\"code\":100204,\"msg\":\"The maximum query range for TST_USDT K-lines is 105 days and 0 hours.\",\"",
-   "TST/USDT 15m: bingx {\"code\":100204,\"msg\":\"The maximum query range for TST_USDT K-lines is 315 days and 0 hours.\",\"",
-   "TST/USDT 30m: bingx {\"code\":100204,\"msg\":\"The maximum query range for TST_USDT K-lines is 630 days and 0 hours.\",\""
+   "CHZ/USDT 1m: bingx {\"code\":100204,\"msg\":\"The maximum query range for CHZ_USDT K-lines is 7 days and 0 hours.\",\"ti",
+   "CHZ/USDT 3m: bingx {\"code\":100204,\"msg\":\"The maximum query range for CHZ_USDT K-lines is 63 days and 0 hours.\",\"t",
+   "CHZ/USDT 5m: bingx {\"code\":100204,\"msg\":\"The maximum query range for CHZ_USDT K-lines is 105 days and 0 hours.\",\"",
+   "CHZ/USDT 15m: bingx {\"code\":100204,\"msg\":\"The maximum query range for CHZ_USDT K-lines is 315 days and 0 hours.\",\"",
+   "CHZ/USDT 15m: bingx {\"code\":100204,\"msg\":\"The maximum query range for CHZ_USDT K-lines is 315 days and 0 hours.\",\""
   ],
   "timeframes": [
    "1m",
@@ -358,18 +352,18 @@
    "1w",
    "1M"
   ],
-  "errors_n": 6191
+  "errors_n": 6187
  },
  "lbank": {
   "markets": 1323,
-  "calls": 9885,
-  "rows": 968829,
+  "calls": 10768,
+  "rows": 1054819,
   "errors": [
-   "POL/USDT 15m: lbank GET https://api.lbank.info/v2/kline.do?size=101&symbol=pol_usdt&time=1776232800&type=minute15",
-   "POL/USDT 2h: Internal error",
-   "POL/USDT 6h: Internal error",
-   "POL/USDT 8h: Internal error",
-   "POL/USDT 12h: Internal error"
+   "MML/USDT 2h: Internal error",
+   "MML/USDT 6h: Internal error",
+   "MML/USDT 8h: Internal error",
+   "MML/USDT 12h: Internal error",
+   "ZMAT/USDT 2h: Internal error"
   ],
   "timeframes": [
    "1m",
@@ -385,7 +379,7 @@
    "1d",
    "1w"
   ],
-  "errors_n": 260,
+  "errors_n": 272,
   "stopped_by_deadline": true
  },
  "bitmart": {
@@ -396,5 +390,5 @@
    "fatal: ccxt این صرافی را ندارد (نسخهٔ ccxt را به‌روز کنید): bitmart"
   ]
  },
- "utc": "2026-12-19 12:04"
+ "utc": "2026-12-19 13:46"
 }
