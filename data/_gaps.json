@@ -63,38 +63,38 @@
   "source": "binance"
  },
  "blockchair:bitcoin-sv": {
-  "attempts": 90,
+  "attempts": 96,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-19 15:10",
+  "last_seen": "2026-12-19 17:10",
   "source": "blockchair"
  },
  "blockchair:polkadot": {
-  "attempts": 90,
+  "attempts": 96,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-19 15:11",
+  "last_seen": "2026-12-19 17:11",
   "source": "blockchair"
  },
  "blockchair:solana": {
-  "attempts": 90,
+  "attempts": 96,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-19 15:11",
+  "last_seen": "2026-12-19 17:11",
   "source": "blockchair"
  },
  "blockchair:tezos": {
-  "attempts": 90,
+  "attempts": 96,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-19 15:10",
+  "last_seen": "2026-12-19 17:10",
   "source": "blockchair"
  },
  "blockchair:tron": {
-  "attempts": 90,
+  "attempts": 96,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-19 15:11",
+  "last_seen": "2026-12-19 17:11",
   "source": "blockchair"
  },
  "bybit:blocked": {
@@ -104,11 +104,74 @@
   "last_seen": "2026-12-19 08:39",
   "source": "bybit"
  },
- "coinalyze:predicted-funding-rate-history:ADAUSDT_PERP.3:15min": {
-  "attempts": 2,
-  "detail": "HTTP 429 {\"message\":\"Too Many Requests. See the \\\"Retry-After\\\" header.\"}",
-  "first_seen": "2026-12-18 07:08",
-  "last_seen": "2026-12-19 13:20",
+ "coinalyze:funding-rate-history:BWET_USDT.Y:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 16:26",
+  "last_seen": "2026-12-19 16:26",
+  "source": "coinalyze"
+ },
+ "coinalyze:funding-rate-history:BWXT_USDT.Y:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 16:26",
+  "last_seen": "2026-12-19 16:26",
+  "source": "coinalyze"
+ },
+ "coinalyze:funding-rate-history:BX.X:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 16:26",
+  "last_seen": "2026-12-19 16:26",
+  "source": "coinalyze"
+ },
+ "coinalyze:funding-rate-history:BXUSDT.6:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 16:26",
+  "last_seen": "2026-12-19 16:26",
+  "source": "coinalyze"
+ },
+ "coinalyze:funding-rate-history:BXUSDT.S:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 16:26",
+  "last_seen": "2026-12-19 16:26",
+  "source": "coinalyze"
+ },
+ "coinalyze:funding-rate-history:BXUSDT_PERP.3:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 16:26",
+  "last_seen": "2026-12-19 16:26",
+  "source": "coinalyze"
+ },
+ "coinalyze:funding-rate-history:BXUSDT_PERP.4:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 16:26",
+  "last_seen": "2026-12-19 16:26",
+  "source": "coinalyze"
+ },
+ "coinalyze:funding-rate-history:BX_USDT.Y:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 16:26",
+  "last_seen": "2026-12-19 16:26",
+  "source": "coinalyze"
+ },
+ "coinalyze:funding-rate-history:BYDUSDT.6:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 16:27",
+  "last_seen": "2026-12-19 16:27",
+  "source": "coinalyze"
+ },
+ "coinalyze:funding-rate-history:BYDUSDT_PERP.3:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 16:27",
+  "last_seen": "2026-12-19 16:27",
   "source": "coinalyze"
  },
  "defillama:overview:derivatives": {
