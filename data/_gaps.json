@@ -56,38 +56,38 @@
   "source": "binance"
  },
  "blockchair:bitcoin-sv": {
-  "attempts": 101,
+  "attempts": 106,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-19 18:00",
+  "last_seen": "2026-12-19 18:50",
   "source": "blockchair"
  },
  "blockchair:polkadot": {
-  "attempts": 101,
+  "attempts": 106,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-19 18:01",
+  "last_seen": "2026-12-19 18:51",
   "source": "blockchair"
  },
  "blockchair:solana": {
-  "attempts": 101,
+  "attempts": 106,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-19 18:01",
+  "last_seen": "2026-12-19 18:51",
   "source": "blockchair"
  },
  "blockchair:tezos": {
-  "attempts": 101,
+  "attempts": 106,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-19 18:00",
+  "last_seen": "2026-12-19 18:50",
   "source": "blockchair"
  },
  "blockchair:tron": {
-  "attempts": 101,
+  "attempts": 106,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-19 18:01",
+  "last_seen": "2026-12-19 18:51",
   "source": "blockchair"
  },
  "bybit:blocked": {
@@ -172,6 +172,153 @@
   "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
   "first_seen": "2026-12-19 16:27",
   "last_seen": "2026-12-19 16:27",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DHR_USDT.Y:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:22",
+  "last_seen": "2026-12-19 18:22",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DIAUSDT.6:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:22",
+  "last_seen": "2026-12-19 18:22",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DIA_USDT.Y:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:22",
+  "last_seen": "2026-12-19 18:22",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DISUSDT.6:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:22",
+  "last_seen": "2026-12-19 18:22",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DISUSDT.S:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:22",
+  "last_seen": "2026-12-19 18:22",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DISUSDT_PERP.3:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:22",
+  "last_seen": "2026-12-19 18:22",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DISUSDT_PERP.4:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:22",
+  "last_seen": "2026-12-19 18:22",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DIS_USDT.Y:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:22",
+  "last_seen": "2026-12-19 18:22",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DJTUSDT.6:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:22",
+  "last_seen": "2026-12-19 18:22",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DJTUSDT_PERP.3:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:22",
+  "last_seen": "2026-12-19 18:22",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DJTUSDT_PERP.4:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:22",
+  "last_seen": "2026-12-19 18:22",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DJT_USDT.Y:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:22",
+  "last_seen": "2026-12-19 18:22",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DKNG.X:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:22",
+  "last_seen": "2026-12-19 18:22",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DKNGUSDT.6:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:22",
+  "last_seen": "2026-12-19 18:22",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DKNGUSDT.S:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:22",
+  "last_seen": "2026-12-19 18:22",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DKNGUSDT_PERP.3:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:22",
+  "last_seen": "2026-12-19 18:22",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DKNGUSDT_PERP.4:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:22",
+  "last_seen": "2026-12-19 18:22",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DKNG_USDT.Y:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:22",
+  "last_seen": "2026-12-19 18:22",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DNAUSDT.6:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:23",
+  "last_seen": "2026-12-19 18:23",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:DNAUSDT.S:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:23",
+  "last_seen": "2026-12-19 18:23",
+  "source": "coinalyze"
+ },
+ "coinalyze:long-short-ratio-history:DHR_USDT.Y:1min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 18:23",
+  "last_seen": "2026-12-19 18:23",
   "source": "coinalyze"
  },
  "defillama:overview:derivatives": {
