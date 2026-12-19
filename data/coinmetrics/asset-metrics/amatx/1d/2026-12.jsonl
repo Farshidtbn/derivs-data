@@ -16,3 +16,4 @@
 {"t":1797379200000,"ReferenceRate":310.08,"ReferenceRateBTC":0.00699588942234959,"ReferenceRateETH":0.224291970769067,"ReferenceRateEUR":288.202060332995,"ReferenceRateUSD":310.08,"volume_reported_spot_usd_1d":0.0}
 {"t":1797465600000,"ReferenceRate":310.08,"ReferenceRateBTC":0.00705579227028537,"ReferenceRateETH":0.228794544474671,"ReferenceRateEUR":290.639199804176,"ReferenceRateUSD":310.08,"volume_reported_spot_usd_1d":null}
 {"t":1797552000000,"ReferenceRate":320.48,"ReferenceRateBTC":0.00714124742595939,"ReferenceRateETH":0.222408609200635,"ReferenceRateEUR":298.722273558418,"ReferenceRateUSD":320.48,"volume_reported_spot_usd_1d":null}
+{"t":1797638400000,"ReferenceRate":318.289284044419,"ReferenceRateBTC":0.00696014689992758,"ReferenceRateETH":0.209909186885699,"ReferenceRateEUR":298.374439486545,"ReferenceRateUSD":318.289284044419,"volume_reported_spot_usd_1d":null}

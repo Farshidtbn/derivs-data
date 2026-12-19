@@ -1,1 +1,1 @@
-{"data": [{"asset": "amdx_sol", "metrics": [{"metric": "PriceUSD", "frequencies": [{"frequency": "1d", "min_time": "2026-04-17T00:00:00.000000000Z", "max_time": "2026-12-17T00:00:00.000000000Z", "community": true}]}]}]}
+{"data": [{"asset": "amdx_sol", "metrics": [{"metric": "PriceUSD", "frequencies": [{"frequency": "1d", "min_time": "2026-04-17T00:00:00.000000000Z", "max_time": "2026-12-18T00:00:00.000000000Z", "community": true}]}]}]}

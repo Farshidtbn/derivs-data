@@ -97,70 +97,77 @@
   "last_seen": "2026-12-19 08:39",
   "source": "bybit"
  },
- "coinalyze:funding-rate-history:BWET_USDT.Y:1min": {
+ "coinalyze:liquidation-history:COST.X:15min": {
   "attempts": 1,
   "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
   "first_seen": "2026-12-19 16:26",
   "last_seen": "2026-12-19 16:26",
   "source": "coinalyze"
  },
- "coinalyze:funding-rate-history:BWXT_USDT.Y:1min": {
+ "coinalyze:liquidation-history:COSTUSDT.6:15min": {
   "attempts": 1,
   "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
   "first_seen": "2026-12-19 16:26",
   "last_seen": "2026-12-19 16:26",
   "source": "coinalyze"
  },
- "coinalyze:funding-rate-history:BX.X:1min": {
+ "coinalyze:liquidation-history:COSTUSDT.S:15min": {
   "attempts": 1,
   "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
   "first_seen": "2026-12-19 16:26",
   "last_seen": "2026-12-19 16:26",
   "source": "coinalyze"
  },
- "coinalyze:funding-rate-history:BXUSDT.6:1min": {
+ "coinalyze:liquidation-history:COSTUSDT_PERP.3:15min": {
   "attempts": 1,
   "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
   "first_seen": "2026-12-19 16:26",
   "last_seen": "2026-12-19 16:26",
   "source": "coinalyze"
  },
- "coinalyze:funding-rate-history:BXUSDT.S:1min": {
+ "coinalyze:liquidation-history:COSTUSDT_PERP.4:15min": {
   "attempts": 1,
   "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
   "first_seen": "2026-12-19 16:26",
   "last_seen": "2026-12-19 16:26",
   "source": "coinalyze"
  },
- "coinalyze:funding-rate-history:BXUSDT_PERP.3:1min": {
+ "coinalyze:liquidation-history:COST_USDT.Y:15min": {
   "attempts": 1,
   "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
   "first_seen": "2026-12-19 16:26",
   "last_seen": "2026-12-19 16:26",
   "source": "coinalyze"
  },
- "coinalyze:funding-rate-history:BXUSDT_PERP.4:1min": {
+ "coinalyze:liquidation-history:COTIUSDT.6:15min": {
   "attempts": 1,
   "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
   "first_seen": "2026-12-19 16:26",
   "last_seen": "2026-12-19 16:26",
   "source": "coinalyze"
  },
- "coinalyze:funding-rate-history:BX_USDT.Y:1min": {
+ "coinalyze:liquidation-history:COTIUSDT.S:15min": {
   "attempts": 1,
   "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
   "first_seen": "2026-12-19 16:26",
   "last_seen": "2026-12-19 16:26",
   "source": "coinalyze"
  },
- "coinalyze:funding-rate-history:BYDUSDT.6:1min": {
+ "coinalyze:liquidation-history:COTI_USDT.Y:15min": {
   "attempts": 1,
   "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
   "first_seen": "2026-12-19 16:27",
   "last_seen": "2026-12-19 16:27",
   "source": "coinalyze"
  },
- "coinalyze:funding-rate-history:BYDUSDT_PERP.3:1min": {
+ "coinalyze:liquidation-history:COWUSDT.6:15min": {
+  "attempts": 1,
+  "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
+  "first_seen": "2026-12-19 16:27",
+  "last_seen": "2026-12-19 16:27",
+  "source": "coinalyze"
+ },
+ "coinalyze:liquidation-history:COWUSDT.S:15min": {
   "attempts": 1,
   "detail": "HTTP 404 <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n",
   "first_seen": "2026-12-19 16:27",
