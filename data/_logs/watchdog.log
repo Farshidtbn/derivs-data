@@ -1,195 +1,97 @@
-19:20:01 watchdog: 27185 دیتاست پایش شد، 8475 فوری (≥0.35)، 5097 خطرناک (≥0.80)
-19:20:01 rate limited, sleeping 36 s
-19:20:37 rate limited, sleeping 0 s
-19:20:46 rate limited, sleeping 55 s
-19:21:42 rate limited, sleeping 0 s
-19:21:49 watchdog coinalyze funding-rate APPUSDT_PERP.A 1min u=2.60 +2621
-19:21:49 rate limited, sleeping 57 s
-19:22:46 rate limited, sleeping 0 s
-19:22:51 rate limited, sleeping 55 s
-19:23:46 rate limited, sleeping 0 s
-19:23:56 rate limited, sleeping 55 s
-19:24:51 rate limited, sleeping 0 s
-19:24:58 watchdog coinalyze funding-rate APRUSDT_PERP.A 1min u=2.60 +2617
-19:25:00 rate limited, sleeping 55 s
-19:25:56 rate limited, sleeping 0 s
-19:26:01 rate limited, sleeping 55 s
-19:27:00 watchdog coinalyze funding-rate ARBUSDC_PERP.A 1min u=2.60 +2619
-19:27:04 rate limited, sleeping 51 s
-19:27:56 rate limited, sleeping 0 s
-19:28:03 watchdog coinalyze funding-rate ARCUSDT_PERP.A 1min u=2.60 +2618
-19:28:05 rate limited, sleeping 55 s
-19:29:00 rate limited, sleeping 0 s
-19:29:09 watchdog coinalyze funding-rate ARIAUSDT_PERP.A 1min u=2.60 +2618
-19:29:10 rate limited, sleeping 55 s
-19:30:05 rate limited, sleeping 0 s
-19:30:10 rate limited, sleeping 55 s
-19:31:09 rate limited, sleeping 56 s
-19:32:07 watchdog coinalyze funding-rate ARKMUSDT_PERP.A 1min u=2.60 +2611
-19:32:08 rate limited, sleeping 57 s
-19:33:05 rate limited, sleeping 0 s
-19:33:10 rate limited, sleeping 55 s
-19:34:05 rate limited, sleeping 0 s
-19:34:15 rate limited, sleeping 55 s
-19:35:10 rate limited, sleeping 0 s
-19:35:17 watchdog coinalyze funding-rate ARKUSDT_PERP.A 1min u=2.60 +2614
-19:35:19 rate limited, sleeping 55 s
-19:36:15 rate limited, sleeping 0 s
-19:36:20 rate limited, sleeping 55 s
-19:37:15 rate limited, sleeping 0 s
-19:37:20 rate limited, sleeping 55 s
-19:38:15 rate limited, sleeping 0 s
-19:38:25 watchdog coinalyze funding-rate ARMUSDT_PERP.A 1min u=2.60 +2619
-19:38:25 rate limited, sleeping 55 s
-19:39:20 rate limited, sleeping 0 s
-19:39:29 rate limited, sleeping 55 s
-19:40:24 rate limited, sleeping 0 s
-19:40:32 watchdog coinalyze funding-rate ARPAUSDT_PERP.A 1min u=2.60 +2617
-19:40:34 rate limited, sleeping 55 s
-19:41:29 rate limited, sleeping 0 s
-19:41:36 rate limited, sleeping 57 s
-19:42:34 rate limited, sleeping 0 s
-19:42:41 watchdog coinalyze funding-rate ARTYUSDT_PERP.A 1min u=2.60 +2620
-19:42:43 rate limited, sleeping 56 s
-19:43:43 watchdog coinalyze funding-rate ARUSDT_PERP.A 1min u=2.60 +2615
-19:43:47 rate limited, sleeping 51 s
-19:44:38 rate limited, sleeping 0 s
-19:44:46 watchdog coinalyze funding-rate ARXUSDT_PERP.A 1min u=2.60 +2621
-19:44:48 rate limited, sleeping 55 s
-19:45:43 rate limited, sleeping 0 s
-19:45:52 watchdog coinalyze funding-rate ASEUSDT_PERP.A 1min u=2.60 +2617
-19:45:58 watchdog coinalyze funding-rate ASMLUSDT_PERP.A 1min u=2.60 +2616
-19:46:04 watchdog coinalyze funding-rate ASRUSDT_PERP.A 1min u=2.60 +2621
-19:46:11 watchdog coinalyze funding-rate ASTERUSDT_PERP.A 1min u=2.60 +2618
-19:46:17 watchdog coinalyze funding-rate ASTRUSDT_PERP.A 1min u=2.60 +2621
-19:46:23 watchdog coinalyze funding-rate ASTSUSDT_PERP.A 1min u=2.60 +2615
-19:46:27 rate limited, sleeping 21 s
-19:46:50 watchdog coinalyze funding-rate ATHUSDT_PERP.A 1min u=2.60 +2620
-19:46:56 watchdog coinalyze funding-rate ATUSDT_PERP.A 1min u=2.60 +2618
-19:47:02 watchdog coinalyze funding-rate AUCTIONUSDT_PERP.A 1min u=2.60 +2618
-19:47:09 watchdog coinalyze funding-rate AUSDT_PERP.A 1min u=2.60 +2617
-19:47:15 watchdog coinalyze funding-rate AVAAIUSDT_PERP.A 1min u=2.60 +2617
-19:47:21 watchdog coinalyze funding-rate AVAUSDT_PERP.A 1min u=2.60 +2614
-19:47:27 watchdog coinalyze funding-rate AVAXUSDC_PERP.A 1min u=2.60 +2620
-19:47:34 watchdog coinalyze funding-rate AVAXUSD_PERP.A 1min u=2.60 +2622
-19:47:40 watchdog coinalyze funding-rate AVGOUSDT_PERP.A 1min u=2.60 +2617
-19:47:46 watchdog coinalyze funding-rate AVNTUSDT_PERP.A 1min u=2.60 +2616
-19:47:53 watchdog coinalyze funding-rate AWEUSDT_PERP.A 1min u=2.60 +2618
-19:47:59 watchdog coinalyze funding-rate AXLUSDT_PERP.A 1min u=2.60 +2619
-19:48:05 watchdog coinalyze funding-rate AXSUSDT_PERP.A 1min u=2.60 +2616
-19:48:11 watchdog coinalyze funding-rate AXTIUSDT_PERP.A 1min u=2.60 +2616
-19:48:17 watchdog coinalyze funding-rate AZTECUSDT_PERP.A 1min u=2.60 +2621
-19:48:24 watchdog coinalyze funding-rate B2USDT_PERP.A 1min u=2.60 +2621
-19:48:30 watchdog coinalyze funding-rate BABAUSDT_PERP.A 1min u=2.60 +2616
-19:48:36 watchdog coinalyze funding-rate BABYUSDT_PERP.A 1min u=2.60 +2617
-19:48:42 watchdog coinalyze funding-rate BACUSDT_PERP.A 1min u=2.60 +2616
-19:48:48 watchdog coinalyze funding-rate BANANAS31USDT_PERP.A 1min u=2.60 +2618
-19:48:54 watchdog coinalyze funding-rate BANANAUSDT_PERP.A 1min u=2.60 +2615
-19:49:00 watchdog coinalyze funding-rate BANDUSDT_PERP.A 1min u=2.60 +2621
-19:49:07 watchdog coinalyze funding-rate BANKUSDT_PERP.A 1min u=2.60 +2618
-19:49:13 watchdog coinalyze funding-rate BANUSDT_PERP.A 1min u=2.60 +2617
-19:49:20 watchdog coinalyze funding-rate BARDUSDT_PERP.A 1min u=2.60 +2614
-19:49:26 watchdog coinalyze funding-rate BASEDUSDT_PERP.A 1min u=2.60 +2614
-19:49:32 watchdog coinalyze funding-rate BASUSDT_PERP.A 1min u=2.60 +2616
-19:49:38 watchdog coinalyze funding-rate BATUSDT_PERP.A 1min u=2.60 +2621
-19:49:44 watchdog coinalyze funding-rate BBUSDT_PERP.A 1min u=2.60 +2621
-19:49:50 watchdog coinalyze funding-rate BBXUSDT_PERP.A 1min u=2.60 +2619
-19:49:57 watchdog coinalyze funding-rate BCHUSDC_PERP.A 1min u=2.60 +2619
-19:50:03 watchdog coinalyze funding-rate BCHUSD_PERP.A 1min u=2.60 +2626
-19:50:09 watchdog coinalyze funding-rate BEAMXUSDT_PERP.A 1min u=2.60 +2619
-19:50:16 watchdog coinalyze funding-rate BEATUSDT_PERP.A 1min u=2.60 +2622
-19:50:22 watchdog coinalyze funding-rate BELUSDT_PERP.A 1min u=2.60 +2618
-19:50:28 watchdog coinalyze funding-rate BERAUSDT_PERP.A 1min u=2.60 +2619
-19:50:34 watchdog coinalyze funding-rate BEUSDT_PERP.A 1min u=2.60 +2618
-19:50:41 watchdog coinalyze funding-rate BICOUSDT_PERP.A 1min u=2.60 +2618
-19:50:47 watchdog coinalyze funding-rate BIGTIMEUSDT_PERP.A 1min u=2.60 +2613
-19:50:53 watchdog coinalyze funding-rate BILLUSDT_PERP.A 1min u=2.60 +2616
-19:50:59 watchdog coinalyze funding-rate BIOUSDC_PERP.A 1min u=2.60 +2614
-19:51:05 watchdog coinalyze funding-rate BIOUSDT_PERP.A 1min u=2.60 +2615
-19:51:12 watchdog coinalyze funding-rate BIRBUSDT_PERP.A 1min u=2.60 +2618
-19:51:18 watchdog coinalyze funding-rate BITOUSDT_PERP.A 1min u=2.60 +2615
-19:51:24 watchdog coinalyze funding-rate BLESSUSDT_PERP.A 1min u=2.60 +2616
-19:51:31 watchdog coinalyze funding-rate BLUAIUSDT_PERP.A 1min u=2.60 +2616
-19:51:37 watchdog coinalyze funding-rate BLURUSDT_PERP.A 1min u=2.60 +2619
-19:51:43 watchdog coinalyze funding-rate BMNRUSDT_PERP.A 1min u=2.60 +2617
-19:51:49 watchdog coinalyze funding-rate BMTUSDT_PERP.A 1min u=2.60 +2620
-19:51:55 watchdog coinalyze funding-rate BNBUSDC_PERP.A 1min u=2.60 +2620
-19:52:01 watchdog coinalyze funding-rate BNBUSD_PERP.A 1min u=2.60 +2622
-19:52:07 watchdog coinalyze funding-rate BNCUSDT_PERP.A 1min u=2.60 +2620
-19:52:14 watchdog coinalyze funding-rate BNTUSDT_PERP.A 1min u=2.60 +2611
-19:52:20 watchdog coinalyze funding-rate BOMEUSDC_PERP.A 1min u=2.60 +2620
-19:52:26 watchdog coinalyze funding-rate BOMEUSDT_PERP.A 1min u=2.60 +2617
-19:52:32 watchdog coinalyze funding-rate BOTUSDT_PERP.A 1min u=2.60 +2616
-19:52:38 watchdog coinalyze funding-rate BRETTUSDT_PERP.A 1min u=2.60 +2618
-19:52:45 watchdog coinalyze funding-rate BREVUSDT_PERP.A 1min u=2.60 +2617
-19:52:51 watchdog coinalyze funding-rate BRKBUSDT_PERP.A 1min u=2.60 +2621
-19:52:57 watchdog coinalyze funding-rate BROCCOLI714USDT_PERP.A 1min u=2.60 +2617
-19:53:03 watchdog coinalyze funding-rate BROCCOLIF3BUSDT_PERP.A 1min u=2.60 +2620
-19:53:09 watchdog coinalyze funding-rate BRUSDT_PERP.A 1min u=2.60 +2618
-19:53:16 watchdog coinalyze funding-rate BSBUSDT_PERP.A 1min u=2.60 +2620
-19:53:22 watchdog coinalyze funding-rate BSPUSDT_PERP.A 1min u=2.60 +2617
-19:53:28 watchdog coinalyze funding-rate BSVUSDT_PERP.A 1min u=2.60 +2615
-19:53:34 watchdog coinalyze funding-rate BTCDOMUSDT_PERP.A 1min u=2.60 +2617
-19:53:40 watchdog coinalyze funding-rate BTCUSD1_PERP.A 1min u=2.60 +2616
-19:53:46 watchdog coinalyze funding-rate BTCU_PERP.A 1min u=2.60 +2615
-19:53:53 watchdog coinalyze funding-rate BTRUSDT_PERP.A 1min u=2.60 +2621
-19:54:00 watchdog coinalyze funding-rate BTWUSDT_PERP.A 1min u=2.60 +2625
-19:54:06 watchdog coinalyze funding-rate BULLAUSDT_PERP.A 1min u=2.60 +2620
-19:54:12 watchdog coinalyze funding-rate BUSDT_PERP.A 1min u=2.60 +2617
-19:54:19 watchdog coinalyze funding-rate BWETUSDT_PERP.A 1min u=2.60 +2617
-19:54:25 watchdog coinalyze funding-rate BXUSDT_PERP.A 1min u=2.60 +2616
-19:54:31 watchdog coinalyze funding-rate BYDUSDT_PERP.A 1min u=2.60 +2619
-19:54:37 watchdog coinalyze funding-rate BZUSDT_PERP.A 1min u=2.60 +2614
-19:54:43 watchdog coinalyze funding-rate C98USDT_PERP.A 1min u=2.60 +2617
-19:54:49 watchdog coinalyze funding-rate CAKEUSDT_PERP.A 1min u=2.60 +2619
-19:54:56 watchdog coinalyze funding-rate CAPUSDT_PERP.A 1min u=2.60 +2623
-19:55:02 watchdog coinalyze funding-rate CARVUSDT_PERP.A 1min u=2.60 +2620
-19:55:08 watchdog coinalyze funding-rate CATIUSDT_PERP.A 1min u=2.60 +2617
-19:55:14 watchdog coinalyze funding-rate CATUSDT_PERP.A 1min u=2.60 +2618
-19:55:20 watchdog coinalyze funding-rate CBRSUSDT_PERP.A 1min u=2.60 +2617
-19:55:26 watchdog coinalyze funding-rate CCJUSDT_PERP.A 1min u=2.60 +2622
-19:55:33 watchdog coinalyze funding-rate CCUSDT_PERP.A 1min u=2.60 +2617
-19:55:39 watchdog coinalyze funding-rate CEGUSDT_PERP.A 1min u=2.60 +2617
-19:55:45 watchdog coinalyze funding-rate CELOUSDT_PERP.A 1min u=2.60 +2620
-19:55:51 watchdog coinalyze funding-rate CELRUSDT_PERP.A 1min u=2.60 +2618
-19:55:57 watchdog coinalyze funding-rate CETUSUSDT_PERP.A 1min u=2.60 +2616
-19:56:04 watchdog coinalyze funding-rate CFGUSDT_PERP.A 1min u=2.60 +2617
-19:56:10 watchdog coinalyze funding-rate CFXUSDT_PERP.A 1min u=2.60 +2623
-19:56:17 watchdog coinalyze funding-rate CGPTUSDT_PERP.A 1min u=2.60 +2622
-19:56:23 watchdog coinalyze funding-rate CHILLGUYUSDT_PERP.A 1min u=2.60 +2616
-19:56:29 watchdog coinalyze funding-rate CHIPUSDT_PERP.A 1min u=2.60 +2616
-19:56:35 watchdog coinalyze funding-rate CHRUSDT_PERP.A 1min u=2.60 +2619
-19:56:41 watchdog coinalyze funding-rate CHZUSDT_PERP.A 1min u=2.60 +2615
-19:56:47 watchdog coinalyze funding-rate CIENUSDT_PERP.A 1min u=2.60 +2615
-19:56:54 watchdog coinalyze funding-rate CKBUSDT_PERP.A 1min u=2.60 +2618
-19:57:00 watchdog coinalyze funding-rate CLANKERUSDT_PERP.A 1min u=2.60 +2614
-19:57:07 watchdog coinalyze funding-rate CLOUSDT_PERP.A 1min u=2.60 +2617
-19:57:13 watchdog coinalyze funding-rate CLUSDT_PERP.A 1min u=2.60 +2611
-19:57:19 watchdog coinalyze funding-rate COAIUSDT_PERP.A 1min u=2.60 +2618
-19:57:25 watchdog coinalyze funding-rate COHRUSDT_PERP.A 1min u=2.60 +2618
-19:57:31 watchdog coinalyze funding-rate COINUSDT_PERP.A 1min u=2.60 +2614
-19:57:37 watchdog coinalyze funding-rate COLLECTUSDT_PERP.A 1min u=2.60 +2619
-19:57:44 watchdog coinalyze funding-rate COMPUSDT_PERP.A 1min u=2.60 +2619
-19:57:50 watchdog coinalyze funding-rate COOKIEUSDT_PERP.A 1min u=2.60 +2618
-19:57:56 watchdog coinalyze funding-rate COPPERUSDT_PERP.A 1min u=2.60 +2613
-19:58:02 watchdog coinalyze funding-rate COSTUSDT_PERP.A 1min u=2.60 +2615
-19:58:08 watchdog coinalyze funding-rate COTIUSDT_PERP.A 1min u=2.60 +2618
-19:58:14 watchdog coinalyze funding-rate COWUSDT_PERP.A 1min u=2.60 +2614
-19:58:20 watchdog coinalyze funding-rate CRCLUSDT_PERP.A 1min u=2.60 +2614
-19:58:26 watchdog coinalyze funding-rate CRDOUSDT_PERP.A 1min u=2.60 +2619
-19:58:33 watchdog coinalyze funding-rate CRMLUSDT_PERP.A 1min u=2.60 +2619
-19:58:39 watchdog coinalyze funding-rate CRMUSDT_PERP.A 1min u=2.60 +2616
-19:58:45 watchdog coinalyze funding-rate CROSSUSDT_PERP.A 1min u=2.60 +2618
-19:58:51 watchdog coinalyze funding-rate CRVUSDC_PERP.A 1min u=2.60 +2619
-19:58:57 watchdog coinalyze funding-rate CRVUSDT_PERP.A 1min u=2.60 +2619
-19:59:03 watchdog coinalyze funding-rate CRWDUSDT_PERP.A 1min u=2.60 +2619
-19:59:09 watchdog coinalyze funding-rate CRWVUSDT_PERP.A 1min u=2.60 +2619
-19:59:15 watchdog coinalyze funding-rate CSCOUSDT_PERP.A 1min u=2.60 +2617
-19:59:22 watchdog coinalyze funding-rate CSOPSAMSUNG2LUSDT_PERP.A 1min u=2.60 +2613
-19:59:28 watchdog coinalyze funding-rate CSOPSKHYNIX2LUSDT_PERP.A 1min u=2.60 +2617
-19:59:34 watchdog coinalyze funding-rate CTKUSDT_PERP.A 1min u=2.60 +2620
-19:59:40 watchdog coinalyze funding-rate CTRUSDT_PERP.A 1min u=2.60 +2622
-19:59:46 watchdog coinalyze funding-rate CTSIUSDT_PERP.A 1min u=2.60 +2613
-19:59:53 watchdog coinalyze funding-rate CTUSDT_PERP.A 1min u=2.60 +2619
-19:59:59 watchdog coinalyze funding-rate CUSDT_PERP.A 1min u=2.60 +2619
-20:00:05 watchdog coinalyze funding-rate CVCUSDT_PERP.A 1min u=2.60 +2622
+22:32:43 watchdog: 28130 دیتاست پایش شد، 7094 فوری (≥0.35)، 3764 خطرناک (≥0.80)
+22:32:49 watchdog coinalyze funding-rate APPUSDT_PERP.A 1min u=2.73 +2813
+22:32:51 rate limited, sleeping 51 s
+22:33:42 rate limited, sleeping 0 s
+22:33:52 watchdog coinalyze funding-rate APRUSDT_PERP.A 1min u=2.73 +2809
+22:33:52 rate limited, sleeping 55 s
+22:34:47 rate limited, sleeping 0 s
+22:34:56 rate limited, sleeping 55 s
+22:35:52 rate limited, sleeping 0 s
+22:35:59 watchdog coinalyze funding-rate ARBUSDC_PERP.A 1min u=2.73 +2811
+22:36:01 rate limited, sleeping 56 s
+22:37:01 watchdog coinalyze funding-rate ARCUSDT_PERP.A 1min u=2.73 +2810
+22:37:05 rate limited, sleeping 51 s
+22:37:56 rate limited, sleeping 0 s
+22:38:04 watchdog coinalyze funding-rate ARIAUSDT_PERP.A 1min u=2.73 +2810
+22:38:04 rate limited, sleeping 57 s
+22:39:01 rate limited, sleeping 0 s
+22:39:10 rate limited, sleeping 56 s
+22:40:08 watchdog coinalyze funding-rate ARKMUSDT_PERP.A 1min u=2.73 +2803
+22:40:15 watchdog coinalyze funding-rate ARKUSDT_PERP.A 1min u=2.73 +2806
+22:40:15 rate limited, sleeping 51 s
+22:41:06 rate limited, sleeping 0 s
+22:41:11 rate limited, sleeping 55 s
+22:42:06 rate limited, sleeping 0 s
+22:42:15 rate limited, sleeping 55 s
+22:43:11 rate limited, sleeping 0 s
+22:43:18 watchdog coinalyze funding-rate ARMUSDT_PERP.A 1min u=2.73 +2811
+22:43:20 rate limited, sleeping 55 s
+22:44:15 rate limited, sleeping 0 s
+22:44:24 watchdog coinalyze funding-rate ARPAUSDT_PERP.A 1min u=2.73 +2809
+22:44:24 rate limited, sleeping 55 s
+22:45:20 rate limited, sleeping 0 s
+22:45:29 rate limited, sleeping 55 s
+22:46:24 rate limited, sleeping 0 s
+22:46:31 watchdog coinalyze funding-rate ARTYUSDT_PERP.A 1min u=2.73 +2812
+22:46:33 rate limited, sleeping 56 s
+22:47:33 watchdog coinalyze funding-rate ARUSDT_PERP.A 1min u=2.73 +2807
+22:47:38 rate limited, sleeping 51 s
+22:48:29 rate limited, sleeping 0 s
+22:48:36 watchdog coinalyze funding-rate ARXUSDT_PERP.A 1min u=2.73 +2813
+22:48:36 rate limited, sleeping 57 s
+22:49:33 rate limited, sleeping 0 s
+22:49:39 rate limited, sleeping 55 s
+22:50:34 rate limited, sleeping 0 s
+22:50:43 rate limited, sleeping 55 s
+22:51:38 rate limited, sleeping 0 s
+22:51:45 watchdog coinalyze funding-rate ASEUSDT_PERP.A 1min u=2.73 +2809
+22:51:48 rate limited, sleeping 55 s
+22:52:43 rate limited, sleeping 0 s
+22:52:52 watchdog coinalyze funding-rate ASMLUSDT_PERP.A 1min u=2.73 +2808
+22:52:52 rate limited, sleeping 55 s
+22:53:47 rate limited, sleeping 0 s
+22:53:57 rate limited, sleeping 55 s
+22:54:52 rate limited, sleeping 0 s
+22:54:59 watchdog coinalyze funding-rate ASRUSDT_PERP.A 1min u=2.73 +2813
+22:55:01 rate limited, sleeping 56 s
+22:56:01 watchdog coinalyze funding-rate ASTERUSDT_PERP.A 1min u=2.73 +2810
+22:56:01 rate limited, sleeping 55 s
+22:56:57 rate limited, sleeping 0 s
+22:57:06 rate limited, sleeping 56 s
+22:58:04 watchdog coinalyze funding-rate ASTRUSDT_PERP.A 1min u=2.73 +2813
+22:58:10 watchdog coinalyze funding-rate ASTSUSDT_PERP.A 1min u=2.73 +2807
+22:58:10 rate limited, sleeping 51 s
+22:59:01 rate limited, sleeping 0 s
+22:59:10 rate limited, sleeping 56 s
+23:00:09 watchdog coinalyze funding-rate ATHUSDT_PERP.A 1min u=2.73 +2812
+23:00:09 rate limited, sleeping 57 s
+23:01:06 rate limited, sleeping 0 s
+23:01:15 rate limited, sleeping 55 s
+23:02:11 rate limited, sleeping 0 s
+23:02:18 watchdog coinalyze funding-rate ATUSDT_PERP.A 1min u=2.73 +2810
+23:02:20 rate limited, sleeping 55 s
+23:03:15 rate limited, sleeping 0 s
+23:03:24 watchdog coinalyze funding-rate AUCTIONUSDT_PERP.A 1min u=2.73 +2810
+23:03:24 rate limited, sleeping 55 s
+23:04:20 rate limited, sleeping 0 s
+23:04:29 rate limited, sleeping 56 s
+23:05:27 watchdog coinalyze funding-rate AUSDT_PERP.A 1min u=2.73 +2809
+23:05:28 rate limited, sleeping 57 s
+23:06:25 rate limited, sleeping 0 s
+23:06:34 rate limited, sleeping 55 s
+23:07:29 rate limited, sleeping 0 s
+23:07:36 watchdog coinalyze funding-rate AVAAIUSDT_PERP.A 1min u=2.73 +2809
+23:07:38 rate limited, sleeping 56 s
+23:08:39 watchdog coinalyze funding-rate AVAUSDT_PERP.A 1min u=2.73 +2806
+23:08:43 rate limited, sleeping 51 s
+23:09:34 rate limited, sleeping 0 s
+23:09:39 rate limited, sleeping 55 s
+23:10:34 rate limited, sleeping 0 s
+23:10:42 watchdog coinalyze funding-rate AVAXUSDC_PERP.A 1min u=2.73 +2812
+23:10:42 rate limited, sleeping 57 s
+23:11:39 rate limited, sleeping 0 s
+23:11:46 rate limited, sleeping 57 s
+23:12:43 rate limited, sleeping 0 s
+23:12:51 rate limited, sleeping 57 s
+23:13:48 rate limited, sleeping 0 s
+23:13:55 watchdog coinalyze funding-rate AVAXUSD_PERP.A 1min u=2.73 +2814
