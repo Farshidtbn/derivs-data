@@ -30,13 +30,6 @@
  "bigquery:eth_dai_transfers": {
   "attempts": 1,
   "detail": "BadRequest('Integer Overflow; reason: invalidQuery, location: query, message: Integer Overflow')",
-  "first_seen": "2026-12-19 14:09",
-  "last_seen": "2026-12-19 14:09",
-  "source": "bigquery"
- },
- "bigquery:eth_dai_transfers": {
-  "attempts": 1,
-  "detail": "BadRequest('Integer Overflow; reason: invalidQuery, location: query, message: Integer Overflow')",
   "first_seen": "2026-12-19 08:28",
   "last_seen": "2026-12-19 08:28",
   "source": "bigquery"
@@ -63,38 +56,38 @@
   "source": "binance"
  },
  "blockchair:bitcoin-sv": {
-  "attempts": 96,
+  "attempts": 101,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-19 17:10",
+  "last_seen": "2026-12-19 18:00",
   "source": "blockchair"
  },
  "blockchair:polkadot": {
-  "attempts": 96,
+  "attempts": 101,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-19 17:11",
+  "last_seen": "2026-12-19 18:01",
   "source": "blockchair"
  },
  "blockchair:solana": {
-  "attempts": 96,
+  "attempts": 101,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-19 17:11",
+  "last_seen": "2026-12-19 18:01",
   "source": "blockchair"
  },
  "blockchair:tezos": {
-  "attempts": 96,
+  "attempts": 101,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-19 17:10",
+  "last_seen": "2026-12-19 18:00",
   "source": "blockchair"
  },
  "blockchair:tron": {
-  "attempts": 96,
+  "attempts": 101,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-19 17:11",
+  "last_seen": "2026-12-19 18:01",
   "source": "blockchair"
  },
  "bybit:blocked": {
