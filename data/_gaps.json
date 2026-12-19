@@ -15,16 +15,23 @@
  },
  "bigquery:crypto_solana_mainnet_us__Instructions": {
   "attempts": 4,
-  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 112690462720 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000",
+  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 111871524864 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000",
   "first_seen": "2026-12-17 05:37",
-  "last_seen": "2026-12-19 08:28",
+  "last_seen": "2026-12-19 14:09",
   "source": "bigquery"
  },
  "bigquery:crypto_solana_mainnet_us__Transactions": {
   "attempts": 4,
   "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 30060576768 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000.",
   "first_seen": "2026-12-17 05:37",
-  "last_seen": "2026-12-19 08:28",
+  "last_seen": "2026-12-19 14:09",
+  "source": "bigquery"
+ },
+ "bigquery:eth_dai_transfers": {
+  "attempts": 1,
+  "detail": "BadRequest('Integer Overflow; reason: invalidQuery, location: query, message: Integer Overflow')",
+  "first_seen": "2026-12-19 14:09",
+  "last_seen": "2026-12-19 14:09",
   "source": "bigquery"
  },
  "bigquery:eth_dai_transfers": {
@@ -96,6 +103,13 @@
   "first_seen": "2026-12-10 19:30",
   "last_seen": "2026-12-19 08:39",
   "source": "bybit"
+ },
+ "coinalyze:predicted-funding-rate-history:ADAUSDT_PERP.3:15min": {
+  "attempts": 2,
+  "detail": "HTTP 429 {\"message\":\"Too Many Requests. See the \\\"Retry-After\\\" header.\"}",
+  "first_seen": "2026-12-18 07:08",
+  "last_seen": "2026-12-19 13:20",
+  "source": "coinalyze"
  },
  "defillama:overview:derivatives": {
   "attempts": 1,
