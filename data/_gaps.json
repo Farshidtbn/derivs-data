@@ -14,32 +14,25 @@
   "source": "bgeometrics"
  },
  "bigquery:crypto_solana_mainnet_us__Instructions": {
-  "attempts": 4,
-  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 111871524864 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000",
+  "attempts": 6,
+  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 111163736064 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000",
   "first_seen": "2026-12-17 05:37",
-  "last_seen": "2026-12-19 14:09",
+  "last_seen": "2026-12-19 17:12",
   "source": "bigquery"
  },
  "bigquery:crypto_solana_mainnet_us__Transactions": {
-  "attempts": 4,
-  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 30060576768 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000.",
+  "attempts": 6,
+  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 30063722496 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000.",
   "first_seen": "2026-12-17 05:37",
-  "last_seen": "2026-12-19 14:09",
+  "last_seen": "2026-12-19 17:12",
   "source": "bigquery"
  },
  "bigquery:eth_dai_transfers": {
-  "attempts": 1,
+  "attempts": 2,
   "detail": "BadRequest('Integer Overflow; reason: invalidQuery, location: query, message: Integer Overflow')",
   "first_seen": "2026-12-19 08:28",
-  "last_seen": "2026-12-19 08:28",
+  "last_seen": "2026-12-19 17:12",
   "source": "bigquery"
- },
- "binance:blocked": {
-  "attempts": 2,
-  "detail": "HTTP 451 from https://fapi.binance.com/futures/data/globalLongShortAccountRatio (احتمالاً IP آمریکا/محدودیت منطقه‌ای)",
-  "first_seen": "2026-12-19 08:39",
-  "last_seen": "2026-12-19 19:49",
-  "source": "binance"
  },
  "binance:globalLongShortAccountRatio:BTCUSDT:1h": {
   "attempts": 1,
@@ -357,10 +350,10 @@
   "source": "defillama"
  },
  "defillama:tvl_XO": {
-  "attempts": 3,
+  "attempts": 4,
   "detail": "HTTP 404",
   "first_seen": "2026-12-14 06:28",
-  "last_seen": "2026-12-19 08:45",
+  "last_seen": "2026-12-19 22:14",
   "source": "defillama"
  }
 }
