@@ -1,13 +1,8 @@
-21:26:23 FAIL bgeometrics delta-cap 500 {"status":500,"code":"INTERNAL_ERROR","message":"An unexpected error occurred. Please try again later."}
-21:34:08 rate limited, sleeping 60 s
-21:35:09 rate limited, sleeping 60 s
-21:36:09 rate limited, sleeping 60 s
-21:37:10 rate limited, sleeping 60 s
-21:38:11 rate limited, sleeping 60 s
-21:39:11 rate limited, sleeping 60 s
-21:40:12 rate limited, sleeping 60 s
-21:41:12 rate limited, sleeping 60 s
-21:42:13 rate limited, sleeping 60 s
-21:43:13 rate limited, sleeping 60 s
-21:44:13 BGeometrics: سقف ساعتی/روزانه پر شد؛ بقیه در اجرای بعدی
-21:44:13 bgeometrics finished, requests: 1
+10:59:56 bgeometrics btc-liquidations-1d +1
+11:07:41 bgeometrics fear-greed +1
+11:15:27 bgeometrics btc-ohlc +1
+11:23:13 bgeometrics mvrv +1
+11:30:58 bgeometrics mvrv-zscore +1
+11:38:44 bgeometrics sth-mvrv +1
+11:46:30 bgeometrics lth-mvrv +1
+11:46:30 bgeometrics finished, requests: 7
