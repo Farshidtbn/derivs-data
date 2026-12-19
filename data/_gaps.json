@@ -56,45 +56,45 @@
   "source": "binance"
  },
  "blockchair:bitcoin-sv": {
-  "attempts": 117,
+  "attempts": 120,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-19 20:40",
+  "last_seen": "2026-12-19 21:10",
   "source": "blockchair"
  },
  "blockchair:polkadot": {
-  "attempts": 117,
+  "attempts": 120,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-19 20:41",
+  "last_seen": "2026-12-19 21:11",
   "source": "blockchair"
  },
  "blockchair:solana": {
-  "attempts": 117,
+  "attempts": 120,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-19 20:41",
+  "last_seen": "2026-12-19 21:11",
   "source": "blockchair"
  },
  "blockchair:tezos": {
-  "attempts": 117,
+  "attempts": 120,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-19 20:40",
+  "last_seen": "2026-12-19 21:10",
   "source": "blockchair"
  },
  "blockchair:tron": {
-  "attempts": 117,
+  "attempts": 120,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-19 20:41",
+  "last_seen": "2026-12-19 21:11",
   "source": "blockchair"
  },
  "bybit:blocked": {
-  "attempts": 6,
+  "attempts": 7,
   "detail": "HTTP 403 from https://api.bybit.com/v5/market/open-interest (احتمالاً IP آمریکا/محدودیت منطقه‌ای)",
   "first_seen": "2026-12-10 19:30",
-  "last_seen": "2026-12-19 08:39",
+  "last_seen": "2026-12-19 20:54",
   "source": "bybit"
  },
  "coinalyze:liquidation-history:COST.X:15min": {
