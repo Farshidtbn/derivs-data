@@ -405,3 +405,15 @@
 {"t":1797537600000.0,"tx_count":85010.0,"failed_tx":941.0,"gas_used":9125446313.0,"avg_gas_price_wei":674036774.5833673,"value_native":57700.12452731609}
 {"t":1797541200000.0,"tx_count":78384.0,"failed_tx":899.0,"gas_used":8937050149.0,"avg_gas_price_wei":573210603.8975405,"value_native":107316.34662166018}
 {"t":1797544800000.0,"tx_count":77177.0,"failed_tx":875.0,"gas_used":9081195252.0,"avg_gas_price_wei":610576131.6723104,"value_native":79827.81971950133}
+{"t":1797548400000.0,"tx_count":75189.0,"failed_tx":1128.0,"gas_used":9107279395.0,"avg_gas_price_wei":570902031.6695458,"value_native":107523.06146330069}
+{"t":1797552000000.0,"tx_count":69786.0,"failed_tx":956.0,"gas_used":8958339673.0,"avg_gas_price_wei":1391692807.6298869,"value_native":66978.50923319359}
+{"t":1797555600000.0,"tx_count":73779.0,"failed_tx":861.0,"gas_used":9013510515.0,"avg_gas_price_wei":421209139.8257222,"value_native":49769.82164634107}
+{"t":1797559200000.0,"tx_count":77782.0,"failed_tx":1094.0,"gas_used":9250186518.0,"avg_gas_price_wei":806874115.5817317,"value_native":96403.30631034203}
+{"t":1797562800000.0,"tx_count":74705.0,"failed_tx":1185.0,"gas_used":9019459058.0,"avg_gas_price_wei":696087277.7858654,"value_native":36736.263952778325}
+{"t":1797566400000.0,"tx_count":72541.0,"failed_tx":842.0,"gas_used":9108820991.0,"avg_gas_price_wei":669653896.7792028,"value_native":52883.3988901601}
+{"t":1797570000000.0,"tx_count":71601.0,"failed_tx":796.0,"gas_used":9053511254.0,"avg_gas_price_wei":623358166.9230036,"value_native":20734.584344474923}
+{"t":1797573600000.0,"tx_count":75448.0,"failed_tx":943.0,"gas_used":9068099617.0,"avg_gas_price_wei":552196622.038931,"value_native":50355.88138940219}
+{"t":1797577200000.0,"tx_count":89495.0,"failed_tx":1056.0,"gas_used":9199438755.0,"avg_gas_price_wei":359089921.2105695,"value_native":110012.0783705718}
+{"t":1797580800000.0,"tx_count":92912.0,"failed_tx":871.0,"gas_used":9108257511.0,"avg_gas_price_wei":653125379.3990422,"value_native":104256.50681342829}
+{"t":1797584400000.0,"tx_count":99993.0,"failed_tx":529.0,"gas_used":9058792121.0,"avg_gas_price_wei":468036487.30223316,"value_native":81753.95563245617}
+{"t":1797588000000.0,"tx_count":88500.0,"failed_tx":660.0,"gas_used":9041058725.0,"avg_gas_price_wei":754495653.3387249,"value_native":50000.40322392879}

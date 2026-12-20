@@ -14,24 +14,24 @@
   "source": "bgeometrics"
  },
  "bigquery:crypto_solana_mainnet_us__Instructions": {
-  "attempts": 6,
-  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 112496476160 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000",
+  "attempts": 8,
+  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 127617990656 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000",
   "first_seen": "2026-12-17 05:37",
-  "last_seen": "2026-12-19 23:16",
+  "last_seen": "2026-12-20 11:11",
   "source": "bigquery"
  },
  "bigquery:crypto_solana_mainnet_us__Transactions": {
-  "attempts": 6,
-  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 30427578368 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000.",
+  "attempts": 8,
+  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 31805407232 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000.",
   "first_seen": "2026-12-17 05:37",
-  "last_seen": "2026-12-19 23:16",
+  "last_seen": "2026-12-20 11:11",
   "source": "bigquery"
  },
  "bigquery:eth_dai_transfers": {
-  "attempts": 2,
+  "attempts": 3,
   "detail": "BadRequest('Integer Overflow; reason: invalidQuery, location: query, message: Integer Overflow')",
   "first_seen": "2026-12-19 08:28",
-  "last_seen": "2026-12-19 23:16",
+  "last_seen": "2026-12-20 11:10",
   "source": "bigquery"
  },
  "binance:globalLongShortAccountRatio:BTCUSDT:1h": {
