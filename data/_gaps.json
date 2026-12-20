@@ -34,53 +34,39 @@
   "last_seen": "2026-12-20 11:10",
   "source": "bigquery"
  },
- "binance:globalLongShortAccountRatio:BTCUSDT:1h": {
-  "attempts": 1,
-  "detail": "HTTP 599",
-  "first_seen": "2026-12-06 12:46",
-  "last_seen": "2026-12-06 12:46",
-  "source": "binance"
- },
- "binance:globalLongShortAccountRatio:BTCUSDT:5m": {
-  "attempts": 4,
-  "detail": "HTTP 451",
-  "first_seen": "2026-12-04 22:45",
-  "last_seen": "2026-12-12 15:39",
-  "source": "binance"
- },
  "blockchair:bitcoin-sv": {
-  "attempts": 216,
+  "attempts": 213,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-20 17:00",
+  "last_seen": "2026-12-20 17:10",
   "source": "blockchair"
  },
  "blockchair:polkadot": {
-  "attempts": 216,
+  "attempts": 213,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-20 17:00",
+  "last_seen": "2026-12-20 17:11",
   "source": "blockchair"
  },
  "blockchair:solana": {
-  "attempts": 216,
+  "attempts": 213,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-20 17:00",
+  "last_seen": "2026-12-20 17:11",
   "source": "blockchair"
  },
  "blockchair:tezos": {
-  "attempts": 216,
+  "attempts": 213,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-20 17:00",
+  "last_seen": "2026-12-20 17:10",
   "source": "blockchair"
  },
  "blockchair:tron": {
-  "attempts": 216,
+  "attempts": 213,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-20 17:00",
+  "last_seen": "2026-12-20 17:11",
   "source": "blockchair"
  },
  "bybit:blocked": {
