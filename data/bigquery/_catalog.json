@@ -1,136 +1,386 @@
 {
- "utc": "2026-12-20 11:09",
+ "utc": "2026-12-20 17:51",
  "datasets": {
   "crypto_aptos_mainnet_us": {
    "blocks": {
-    "rows": 1265788380,
-    "gb": 254.05,
-    "modified": "2026-12-20T11:08:58.816000+00:00",
+    "rows": 1266484977,
+    "gb": 254.19,
+    "modified": "2026-12-20T17:51:26.697000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_timestamp",
+     "block_unixtimestamp",
+     "block_height",
+     "blockmetadata_tx_version",
+     "round",
+     "previous_block_votes_bitvec",
+     "proposer"
+    ]
    },
    "changes": {
-    "rows": 75810492626,
-    "gb": 21428.17,
-    "modified": "2026-12-20T11:09:22.001000+00:00",
+    "rows": 75845070191,
+    "gb": 21438.02,
+    "modified": "2026-12-20T17:51:28.282000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_unixtimestamp",
+     "tx_version",
+     "tx_hash",
+     "tx_sequence_number",
+     "change_index",
+     "change_type",
+     "address",
+     "state_key_hash",
+     "tx_sequence_number_big"
+    ]
    },
    "events": {
-    "rows": 25122916846,
-    "gb": 10395.69,
-    "modified": "2026-12-20T11:08:27.923000+00:00",
+    "rows": 25131815068,
+    "gb": 10400.02,
+    "modified": "2026-12-20T17:51:53.870000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_unixtimestamp",
+     "tx_version",
+     "tx_hash",
+     "tx_sequence_number",
+     "event_index",
+     "address",
+     "creation_num",
+     "sequence_number",
+     "event_type",
+     "data",
+     "tx_sequence_number_big"
+    ]
    },
    "modules": {
-    "rows": 140486,
+    "rows": 140491,
     "gb": 0.78,
-    "modified": "2026-12-20T06:13:20.735000+00:00",
+    "modified": "2026-12-20T12:38:35.191000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_unixtimestamp",
+     "tx_version",
+     "tx_hash",
+     "change_index",
+     "bytecode",
+     "address",
+     "name",
+     "friends",
+     "exposed_functions",
+     "structs"
+    ]
    },
    "resources": {
-    "rows": 64158879725,
-    "gb": 49654.4,
-    "modified": "2026-12-20T11:08:54.675000+00:00",
+    "rows": 64189469277,
+    "gb": 49681.32,
+    "modified": "2026-12-20T17:51:23.608000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_unixtimestamp",
+     "tx_version",
+     "tx_hash",
+     "tx_sequence_number",
+     "change_index",
+     "address",
+     "state_key_hash",
+     "change_type",
+     "struct_tag",
+     "type_str",
+     "resource",
+     "tx_sequence_number_big"
+    ]
    },
    "signatures": {
-    "rows": 7649961083,
-    "gb": 3116.67,
-    "modified": "2026-12-20T11:09:21.240000+00:00",
+    "rows": 7652324462,
+    "gb": 3117.62,
+    "modified": "2026-12-20T17:51:43.835000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_unixtimestamp",
+     "tx_version",
+     "tx_hash",
+     "threshold",
+     "build_type",
+     "public_key",
+     "signature",
+     "is_secondary",
+     "is_fee_payer",
+     "is_sender",
+     "signer"
+    ]
    },
    "table_items": {
-    "rows": 11673606802,
-    "gb": 26527.58,
-    "modified": "2026-12-20T11:09:02.388000+00:00",
+    "rows": 11677721726,
+    "gb": 26539.99,
+    "modified": "2026-12-20T17:51:47.722000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_unixtimestamp",
+     "tx_version",
+     "tx_hash",
+     "tx_sequence_number",
+     "change_index",
+     "change_type",
+     "address",
+     "state_key_hash",
+     "key",
+     "value",
+     "tx_sequence_number_big"
+    ]
    },
    "transactions": {
-    "rows": 8581573888,
-    "gb": 9134.59,
-    "modified": "2026-12-20T11:09:14.132000+00:00",
+    "rows": 8585234442,
+    "gb": 9138.88,
+    "modified": "2026-12-20T17:50:56.926000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_unixtimestamp",
+     "tx_type",
+     "tx_version",
+     "tx_hash",
+     "state_change_hash",
+     "event_root_hash",
+     "state_checkpoint_hash",
+     "gas_used",
+     "success",
+     "vm_status",
+     "accumulator_root_hash",
+     "sequence_number",
+     "max_gas_amount",
+     "gas_unit_price",
+     "sender",
+     "num_events",
+     "num_changes",
+     "expiration_timestamp",
+     "expiration_unixtimestamp",
+     "payload_type",
+     "payload",
+     "num_signatures",
+     "sequence_number_big"
+    ]
    }
   },
   "crypto_aptos_testnet_us": {
    "blocks": {
-    "rows": 45850575,
-    "gb": 8.62,
-    "modified": "2026-12-18T12:07:55.197000+00:00",
-    "age_days": 1,
+    "rows": 64378483,
+    "gb": 12.1,
+    "modified": "2026-12-20T15:14:47.211000+00:00",
+    "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_timestamp",
+     "block_unixtimestamp",
+     "block_height",
+     "blockmetadata_tx_version",
+     "round",
+     "previous_block_votes_bitvec",
+     "proposer"
+    ]
    },
    "changes": {
-    "rows": 7942835284,
-    "gb": 2253.18,
-    "modified": "2026-12-18T12:08:50.734000+00:00",
-    "age_days": 1,
+    "rows": 10212702260,
+    "gb": 2896.4,
+    "modified": "2026-12-20T15:15:23.950000+00:00",
+    "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_unixtimestamp",
+     "tx_version",
+     "tx_hash",
+     "tx_sequence_number",
+     "change_index",
+     "change_type",
+     "address",
+     "state_key_hash",
+     "tx_sequence_number_big"
+    ]
    },
    "events": {
-    "rows": 1868738517,
-    "gb": 928.51,
-    "modified": "2026-12-18T12:08:47.779000+00:00",
-    "age_days": 1,
+    "rows": 2432026512,
+    "gb": 1208.04,
+    "modified": "2026-12-20T15:15:20.130000+00:00",
+    "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_unixtimestamp",
+     "tx_version",
+     "tx_hash",
+     "tx_sequence_number",
+     "event_index",
+     "address",
+     "creation_num",
+     "sequence_number",
+     "event_type",
+     "data",
+     "tx_sequence_number_big"
+    ]
    },
    "modules": {
-    "rows": 5717,
-    "gb": 0.05,
-    "modified": "2026-12-18T12:02:48.376000+00:00",
-    "age_days": 1,
+    "rows": 6824,
+    "gb": 0.06,
+    "modified": "2026-12-20T15:12:54.159000+00:00",
+    "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_unixtimestamp",
+     "tx_version",
+     "tx_hash",
+     "change_index",
+     "bytecode",
+     "address",
+     "name",
+     "friends",
+     "exposed_functions",
+     "structs"
+    ]
    },
    "resources": {
-    "rows": 6750726300,
-    "gb": 4388.5,
-    "modified": "2026-12-18T12:09:38.695000+00:00",
-    "age_days": 1,
+    "rows": 8683806691,
+    "gb": 5630.39,
+    "modified": "2026-12-20T15:15:55.658000+00:00",
+    "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_unixtimestamp",
+     "tx_version",
+     "tx_hash",
+     "tx_sequence_number",
+     "change_index",
+     "address",
+     "state_key_hash",
+     "change_type",
+     "struct_tag",
+     "type_str",
+     "resource",
+     "tx_sequence_number_big"
+    ]
    },
    "signatures": {
-    "rows": 1139264784,
-    "gb": 463.98,
-    "modified": "2026-12-18T12:08:37.849000+00:00",
-    "age_days": 1,
+    "rows": 1409532760,
+    "gb": 578.17,
+    "modified": "2026-12-20T15:15:09.843000+00:00",
+    "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_unixtimestamp",
+     "tx_version",
+     "tx_hash",
+     "threshold",
+     "build_type",
+     "public_key",
+     "signature",
+     "is_secondary",
+     "is_fee_payer",
+     "is_sender",
+     "signer"
+    ]
    },
    "table_items": {
-    "rows": 1192103267,
-    "gb": 6644.56,
-    "modified": "2026-12-18T12:09:27.845000+00:00",
-    "age_days": 1,
+    "rows": 1528888745,
+    "gb": 8366.19,
+    "modified": "2026-12-20T15:15:55.168000+00:00",
+    "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_unixtimestamp",
+     "tx_version",
+     "tx_hash",
+     "tx_sequence_number",
+     "change_index",
+     "change_type",
+     "address",
+     "state_key_hash",
+     "key",
+     "value",
+     "tx_sequence_number_big"
+    ]
    },
    "transactions": {
-    "rows": 750000000,
-    "gb": 979.62,
-    "modified": "2026-12-18T12:08:36.728000+00:00",
-    "age_days": 1,
+    "rows": 965000000,
+    "gb": 1240.79,
+    "modified": "2026-12-20T15:15:06.370000+00:00",
+    "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_unixtimestamp",
+     "tx_type",
+     "tx_version",
+     "tx_hash",
+     "state_change_hash",
+     "event_root_hash",
+     "state_checkpoint_hash",
+     "gas_used",
+     "success",
+     "vm_status",
+     "accumulator_root_hash",
+     "sequence_number",
+     "max_gas_amount",
+     "gas_unit_price",
+     "sender",
+     "num_events",
+     "num_changes",
+     "expiration_timestamp",
+     "expiration_unixtimestamp",
+     "payload_type",
+     "payload",
+     "num_signatures",
+     "sequence_number_big"
+    ]
    }
   },
   "crypto_band": {
@@ -140,7 +390,15 @@
     "modified": "2022-09-06T06:42:30.776000+00:00",
     "age_days": 1566,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp_truncated"
+    "partition_field": "block_timestamp_truncated",
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_timestamp_truncated",
+     "event_type",
+     "block_event_type",
+     "attributes"
+    ]
    },
    "blocks": {
     "rows": 13599895,
@@ -148,7 +406,23 @@
     "modified": "2022-09-06T06:42:33.267000+00:00",
     "age_days": 1566,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp_truncated"
+    "partition_field": "block_timestamp_truncated",
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_timestamp_truncated",
+     "block_hash",
+     "proposer_address",
+     "last_commit_hash",
+     "data_hash",
+     "validators_hash",
+     "next_validators_hash",
+     "consensus_hash",
+     "app_hash",
+     "last_results_hash",
+     "evidence_hash",
+     "signatures"
+    ]
    },
    "errors": {
     "rows": 113,
@@ -156,7 +430,11 @@
     "modified": "2022-09-06T06:42:17.909000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "tableRow",
+     "errors"
+    ]
    },
    "logs": {
     "rows": 306385922,
@@ -164,7 +442,17 @@
     "modified": "2022-09-06T06:42:30.994000+00:00",
     "age_days": 1566,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp_truncated"
+    "partition_field": "block_timestamp_truncated",
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_timestamp_truncated",
+     "txhash",
+     "log_index",
+     "msg_index",
+     "log",
+     "events"
+    ]
    },
    "messages": {
     "rows": 241732228,
@@ -172,7 +460,40 @@
     "modified": "2022-09-06T06:42:30.969000+00:00",
     "age_days": 1566,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp_truncated"
+    "partition_field": "block_timestamp_truncated",
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_timestamp_truncated",
+     "txhash",
+     "message_type",
+     "oracle_Activate",
+     "oracle_AddReporter",
+     "oracle_CreateDataSource",
+     "oracle_CreateOracleScript",
+     "oracle_EditDataSource",
+     "oracle_EditOracleScript",
+     "oracle_Report",
+     "oracle_Request",
+     "cosmos_sdk_MsgDelegate",
+     "cosmos_sdk_MsgEditValidator",
+     "cosmos_sdk_MsgMultiSend",
+     "cosmos_sdk_MsgSend",
+     "oracle_RemoveReporter",
+     "cosmos_sdk_MsgBeginRedelegate",
+     "cosmos_sdk_MsgCreateValidator",
+     "cosmos_sdk_MsgDeposit",
+     "cosmos_sdk_MsgFundCommunityPool",
+     "cosmos_sdk_MsgModifyWithdrawAddress",
+     "cosmos_sdk_MsgSubmitEvidence",
+     "cosmos_sdk_MsgSubmitProposal",
+     "cosmos_sdk_MsgUndelegate",
+     "cosmos_sdk_MsgUnjail",
+     "cosmos_sdk_MsgVerifyInvariant",
+     "cosmos_sdk_MsgVote",
+     "cosmos_sdk_MsgWithdrawDelegationReward",
+     "cosmos_sdk_MsgWithdrawValidatorCommission"
+    ]
    },
    "oracle_requests": {
     "rows": 17974044,
@@ -180,7 +501,18 @@
     "modified": "2022-09-06T06:42:35.032000+00:00",
     "age_days": 1566,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp_truncated"
+    "partition_field": "block_timestamp_truncated",
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_timestamp_truncated",
+     "oracle_request_id",
+     "request",
+     "reports",
+     "result",
+     "decoded_result",
+     "oracle_script"
+    ]
    },
    "transactions": {
     "rows": 306454229,
@@ -188,7 +520,19 @@
     "modified": "2022-09-06T06:42:33.643000+00:00",
     "age_days": 1566,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp_truncated"
+    "partition_field": "block_timestamp_truncated",
+    "columns": [
+     "block_height",
+     "block_timestamp",
+     "block_timestamp_truncated",
+     "txhash",
+     "transaction_type",
+     "gas_wanted",
+     "gas_used",
+     "sender",
+     "fee",
+     "memo"
+    ]
    }
   },
   "crypto_bitcoin": {
@@ -198,7 +542,22 @@
     "modified": "2026-09-21T18:04:28.592000+00:00",
     "age_days": 89,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "hash",
+     "size",
+     "stripped_size",
+     "weight",
+     "number",
+     "version",
+     "merkle_root",
+     "timestamp",
+     "timestamp_month",
+     "nonce",
+     "bits",
+     "coinbase_param",
+     "transaction_count"
+    ]
    },
    "inputs": {
     "rows": 0,
@@ -206,7 +565,23 @@
     "modified": "2026-08-06T20:53:12.584000+00:00",
     "age_days": 135,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "transaction_hash",
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "index",
+     "spent_transaction_hash",
+     "spent_output_index",
+     "script_asm",
+     "script_hex",
+     "sequence",
+     "required_signatures",
+     "type",
+     "addresses",
+     "value"
+    ]
    },
    "outputs": {
     "rows": 0,
@@ -214,7 +589,20 @@
     "modified": "2026-08-06T20:53:20.155000+00:00",
     "age_days": 135,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "transaction_hash",
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "index",
+     "script_asm",
+     "script_hex",
+     "required_signatures",
+     "type",
+     "addresses",
+     "value"
+    ]
    },
    "transactions": {
     "rows": 0,
@@ -222,7 +610,26 @@
     "modified": "2026-09-21T18:05:42.639000+00:00",
     "age_days": 89,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "hash",
+     "size",
+     "virtual_size",
+     "version",
+     "lock_time",
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "block_timestamp_month",
+     "input_count",
+     "output_count",
+     "input_value",
+     "output_value",
+     "is_coinbase",
+     "fee",
+     "inputs",
+     "outputs"
+    ]
    }
   },
   "crypto_bitcoin_cash": {
@@ -230,33 +637,96 @@
     "rows": 845677,
     "gb": 0.25,
     "modified": "2024-05-14T17:33:12.711000+00:00",
-    "age_days": 949,
+    "age_days": 950,
     "has_block_timestamp": false,
-    "partition_field": "timestamp_month"
+    "partition_field": "timestamp_month",
+    "columns": [
+     "hash",
+     "size",
+     "stripped_size",
+     "weight",
+     "number",
+     "version",
+     "merkle_root",
+     "timestamp",
+     "timestamp_month",
+     "nonce",
+     "bits",
+     "coinbase_param",
+     "transaction_count"
+    ]
    },
    "inputs": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2024-05-14T17:41:43.801000+00:00",
-    "age_days": 949,
+    "age_days": 950,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "transaction_hash",
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "index",
+     "spent_transaction_hash",
+     "spent_output_index",
+     "script_asm",
+     "script_hex",
+     "sequence",
+     "required_signatures",
+     "type",
+     "addresses",
+     "value"
+    ]
    },
    "outputs": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2024-05-14T17:40:18.607000+00:00",
-    "age_days": 949,
+    "age_days": 950,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "transaction_hash",
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "index",
+     "script_asm",
+     "script_hex",
+     "required_signatures",
+     "type",
+     "addresses",
+     "value"
+    ]
    },
    "transactions": {
     "rows": 390974112,
     "gb": 1015.28,
     "modified": "2024-05-14T17:39:36.143000+00:00",
-    "age_days": 949,
+    "age_days": 950,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp_month"
+    "partition_field": "block_timestamp_month",
+    "columns": [
+     "hash",
+     "size",
+     "virtual_size",
+     "version",
+     "lock_time",
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "block_timestamp_month",
+     "input_count",
+     "output_count",
+     "input_value",
+     "output_value",
+     "is_coinbase",
+     "fee",
+     "inputs",
+     "outputs"
+    ]
    }
   },
   "crypto_dash": {
@@ -264,33 +734,96 @@
     "rows": 1878841,
     "gb": 0.54,
     "modified": "2023-05-30T15:31:24.683000+00:00",
-    "age_days": 1299,
+    "age_days": 1300,
     "has_block_timestamp": false,
-    "partition_field": "timestamp_month"
+    "partition_field": "timestamp_month",
+    "columns": [
+     "hash",
+     "size",
+     "stripped_size",
+     "weight",
+     "number",
+     "version",
+     "merkle_root",
+     "timestamp",
+     "timestamp_month",
+     "nonce",
+     "bits",
+     "coinbase_param",
+     "transaction_count"
+    ]
    },
    "inputs": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2023-05-30T15:35:02.382000+00:00",
-    "age_days": 1299,
+    "age_days": 1300,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "transaction_hash",
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "index",
+     "spent_transaction_hash",
+     "spent_output_index",
+     "script_asm",
+     "script_hex",
+     "sequence",
+     "required_signatures",
+     "type",
+     "addresses",
+     "value"
+    ]
    },
    "outputs": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2023-05-30T15:35:14.024000+00:00",
-    "age_days": 1299,
+    "age_days": 1300,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "transaction_hash",
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "index",
+     "script_asm",
+     "script_hex",
+     "required_signatures",
+     "type",
+     "addresses",
+     "value"
+    ]
    },
    "transactions": {
     "rows": 47834081,
     "gb": 140.34,
     "modified": "2023-05-30T15:34:38.978000+00:00",
-    "age_days": 1299,
+    "age_days": 1300,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp_month"
+    "partition_field": "block_timestamp_month",
+    "columns": [
+     "hash",
+     "size",
+     "virtual_size",
+     "version",
+     "lock_time",
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "block_timestamp_month",
+     "input_count",
+     "output_count",
+     "input_value",
+     "output_value",
+     "is_coinbase",
+     "fee",
+     "inputs",
+     "outputs"
+    ]
    }
   },
   "crypto_dogecoin": {
@@ -300,23 +833,67 @@
     "modified": "2024-11-13T04:11:52.036000+00:00",
     "age_days": 767,
     "has_block_timestamp": false,
-    "partition_field": "timestamp_month"
+    "partition_field": "timestamp_month",
+    "columns": [
+     "hash",
+     "size",
+     "stripped_size",
+     "weight",
+     "number",
+     "version",
+     "merkle_root",
+     "timestamp",
+     "timestamp_month",
+     "nonce",
+     "bits",
+     "coinbase_param",
+     "transaction_count"
+    ]
    },
    "inputs": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2023-05-27T17:16:46.124000+00:00",
-    "age_days": 1302,
+    "age_days": 1303,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "transaction_hash",
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "index",
+     "spent_transaction_hash",
+     "spent_output_index",
+     "script_asm",
+     "script_hex",
+     "sequence",
+     "required_signatures",
+     "type",
+     "addresses",
+     "value"
+    ]
    },
    "outputs": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2023-05-27T17:16:49.756000+00:00",
-    "age_days": 1302,
+    "age_days": 1303,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "transaction_hash",
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "index",
+     "script_asm",
+     "script_hex",
+     "required_signatures",
+     "type",
+     "addresses",
+     "value"
+    ]
    },
    "transactions": {
     "rows": 315125454,
@@ -324,7 +901,26 @@
     "modified": "2024-11-13T03:48:11.017000+00:00",
     "age_days": 767,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp_month"
+    "partition_field": "block_timestamp_month",
+    "columns": [
+     "hash",
+     "size",
+     "virtual_size",
+     "version",
+     "lock_time",
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "block_timestamp_month",
+     "input_count",
+     "output_count",
+     "input_value",
+     "output_value",
+     "is_coinbase",
+     "fee",
+     "inputs",
+     "outputs"
+    ]
    }
   },
   "crypto_ethereum": {
@@ -334,7 +930,13 @@
     "modified": "2026-09-01T18:31:14.125000+00:00",
     "age_days": 109,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "address",
+     "symbol",
+     "name",
+     "decimals"
+    ]
    },
    "balances": {
     "rows": 0,
@@ -342,7 +944,11 @@
     "modified": "2026-09-01T18:31:22.248000+00:00",
     "age_days": 109,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "address",
+     "eth_balance"
+    ]
    },
    "blocks": {
     "rows": 0,
@@ -350,7 +956,32 @@
     "modified": "2026-09-01T18:31:30.423000+00:00",
     "age_days": 109,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "timestamp",
+     "number",
+     "hash",
+     "parent_hash",
+     "nonce",
+     "sha3_uncles",
+     "logs_bloom",
+     "transactions_root",
+     "state_root",
+     "receipts_root",
+     "miner",
+     "difficulty",
+     "total_difficulty",
+     "size",
+     "extra_data",
+     "gas_limit",
+     "gas_used",
+     "transaction_count",
+     "base_fee_per_gas",
+     "withdrawals_root",
+     "withdrawals",
+     "blob_gas_used",
+     "excess_blob_gas"
+    ]
    },
    "contracts": {
     "rows": 0,
@@ -358,7 +989,17 @@
     "modified": "2026-09-01T18:31:38.202000+00:00",
     "age_days": 109,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "address",
+     "bytecode",
+     "function_sighashes",
+     "is_erc20",
+     "is_erc721",
+     "block_timestamp",
+     "block_number",
+     "block_hash"
+    ]
    },
    "logs": {
     "rows": 0,
@@ -366,7 +1007,18 @@
     "modified": "2026-09-01T18:31:45.978000+00:00",
     "age_days": 109,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "log_index",
+     "transaction_hash",
+     "transaction_index",
+     "address",
+     "data",
+     "topics",
+     "block_timestamp",
+     "block_number",
+     "block_hash"
+    ]
    },
    "token_supply_latest": {
     "rows": 0,
@@ -374,7 +1026,16 @@
     "modified": "2026-09-01T18:32:15.999000+00:00",
     "age_days": 109,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "address",
+     "token_id",
+     "total_supply",
+     "total_supply_bignumeric",
+     "block_number",
+     "block_timestamp",
+     "block_hash"
+    ]
    },
    "token_transfers": {
     "rows": 0,
@@ -382,7 +1043,18 @@
     "modified": "2026-09-01T18:32:24.794000+00:00",
     "age_days": 109,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "token_address",
+     "from_address",
+     "to_address",
+     "value",
+     "transaction_hash",
+     "log_index",
+     "block_timestamp",
+     "block_number",
+     "block_hash"
+    ]
    },
    "tokens": {
     "rows": 0,
@@ -390,7 +1062,17 @@
     "modified": "2026-09-01T18:32:08.250000+00:00",
     "age_days": 109,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "address",
+     "symbol",
+     "name",
+     "decimals",
+     "total_supply",
+     "block_timestamp",
+     "block_number",
+     "block_hash"
+    ]
    },
    "tokens_latest": {
     "rows": 0,
@@ -398,7 +1080,39 @@
     "modified": "2026-09-01T18:31:57.081000+00:00",
     "age_days": 109,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "address",
+     "symbol",
+     "name",
+     "decimals",
+     "decimals_int",
+     "total_supply",
+     "total_supply_bignumeric",
+     "total_supply_block_number",
+     "total_supply_block_timestamp",
+     "metadata_block_number",
+     "metadata_block_timestamp",
+     "metadata_block_hash",
+     "token_standard",
+     "token_standards",
+     "protocols",
+     "is_erc20",
+     "is_erc721",
+     "is_erc1155",
+     "supports_erc721_interface",
+     "supports_erc1155_interface",
+     "has_code_at_metadata_block",
+     "implementation_address",
+     "proxy_standard",
+     "admitted_by",
+     "probe_reason",
+     "creator_address",
+     "creation_transaction_hash",
+     "block_timestamp",
+     "block_number",
+     "block_hash"
+    ]
    },
    "traces": {
     "rows": 0,
@@ -406,7 +1120,29 @@
     "modified": "2026-09-01T18:32:39.369000+00:00",
     "age_days": 109,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "transaction_hash",
+     "transaction_index",
+     "from_address",
+     "to_address",
+     "value",
+     "input",
+     "output",
+     "trace_type",
+     "call_type",
+     "reward_type",
+     "gas",
+     "gas_used",
+     "subtraces",
+     "trace_address",
+     "error",
+     "status",
+     "block_timestamp",
+     "block_number",
+     "block_hash",
+     "trace_id"
+    ]
    },
    "transactions": {
     "rows": 0,
@@ -414,7 +1150,34 @@
     "modified": "2026-09-01T18:32:47.368000+00:00",
     "age_days": 109,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "hash",
+     "nonce",
+     "transaction_index",
+     "from_address",
+     "to_address",
+     "value",
+     "gas",
+     "gas_price",
+     "input",
+     "receipt_cumulative_gas_used",
+     "receipt_gas_used",
+     "receipt_contract_address",
+     "receipt_root",
+     "receipt_status",
+     "block_timestamp",
+     "block_number",
+     "block_hash",
+     "max_fee_per_gas",
+     "max_priority_fee_per_gas",
+     "transaction_type",
+     "receipt_effective_gas_price",
+     "max_fee_per_blob_gas",
+     "blob_versioned_hashes",
+     "receipt_blob_gas_price",
+     "receipt_blob_gas_used"
+    ]
    }
   },
   "crypto_ethereum_classic": {
@@ -422,65 +1185,172 @@
     "rows": 93200492,
     "gb": 5.59,
     "modified": "2020-11-23T13:52:14.380000+00:00",
-    "age_days": 2217,
+    "age_days": 2218,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "address",
+     "eth_balance"
+    ]
    },
    "blocks": {
     "rows": 11661235,
     "gb": 12.89,
     "modified": "2020-11-23T13:40:51.446000+00:00",
-    "age_days": 2217,
+    "age_days": 2218,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "timestamp",
+     "number",
+     "hash",
+     "parent_hash",
+     "nonce",
+     "sha3_uncles",
+     "logs_bloom",
+     "transactions_root",
+     "state_root",
+     "receipts_root",
+     "miner",
+     "difficulty",
+     "total_difficulty",
+     "size",
+     "extra_data",
+     "gas_limit",
+     "gas_used",
+     "transaction_count"
+    ]
    },
    "contracts": {
     "rows": 76444737,
     "gb": 14.55,
     "modified": "2020-11-23T13:42:41.489000+00:00",
-    "age_days": 2217,
+    "age_days": 2218,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "address",
+     "bytecode",
+     "function_sighashes",
+     "is_erc20",
+     "is_erc721",
+     "block_timestamp",
+     "block_number",
+     "block_hash"
+    ]
    },
    "logs": {
     "rows": 12143899,
     "gb": 5.14,
     "modified": "2020-11-23T13:41:29.078000+00:00",
-    "age_days": 2217,
+    "age_days": 2218,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "log_index",
+     "transaction_hash",
+     "transaction_index",
+     "address",
+     "data",
+     "topics",
+     "block_timestamp",
+     "block_number",
+     "block_hash"
+    ]
    },
    "token_transfers": {
     "rows": 725394,
     "gb": 0.22,
     "modified": "2020-11-23T13:41:28.457000+00:00",
-    "age_days": 2217,
+    "age_days": 2218,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "token_address",
+     "from_address",
+     "to_address",
+     "value",
+     "transaction_hash",
+     "log_index",
+     "block_timestamp",
+     "block_number",
+     "block_hash"
+    ]
    },
    "tokens": {
     "rows": 10415,
     "gb": 0.0,
     "modified": "2020-11-23T13:41:28.759000+00:00",
-    "age_days": 2217,
+    "age_days": 2218,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "address",
+     "symbol",
+     "name",
+     "decimals",
+     "total_supply",
+     "block_timestamp",
+     "block_number",
+     "block_hash"
+    ]
    },
    "traces": {
     "rows": 227130552,
     "gb": 86.92,
     "modified": "2020-11-23T13:42:42.741000+00:00",
-    "age_days": 2217,
+    "age_days": 2218,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "transaction_hash",
+     "transaction_index",
+     "from_address",
+     "to_address",
+     "value",
+     "input",
+     "output",
+     "trace_type",
+     "call_type",
+     "reward_type",
+     "gas",
+     "gas_used",
+     "subtraces",
+     "trace_address",
+     "error",
+     "status",
+     "block_timestamp",
+     "block_number",
+     "block_hash",
+     "trace_id"
+    ]
    },
    "transactions": {
     "rows": 63560582,
     "gb": 25.67,
     "modified": "2020-11-23T13:42:42.132000+00:00",
-    "age_days": 2217,
+    "age_days": 2218,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "hash",
+     "nonce",
+     "transaction_index",
+     "from_address",
+     "to_address",
+     "value",
+     "gas",
+     "gas_price",
+     "input",
+     "receipt_cumulative_gas_used",
+     "receipt_gas_used",
+     "receipt_contract_address",
+     "receipt_root",
+     "receipt_status",
+     "block_timestamp",
+     "block_number",
+     "block_hash"
+    ]
    }
   },
   "crypto_iotex": {
@@ -490,7 +1360,50 @@
     "modified": "2022-09-06T06:43:17.925000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "version",
+     "nonce",
+     "gas_limit",
+     "gas_price",
+     "sender",
+     "status",
+     "height",
+     "hash",
+     "timestamp",
+     "gas_consumed",
+     "contract_address",
+     "action_type",
+     "transfer",
+     "execution",
+     "start_sub_chain",
+     "stop_sub_chain",
+     "put_block",
+     "create_deposit",
+     "settle_deposit",
+     "terminate_plum_chain",
+     "plum_put_block",
+     "plum_create_deposit",
+     "plum_start_exit",
+     "plum_challenge_exit",
+     "plum_response_challenge_exit",
+     "plum_finalize_exit",
+     "plum_settle_deposit",
+     "plum_transfer",
+     "deposit_to_rewarding_fund",
+     "claim_from_rewarding_fund",
+     "grant_reward",
+     "stake_create",
+     "stake_unstake",
+     "stake_withdraw",
+     "stake_add_deposit",
+     "stake_restake",
+     "stake_change_candidate",
+     "stake_transfer_ownership",
+     "candidate_register",
+     "candidate_update",
+     "put_poll_result"
+    ]
    },
    "blocks": {
     "rows": 19496253,
@@ -498,7 +1411,20 @@
     "modified": "2022-09-06T06:43:20.671000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "version",
+     "height",
+     "hash",
+     "timestamp",
+     "prev_block_hash",
+     "tx_root",
+     "receipt_root",
+     "delta_state_digest",
+     "producer",
+     "signature",
+     "number_of_actions"
+    ]
    },
    "errors": {
     "rows": 0,
@@ -506,7 +1432,11 @@
     "modified": "2022-09-06T06:42:19.098000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "tableRow",
+     "errors"
+    ]
    },
    "initial_balances": {
     "rows": 28,
@@ -514,7 +1444,11 @@
     "modified": "2022-09-06T06:42:20.213000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "address",
+     "balance"
+    ]
    },
    "logs": {
     "rows": 83153079,
@@ -522,7 +1456,16 @@
     "modified": "2022-09-06T06:43:07.519000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "height",
+     "timestamp",
+     "action_hash",
+     "contract_address",
+     "topics",
+     "data",
+     "index"
+    ]
    },
    "transaction_logs": {
     "rows": 60187942,
@@ -530,7 +1473,18 @@
     "modified": "2022-09-06T06:43:13.157000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "transaction_log_type",
+     "height",
+     "timestamp",
+     "action_hash",
+     "index",
+     "topic",
+     "amount",
+     "sender",
+     "recipient"
+    ]
    }
   },
   "crypto_kusama": {
@@ -541,213 +1495,731 @@
     "rows": 3129211,
     "gb": 1.13,
     "modified": "2026-06-22T14:33:17.245000+00:00",
-    "age_days": 180,
+    "age_days": 181,
     "has_block_timestamp": false,
-    "partition_field": "timestamp_month"
+    "partition_field": "timestamp_month",
+    "columns": [
+     "hash",
+     "size",
+     "stripped_size",
+     "weight",
+     "number",
+     "version",
+     "merkle_root",
+     "timestamp",
+     "timestamp_month",
+     "nonce",
+     "bits",
+     "coinbase_param",
+     "transaction_count"
+    ]
    },
    "inputs": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-06-22T14:40:09.064000+00:00",
-    "age_days": 180,
+    "age_days": 181,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "transaction_hash",
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "index",
+     "spent_transaction_hash",
+     "spent_output_index",
+     "script_asm",
+     "script_hex",
+     "sequence",
+     "required_signatures",
+     "type",
+     "addresses",
+     "value"
+    ]
    },
    "outputs": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-06-22T14:40:37.438000+00:00",
-    "age_days": 180,
+    "age_days": 181,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "transaction_hash",
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "index",
+     "script_asm",
+     "script_hex",
+     "required_signatures",
+     "type",
+     "addresses",
+     "value"
+    ]
    },
    "transactions": {
     "rows": 400212444,
     "gb": 679.3,
     "modified": "2026-06-22T14:38:55.911000+00:00",
-    "age_days": 180,
+    "age_days": 181,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp_month"
+    "partition_field": "block_timestamp_month",
+    "columns": [
+     "hash",
+     "size",
+     "virtual_size",
+     "version",
+     "lock_time",
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "block_timestamp_month",
+     "input_count",
+     "output_count",
+     "input_value",
+     "output_value",
+     "is_coinbase",
+     "fee",
+     "inputs",
+     "outputs"
+    ]
    }
   },
   "crypto_multiversx_mainnet_eu": {
    "accounts": {
-    "rows": 9309320,
+    "rows": 9311050,
     "gb": 1.86,
-    "modified": "2026-12-20T08:14:05.266000+00:00",
+    "modified": "2026-12-20T16:49:00.111000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "_id",
+     "address",
+     "userName",
+     "balance",
+     "balanceNum",
+     "nonce",
+     "shardID",
+     "timestamp",
+     "developerRewards",
+     "developerRewardsNum",
+     "totalBalanceWithStake",
+     "totalBalanceWithStakeNum",
+     "currentOwner",
+     "codeHash",
+     "rootHash",
+     "codeMetadata",
+     "timestampMs"
+    ]
    },
    "accountsesdt": {
-    "rows": 12344592,
+    "rows": 12344376,
     "gb": 6.11,
-    "modified": "2026-12-20T08:14:05.364000+00:00",
+    "modified": "2026-12-20T16:49:00.280000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "_id",
+     "address",
+     "balance",
+     "balanceNum",
+     "currentOwner",
+     "data",
+     "identifier",
+     "properties",
+     "shardID",
+     "timestamp",
+     "token",
+     "tokenNonce",
+     "type",
+     "frozen",
+     "paused",
+     "timestampMs"
+    ]
    },
    "accountsesdthistory": {
-    "rows": 464476538,
+    "rows": 464497156,
     "gb": 104.77,
-    "modified": "2026-12-20T11:03:59.047000+00:00",
+    "modified": "2026-12-20T17:07:34.657000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "_id",
+     "address",
+     "balance",
+     "identifier",
+     "isSender",
+     "isSmartContract",
+     "shardID",
+     "timestamp",
+     "token",
+     "tokenNonce",
+     "timestampMs"
+    ]
    },
    "accountshistory": {
-    "rows": 409441100,
-    "gb": 74.07,
-    "modified": "2026-12-20T11:03:56.890000+00:00",
+    "rows": 409504204,
+    "gb": 74.08,
+    "modified": "2026-12-20T17:07:33.003000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "_id",
+     "address",
+     "balance",
+     "isSender",
+     "isSmartContract",
+     "shardID",
+     "timestamp",
+     "timestampMs"
+    ]
    },
    "blocks": {
-    "rows": 183072751,
-    "gb": 487.62,
-    "modified": "2026-12-20T11:03:56.988000+00:00",
+    "rows": 183217824,
+    "gb": 487.83,
+    "modified": "2026-12-20T17:07:33.070000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "_id",
+     "accumulatedFees",
+     "developerFees",
+     "epoch",
+     "epochStartBlock",
+     "epochStartInfo",
+     "gasPenalized",
+     "gasProvided",
+     "gasRefunded",
+     "maxGasLimit",
+     "miniBlocksDetails",
+     "miniBlocksHashes",
+     "nonce",
+     "notarizedBlocksHashes",
+     "notarizedTxsCount",
+     "prevHash",
+     "proposer",
+     "pubKeyBitmap",
+     "round",
+     "scheduledData",
+     "searchOrder",
+     "shardId",
+     "size",
+     "sizeTxs",
+     "stateRootHash",
+     "timestamp",
+     "txCount",
+     "validators",
+     "signature",
+     "leaderSignature",
+     "randSeed",
+     "prevRandSeed",
+     "receiptsHash",
+     "softwareVersion",
+     "chainID",
+     "uuid",
+     "proposerBlsKey",
+     "proof",
+     "epochStartShardsData",
+     "timestampMs",
+     "executionResultBlockHashes",
+     "lastExecutionResultHash",
+     "lastExecutionResultNonce"
+    ]
    },
    "delegators": {
-    "rows": 121040,
+    "rows": 121063,
     "gb": 0.03,
-    "modified": "2026-12-20T08:14:05.255000+00:00",
+    "modified": "2026-12-20T16:49:00.333000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "_id",
+     "activeStake",
+     "activeStakeNum",
+     "timestamp",
+     "address",
+     "contract",
+     "unDelegateInfo",
+     "timestampMs"
+    ]
    },
    "epochinfo": {
     "rows": 2330,
     "gb": 0.0,
-    "modified": "2026-12-20T08:14:05.381000+00:00",
+    "modified": "2026-12-20T16:49:00.292000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "_id",
+     "accumulatedFees",
+     "developerFees"
+    ]
    },
    "events": {
-    "rows": 1120128011,
-    "gb": 608.11,
-    "modified": "2026-12-20T11:04:00.997000+00:00",
+    "rows": 1120189562,
+    "gb": 608.15,
+    "modified": "2026-12-20T17:07:37.664000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "_id",
+     "shardID",
+     "txHash",
+     "originalTxHash",
+     "timestamp",
+     "logAddress",
+     "address",
+     "identifier",
+     "data",
+     "additionalData",
+     "topics",
+     "order",
+     "txOrder",
+     "uuid",
+     "timestampMs"
+    ]
    },
    "executionresults": {
-    "rows": 54561156,
-    "gb": 27.16,
-    "modified": "2026-12-20T11:04:00.364000+00:00",
+    "rows": 54706229,
+    "gb": 27.24,
+    "modified": "2026-12-20T17:07:36.343000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "_id",
+     "accumulatedFees",
+     "developerFees",
+     "epoch",
+     "gasPenalized",
+     "gasProvided",
+     "gasRefunded",
+     "gasUsed",
+     "maxGasLimit",
+     "miniBlocksDetails",
+     "miniBlocksHashes",
+     "nonce",
+     "notarizedInBlockHash",
+     "rootHash",
+     "round",
+     "shardId",
+     "timestamp",
+     "timestampMs",
+     "txCount",
+     "uuid"
+    ]
    },
    "miniblocks": {
-    "rows": 179549586,
-    "gb": 47.86,
-    "modified": "2026-12-20T11:03:56.825000+00:00",
+    "rows": 179600070,
+    "gb": 47.87,
+    "modified": "2026-12-20T17:07:33.148000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "_id",
+     "procTypeD",
+     "procTypeS",
+     "receiverBlockHash",
+     "receiverShard",
+     "reserved",
+     "senderBlockHash",
+     "senderShard",
+     "timestamp",
+     "type",
+     "timestampMs"
+    ]
    },
    "operations": {
-    "rows": 644395060,
-    "gb": 493.01,
-    "modified": "2026-12-20T11:04:01.237000+00:00",
+    "rows": 644454169,
+    "gb": 493.05,
+    "modified": "2026-12-20T17:07:37.341000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "_id",
+     "callType",
+     "canBeIgnored",
+     "code",
+     "data",
+     "esdtValues",
+     "fee",
+     "feeNum",
+     "function",
+     "gasLimit",
+     "gasPrice",
+     "gasUsed",
+     "hasOperations",
+     "hasScResults",
+     "hasLogs",
+     "initialPaidFee",
+     "isRelayed",
+     "isScCall",
+     "miniBlockHash",
+     "nonce",
+     "operation",
+     "originalSender",
+     "originalTxHash",
+     "prevTxHash",
+     "receiver",
+     "receiverShard",
+     "receivers",
+     "receiversShardIDs",
+     "receiverUserName",
+     "relayedValue",
+     "relayerAddr",
+     "returnMessage",
+     "round",
+     "searchOrder",
+     "sender",
+     "senderShard",
+     "senderUserName",
+     "signature",
+     "status",
+     "timestamp",
+     "tokens",
+     "type",
+     "value",
+     "version",
+     "valueNum",
+     "esdtValuesNum",
+     "guardian",
+     "guardianSignature",
+     "errorEvent",
+     "completedEvent",
+     "hadRefund",
+     "relayer",
+     "relayerSignature",
+     "uuid",
+     "epoch",
+     "timestampMs"
+    ]
    },
    "receipts": {
-    "rows": 2250570,
+    "rows": 2250583,
     "gb": 0.52,
-    "modified": "2026-12-20T11:03:56.821000+00:00",
+    "modified": "2026-12-20T17:07:33.234000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "_id",
+     "data",
+     "sender",
+     "timestamp",
+     "txHash",
+     "value",
+     "timestampMs"
+    ]
    },
    "rounds": {
-    "rows": 186636306,
-    "gb": 253.18,
-    "modified": "2026-12-20T11:03:57.080000+00:00",
+    "rows": 186781734,
+    "gb": 253.19,
+    "modified": "2026-12-20T17:07:33.729000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "_id",
+     "blockWasProposed",
+     "epoch",
+     "round",
+     "shardId",
+     "signersIndexes",
+     "timestamp",
+     "timestampMs"
+    ]
    },
    "scdeploys": {
-    "rows": 12805,
+    "rows": 12807,
     "gb": 0.01,
-    "modified": "2026-12-20T08:14:05.462000+00:00",
+    "modified": "2026-12-20T16:49:00.467000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "_id",
+     "deployTxHash",
+     "deployer",
+     "timestamp",
+     "currentOwner",
+     "initialCodeHash",
+     "codeHash",
+     "upgrades",
+     "owners",
+     "timestampMs"
+    ]
    },
    "tokens": {
-    "rows": 3246481,
+    "rows": 3246467,
     "gb": 2.43,
-    "modified": "2026-12-20T08:14:05.455000+00:00",
+    "modified": "2026-12-20T16:49:00.775000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "_id",
+     "currentOwner",
+     "data",
+     "identifier",
+     "issuer",
+     "name",
+     "nonce",
+     "numDecimals",
+     "properties",
+     "roles",
+     "ticker",
+     "timestamp",
+     "token",
+     "type",
+     "frozen",
+     "paused",
+     "changedToDynamicTimestamp",
+     "ownersHistory",
+     "timestampMs",
+     "changedToDynamicTimestampMs"
+    ]
    },
    "validators": {
     "rows": 9320,
     "gb": 0.72,
-    "modified": "2026-12-20T08:14:05.315000+00:00",
+    "modified": "2026-12-20T16:49:00.416000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "_id",
+     "publicKeys"
+    ]
    },
    "view_scresults": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2025-07-07T13:37:19.984000+00:00",
-    "age_days": 530,
+    "age_days": 531,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "_id",
+     "callType",
+     "canBeIgnored",
+     "code",
+     "data",
+     "esdtValues",
+     "fee",
+     "feeNum",
+     "function",
+     "gasLimit",
+     "gasPrice",
+     "gasUsed",
+     "hasOperations",
+     "hasScResults",
+     "hasLogs",
+     "initialPaidFee",
+     "isRelayed",
+     "isScCall",
+     "miniBlockHash",
+     "nonce",
+     "operation",
+     "originalSender",
+     "originalTxHash",
+     "prevTxHash",
+     "receiver",
+     "receiverShard",
+     "receivers",
+     "receiversShardIDs",
+     "receiverUserName",
+     "relayedValue",
+     "relayerAddr",
+     "returnMessage",
+     "round",
+     "searchOrder",
+     "sender",
+     "senderShard",
+     "senderUserName",
+     "signature",
+     "status",
+     "timestamp",
+     "tokens",
+     "type",
+     "value",
+     "version",
+     "valueNum",
+     "esdtValuesNum",
+     "guardian",
+     "guardianSignature",
+     "errorEvent",
+     "completedEvent",
+     "hadRefund",
+     "relayer",
+     "relayerSignature",
+     "uuid",
+     "epoch"
+    ]
    },
    "view_transactions": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2025-07-07T13:27:24.863000+00:00",
-    "age_days": 530,
+    "age_days": 531,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "_id",
+     "callType",
+     "canBeIgnored",
+     "code",
+     "data",
+     "esdtValues",
+     "fee",
+     "feeNum",
+     "function",
+     "gasLimit",
+     "gasPrice",
+     "gasUsed",
+     "hasOperations",
+     "hasScResults",
+     "hasLogs",
+     "initialPaidFee",
+     "isRelayed",
+     "isScCall",
+     "miniBlockHash",
+     "nonce",
+     "operation",
+     "originalSender",
+     "originalTxHash",
+     "prevTxHash",
+     "receiver",
+     "receiverShard",
+     "receivers",
+     "receiversShardIDs",
+     "receiverUserName",
+     "relayedValue",
+     "relayerAddr",
+     "returnMessage",
+     "round",
+     "searchOrder",
+     "sender",
+     "senderShard",
+     "senderUserName",
+     "signature",
+     "status",
+     "timestamp",
+     "tokens",
+     "type",
+     "value",
+     "version",
+     "valueNum",
+     "esdtValuesNum",
+     "guardian",
+     "guardianSignature",
+     "errorEvent",
+     "completedEvent",
+     "hadRefund",
+     "relayer",
+     "relayerSignature",
+     "uuid",
+     "epoch"
+    ]
    }
   },
   "crypto_near_mainnet_us": {
    "account_changes": {
-    "rows": 36725300708,
-    "gb": 8918.34,
-    "modified": "2026-12-20T11:05:12.285000+00:00",
+    "rows": 36726376768,
+    "gb": 8918.61,
+    "modified": "2026-12-20T17:05:17.014000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": "block_date"
+    "partition_field": "block_date",
+    "columns": [
+     "block_date",
+     "block_height",
+     "block_timestamp",
+     "block_timestamp_utc",
+     "block_hash",
+     "chunk_hash",
+     "index_in_block",
+     "affected_account_id",
+     "caused_by_transaction_hash",
+     "caused_by_receipt_id",
+     "update_reason",
+     "affected_account_nonstaked_balance",
+     "affected_account_staked_balance",
+     "affected_account_storage_usage"
+    ]
    },
    "accounts": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2025-02-19T16:58:53.253000+00:00",
-    "age_days": 668,
+    "age_days": 669,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_date",
+     "block_height",
+     "block_timestamp",
+     "block_timestamp_utc",
+     "block_hash",
+     "chunk_hash",
+     "shard_id",
+     "index_in_action_receipt",
+     "receipt_id",
+     "account_id",
+     "action_kind",
+     "is_active"
+    ]
    },
    "blocks": {
-    "rows": 219664729,
-    "gb": 35.81,
-    "modified": "2026-12-20T11:05:18.954000+00:00",
+    "rows": 219700871,
+    "gb": 35.82,
+    "modified": "2026-12-20T17:05:22.847000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": "block_date"
+    "partition_field": "block_date",
+    "columns": [
+     "block_date",
+     "block_height",
+     "block_timestamp",
+     "block_timestamp_utc",
+     "block_hash",
+     "prev_block_hash",
+     "total_supply",
+     "gas_price",
+     "author_account_id"
+    ]
    },
    "chunks": {
-    "rows": 1242137887,
-    "gb": 334.04,
-    "modified": "2026-12-20T11:05:29.837000+00:00",
+    "rows": 1242497735,
+    "gb": 334.14,
+    "modified": "2026-12-20T17:05:34.340000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": "block_date"
+    "partition_field": "block_date",
+    "columns": [
+     "block_date",
+     "block_height",
+     "block_timestamp",
+     "block_timestamp_utc",
+     "block_hash",
+     "chunk_hash",
+     "shard_id",
+     "signature",
+     "gas_limit",
+     "gas_used",
+     "author_account_id"
+    ]
    },
    "circulating_supply": {
     "rows": 1450,
@@ -755,15 +2227,41 @@
     "modified": "2026-12-20T00:04:12.318000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_date",
+     "computed_at_block_timestamp",
+     "computed_at_block_hash",
+     "computed_at_block_height",
+     "circulating_tokens_supply",
+     "total_tokens_supply"
+    ]
    },
    "execution_outcomes": {
-    "rows": 22858979753,
-    "gb": 10707.35,
-    "modified": "2026-12-20T11:05:47.986000+00:00",
+    "rows": 22859896977,
+    "gb": 10707.93,
+    "modified": "2026-12-20T17:05:55.721000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": "block_date"
+    "partition_field": "block_date",
+    "columns": [
+     "block_date",
+     "block_height",
+     "block_timestamp",
+     "block_timestamp_utc",
+     "block_hash",
+     "chunk_hash",
+     "shard_id",
+     "receipt_id",
+     "executed_in_block_hash",
+     "outcome_receipt_ids",
+     "index_in_chunk",
+     "gas_burnt",
+     "tokens_burnt",
+     "executor_account_id",
+     "status",
+     "logs"
+    ]
    },
    "ft_balances_daily": {
     "rows": 28716738,
@@ -771,15 +2269,50 @@
     "modified": "2026-12-20T03:37:35.089000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": "epoch_date"
+    "partition_field": "epoch_date",
+    "columns": [
+     "epoch_date",
+     "epoch_block_height",
+     "account_id",
+     "liquid",
+     "storage_usage",
+     "unstaked_not_liquid",
+     "staked",
+     "reward",
+     "lockup_account_id",
+     "lockup_liquid",
+     "lockup_unstaked_not_liquid",
+     "lockup_staked",
+     "lockup_reward"
+    ]
    },
    "ft_events": {
-    "rows": 13777232502,
-    "gb": 4728.2,
-    "modified": "2026-12-20T11:05:54.879000+00:00",
+    "rows": 13777426436,
+    "gb": 4728.27,
+    "modified": "2026-12-20T17:06:02.279000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": "block_date"
+    "partition_field": "block_date",
+    "columns": [
+     "block_date",
+     "block_height",
+     "block_timestamp",
+     "block_timestamp_utc",
+     "block_hash",
+     "chunk_hash",
+     "shard_id",
+     "standard",
+     "receipt_id",
+     "contract_account_id",
+     "affected_account_id",
+     "involved_account_id",
+     "delta_amount",
+     "cause",
+     "status",
+     "event_memo",
+     "event_index",
+     "token_id"
+    ]
    },
    "ft_events_contracts_by_account": {
     "rows": 0,
@@ -787,7 +2320,11 @@
     "modified": "2026-12-14T06:16:15.399000+00:00",
     "age_days": 6,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "affected_account_id",
+     "contract_account_id"
+    ]
    },
    "ft_events_contracts_by_account_history": {
     "rows": 248821498,
@@ -795,23 +2332,52 @@
     "modified": "2026-12-14T06:15:03.300000+00:00",
     "age_days": 6,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "affected_account_id",
+     "contract_account_id"
+    ]
    },
    "ft_events_contracts_by_account_recent": {
-    "rows": 2107850,
+    "rows": 2134586,
     "gb": 0.1,
-    "modified": "2026-12-20T10:12:21.569000+00:00",
+    "modified": "2026-12-20T17:17:26.174000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": "block_date"
+    "partition_field": "block_date",
+    "columns": [
+     "block_date",
+     "affected_account_id",
+     "contract_account_id"
+    ]
    },
    "nft_events": {
-    "rows": 60690325,
+    "rows": 60690339,
     "gb": 26.11,
-    "modified": "2026-12-20T11:06:00.814000+00:00",
+    "modified": "2026-12-20T17:06:08.138000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": "block_date"
+    "partition_field": "block_date",
+    "columns": [
+     "block_date",
+     "block_height",
+     "block_timestamp",
+     "block_timestamp_utc",
+     "block_hash",
+     "chunk_hash",
+     "shard_id",
+     "standard",
+     "receipt_id",
+     "contract_account_id",
+     "token_id",
+     "old_owner_account_id",
+     "new_owner_account_id",
+     "authorized_account_id",
+     "cause",
+     "status",
+     "event_memo",
+     "event_index"
+    ]
    },
    "nft_events_contracts_by_account": {
     "rows": 0,
@@ -819,7 +2385,12 @@
     "modified": "2026-12-14T06:16:16.483000+00:00",
     "age_days": 6,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "old_owner_account_id",
+     "new_owner_account_id",
+     "contract_account_id"
+    ]
    },
    "nft_events_contracts_by_account_history": {
     "rows": 41837804,
@@ -827,55 +2398,145 @@
     "modified": "2026-12-14T06:15:08.492000+00:00",
     "age_days": 6,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "old_owner_account_id",
+     "new_owner_account_id",
+     "contract_account_id"
+    ]
    },
    "nft_events_contracts_by_account_recent": {
-    "rows": 3233,
+    "rows": 3242,
     "gb": 0.0,
-    "modified": "2026-12-20T10:15:59.652000+00:00",
+    "modified": "2026-12-20T17:16:20.791000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": "block_date"
+    "partition_field": "block_date",
+    "columns": [
+     "block_date",
+     "old_owner_account_id",
+     "new_owner_account_id",
+     "contract_account_id"
+    ]
    },
    "receipt_actions": {
-    "rows": 23479374560,
-    "gb": 14266.15,
-    "modified": "2026-12-20T11:06:26.331000+00:00",
+    "rows": 23480303392,
+    "gb": 14267.07,
+    "modified": "2026-12-20T17:06:40.100000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": "block_date"
+    "partition_field": "block_date",
+    "columns": [
+     "block_date",
+     "block_height",
+     "block_timestamp",
+     "block_timestamp_utc",
+     "block_hash",
+     "chunk_hash",
+     "shard_id",
+     "index_in_action_receipt",
+     "receipt_id",
+     "gas_price",
+     "signer_account_id",
+     "signer_public_key",
+     "args",
+     "receipt_predecessor_account_id",
+     "action_kind",
+     "receipt_receiver_account_id",
+     "is_delegate_action"
+    ]
    },
    "receipt_details": {
-    "rows": 24617315788,
-    "gb": 21868.98,
-    "modified": "2026-12-20T11:06:59.209000+00:00",
+    "rows": 24618351766,
+    "gb": 21870.75,
+    "modified": "2026-12-20T17:07:15.743000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": "block_date"
+    "partition_field": "block_date",
+    "columns": [
+     "block_date",
+     "block_height",
+     "block_timestamp",
+     "block_timestamp_utc",
+     "block_hash",
+     "chunk_hash",
+     "shard_id",
+     "index_in_chunk",
+     "receipt_kind",
+     "receipt_id",
+     "data_id",
+     "predecessor_account_id",
+     "receiver_account_id",
+     "receipt"
+    ]
    },
    "receipt_origin_transaction": {
-    "rows": 24638143114,
-    "gb": 3130.9,
-    "modified": "2026-12-20T11:07:11.445000+00:00",
+    "rows": 24639179088,
+    "gb": 3131.03,
+    "modified": "2026-12-20T17:07:27.350000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": "block_date"
+    "partition_field": "block_date",
+    "columns": [
+     "block_date",
+     "block_height",
+     "receipt_kind",
+     "receipt_id",
+     "data_id",
+     "originated_from_transaction_hash",
+     "_record_last_updated_utc"
+    ]
    },
    "transaction_actions": {
-    "rows": 6058872647,
-    "gb": 5322.17,
-    "modified": "2026-12-20T11:07:26.281000+00:00",
+    "rows": 6059049695,
+    "gb": 5322.48,
+    "modified": "2026-12-20T17:07:42.952000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": "block_date"
+    "partition_field": "block_date",
+    "columns": [
+     "block_date",
+     "block_height",
+     "block_timestamp",
+     "block_timestamp_utc",
+     "transaction_hash",
+     "transaction_status",
+     "converted_into_receipt_id",
+     "signer_account_id",
+     "signer_public_key",
+     "receiver_account_id",
+     "index_in_transaction",
+     "action_kind",
+     "args"
+    ]
    },
    "transactions": {
-    "rows": 5511530708,
-    "gb": 2591.6,
-    "modified": "2026-12-20T11:07:32.415000+00:00",
+    "rows": 5511698007,
+    "gb": 2591.68,
+    "modified": "2026-12-20T17:07:50.852000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
-    "partition_field": "block_date"
+    "partition_field": "block_date",
+    "columns": [
+     "block_date",
+     "block_height",
+     "block_timestamp",
+     "block_timestamp_utc",
+     "block_hash",
+     "chunk_hash",
+     "shard_id",
+     "transaction_hash",
+     "index_in_chunk",
+     "signer_account_id",
+     "signer_public_key",
+     "nonce",
+     "receiver_account_id",
+     "signature",
+     "status",
+     "converted_into_receipt_id",
+     "receipt_conversion_gas_burnt",
+     "receipt_conversion_tokens_burnt"
+    ]
    }
   },
   "crypto_polkadot": {
@@ -888,7 +2549,28 @@
     "modified": "2024-09-02T07:00:53.887000+00:00",
     "age_days": 839,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "timestamp",
+     "number",
+     "hash",
+     "parent_hash",
+     "nonce",
+     "sha3_uncles",
+     "logs_bloom",
+     "transactions_root",
+     "state_root",
+     "receipts_root",
+     "miner",
+     "difficulty",
+     "total_difficulty",
+     "size",
+     "extra_data",
+     "gas_limit",
+     "gas_used",
+     "transaction_count",
+     "base_fee_per_gas"
+    ]
    },
    "contracts": {
     "rows": 362273003,
@@ -896,7 +2578,17 @@
     "modified": "2024-09-02T07:01:10.977000+00:00",
     "age_days": 839,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "address",
+     "bytecode",
+     "function_sighashes",
+     "is_erc20",
+     "is_erc721",
+     "block_timestamp",
+     "block_number",
+     "block_hash"
+    ]
    },
    "load_metadata": {
     "rows": 433,
@@ -904,7 +2596,14 @@
     "modified": "2024-09-02T07:02:12.646000+00:00",
     "age_days": 839,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "chain",
+     "load_all_partitions",
+     "ds",
+     "run_id",
+     "complete_at"
+    ]
    },
    "logs": {
     "rows": 20744012575,
@@ -912,7 +2611,18 @@
     "modified": "2024-09-02T07:01:59.823000+00:00",
     "age_days": 839,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "log_index",
+     "transaction_hash",
+     "transaction_index",
+     "address",
+     "data",
+     "topics",
+     "block_timestamp",
+     "block_number",
+     "block_hash"
+    ]
    },
    "token_transfers": {
     "rows": 4725414162,
@@ -920,7 +2630,18 @@
     "modified": "2024-09-02T07:01:31.901000+00:00",
     "age_days": 839,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "token_address",
+     "from_address",
+     "to_address",
+     "value",
+     "transaction_hash",
+     "log_index",
+     "block_timestamp",
+     "block_number",
+     "block_hash"
+    ]
    },
    "tokens": {
     "rows": 45474,
@@ -928,7 +2649,17 @@
     "modified": "2024-09-02T07:00:46.351000+00:00",
     "age_days": 839,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "address",
+     "symbol",
+     "name",
+     "decimals",
+     "total_supply",
+     "block_timestamp",
+     "block_number",
+     "block_hash"
+    ]
    },
    "traces": {
     "rows": 45032077331,
@@ -936,7 +2667,29 @@
     "modified": "2024-09-02T07:01:33.436000+00:00",
     "age_days": 839,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "transaction_hash",
+     "transaction_index",
+     "from_address",
+     "to_address",
+     "value",
+     "input",
+     "output",
+     "trace_type",
+     "call_type",
+     "reward_type",
+     "gas",
+     "gas_used",
+     "subtraces",
+     "trace_address",
+     "error",
+     "status",
+     "trace_id",
+     "block_timestamp",
+     "block_number",
+     "block_hash"
+    ]
    },
    "transactions": {
     "rows": 4389454797,
@@ -944,65 +2697,205 @@
     "modified": "2024-09-02T07:01:47.923000+00:00",
     "age_days": 839,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "hash",
+     "nonce",
+     "transaction_index",
+     "from_address",
+     "to_address",
+     "value",
+     "gas",
+     "gas_price",
+     "input",
+     "receipt_cumulative_gas_used",
+     "receipt_gas_used",
+     "receipt_contract_address",
+     "receipt_root",
+     "receipt_status",
+     "block_timestamp",
+     "block_number",
+     "block_hash",
+     "max_fee_per_gas",
+     "max_priority_fee_per_gas",
+     "transaction_type",
+     "receipt_effective_gas_price"
+    ]
    }
   },
   "crypto_solana_mainnet_us": {
    "Accounts": {
-    "rows": 178448774,
-    "gb": 152.57,
-    "modified": "2026-12-20T11:09:58.651000+00:00",
+    "rows": 178496449,
+    "gb": 152.62,
+    "modified": "2026-12-20T17:52:20.023000+00:00",
     "age_days": -1,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "block_slot",
+     "block_hash",
+     "block_timestamp",
+     "pubkey",
+     "tx_signature",
+     "retrieval_timestamp",
+     "executable",
+     "lamports",
+     "owner",
+     "rent_epoch",
+     "program",
+     "space",
+     "account_type",
+     "is_native",
+     "mint",
+     "state",
+     "token_amount",
+     "token_amount_decimals",
+     "program_data",
+     "authorized_voters",
+     "authorized_withdrawer",
+     "prior_voters",
+     "node_pubkey",
+     "commission",
+     "epoch_credits",
+     "votes",
+     "root_slot",
+     "last_timestamp",
+     "data"
+    ]
    },
    "Block Rewards": {
-    "rows": 84232413859,
-    "gb": 12295.94,
-    "modified": "2026-12-20T11:09:51.405000+00:00",
+    "rows": 84234012793,
+    "gb": 12296.18,
+    "modified": "2026-12-20T17:52:17.172000+00:00",
     "age_days": -1,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "block_slot",
+     "block_hash",
+     "block_timestamp",
+     "commission",
+     "lamports",
+     "post_balance",
+     "pubkey",
+     "reward_type"
+    ]
    },
    "Blocks": {
-    "rows": 460875601,
-    "gb": 82.33,
-    "modified": "2026-12-20T11:09:51.687000+00:00",
+    "rows": 461446962,
+    "gb": 82.43,
+    "modified": "2026-12-20T17:52:17.314000+00:00",
     "age_days": -1,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "slot",
+     "block_hash",
+     "block_timestamp",
+     "height",
+     "previous_block_hash",
+     "transaction_count",
+     "leader_reward",
+     "leader"
+    ]
    },
    "Instructions": {
-    "rows": 1242868994345,
-    "gb": 1017137.1,
-    "modified": "2026-12-20T11:09:51.823000+00:00",
+    "rows": 1244197370562,
+    "gb": 1017962.68,
+    "modified": "2026-12-20T17:52:18.918000+00:00",
     "age_days": -1,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "block_slot",
+     "block_hash",
+     "block_timestamp",
+     "tx_signature",
+     "index",
+     "parent_index",
+     "accounts",
+     "data",
+     "parsed",
+     "program",
+     "program_id",
+     "instruction_type",
+     "params"
+    ]
    },
    "Token Transfers": {
-    "rows": 158659453768,
-    "gb": 47587.98,
-    "modified": "2026-12-20T11:09:51.051000+00:00",
+    "rows": 159028228291,
+    "gb": 47703.71,
+    "modified": "2026-12-20T17:52:25.317000+00:00",
     "age_days": -1,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "block_slot",
+     "block_hash",
+     "block_timestamp",
+     "tx_signature",
+     "source",
+     "destination",
+     "authority",
+     "value",
+     "decimals",
+     "mint",
+     "mint_authority",
+     "fee",
+     "fee_decimals",
+     "memo",
+     "transfer_type"
+    ]
    },
    "Tokens": {
-    "rows": 23036341,
+    "rows": 23036981,
     "gb": 10.97,
-    "modified": "2026-12-20T11:09:10.842000+00:00",
-    "age_days": 0,
-    "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
-   },
-   "Transactions": {
-    "rows": 596898990333,
-    "gb": 1039303.78,
-    "modified": "2026-12-20T11:09:54.955000+00:00",
+    "modified": "2026-12-20T17:52:25.153000+00:00",
     "age_days": -1,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "block_slot",
+     "block_hash",
+     "block_timestamp",
+     "tx_signature",
+     "retrieval_timestamp",
+     "is_nft",
+     "mint",
+     "update_authority",
+     "name",
+     "symbol",
+     "uri",
+     "seller_fee_basis_points",
+     "creators",
+     "primary_sale_happened",
+     "is_mutable"
+    ]
+   },
+   "Transactions": {
+    "rows": 597109368228,
+    "gb": 1040429.72,
+    "modified": "2026-12-20T17:52:20.277000+00:00",
+    "age_days": -1,
+    "has_block_timestamp": true,
+    "partition_field": "block_timestamp",
+    "columns": [
+     "block_slot",
+     "block_hash",
+     "block_timestamp",
+     "recent_block_hash",
+     "signature",
+     "index",
+     "fee",
+     "status",
+     "err",
+     "compute_units_consumed",
+     "accounts",
+     "log_messages",
+     "balance_changes",
+     "pre_token_balances",
+     "post_token_balances"
+    ]
    },
    "tmp_weekly_usage": {
     "rows": 26,
@@ -1010,33 +2903,81 @@
     "modified": "2025-04-25T21:36:20.225000+00:00",
     "age_days": 603,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "week",
+     "num_jobs",
+     "terabytes_processed"
+    ]
    }
   },
   "crypto_sui_mainnet_us": {
    "CHECKPOINT": {
-    "rows": 357992330,
-    "gb": 122.75,
-    "modified": "2026-12-20T11:00:15.752000+00:00",
+    "rows": 358093330,
+    "gb": 122.79,
+    "modified": "2026-12-20T17:45:09.720000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "checkpoint_digest",
+     "sequence_number",
+     "epoch",
+     "timestamp_ms",
+     "previous_checkpoint_digest",
+     "end_of_epoch",
+     "total_gas_cost",
+     "computation_cost",
+     "storage_cost",
+     "storage_rebate",
+     "non_refundable_storage_fee",
+     "total_transaction_blocks",
+     "total_transactions",
+     "total_successful_transaction_blocks",
+     "total_successful_transactions",
+     "network_total_transaction",
+     "validator_signature"
+    ]
    },
    "EVENT": {
-    "rows": 12142101189,
-    "gb": 8807.18,
-    "modified": "2026-12-20T11:00:21.817000+00:00",
+    "rows": 12151409255,
+    "gb": 8813.54,
+    "modified": "2026-12-20T17:45:13.124000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "transaction_digest",
+     "event_index",
+     "checkpoint",
+     "epoch",
+     "timestamp_ms",
+     "sender",
+     "package",
+     "module",
+     "event_type",
+     "bcs",
+     "event_json",
+     "bcs_length"
+    ]
    },
    "MOVE_CALL": {
-    "rows": 17265373366,
-    "gb": 2868.47,
-    "modified": "2026-12-20T11:00:16.527000+00:00",
+    "rows": 17274968415,
+    "gb": 2870.12,
+    "modified": "2026-12-20T17:45:09.448000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "transaction_digest",
+     "cmd_idx",
+     "checkpoint",
+     "epoch",
+     "timestamp_ms",
+     "package",
+     "module",
+     "function_"
+    ]
    },
    "MOVE_CALL_OLD": {
     "rows": 11886053193,
@@ -1044,127 +2985,455 @@
     "modified": "2026-03-31T22:20:25.627000+00:00",
     "age_days": 263,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "transaction_digest",
+     "checkpoint",
+     "epoch",
+     "timestamp_ms",
+     "package",
+     "module",
+     "function_"
+    ]
    },
    "MOVE_PACKAGE": {
-    "rows": 315169,
+    "rows": 315188,
     "gb": 0.07,
-    "modified": "2026-12-20T09:30:12.031000+00:00",
+    "modified": "2026-12-20T17:15:06.655000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "package_id",
+     "checkpoint",
+     "epoch",
+     "timestamp_ms",
+     "bcs",
+     "transaction_digest",
+     "package_version",
+     "original_package_id",
+     "bcs_length"
+    ]
    },
    "OBJECT": {
-    "rows": 38662719882,
-    "gb": 69125.78,
-    "modified": "2026-12-20T11:00:32.464000+00:00",
+    "rows": 38677624709,
+    "gb": 69154.81,
+    "modified": "2026-12-20T17:45:36.861000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "object_id",
+     "version",
+     "digest",
+     "type_",
+     "checkpoint",
+     "epoch",
+     "timestamp_ms",
+     "owner_type",
+     "owner_address",
+     "object_status",
+     "initial_shared_version",
+     "previous_transaction",
+     "has_public_transfer",
+     "is_consensus",
+     "storage_rebate",
+     "bcs",
+     "coin_type",
+     "coin_balance",
+     "struct_tag",
+     "object_json",
+     "bcs_length"
+    ]
    },
    "TRANSACTION": {
-    "rows": 7140347855,
-    "gb": 47370.53,
-    "modified": "2026-12-20T11:00:36.803000+00:00",
+    "rows": 7143702721,
+    "gb": 47390.13,
+    "modified": "2026-12-20T17:45:39.793000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "transaction_digest",
+     "checkpoint",
+     "epoch",
+     "timestamp_ms",
+     "sender",
+     "transaction_kind",
+     "is_system_txn",
+     "is_sponsored_tx",
+     "transaction_count",
+     "execution_success",
+     "input",
+     "shared_input",
+     "gas_coins",
+     "created",
+     "mutated",
+     "deleted",
+     "transfers",
+     "split_coins",
+     "merge_coins",
+     "publish",
+     "upgrade",
+     "others",
+     "move_calls",
+     "packages",
+     "gas_owner",
+     "gas_object_id",
+     "gas_object_sequence",
+     "gas_object_digest",
+     "gas_budget",
+     "total_gas_cost",
+     "computation_cost",
+     "storage_cost",
+     "storage_rebate",
+     "non_refundable_storage_fee",
+     "gas_price",
+     "raw_transaction",
+     "has_zklogin_sig",
+     "has_upgraded_multisig",
+     "transaction_json",
+     "effects_json",
+     "transaction_position",
+     "events_digest",
+     "transaction_data_bcs_length",
+     "effects_bcs_length",
+     "events_bcs_length",
+     "signatures_bcs_length"
+    ]
    },
    "TRANSACTION_OBJECT": {
-    "rows": 78902647488,
-    "gb": 12414.77,
-    "modified": "2026-12-20T11:00:20.431000+00:00",
+    "rows": 78941788756,
+    "gb": 12420.86,
+    "modified": "2026-12-20T17:45:15.480000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "object_id",
+     "version",
+     "transaction_digest",
+     "checkpoint",
+     "epoch",
+     "timestamp_ms",
+     "input_kind",
+     "object_status"
+    ]
    },
    "ausd_token_objects": {
-    "rows": 2632038764,
-    "gb": 557.23,
-    "modified": "2026-12-20T11:05:32.669000+00:00",
+    "rows": 2632244442,
+    "gb": 557.27,
+    "modified": "2026-12-20T17:51:26.579000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "object_id",
+     "version",
+     "digest",
+     "type_",
+     "checkpoint",
+     "epoch",
+     "timestamp_ms",
+     "owner_type",
+     "owner_address",
+     "object_status",
+     "initial_shared_version",
+     "previous_transaction",
+     "has_public_transfer",
+     "is_consensus",
+     "storage_rebate",
+     "bcs",
+     "coin_type",
+     "coin_balance",
+     "struct_tag",
+     "object_json",
+     "bcs_length"
+    ]
    },
    "fdusd_token_objects": {
-    "rows": 2629511173,
-    "gb": 555.45,
-    "modified": "2026-12-20T11:05:32.711000+00:00",
+    "rows": 2629716855,
+    "gb": 555.5,
+    "modified": "2026-12-20T17:51:28.079000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "object_id",
+     "version",
+     "digest",
+     "type_",
+     "checkpoint",
+     "epoch",
+     "timestamp_ms",
+     "owner_type",
+     "owner_address",
+     "object_status",
+     "initial_shared_version",
+     "previous_transaction",
+     "has_public_transfer",
+     "is_consensus",
+     "storage_rebate",
+     "bcs",
+     "coin_type",
+     "coin_balance",
+     "struct_tag",
+     "object_json",
+     "bcs_length"
+    ]
    },
    "pool_objects": {
-    "rows": 2708988709,
-    "gb": 3247.79,
-    "modified": "2026-12-20T11:05:32.687000+00:00",
+    "rows": 2710055184,
+    "gb": 3249.16,
+    "modified": "2026-12-20T17:51:31.181000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "object_id",
+     "version",
+     "digest",
+     "type_",
+     "checkpoint",
+     "epoch",
+     "timestamp_ms",
+     "owner_type",
+     "owner_address",
+     "object_status",
+     "initial_shared_version",
+     "previous_transaction",
+     "has_public_transfer",
+     "is_consensus",
+     "storage_rebate",
+     "bcs",
+     "coin_type",
+     "coin_balance",
+     "struct_tag",
+     "bcs_length",
+     "object_json"
+    ]
    },
    "sui_token_objects": {
-    "rows": 9178909219,
-    "gb": 2792.73,
-    "modified": "2026-12-20T11:05:32.683000+00:00",
+    "rows": 9179460179,
+    "gb": 2792.89,
+    "modified": "2026-12-20T17:51:33.562000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "object_id",
+     "version",
+     "digest",
+     "type_",
+     "checkpoint",
+     "epoch",
+     "timestamp_ms",
+     "owner_type",
+     "owner_address",
+     "object_status",
+     "previous_transaction",
+     "coin_balance",
+     "coin_type"
+    ]
    },
    "sui_token_objects_prev": {
-    "rows": 6550958978,
-    "gb": 3341.8,
-    "modified": "2026-12-20T11:05:32.690000+00:00",
+    "rows": 6551304260,
+    "gb": 3341.98,
+    "modified": "2026-12-20T17:51:28.350000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "object_id",
+     "version",
+     "digest",
+     "type_",
+     "checkpoint",
+     "epoch",
+     "timestamp_ms",
+     "owner_type",
+     "owner_address",
+     "object_status",
+     "initial_shared_version",
+     "previous_transaction",
+     "has_public_transfer",
+     "is_consensus",
+     "storage_rebate",
+     "bcs",
+     "coin_type",
+     "coin_balance",
+     "struct_tag",
+     "object_json",
+     "bcs_length"
+    ]
    },
    "suilend_main_pool_objects": {
-    "rows": 8838092,
-    "gb": 3035.33,
-    "modified": "2026-12-20T11:05:32.680000+00:00",
+    "rows": 8839238,
+    "gb": 3035.91,
+    "modified": "2026-12-20T17:51:28.297000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "object_id",
+     "version",
+     "digest",
+     "type_",
+     "checkpoint",
+     "epoch",
+     "timestamp_ms",
+     "owner_type",
+     "owner_address",
+     "object_status",
+     "initial_shared_version",
+     "previous_transaction",
+     "has_public_transfer",
+     "is_consensus",
+     "storage_rebate",
+     "bcs",
+     "coin_type",
+     "coin_balance",
+     "struct_tag",
+     "object_json",
+     "bcs_length"
+    ]
    },
    "transaction_values_view": {
-    "rows": 244816690,
-    "gb": 17.12,
-    "modified": "2026-12-20T11:05:32.675000+00:00",
+    "rows": 244843689,
+    "gb": 17.13,
+    "modified": "2026-12-20T17:51:28.201000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "transaction_digest",
+     "epoch",
+     "value"
+    ]
    },
    "treasury_cap_objects": {
-    "rows": 3241366,
+    "rows": 3241949,
     "gb": 2.12,
-    "modified": "2026-12-20T11:05:32.707000+00:00",
+    "modified": "2026-12-20T17:51:27.363000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "object_id",
+     "version",
+     "digest",
+     "type_",
+     "checkpoint",
+     "epoch",
+     "timestamp_ms",
+     "owner_type",
+     "owner_address",
+     "object_status",
+     "initial_shared_version",
+     "previous_transaction",
+     "has_public_transfer",
+     "is_consensus",
+     "storage_rebate",
+     "bcs",
+     "coin_type",
+     "coin_balance",
+     "struct_tag",
+     "object_json",
+     "bcs_length"
+    ]
    },
    "usdc_token_objects": {
-    "rows": 2826563321,
-    "gb": 693.9,
-    "modified": "2026-12-20T11:05:32.684000+00:00",
+    "rows": 2826799628,
+    "gb": 693.97,
+    "modified": "2026-12-20T17:51:28.137000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "object_id",
+     "version",
+     "digest",
+     "type_",
+     "checkpoint",
+     "epoch",
+     "timestamp_ms",
+     "owner_type",
+     "owner_address",
+     "object_status",
+     "initial_shared_version",
+     "previous_transaction",
+     "has_public_transfer",
+     "is_consensus",
+     "storage_rebate",
+     "bcs",
+     "coin_type",
+     "coin_balance",
+     "struct_tag",
+     "object_json",
+     "bcs_length"
+    ]
    },
    "usdt_token_objects": {
-    "rows": 2640497342,
-    "gb": 563.14,
-    "modified": "2026-12-20T11:05:32.687000+00:00",
+    "rows": 2640703047,
+    "gb": 563.19,
+    "modified": "2026-12-20T17:51:34.203000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "object_id",
+     "version",
+     "digest",
+     "type_",
+     "checkpoint",
+     "epoch",
+     "timestamp_ms",
+     "owner_type",
+     "owner_address",
+     "object_status",
+     "initial_shared_version",
+     "previous_transaction",
+     "has_public_transfer",
+     "is_consensus",
+     "storage_rebate",
+     "bcs",
+     "coin_type",
+     "coin_balance",
+     "struct_tag",
+     "object_json",
+     "bcs_length"
+    ]
    },
    "usdy_token_objects": {
-    "rows": 2628951248,
-    "gb": 555.05,
-    "modified": "2026-12-20T11:05:32.688000+00:00",
+    "rows": 2629157021,
+    "gb": 555.1,
+    "modified": "2026-12-20T17:51:34.168000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "object_id",
+     "version",
+     "digest",
+     "type_",
+     "checkpoint",
+     "epoch",
+     "timestamp_ms",
+     "owner_type",
+     "owner_address",
+     "object_status",
+     "initial_shared_version",
+     "previous_transaction",
+     "has_public_transfer",
+     "is_consensus",
+     "storage_rebate",
+     "bcs",
+     "coin_type",
+     "coin_balance",
+     "struct_tag",
+     "object_json",
+     "bcs_length"
+    ]
    }
   },
   "crypto_tezos": {
@@ -1174,7 +3443,21 @@
     "modified": "2022-09-06T06:43:25.888000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "level",
+     "timestamp",
+     "block_hash",
+     "branch",
+     "signature",
+     "operation_hash",
+     "operation_group_index",
+     "operation_index",
+     "content_index",
+     "internal_operation_index",
+     "public_key_hash",
+     "secret"
+    ]
    },
    "balance_updates": {
     "rows": 506622742,
@@ -1182,7 +3465,25 @@
     "modified": "2022-09-06T06:43:40.317000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "level",
+     "timestamp",
+     "block_hash",
+     "type",
+     "operation_hash",
+     "operation_group_index",
+     "operation_index",
+     "content_index",
+     "internal_operation_index",
+     "balance_update_index",
+     "status",
+     "kind",
+     "contract",
+     "delegate",
+     "change",
+     "category"
+    ]
    },
    "ballot_operations": {
     "rows": 4068,
@@ -1190,7 +3491,23 @@
     "modified": "2022-09-06T06:42:43.216000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "level",
+     "timestamp",
+     "block_hash",
+     "branch",
+     "signature",
+     "operation_hash",
+     "operation_group_index",
+     "operation_index",
+     "content_index",
+     "internal_operation_index",
+     "period",
+     "source",
+     "proposal",
+     "ballot"
+    ]
    },
    "blocks": {
     "rows": 2649596,
@@ -1198,7 +3515,31 @@
     "modified": "2022-09-06T06:43:46.289000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "level",
+     "proto",
+     "predecessor",
+     "timestamp",
+     "validation_pass",
+     "operations_hash",
+     "fitness",
+     "context",
+     "protocol",
+     "chain_id",
+     "block_hash",
+     "nonce_hash",
+     "consumed_gas",
+     "baker",
+     "voting_period_kind",
+     "cycle",
+     "cycle_position",
+     "voting_period",
+     "voting_period_position",
+     "expected_commitment",
+     "number_of_operation_groups",
+     "number_of_operations"
+    ]
    },
    "delegation_operations": {
     "rows": 552592,
@@ -1206,7 +3547,26 @@
     "modified": "2022-09-06T06:43:30.083000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "level",
+     "timestamp",
+     "block_hash",
+     "branch",
+     "signature",
+     "operation_hash",
+     "operation_group_index",
+     "operation_index",
+     "content_index",
+     "internal_operation_index",
+     "source",
+     "delegate",
+     "fee",
+     "counter",
+     "gas_limit",
+     "storage_limit",
+     "status"
+    ]
    },
    "double_baking_evidence_operations": {
     "rows": 154,
@@ -1214,7 +3574,41 @@
     "modified": "2022-09-06T06:42:26.460000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "level",
+     "timestamp",
+     "block_hash",
+     "branch",
+     "signature",
+     "operation_hash",
+     "operation_group_index",
+     "operation_index",
+     "content_index",
+     "internal_operation_index",
+     "denounced_1_level",
+     "denounced_1_proto",
+     "denounced_1_predecessor",
+     "denounced_1_timestamp",
+     "denounced_1_validation_pass",
+     "denounced_1_operations_hash",
+     "denounced_1_fitness",
+     "denounced_1_context",
+     "denounced_1_priority",
+     "denounced_1_proof_of_work_nonce",
+     "denounced_1_signature",
+     "denounced_2_level",
+     "denounced_2_proto",
+     "denounced_2_predecessor",
+     "denounced_2_timestamp",
+     "denounced_2_validation_pass",
+     "denounced_2_operations_hash",
+     "denounced_2_fitness",
+     "denounced_2_context",
+     "denounced_2_priority",
+     "denounced_2_proof_of_work_nonce",
+     "denounced_2_signature"
+    ]
    },
    "double_endorsement_evidence_operations": {
     "rows": 24,
@@ -1222,7 +3616,25 @@
     "modified": "2022-09-06T06:42:25.049000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "level",
+     "timestamp",
+     "block_hash",
+     "branch",
+     "signature",
+     "operation_hash",
+     "operation_group_index",
+     "operation_index",
+     "content_index",
+     "internal_operation_index",
+     "denounced_1_branch",
+     "denounced_1_signature",
+     "denounced_1_level",
+     "denounced_2_branch",
+     "denounced_2_signature",
+     "denounced_2_level"
+    ]
    },
    "double_preendorsement_evidence_operations": {
     "rows": 0,
@@ -1230,7 +3642,25 @@
     "modified": "2022-09-06T06:42:24.766000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "level",
+     "timestamp",
+     "block_hash",
+     "branch",
+     "signature",
+     "operation_hash",
+     "operation_group_index",
+     "operation_index",
+     "content_index",
+     "internal_operation_index",
+     "denounced_1_branch",
+     "denounced_1_signature",
+     "denounced_1_level",
+     "denounced_2_branch",
+     "denounced_2_signature",
+     "denounced_2_level"
+    ]
    },
    "endorsement_operations": {
     "rows": 125844005,
@@ -1238,7 +3668,22 @@
     "modified": "2022-09-06T06:43:28.824000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "level",
+     "timestamp",
+     "block_hash",
+     "branch",
+     "signature",
+     "operation_hash",
+     "operation_group_index",
+     "operation_index",
+     "content_index",
+     "internal_operation_index",
+     "delegate",
+     "public_key",
+     "slots"
+    ]
    },
    "endorsement_with_slot_operations": {
     "rows": 45139266,
@@ -1246,7 +3691,26 @@
     "modified": "2022-09-06T06:42:44.449000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "level",
+     "timestamp",
+     "block_hash",
+     "branch",
+     "signature",
+     "operation_hash",
+     "operation_group_index",
+     "operation_index",
+     "content_index",
+     "internal_operation_index",
+     "delegate",
+     "endorsement_branch",
+     "endorsement_signature",
+     "operations_kind",
+     "operations_level",
+     "slot",
+     "slots"
+    ]
    },
    "migrations": {
     "rows": 8196,
@@ -1254,7 +3718,15 @@
     "modified": "2022-09-06T06:42:25.132000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "level",
+     "timestamp",
+     "block_hash",
+     "kind",
+     "address",
+     "balance_change"
+    ]
    },
    "origination_operations": {
     "rows": 84863,
@@ -1262,7 +3734,30 @@
     "modified": "2022-09-06T06:43:43.929000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "level",
+     "timestamp",
+     "block_hash",
+     "branch",
+     "signature",
+     "operation_hash",
+     "operation_group_index",
+     "operation_index",
+     "content_index",
+     "internal_operation_index",
+     "source",
+     "delegate",
+     "manager_public_key",
+     "fee",
+     "counter",
+     "gas_limit",
+     "storage_limit",
+     "status",
+     "balance",
+     "script",
+     "originated_contracts"
+    ]
    },
    "preendorsement_operations": {
     "rows": 120727,
@@ -1270,7 +3765,22 @@
     "modified": "2022-09-06T06:42:31.193000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "level",
+     "timestamp",
+     "block_hash",
+     "branch",
+     "signature",
+     "operation_hash",
+     "operation_group_index",
+     "operation_index",
+     "content_index",
+     "internal_operation_index",
+     "delegate",
+     "public_key",
+     "slots"
+    ]
    },
    "proposals_operations": {
     "rows": 1518,
@@ -1278,7 +3788,22 @@
     "modified": "2022-09-06T06:42:36.508000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "level",
+     "timestamp",
+     "block_hash",
+     "branch",
+     "signature",
+     "operation_hash",
+     "operation_group_index",
+     "operation_index",
+     "content_index",
+     "internal_operation_index",
+     "source",
+     "proposals",
+     "period"
+    ]
    },
    "register_global_constant_operations": {
     "rows": 6,
@@ -1286,7 +3811,30 @@
     "modified": "2022-09-06T06:42:25.310000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "level",
+     "timestamp",
+     "block_hash",
+     "branch",
+     "signature",
+     "operation_hash",
+     "operation_group_index",
+     "operation_index",
+     "content_index",
+     "internal_operation_index",
+     "source",
+     "destination",
+     "fee",
+     "amount",
+     "counter",
+     "gas_limit",
+     "storage_limit",
+     "status",
+     "consumed_gas",
+     "storage_size",
+     "value"
+    ]
    },
    "reveal_operations": {
     "rows": 1485428,
@@ -1294,7 +3842,26 @@
     "modified": "2022-09-06T06:43:40.639000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "level",
+     "timestamp",
+     "block_hash",
+     "branch",
+     "signature",
+     "operation_hash",
+     "operation_group_index",
+     "operation_index",
+     "content_index",
+     "internal_operation_index",
+     "source",
+     "public_key",
+     "fee",
+     "counter",
+     "gas_limit",
+     "storage_limit",
+     "status"
+    ]
    },
    "seed_nonce_revelation_operations": {
     "rows": 65198,
@@ -1302,7 +3869,20 @@
     "modified": "2022-09-06T06:42:52.059000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "level",
+     "timestamp",
+     "block_hash",
+     "branch",
+     "signature",
+     "operation_hash",
+     "operation_group_index",
+     "operation_index",
+     "content_index",
+     "internal_operation_index",
+     "nonce"
+    ]
    },
    "set_deposits_limit_operations": {
     "rows": 184,
@@ -1310,7 +3890,27 @@
     "modified": "2022-09-06T06:42:30.281000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "level",
+     "timestamp",
+     "block_hash",
+     "branch",
+     "signature",
+     "operation_hash",
+     "operation_group_index",
+     "operation_index",
+     "content_index",
+     "internal_operation_index",
+     "source",
+     "fee",
+     "limit",
+     "counter",
+     "gas_limit",
+     "storage_limit",
+     "status",
+     "consumed_gas"
+    ]
    },
    "transaction_operations": {
     "rows": 121012218,
@@ -1318,7 +3918,30 @@
     "modified": "2022-09-06T06:46:13.443000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "level",
+     "timestamp",
+     "block_hash",
+     "branch",
+     "signature",
+     "operation_hash",
+     "operation_group_index",
+     "operation_index",
+     "content_index",
+     "internal_operation_index",
+     "source",
+     "destination",
+     "fee",
+     "amount",
+     "counter",
+     "gas_limit",
+     "storage_limit",
+     "status",
+     "consumed_gas",
+     "storage_size",
+     "parameters"
+    ]
    }
   },
   "crypto_theta": {
@@ -1328,7 +3951,24 @@
     "modified": "2022-09-06T06:42:28.332000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "type",
+     "chain_id",
+     "epoch",
+     "height",
+     "parent",
+     "transactions_hash",
+     "state_hash",
+     "timestamp",
+     "proposer",
+     "hcc",
+     "guardian_votes",
+     "children",
+     "status",
+     "hash",
+     "transactions"
+    ]
    },
    "blocks_and_transactions_error_records": {
     "rows": 5401,
@@ -1336,7 +3976,15 @@
     "modified": "2022-09-06T06:42:26.264000+00:00",
     "age_days": 1566,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "timestamp",
+     "payloadString",
+     "payloadBytes",
+     "attributes",
+     "errorMessage",
+     "stacktrace"
+    ]
    }
   },
   "crypto_zcash": {
@@ -1344,33 +3992,96 @@
     "rows": 1669075,
     "gb": 0.51,
     "modified": "2022-05-16T16:32:58.241000+00:00",
-    "age_days": 1678,
+    "age_days": 1679,
     "has_block_timestamp": false,
-    "partition_field": "timestamp_month"
+    "partition_field": "timestamp_month",
+    "columns": [
+     "hash",
+     "size",
+     "stripped_size",
+     "weight",
+     "number",
+     "version",
+     "merkle_root",
+     "timestamp",
+     "timestamp_month",
+     "nonce",
+     "bits",
+     "coinbase_param",
+     "transaction_count"
+    ]
    },
    "inputs": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2022-05-16T16:36:46.125000+00:00",
-    "age_days": 1678,
+    "age_days": 1679,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "transaction_hash",
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "index",
+     "spent_transaction_hash",
+     "spent_output_index",
+     "script_asm",
+     "script_hex",
+     "sequence",
+     "required_signatures",
+     "type",
+     "addresses",
+     "value"
+    ]
    },
    "outputs": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2022-05-16T16:36:39.964000+00:00",
-    "age_days": 1678,
+    "age_days": 1679,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "transaction_hash",
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "index",
+     "script_asm",
+     "script_hex",
+     "required_signatures",
+     "type",
+     "addresses",
+     "value"
+    ]
    },
    "transactions": {
     "rows": 10403265,
     "gb": 116.68,
     "modified": "2022-05-16T16:35:44.641000+00:00",
-    "age_days": 1678,
+    "age_days": 1679,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp_month"
+    "partition_field": "block_timestamp_month",
+    "columns": [
+     "hash",
+     "size",
+     "virtual_size",
+     "version",
+     "lock_time",
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "block_timestamp_month",
+     "input_count",
+     "output_count",
+     "input_value",
+     "output_value",
+     "is_coinbase",
+     "fee",
+     "inputs",
+     "outputs"
+    ]
    }
   },
   "crypto_zilliqa": {
@@ -1378,49 +4089,128 @@
     "rows": 23212,
     "gb": 0.01,
     "modified": "2022-09-09T12:09:24.325000+00:00",
-    "age_days": 1562,
+    "age_days": 1563,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "number",
+     "timestamp",
+     "difficulty",
+     "difficulty_ds",
+     "gas_price",
+     "ds_leader_pub_key",
+     "ds_leader_address",
+     "prev_hash",
+     "signature"
+    ]
    },
    "event_logs": {
     "rows": 15172371,
     "gb": 6.36,
     "modified": "2022-09-09T12:09:18.427000+00:00",
-    "age_days": 1562,
+    "age_days": 1563,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "block_number",
+     "block_timestamp",
+     "transaction_id",
+     "index",
+     "address",
+     "event_name",
+     "params"
+    ]
    },
    "exceptions": {
     "rows": 2209678,
     "gb": 0.31,
     "modified": "2022-09-09T12:09:05.590000+00:00",
-    "age_days": 1562,
+    "age_days": 1563,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "block_number",
+     "block_timestamp",
+     "transaction_id",
+     "index",
+     "line",
+     "message"
+    ]
    },
    "transactions": {
     "rows": 41271850,
     "gb": 19.91,
     "modified": "2022-09-09T12:09:22.522000+00:00",
-    "age_days": 1562,
+    "age_days": 1563,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "id",
+     "block_number",
+     "block_timestamp",
+     "amount",
+     "code",
+     "data",
+     "gas_limit",
+     "gas_price",
+     "sender_pub_key",
+     "sender",
+     "signature",
+     "to_addr",
+     "version",
+     "accepted",
+     "success",
+     "cumulative_gas",
+     "epoch_num"
+    ]
    },
    "transitions": {
     "rows": 22516096,
     "gb": 9.73,
     "modified": "2022-09-09T12:09:07.857000+00:00",
-    "age_days": 1562,
+    "age_days": 1563,
     "has_block_timestamp": true,
-    "partition_field": "block_timestamp"
+    "partition_field": "block_timestamp",
+    "columns": [
+     "block_number",
+     "block_timestamp",
+     "transaction_id",
+     "index",
+     "accepted",
+     "addr",
+     "depth",
+     "amount",
+     "recipient",
+     "tag",
+     "params"
+    ]
    },
    "tx_blocks": {
     "rows": 2321026,
     "gb": 1.29,
     "modified": "2022-09-09T12:09:31.504000+00:00",
-    "age_days": 1562,
+    "age_days": 1563,
     "has_block_timestamp": false,
-    "partition_field": "timestamp"
+    "partition_field": "timestamp",
+    "columns": [
+     "number",
+     "ds_block_number",
+     "timestamp",
+     "version",
+     "gas_limit",
+     "gas_used",
+     "mb_info_hash",
+     "tx_leader_pub_key",
+     "tx_leader_address",
+     "num_micro_blocks",
+     "num_transactions",
+     "num_present_transactions",
+     "prev_block_hash",
+     "rewards",
+     "state_delta_hash",
+     "state_root_hash",
+     "header_signature"
+    ]
    }
   },
   "goog_blockchain_arbitrum_one_us": {
@@ -1428,41 +4218,123 @@
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-14T15:09:18.640000+00:00",
-    "age_days": 127,
+    "age_days": 128,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "parent_hash",
+     "size",
+     "extra_data",
+     "gas_limit",
+     "gas_used",
+     "base_fee_per_gas",
+     "mix_hash",
+     "nonce",
+     "difficulty",
+     "total_difficulty",
+     "miner",
+     "uncles_sha3",
+     "uncles",
+     "transactions_root",
+     "receipts_root",
+     "state_root",
+     "logs_bloom"
+    ]
    },
    "decoded_events": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-14T15:08:40.708000+00:00",
-    "age_days": 127,
+    "age_days": 128,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "log_index",
+     "address",
+     "event_hash",
+     "event_signature",
+     "topics",
+     "args",
+     "removed"
+    ]
    },
    "logs": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-14T15:08:50.408000+00:00",
-    "age_days": 127,
+    "age_days": 128,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "log_index",
+     "address",
+     "data",
+     "topics",
+     "removed"
+    ]
    },
    "receipts": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-14T15:09:00.420000+00:00",
-    "age_days": 127,
+    "age_days": 128,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "from_address",
+     "to_address",
+     "contract_address",
+     "cumulative_gas_used",
+     "gas_used",
+     "effective_gas_price",
+     "root",
+     "status"
+    ]
    },
    "transactions": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-14T15:09:24.288000+00:00",
-    "age_days": 127,
+    "age_days": 128,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "nonce",
+     "from_address",
+     "to_address",
+     "value",
+     "input",
+     "gas",
+     "gas_price",
+     "max_fee_per_gas",
+     "max_priority_fee_per_gas",
+     "transaction_type",
+     "access_list",
+     "r",
+     "s",
+     "v"
+    ]
    }
   },
   "goog_blockchain_avalanche_contract_chain_us": {
@@ -1470,9 +4342,31 @@
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-07-30T13:56:24.231000+00:00",
-    "age_days": 142,
+    "age_days": 143,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "parent_hash",
+     "size",
+     "extra_data",
+     "gas_limit",
+     "gas_used",
+     "base_fee_per_gas",
+     "mix_hash",
+     "nonce",
+     "difficulty",
+     "total_difficulty",
+     "miner",
+     "uncles_sha3",
+     "uncles",
+     "transactions_root",
+     "receipts_root",
+     "state_root",
+     "logs_bloom"
+    ]
    },
    "decoded_events": {
     "rows": 0,
@@ -1480,23 +4374,63 @@
     "modified": "2026-08-01T00:41:56.310000+00:00",
     "age_days": 141,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "log_index",
+     "address",
+     "event_hash",
+     "event_signature",
+     "topics",
+     "args",
+     "removed"
+    ]
    },
    "logs": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-07-30T13:56:11.754000+00:00",
-    "age_days": 142,
+    "age_days": 143,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "log_index",
+     "address",
+     "data",
+     "topics",
+     "removed"
+    ]
    },
    "receipts": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-07-30T13:56:16.619000+00:00",
-    "age_days": 142,
+    "age_days": 143,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "from_address",
+     "to_address",
+     "contract_address",
+     "cumulative_gas_used",
+     "gas_used",
+     "effective_gas_price",
+     "root",
+     "status"
+    ]
    },
    "transactions": {
     "rows": 0,
@@ -1504,7 +4438,27 @@
     "modified": "2026-08-01T02:10:55.059000+00:00",
     "age_days": 141,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "nonce",
+     "from_address",
+     "to_address",
+     "value",
+     "input",
+     "gas",
+     "gas_price",
+     "max_fee_per_gas",
+     "max_priority_fee_per_gas",
+     "transaction_type",
+     "access_list",
+     "r",
+     "s",
+     "v"
+    ]
    }
   },
   "goog_blockchain_cronos_mainnet_us": {
@@ -1514,7 +4468,29 @@
     "modified": "2026-08-11T20:45:27.810000+00:00",
     "age_days": 130,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "parent_hash",
+     "size",
+     "extra_data",
+     "gas_limit",
+     "gas_used",
+     "base_fee_per_gas",
+     "mix_hash",
+     "nonce",
+     "difficulty",
+     "total_difficulty",
+     "miner",
+     "uncles_sha3",
+     "uncles",
+     "transactions_root",
+     "receipts_root",
+     "state_root",
+     "logs_bloom"
+    ]
    },
    "decoded_events": {
     "rows": 0,
@@ -1522,7 +4498,21 @@
     "modified": "2026-08-11T20:44:50.051000+00:00",
     "age_days": 130,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "log_index",
+     "address",
+     "event_hash",
+     "event_signature",
+     "topics",
+     "args",
+     "removed"
+    ]
    },
    "logs": {
     "rows": 0,
@@ -1530,7 +4520,19 @@
     "modified": "2026-08-11T20:44:59.474000+00:00",
     "age_days": 130,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "log_index",
+     "address",
+     "data",
+     "topics",
+     "removed"
+    ]
    },
    "receipts": {
     "rows": 0,
@@ -1538,7 +4540,21 @@
     "modified": "2026-08-11T20:45:09.393000+00:00",
     "age_days": 130,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "from_address",
+     "to_address",
+     "contract_address",
+     "cumulative_gas_used",
+     "gas_used",
+     "effective_gas_price",
+     "root",
+     "status"
+    ]
    },
    "transactions": {
     "rows": 0,
@@ -1546,7 +4562,27 @@
     "modified": "2026-08-11T20:45:33.506000+00:00",
     "age_days": 130,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "nonce",
+     "from_address",
+     "to_address",
+     "value",
+     "input",
+     "gas",
+     "gas_price",
+     "max_fee_per_gas",
+     "max_priority_fee_per_gas",
+     "transaction_type",
+     "access_list",
+     "r",
+     "s",
+     "v"
+    ]
    }
   },
   "goog_blockchain_ethereum_mainnet_us": {
@@ -1554,97 +4590,299 @@
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-10-08T17:03:01.610000+00:00",
-    "age_days": 72,
+    "age_days": 73,
     "has_block_timestamp": false,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "address",
+     "code_hash",
+     "code",
+     "is_contract"
+    ]
    },
    "accounts_state": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-10-08T17:02:56.279000+00:00",
-    "age_days": 72,
+    "age_days": 73,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "address",
+     "nonce",
+     "balance",
+     "balance_lossless",
+     "code_hash",
+     "code",
+     "account_proof",
+     "storage_hash"
+    ]
    },
    "accounts_state_by_address": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-10-08T17:16:18.950000+00:00",
-    "age_days": 72,
+    "age_days": 73,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "address",
+     "nonce",
+     "balance",
+     "balance_lossless",
+     "code_hash",
+     "code",
+     "account_proof",
+     "storage_hash"
+    ]
    },
    "blocks": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-18T15:26:07.781000+00:00",
-    "age_days": 123,
+    "age_days": 124,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "parent_hash",
+     "size",
+     "extra_data",
+     "gas_limit",
+     "gas_used",
+     "base_fee_per_gas",
+     "mix_hash",
+     "nonce",
+     "difficulty",
+     "total_difficulty",
+     "miner",
+     "sha3_uncles",
+     "transaction_count",
+     "transactions_root",
+     "receipts_root",
+     "state_root",
+     "logs_bloom",
+     "withdrawals_root",
+     "withdrawals"
+    ]
    },
    "decoded_events": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-19T14:08:40.779000+00:00",
-    "age_days": 122,
+    "age_days": 123,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "log_index",
+     "address",
+     "event_hash",
+     "event_signature",
+     "topics",
+     "args",
+     "removed"
+    ]
    },
    "logs": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-14T15:46:24.243000+00:00",
-    "age_days": 127,
+    "age_days": 128,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "log_index",
+     "address",
+     "data",
+     "topics",
+     "removed"
+    ]
    },
    "receipts": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-14T15:46:29.547000+00:00",
-    "age_days": 127,
+    "age_days": 128,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "from_address",
+     "to_address",
+     "contract_address",
+     "cumulative_gas_used",
+     "gas_used",
+     "effective_gas_price",
+     "logs_bloom",
+     "root",
+     "status"
+    ]
    },
    "token_transfers": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-14T15:46:35.130000+00:00",
-    "age_days": 127,
+    "age_days": 128,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "event_index",
+     "batch_index",
+     "address",
+     "event_type",
+     "event_hash",
+     "event_signature",
+     "operator_address",
+     "from_address",
+     "to_address",
+     "token_id",
+     "quantity",
+     "removed"
+    ]
    },
    "traces": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-18T15:26:15.468000+00:00",
-    "age_days": 123,
+    "age_days": 124,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "trace_type",
+     "trace_address",
+     "subtrace_count",
+     "action",
+     "result",
+     "error"
+    ]
    },
    "transactions": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-18T15:26:11.580000+00:00",
-    "age_days": 123,
+    "age_days": 124,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "nonce",
+     "from_address",
+     "to_address",
+     "value",
+     "value_lossless",
+     "gas",
+     "gas_price",
+     "input",
+     "max_fee_per_gas",
+     "max_priority_fee_per_gas",
+     "transaction_type",
+     "chain_id",
+     "access_list",
+     "r",
+     "s",
+     "v",
+     "y_parity"
+    ]
    },
    "transactions_by_from_address": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-19T12:22:00.314000+00:00",
-    "age_days": 122,
+    "age_days": 123,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "nonce",
+     "from_address",
+     "to_address",
+     "value",
+     "value_lossless",
+     "gas",
+     "gas_price",
+     "input",
+     "max_fee_per_gas",
+     "max_priority_fee_per_gas",
+     "transaction_type",
+     "chain_id",
+     "access_list",
+     "r",
+     "s",
+     "v",
+     "y_parity"
+    ]
    },
    "transactions_by_to_address": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-19T12:22:06.817000+00:00",
-    "age_days": 122,
+    "age_days": 123,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "nonce",
+     "from_address",
+     "to_address",
+     "value",
+     "value_lossless",
+     "gas",
+     "gas_price",
+     "input",
+     "max_fee_per_gas",
+     "max_priority_fee_per_gas",
+     "transaction_type",
+     "chain_id",
+     "access_list",
+     "r",
+     "s",
+     "v",
+     "y_parity"
+    ]
    }
   },
   "goog_blockchain_optimism_mainnet_us": {
@@ -1654,7 +4892,29 @@
     "modified": "2026-08-20T21:36:31.114000+00:00",
     "age_days": 121,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "parent_hash",
+     "size",
+     "extra_data",
+     "gas_limit",
+     "gas_used",
+     "base_fee_per_gas",
+     "mix_hash",
+     "nonce",
+     "difficulty",
+     "total_difficulty",
+     "miner",
+     "uncles_sha3",
+     "uncles",
+     "transactions_root",
+     "receipts_root",
+     "state_root",
+     "logs_bloom"
+    ]
    },
    "decoded_events": {
     "rows": 0,
@@ -1662,7 +4922,21 @@
     "modified": "2026-08-20T21:35:59.717000+00:00",
     "age_days": 121,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "log_index",
+     "address",
+     "event_hash",
+     "event_signature",
+     "topics",
+     "args",
+     "removed"
+    ]
    },
    "logs": {
     "rows": 0,
@@ -1670,7 +4944,19 @@
     "modified": "2026-08-20T21:36:07.830000+00:00",
     "age_days": 121,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "log_index",
+     "address",
+     "data",
+     "topics",
+     "removed"
+    ]
    },
    "receipts": {
     "rows": 0,
@@ -1678,7 +4964,21 @@
     "modified": "2026-08-20T21:36:15.839000+00:00",
     "age_days": 121,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "from_address",
+     "to_address",
+     "contract_address",
+     "cumulative_gas_used",
+     "gas_used",
+     "effective_gas_price",
+     "root",
+     "status"
+    ]
    },
    "transactions": {
     "rows": 0,
@@ -1686,7 +4986,27 @@
     "modified": "2026-08-20T21:36:35.766000+00:00",
     "age_days": 121,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "nonce",
+     "from_address",
+     "to_address",
+     "value",
+     "input",
+     "gas",
+     "gas_price",
+     "max_fee_per_gas",
+     "max_priority_fee_per_gas",
+     "transaction_type",
+     "access_list",
+     "r",
+     "s",
+     "v"
+    ]
    }
   },
   "goog_blockchain_polygon_mainnet_us": {
@@ -1696,23 +5016,71 @@
     "modified": "2026-08-06T21:02:34.192000+00:00",
     "age_days": 135,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "parent_hash",
+     "size",
+     "extra_data",
+     "gas_limit",
+     "gas_used",
+     "base_fee_per_gas",
+     "mix_hash",
+     "nonce",
+     "difficulty",
+     "total_difficulty",
+     "miner",
+     "uncles_sha3",
+     "uncles",
+     "transactions_root",
+     "receipts_root",
+     "state_root",
+     "logs_bloom"
+    ]
    },
    "decoded_events": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-10T12:25:12.001000+00:00",
-    "age_days": 131,
+    "age_days": 132,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "log_index",
+     "address",
+     "event_hash",
+     "event_signature",
+     "topics",
+     "args",
+     "removed"
+    ]
    },
    "logs": {
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-10T12:25:23.056000+00:00",
-    "age_days": 131,
+    "age_days": 132,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "log_index",
+     "address",
+     "data",
+     "topics",
+     "removed"
+    ]
    },
    "receipts": {
     "rows": 0,
@@ -1720,7 +5088,21 @@
     "modified": "2026-08-06T21:02:19.167000+00:00",
     "age_days": 135,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "from_address",
+     "to_address",
+     "contract_address",
+     "cumulative_gas_used",
+     "gas_used",
+     "effective_gas_price",
+     "root",
+     "status"
+    ]
    },
    "transactions": {
     "rows": 0,
@@ -1728,7 +5110,27 @@
     "modified": "2026-08-06T21:02:38.689000+00:00",
     "age_days": 135,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "nonce",
+     "from_address",
+     "to_address",
+     "value",
+     "input",
+     "gas",
+     "gas_price",
+     "max_fee_per_gas",
+     "max_priority_fee_per_gas",
+     "transaction_type",
+     "access_list",
+     "r",
+     "s",
+     "v"
+    ]
    }
   },
   "goog_blockchain_tron_mainnet_us": {
@@ -1738,7 +5140,29 @@
     "modified": "2026-08-21T22:13:41.266000+00:00",
     "age_days": 120,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "parent_hash",
+     "size",
+     "extra_data",
+     "gas_limit",
+     "gas_used",
+     "base_fee_per_gas",
+     "mix_hash",
+     "nonce",
+     "difficulty",
+     "total_difficulty",
+     "miner",
+     "uncles_sha3",
+     "uncles",
+     "transactions_root",
+     "receipts_root",
+     "state_root",
+     "logs_bloom"
+    ]
    },
    "decoded_events": {
     "rows": 0,
@@ -1746,7 +5170,21 @@
     "modified": "2026-08-21T22:13:12.246000+00:00",
     "age_days": 120,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "log_index",
+     "address",
+     "event_hash",
+     "event_signature",
+     "topics",
+     "args",
+     "removed"
+    ]
    },
    "logs": {
     "rows": 0,
@@ -1754,7 +5192,19 @@
     "modified": "2026-08-21T22:13:17.989000+00:00",
     "age_days": 120,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "log_index",
+     "address",
+     "data",
+     "topics",
+     "removed"
+    ]
    },
    "receipts": {
     "rows": 0,
@@ -1762,7 +5212,21 @@
     "modified": "2026-08-21T22:13:23.915000+00:00",
     "age_days": 120,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "from_address",
+     "to_address",
+     "contract_address",
+     "cumulative_gas_used",
+     "gas_used",
+     "effective_gas_price",
+     "root",
+     "status"
+    ]
    },
    "transactions": {
     "rows": 0,
@@ -1770,7 +5234,27 @@
     "modified": "2026-08-21T22:13:44.932000+00:00",
     "age_days": 120,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_timestamp",
+     "transaction_hash",
+     "transaction_index",
+     "nonce",
+     "from_address",
+     "to_address",
+     "value",
+     "input",
+     "gas",
+     "gas_price",
+     "max_fee_per_gas",
+     "max_priority_fee_per_gas",
+     "transaction_type",
+     "access_list",
+     "r",
+     "s",
+     "v"
+    ]
    },
    "tron_internal_transactions": {
     "rows": 0,
@@ -1778,7 +5262,21 @@
     "modified": "2026-08-21T22:13:48.496000+00:00",
     "age_days": 120,
     "has_block_timestamp": true,
-    "partition_field": null
+    "partition_field": null,
+    "columns": [
+     "block_hash",
+     "block_number",
+     "block_timestamp",
+     "transaction_hash",
+     "internal_transaction_id",
+     "internal_transaction_hash",
+     "caller_address",
+     "to_address",
+     "call_value_info",
+     "note",
+     "rejected",
+     "extra"
+    ]
    }
   }
  }
