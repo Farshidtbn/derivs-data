@@ -2,6 +2,7 @@
  "bg_cursor": 2,
  "cz_cursor:fast": 0,
  "cz_cursor:fast:1min": 4220,
+ "cz_cursor:fast:5min": 140,
  "cz_cursor:mid": 160,
  "cz_cursor:mid:15min": 2340,
  "mempool_next_height": 787500,
