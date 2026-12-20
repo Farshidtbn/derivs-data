@@ -1,0 +1,485 @@
+17:09:06 rate limited, sleeping 9 s
+17:09:16 rate limited, sleeping 0 s
+17:09:22 coinalyze batch size: 20
+17:09:23 coinalyze group=slow symbols=5607 intervals=4hour,6hour,12hour,daily start_idx=0
+17:09:23 rate limited, sleeping 57 s
+17:10:20 rate limited, sleeping 0 s
+17:10:26 rate limited, sleeping 55 s
+17:11:21 rate limited, sleeping 0 s
+17:11:26 rate limited, sleeping 59 s
+17:12:25 rate limited, sleeping 0 s
+17:12:32 coinalyze batch open-interest-history 4hour 20 symbols +1320
+17:12:32 rate limited, sleeping 57 s
+17:13:29 rate limited, sleeping 0 s
+17:13:34 rate limited, sleeping 55 s
+17:14:30 rate limited, sleeping 0 s
+17:14:37 coinalyze batch funding-rate-history 4hour 20 symbols +1320
+17:14:37 rate limited, sleeping 57 s
+17:15:34 rate limited, sleeping 0 s
+17:15:41 coinalyze batch predicted-funding-rate-history 4hour 20 symbols +1320
+17:15:41 rate limited, sleeping 57 s
+17:16:38 rate limited, sleeping 0 s
+17:16:43 rate limited, sleeping 55 s
+17:17:38 rate limited, sleeping 0 s
+17:17:45 coinalyze batch liquidation-history 4hour 20 symbols +1293
+17:17:46 rate limited, sleeping 57 s
+17:18:43 rate limited, sleeping 0 s
+17:18:50 coinalyze batch long-short-ratio-history 4hour 20 symbols +1320
+17:18:50 rate limited, sleeping 57 s
+17:19:47 rate limited, sleeping 0 s
+17:19:54 coinalyze batch ohlcv-history 4hour 20 symbols +1320
+17:19:54 rate limited, sleeping 57 s
+17:20:51 rate limited, sleeping 0 s
+17:21:02 rate limited, sleeping 54 s
+17:21:56 rate limited, sleeping 0 s
+17:22:01 rate limited, sleeping 55 s
+17:22:56 rate limited, sleeping 0 s
+17:23:04 coinalyze batch open-interest-history 4hour 20 symbols +30120
+17:23:04 rate limited, sleeping 56 s
+17:24:00 rate limited, sleeping 0 s
+17:24:09 rate limited, sleeping 56 s
+17:25:05 rate limited, sleeping 0 s
+17:25:13 coinalyze batch funding-rate-history 4hour 20 symbols +40000
+17:25:13 rate limited, sleeping 57 s
+17:26:16 coinalyze batch predicted-funding-rate-history 4hour 20 symbols +39920
+17:26:16 rate limited, sleeping 54 s
+17:27:15 coinalyze batch liquidation-history 4hour 20 symbols +33090
+17:27:15 rate limited, sleeping 54 s
+17:28:10 rate limited, sleeping 0 s
+17:28:18 rate limited, sleeping 56 s
+17:29:14 rate limited, sleeping 0 s
+17:29:22 coinalyze batch long-short-ratio-history 4hour 20 symbols +39999
+17:29:22 rate limited, sleeping 57 s
+17:30:26 coinalyze batch ohlcv-history 4hour 20 symbols +40000
+17:30:26 rate limited, sleeping 53 s
+17:31:19 rate limited, sleeping 0 s
+17:31:27 rate limited, sleeping 56 s
+17:32:23 rate limited, sleeping 0 s
+17:32:28 rate limited, sleeping 55 s
+17:33:24 rate limited, sleeping 0 s
+17:33:31 coinalyze batch open-interest-history 4hour 20 symbols +26844
+17:33:32 rate limited, sleeping 57 s
+17:34:29 rate limited, sleeping 0 s
+17:34:37 rate limited, sleeping 56 s
+17:35:33 rate limited, sleeping 0 s
+17:35:41 coinalyze batch funding-rate-history 4hour 20 symbols +34399
+17:35:41 rate limited, sleeping 57 s
+17:36:38 rate limited, sleeping 0 s
+17:36:43 rate limited, sleeping 55 s
+17:37:44 coinalyze batch predicted-funding-rate-history 4hour 20 symbols +34344
+17:37:44 rate limited, sleeping 54 s
+17:38:38 rate limited, sleeping 0 s
+17:38:46 rate limited, sleeping 57 s
+17:39:45 coinalyze batch liquidation-history 4hour 20 symbols +21213
+17:39:45 rate limited, sleeping 57 s
+17:40:43 rate limited, sleeping 0 s
+17:40:48 rate limited, sleeping 55 s
+17:41:43 rate limited, sleeping 0 s
+17:41:52 rate limited, sleeping 55 s
+17:42:50 coinalyze batch long-short-ratio-history 4hour 20 symbols +34169
+17:42:51 rate limited, sleeping 56 s
+17:43:47 rate limited, sleeping 0 s
+17:43:55 rate limited, sleeping 56 s
+17:44:51 rate limited, sleeping 0 s
+17:44:56 rate limited, sleeping 55 s
+17:45:52 rate limited, sleeping 0 s
+17:46:00 coinalyze batch ohlcv-history 4hour 20 symbols +35285
+17:46:00 rate limited, sleeping 56 s
+17:46:56 rate limited, sleeping 0 s
+17:47:04 rate limited, sleeping 57 s
+17:48:04 coinalyze batch open-interest-history 4hour 20 symbols +26880
+17:48:07 rate limited, sleeping 54 s
+17:49:04 coinalyze batch funding-rate-history 4hour 20 symbols +33995
+17:49:04 rate limited, sleeping 57 s
+17:50:01 rate limited, sleeping 0 s
+17:50:09 rate limited, sleeping 56 s
+17:51:05 rate limited, sleeping 0 s
+17:51:11 rate limited, sleeping 55 s
+17:52:06 rate limited, sleeping 0 s
+17:52:13 coinalyze batch predicted-funding-rate-history 4hour 20 symbols +33946
+17:52:14 rate limited, sleeping 57 s
+17:53:11 rate limited, sleeping 0 s
+17:53:18 rate limited, sleeping 56 s
+17:54:15 rate limited, sleeping 0 s
+17:54:22 coinalyze batch liquidation-history 4hour 20 symbols +20975
+17:54:22 rate limited, sleeping 57 s
+17:55:19 rate limited, sleeping 0 s
+17:55:29 rate limited, sleeping 55 s
+17:56:24 rate limited, sleeping 0 s
+17:56:29 rate limited, sleeping 55 s
+17:57:24 rate limited, sleeping 0 s
+17:57:32 coinalyze batch long-short-ratio-history 4hour 20 symbols +33677
+17:57:32 rate limited, sleeping 56 s
+17:58:28 rate limited, sleeping 0 s
+17:58:37 rate limited, sleeping 56 s
+17:59:33 rate limited, sleeping 0 s
+17:59:41 coinalyze batch ohlcv-history 4hour 20 symbols +34668
+17:59:41 زمان سهم 4hour تمام شد؛ از نماد شمارهٔ 80 ادامه می‌دهد
+17:59:41 rate limited, sleeping 56 s
+18:00:37 rate limited, sleeping 0 s
+18:00:44 coinalyze batch open-interest-history 6hour 20 symbols +880
+18:00:44 rate limited, sleeping 57 s
+18:01:41 rate limited, sleeping 0 s
+18:01:47 rate limited, sleeping 55 s
+18:02:42 rate limited, sleeping 0 s
+18:02:47 rate limited, sleeping 55 s
+18:03:42 rate limited, sleeping 0 s
+18:03:47 rate limited, sleeping 55 s
+18:04:42 rate limited, sleeping 0 s
+18:04:49 coinalyze batch funding-rate-history 6hour 20 symbols +880
+18:04:49 rate limited, sleeping 58 s
+18:05:49 coinalyze batch predicted-funding-rate-history 6hour 20 symbols +880
+18:05:52 coinalyze batch liquidation-history 6hour 20 symbols +876
+18:05:52 rate limited, sleeping 55 s
+18:06:47 rate limited, sleeping 0 s
+18:06:54 coinalyze batch long-short-ratio-history 6hour 20 symbols +880
+18:06:54 rate limited, sleeping 57 s
+18:07:51 rate limited, sleeping 0 s
+18:07:58 coinalyze batch ohlcv-history 6hour 20 symbols +880
+18:07:58 rate limited, sleeping 57 s
+18:08:55 rate limited, sleeping 0 s
+18:09:01 rate limited, sleeping 55 s
+18:09:56 rate limited, sleeping 0 s
+18:10:04 rate limited, sleeping 56 s
+18:11:00 rate limited, sleeping 0 s
+18:11:08 coinalyze batch open-interest-history 6hour 20 symbols +30080
+18:11:08 rate limited, sleeping 57 s
+18:12:11 coinalyze batch funding-rate-history 6hour 20 symbols +39837
+18:12:12 rate limited, sleeping 53 s
+18:13:05 rate limited, sleeping 0 s
+18:13:13 rate limited, sleeping 56 s
+18:14:09 rate limited, sleeping 0 s
+18:14:17 coinalyze batch predicted-funding-rate-history 6hour 20 symbols +39777
+18:14:17 rate limited, sleeping 57 s
+18:15:21 coinalyze batch liquidation-history 6hour 20 symbols +34521
+18:15:21 rate limited, sleeping 53 s
+18:16:14 rate limited, sleeping 0 s
+18:16:24 rate limited, sleeping 55 s
+18:17:19 rate limited, sleeping 0 s
+18:17:27 coinalyze batch long-short-ratio-history 6hour 20 symbols +39835
+18:17:28 rate limited, sleeping 56 s
+18:18:24 rate limited, sleeping 0 s
+18:18:32 rate limited, sleeping 56 s
+18:19:29 rate limited, sleeping 0 s
+18:19:37 coinalyze batch ohlcv-history 6hour 20 symbols +39837
+18:19:37 rate limited, sleeping 56 s
+18:20:33 rate limited, sleeping 0 s
+18:20:38 rate limited, sleeping 55 s
+18:21:33 rate limited, sleeping 0 s
+18:21:41 rate limited, sleeping 56 s
+18:22:37 rate limited, sleeping 0 s
+18:22:45 coinalyze batch open-interest-history 6hour 20 symbols +25895
+18:22:45 rate limited, sleeping 57 s
+18:23:42 rate limited, sleeping 0 s
+18:23:50 rate limited, sleeping 56 s
+18:24:47 rate limited, sleeping 0 s
+18:24:54 coinalyze batch funding-rate-history 6hour 20 symbols +33128
+18:24:54 rate limited, sleeping 56 s
+18:25:51 rate limited, sleeping 0 s
+18:25:59 rate limited, sleeping 56 s
+18:26:55 rate limited, sleeping 0 s
+18:27:03 coinalyze batch predicted-funding-rate-history 6hour 20 symbols +33088
+18:27:03 rate limited, sleeping 57 s
+18:28:00 rate limited, sleeping 0 s
+18:28:08 rate limited, sleeping 56 s
+18:29:04 rate limited, sleeping 0 s
+18:29:11 coinalyze batch liquidation-history 6hour 20 symbols +24662
+18:29:12 rate limited, sleeping 57 s
+18:30:09 rate limited, sleeping 0 s
+18:30:19 rate limited, sleeping 54 s
+18:31:13 rate limited, sleeping 0 s
+18:31:21 coinalyze batch long-short-ratio-history 6hour 20 symbols +32938
+18:31:21 rate limited, sleeping 56 s
+18:32:17 rate limited, sleeping 0 s
+18:32:26 rate limited, sleeping 56 s
+18:33:22 rate limited, sleeping 0 s
+18:33:30 coinalyze batch ohlcv-history 6hour 20 symbols +33888
+18:33:30 rate limited, sleeping 56 s
+18:34:26 rate limited, sleeping 0 s
+18:34:34 rate limited, sleeping 57 s
+18:35:31 rate limited, sleeping 0 s
+18:35:39 coinalyze batch open-interest-history 6hour 20 symbols +25167
+18:35:39 rate limited, sleeping 57 s
+18:36:36 rate limited, sleeping 0 s
+18:36:41 rate limited, sleeping 55 s
+18:37:42 coinalyze batch funding-rate-history 6hour 20 symbols +31449
+18:37:42 rate limited, sleeping 54 s
+18:38:42 coinalyze batch predicted-funding-rate-history 6hour 20 symbols +31412
+18:38:42 rate limited, sleeping 54 s
+18:39:37 rate limited, sleeping 0 s
+18:39:44 rate limited, sleeping 56 s
+18:40:40 rate limited, sleeping 0 s
+18:40:46 rate limited, sleeping 55 s
+18:41:41 rate limited, sleeping 0 s
+18:41:48 coinalyze batch liquidation-history 6hour 20 symbols +23531
+18:41:48 rate limited, sleeping 57 s
+18:42:50 rate limited, sleeping 55 s
+18:43:45 rate limited, sleeping 0 s
+18:43:50 rate limited, sleeping 55 s
+18:44:45 rate limited, sleeping 0 s
+18:44:50 rate limited, sleeping 55 s
+18:45:45 rate limited, sleeping 0 s
+18:45:54 coinalyze batch long-short-ratio-history 6hour 20 symbols +31193
+18:45:54 rate limited, sleeping 56 s
+18:46:50 rate limited, sleeping 0 s
+18:46:58 rate limited, sleeping 56 s
+18:47:54 rate limited, sleeping 0 s
+18:48:02 coinalyze batch ohlcv-history 6hour 20 symbols +31899
+18:48:03 rate limited, sleeping 56 s
+18:48:59 rate limited, sleeping 0 s
+18:49:06 rate limited, sleeping 57 s
+18:50:04 rate limited, sleeping 0 s
+18:50:09 rate limited, sleeping 59 s
+18:51:08 rate limited, sleeping 0 s
+18:51:16 coinalyze batch open-interest-history 6hour 20 symbols +18266
+18:51:16 زمان سهم 6hour تمام شد؛ از نماد شمارهٔ 80 ادامه می‌دهد
+18:51:16 rate limited, sleeping 57 s
+18:52:13 rate limited, sleeping 0 s
+18:52:18 rate limited, sleeping 55 s
+18:53:15 coinalyze batch open-interest-history 12hour 20 symbols +440
+18:53:17 coinalyze batch funding-rate-history 12hour 20 symbols +440
+18:53:17 rate limited, sleeping 56 s
+18:54:15 coinalyze batch predicted-funding-rate-history 12hour 20 symbols +440
+18:54:17 coinalyze batch liquidation-history 12hour 20 symbols +440
+18:54:17 rate limited, sleeping 55 s
+18:55:12 rate limited, sleeping 0 s
+18:55:17 rate limited, sleeping 55 s
+18:56:13 rate limited, sleeping 0 s
+18:56:19 coinalyze batch long-short-ratio-history 12hour 20 symbols +440
+18:56:20 rate limited, sleeping 57 s
+18:57:17 rate limited, sleeping 0 s
+18:57:22 rate limited, sleeping 55 s
+18:58:17 rate limited, sleeping 0 s
+18:58:22 rate limited, sleeping 55 s
+18:59:17 rate limited, sleeping 0 s
+18:59:24 coinalyze batch ohlcv-history 12hour 20 symbols +440
+18:59:24 rate limited, sleeping 58 s
+19:00:25 rate limited, sleeping 57 s
+19:01:22 rate limited, sleeping 0 s
+19:01:28 rate limited, sleeping 59 s
+19:02:27 rate limited, sleeping 0 s
+19:02:35 coinalyze batch open-interest-history 12hour 20 symbols +29476
+19:02:35 rate limited, sleeping 52 s
+19:03:27 rate limited, sleeping 0 s
+19:03:36 rate limited, sleeping 56 s
+19:04:32 rate limited, sleeping 0 s
+19:04:37 rate limited, sleeping 59 s
+19:05:36 rate limited, sleeping 0 s
+19:05:42 rate limited, sleeping 55 s
+19:06:37 rate limited, sleeping 0 s
+19:06:45 coinalyze batch funding-rate-history 12hour 20 symbols +37958
+19:06:45 rate limited, sleeping 56 s
+19:07:41 rate limited, sleeping 0 s
+19:07:50 rate limited, sleeping 51 s
+19:08:41 rate limited, sleeping 0 s
+19:08:49 coinalyze batch predicted-funding-rate-history 12hour 20 symbols +37938
+19:08:49 rate limited, sleeping 56 s
+19:09:45 rate limited, sleeping 0 s
+19:09:53 rate limited, sleeping 57 s
+19:10:50 rate limited, sleeping 0 s
+19:10:58 coinalyze batch liquidation-history 12hour 20 symbols +30914
+19:10:58 rate limited, sleeping 57 s
+19:12:00 rate limited, sleeping 55 s
+19:12:55 rate limited, sleeping 0 s
+19:13:03 coinalyze batch long-short-ratio-history 12hour 20 symbols +37952
+19:13:03 rate limited, sleeping 56 s
+19:14:00 rate limited, sleeping 0 s
+19:14:09 rate limited, sleeping 51 s
+19:15:00 rate limited, sleeping 0 s
+19:15:08 coinalyze batch ohlcv-history 12hour 20 symbols +37958
+19:15:08 rate limited, sleeping 56 s
+19:16:04 rate limited, sleeping 0 s
+19:16:12 rate limited, sleeping 52 s
+19:17:04 rate limited, sleeping 0 s
+19:17:12 coinalyze batch open-interest-history 12hour 20 symbols +23330
+19:17:12 rate limited, sleeping 57 s
+19:18:09 rate limited, sleeping 0 s
+19:18:18 rate limited, sleeping 56 s
+19:19:14 rate limited, sleeping 0 s
+19:19:22 coinalyze batch funding-rate-history 12hour 20 symbols +28371
+19:19:22 rate limited, sleeping 52 s
+19:20:14 rate limited, sleeping 0 s
+19:20:22 rate limited, sleeping 51 s
+19:21:14 rate limited, sleeping 0 s
+19:21:21 coinalyze batch predicted-funding-rate-history 12hour 20 symbols +28361
+19:21:22 rate limited, sleeping 57 s
+19:22:21 rate limited, sleeping 57 s
+19:23:18 rate limited, sleeping 0 s
+19:23:26 coinalyze batch liquidation-history 12hour 20 symbols +24474
+19:23:26 rate limited, sleeping 57 s
+19:24:23 rate limited, sleeping 0 s
+19:24:32 rate limited, sleeping 51 s
+19:25:23 rate limited, sleeping 0 s
+19:25:31 coinalyze batch long-short-ratio-history 12hour 20 symbols +28277
+19:25:31 rate limited, sleeping 57 s
+19:26:35 coinalyze batch ohlcv-history 12hour 20 symbols +28759
+19:26:35 rate limited, sleeping 53 s
+19:27:28 rate limited, sleeping 0 s
+19:27:35 rate limited, sleeping 57 s
+19:28:33 rate limited, sleeping 0 s
+19:28:40 coinalyze batch open-interest-history 12hour 20 symbols +19865
+19:28:40 rate limited, sleeping 57 s
+19:29:37 rate limited, sleeping 0 s
+19:29:45 rate limited, sleeping 56 s
+19:30:42 rate limited, sleeping 0 s
+19:30:49 coinalyze batch funding-rate-history 12hour 20 symbols +21361
+19:30:50 rate limited, sleeping 57 s
+19:31:47 rate limited, sleeping 0 s
+19:31:55 rate limited, sleeping 52 s
+19:32:47 rate limited, sleeping 0 s
+19:32:55 coinalyze batch predicted-funding-rate-history 12hour 20 symbols +21353
+19:32:55 rate limited, sleeping 56 s
+19:33:51 rate limited, sleeping 0 s
+19:33:56 rate limited, sleeping 55 s
+19:34:51 rate limited, sleeping 0 s
+19:34:59 rate limited, sleeping 57 s
+19:35:56 rate limited, sleeping 0 s
+19:36:03 coinalyze batch liquidation-history 12hour 20 symbols +19113
+19:36:04 rate limited, sleeping 57 s
+19:37:01 rate limited, sleeping 0 s
+19:37:09 rate limited, sleeping 56 s
+19:38:05 rate limited, sleeping 0 s
+19:38:11 rate limited, sleeping 55 s
+19:39:09 coinalyze batch long-short-ratio-history 12hour 20 symbols +21231
+19:39:12 rate limited, sleeping 54 s
+19:40:09 coinalyze batch ohlcv-history 12hour 20 symbols +21590
+19:40:11 rate limited, sleeping 54 s
+19:41:06 rate limited, sleeping 0 s
+19:41:11 rate limited, sleeping 55 s
+19:42:06 rate limited, sleeping 0 s
+19:42:13 coinalyze batch open-interest-history 12hour 20 symbols +15034
+19:42:13 زمان سهم 12hour تمام شد؛ از نماد شمارهٔ 80 ادامه می‌دهد
+19:42:14 rate limited, sleeping 52 s
+19:43:06 rate limited, sleeping 0 s
+19:43:13 coinalyze batch open-interest-history daily 20 symbols +220
+19:43:14 coinalyze batch funding-rate-history daily 20 symbols +220
+19:43:15 rate limited, sleeping 56 s
+19:44:11 rate limited, sleeping 0 s
+19:44:18 coinalyze batch predicted-funding-rate-history daily 20 symbols +220
+19:44:19 coinalyze batch liquidation-history daily 20 symbols +220
+19:44:20 rate limited, sleeping 56 s
+19:45:16 rate limited, sleeping 0 s
+19:45:23 coinalyze batch long-short-ratio-history daily 20 symbols +220
+19:45:24 coinalyze batch ohlcv-history daily 20 symbols +220
+19:45:25 rate limited, sleeping 56 s
+19:46:21 rate limited, sleeping 0 s
+19:46:31 coinalyze batch open-interest-history daily 20 symbols +24741
+19:46:31 rate limited, sleeping 55 s
+19:47:26 rate limited, sleeping 0 s
+19:47:37 coinalyze batch funding-rate-history daily 20 symbols +30992
+19:47:37 rate limited, sleeping 53 s
+19:48:30 rate limited, sleeping 0 s
+19:48:41 coinalyze batch predicted-funding-rate-history daily 20 symbols +30357
+19:48:41 rate limited, sleeping 54 s
+19:49:40 coinalyze batch liquidation-history daily 20 symbols +25177
+19:49:40 rate limited, sleeping 55 s
+19:50:35 rate limited, sleeping 0 s
+19:50:46 coinalyze batch long-short-ratio-history daily 20 symbols +30657
+19:50:46 rate limited, sleeping 54 s
+19:51:40 rate limited, sleeping 0 s
+19:51:51 coinalyze batch ohlcv-history daily 20 symbols +30995
+19:51:51 rate limited, sleeping 54 s
+19:52:45 rate limited, sleeping 0 s
+19:52:55 coinalyze batch open-interest-history daily 20 symbols +16976
+19:52:55 rate limited, sleeping 55 s
+19:53:50 rate limited, sleeping 0 s
+19:54:00 coinalyze batch funding-rate-history daily 20 symbols +18403
+19:54:00 rate limited, sleeping 55 s
+19:54:55 rate limited, sleeping 0 s
+19:55:05 coinalyze batch predicted-funding-rate-history daily 20 symbols +18403
+19:55:05 rate limited, sleeping 55 s
+19:56:05 coinalyze batch liquidation-history daily 20 symbols +17120
+19:56:05 rate limited, sleeping 55 s
+19:57:00 rate limited, sleeping 0 s
+19:57:10 coinalyze batch long-short-ratio-history daily 20 symbols +17887
+19:57:10 rate limited, sleeping 55 s
+19:58:05 rate limited, sleeping 0 s
+19:58:15 coinalyze batch ohlcv-history daily 20 symbols +18594
+19:58:15 rate limited, sleeping 54 s
+19:59:10 rate limited, sleeping 0 s
+19:59:19 coinalyze batch open-interest-history daily 20 symbols +11446
+19:59:19 rate limited, sleeping 55 s
+20:00:14 rate limited, sleeping 0 s
+20:00:24 coinalyze batch funding-rate-history daily 20 symbols +12250
+20:00:24 rate limited, sleeping 55 s
+20:01:19 rate limited, sleeping 0 s
+20:01:29 coinalyze batch predicted-funding-rate-history daily 20 symbols +12192
+20:01:29 rate limited, sleeping 55 s
+20:02:24 rate limited, sleeping 0 s
+20:02:33 coinalyze batch liquidation-history daily 20 symbols +11640
+20:02:34 rate limited, sleeping 55 s
+20:03:29 rate limited, sleeping 0 s
+20:03:38 coinalyze batch long-short-ratio-history daily 20 symbols +11241
+20:03:38 rate limited, sleeping 55 s
+20:04:33 rate limited, sleeping 0 s
+20:04:43 coinalyze batch ohlcv-history daily 20 symbols +12361
+20:04:43 rate limited, sleeping 55 s
+20:05:38 rate limited, sleeping 0 s
+20:05:48 coinalyze batch open-interest-history daily 20 symbols +11579
+20:05:48 rate limited, sleeping 55 s
+20:06:43 rate limited, sleeping 0 s
+20:06:53 coinalyze batch funding-rate-history daily 20 symbols +14975
+20:06:53 rate limited, sleeping 55 s
+20:07:48 rate limited, sleeping 0 s
+20:07:58 coinalyze batch predicted-funding-rate-history daily 20 symbols +14825
+20:07:58 rate limited, sleeping 55 s
+20:08:53 rate limited, sleeping 0 s
+20:09:03 coinalyze batch liquidation-history daily 20 symbols +12020
+20:09:03 rate limited, sleeping 55 s
+20:09:58 rate limited, sleeping 0 s
+20:10:08 coinalyze batch long-short-ratio-history daily 20 symbols +14835
+20:10:08 rate limited, sleeping 55 s
+20:11:03 rate limited, sleeping 0 s
+20:11:13 coinalyze batch ohlcv-history daily 20 symbols +15298
+20:11:13 rate limited, sleeping 54 s
+20:12:07 rate limited, sleeping 0 s
+20:12:17 coinalyze batch open-interest-history daily 20 symbols +12012
+20:12:17 rate limited, sleeping 55 s
+20:13:12 rate limited, sleeping 0 s
+20:13:22 coinalyze batch funding-rate-history daily 20 symbols +12703
+20:13:22 rate limited, sleeping 55 s
+20:14:17 rate limited, sleeping 0 s
+20:14:26 coinalyze batch predicted-funding-rate-history daily 20 symbols +12703
+20:14:26 rate limited, sleeping 55 s
+20:15:22 rate limited, sleeping 0 s
+20:15:31 coinalyze batch liquidation-history daily 20 symbols +11924
+20:15:31 rate limited, sleeping 55 s
+20:16:26 rate limited, sleeping 0 s
+20:16:36 coinalyze batch long-short-ratio-history daily 20 symbols +12631
+20:16:36 rate limited, sleeping 55 s
+20:17:31 rate limited, sleeping 0 s
+20:17:41 coinalyze batch ohlcv-history daily 20 symbols +12944
+20:17:41 rate limited, sleeping 55 s
+20:18:36 rate limited, sleeping 0 s
+20:18:45 coinalyze batch open-interest-history daily 20 symbols +13184
+20:18:45 rate limited, sleeping 55 s
+20:19:40 rate limited, sleeping 0 s
+20:19:50 coinalyze batch funding-rate-history daily 20 symbols +14172
+20:19:50 rate limited, sleeping 55 s
+20:20:45 rate limited, sleeping 0 s
+20:20:55 coinalyze batch predicted-funding-rate-history daily 20 symbols +14172
+20:20:55 rate limited, sleeping 55 s
+20:21:50 rate limited, sleeping 0 s
+20:22:00 coinalyze batch liquidation-history daily 20 symbols +13030
+20:22:00 rate limited, sleeping 55 s
+20:22:55 rate limited, sleeping 0 s
+20:23:04 coinalyze batch long-short-ratio-history daily 20 symbols +13658
+20:23:05 rate limited, sleeping 55 s
+20:24:00 rate limited, sleeping 0 s
+20:24:10 coinalyze batch ohlcv-history daily 20 symbols +14462
+20:24:10 rate limited, sleeping 54 s
+20:25:04 rate limited, sleeping 0 s
+20:25:14 coinalyze batch open-interest-history daily 20 symbols +15960
+20:25:14 rate limited, sleeping 55 s
+20:26:09 rate limited, sleeping 0 s
+20:26:19 coinalyze batch funding-rate-history daily 20 symbols +19408
+20:26:19 rate limited, sleeping 55 s
+20:27:19 coinalyze batch predicted-funding-rate-history daily 20 symbols +19024
+20:27:19 rate limited, sleeping 55 s
+20:28:18 coinalyze batch liquidation-history daily 20 symbols +16475
+20:28:19 rate limited, sleeping 55 s
+20:29:14 rate limited, sleeping 0 s
+20:29:24 coinalyze batch long-short-ratio-history daily 20 symbols +18335
+20:29:24 زمان سهم daily تمام شد؛ از نماد شمارهٔ 140 ادامه می‌دهد
+20:29:24 coinalyze done (batch=20), new rows: 2406132
+20:30:14 spot state loaded: 196 keys
