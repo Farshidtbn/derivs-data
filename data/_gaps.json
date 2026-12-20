@@ -83,13 +83,6 @@
   "last_seen": "2026-12-20 18:44",
   "source": "bybit"
  },
- "coinalyze:funding-rate-history:APRUSDT_PERP.A:1min": {
-  "attempts": 1,
-  "detail": "HTTP 429 {\"message\":\"Too Many Requests. See the \\\"Retry-After\\\" header.\"}",
-  "first_seen": "2026-12-20 19:00",
-  "last_seen": "2026-12-20 19:00",
-  "source": "coinalyze"
- },
  "defillama:overview:derivatives": {
   "attempts": 1,
   "detail": "HTTP 402",
