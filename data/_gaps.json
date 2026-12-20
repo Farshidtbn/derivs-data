@@ -41,6 +41,13 @@
   "last_seen": "2026-12-20 18:40",
   "source": "binance"
  },
+ "blockchain_info:market-cap": {
+  "attempts": 1,
+  "detail": "HTTP 503",
+  "first_seen": "2026-12-20 19:09",
+  "last_seen": "2026-12-20 19:09",
+  "source": "blockchain_info"
+ },
  "blockchair:bitcoin-sv": {
   "attempts": 226,
   "detail": "HTTP 404",

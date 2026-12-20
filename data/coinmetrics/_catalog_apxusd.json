@@ -1,1 +1,1 @@
-{"data": [{"asset": "apxusd", "metrics": [{"metric": "volume_reported_spot_usd_1d", "frequencies": [{"frequency": "1d", "min_time": "2026-12-09T00:00:00.000000000Z", "max_time": "2026-12-18T00:00:00.000000000Z", "community": true}]}]}]}
+{"data": [{"asset": "apxusd", "metrics": [{"metric": "volume_reported_spot_usd_1d", "frequencies": [{"frequency": "1d", "min_time": "2026-12-09T00:00:00.000000000Z", "max_time": "2026-12-19T00:00:00.000000000Z", "community": true}]}]}]}
