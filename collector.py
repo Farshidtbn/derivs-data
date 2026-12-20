@@ -917,28 +917,38 @@ def coinalyze(_argv=None, group=None):
     log("coinalyze group=%s symbols=%d intervals=%s start_idx=%d" % (group, len(symbols), ",".join(intervals), start_idx))
     total = 0
     if batch > 1:
-        # اولویت با دادهٔ کوتاه‌ترین ماند: ابتدا کوتاه‌ترین تایم‌فریم برای همهٔ نمادها، بعد بعدی (۱ دقیقه ← ۵ دقیقه ← ...)
+        # اولویت با کوتاه‌ترین ماند، ولی هر تایم‌فریم سهم زمان خودش را دارد تا ۵ دقیقه‌ای (و بعدی‌ها) گرسنه نماند
         ivs = sorted([iv for iv in intervals if iv in CZ_INTERVALS], key=lambda x: CZ_INTERVALS[x])
-        for iv in ivs:
+        hot = int(os.environ.get("COINALYZE_HOT_CHUNKS", "2"))   # چند دستهٔ اول (مهم‌ترین نمادها) در هر دور برای هر تایم‌فریم دوباره گرفته می‌شود
+        for k_, iv in enumerate(ivs):
             ikey = "%s:%s" % (ckey, iv)
+            share = (deadline - time.time()) / max(1, len(ivs) - k_)
+            iv_deadline = min(deadline, time.time() + share)
             i0 = int(st.get(ikey, 0)) % max(len(order), 1)
-            idxs = list(range(i0, len(order), batch)) + list(range(0, i0, batch))
+            idxs = list(range(0, min(hot * batch, len(order)), batch))
+            idxs += [x for x in list(range(i0, len(order), batch)) + list(range(0, i0, batch)) if x not in idxs]
+            stopped = False
             for pos, ci in enumerate(idxs):
                 chunk = order[ci:ci + batch]
                 for ep in endpoints:
-                    if time.time() > deadline:
-                        st[ikey] = ci
-                        save_state(st)
-                        log("زمان تمام شد؛ %s از نماد شمارهٔ %d ادامه می‌دهد" % (iv, ci))
-                        return
+                    if time.time() > iv_deadline:
+                        stopped = True
+                        break
                     n = _cz_fetch_batch(key, ep, chunk, iv, now, usd)
                     total += n
                     if n:
                         log("coinalyze batch", ep, iv, "%d symbols" % len(chunk), "+%d" % n)
-                st[ikey] = (ci + batch) % max(len(order), 1)
+                if stopped:
+                    if ci >= hot * batch:
+                        st[ikey] = ci
+                    log("زمان سهم %s تمام شد؛ از نماد شمارهٔ %d ادامه می‌دهد" % (iv, st.get(ikey, 0)))
+                    break
+                if ci >= hot * batch:
+                    st[ikey] = (ci + batch) % max(len(order), 1)
                 if pos % 10 == 9:
                     save_state(st)
-            st[ikey] = 0
+            else:
+                st[ikey] = 0
             save_state(st)
         log("coinalyze done (batch=%d), new rows:" % batch, total)
         return
@@ -2253,6 +2263,79 @@ GROUP BY t ORDER BY t
 """
 
 
+def labels(_argv=None):
+    """
+    برچسب آدرس‌ها (صرافی/نهنگ/...) از منابع مجازی که خودتان در labels_sources.json می‌گذارید (فقط منابع رایگان و قانونی: فهرست‌های رسمی Proof-of-Reserves
+    صرافی‌ها، مجموعه‌های متن‌باز با مجوز روشن). هر ورودی: {"name","url","format":"json|csv","chain":"ethereum|bitcoin","category":"exchange","address_field","label_field","items_key"}
+    خروجی: data/labels/<name>.json ← فهرست {address,label,chain,category}. بعد از آن BigQuery خودش جریان ورودی/خروجی صرافی‌ها را برای USDT/USDC/DAI/ETH می‌سازد.
+    """
+    path = os.environ.get("LABEL_SOURCES_FILE", "labels_sources.json")
+    if not os.path.exists(path):
+        log("labels: فایل", path, "نیست؛ رد شد")
+        return
+    with open(path, encoding="utf-8") as f:
+        sources = json.load(f)
+    os.makedirs(os.path.join(DATA_DIR, "labels"), exist_ok=True)
+    for src in sources:
+        try:
+            r = safe_get(src["url"], {})
+            time.sleep(1.0)
+            if r.status_code != 200:
+                gap_add("labels", "labels:%s" % src["name"], "HTTP %s" % r.status_code)
+                continue
+            items = []
+            if src.get("format", "json") == "csv":
+                items = list(csv.DictReader(io.StringIO(r.text)))
+            else:
+                j = r.json()
+                if src.get("items_key"):
+                    j = j[src["items_key"]]
+                if isinstance(j, dict):
+                    items = [{src.get("address_field", "address"): k, src.get("label_field", "label"): v} for k, v in j.items()]
+                else:
+                    items = j
+            out = []
+            for it in items:
+                a_ = str(it.get(src.get("address_field", "address"), "")).strip()
+                if a_:
+                    out.append({"address": a_.lower() if src.get("chain", "ethereum") == "ethereum" else a_, "label": str(it.get(src.get("label_field", "label"), src["name"]))[:80],
+                                "chain": src.get("chain", "ethereum"), "category": src.get("category", "exchange")})
+            with open(os.path.join(DATA_DIR, "labels", src["name"] + ".json"), "w", encoding="utf-8") as f:
+                json.dump(out, f, separators=(",", ":"))
+            gap_ok("labels:%s" % src["name"])
+            log("labels", src["name"], len(out))
+        except Exception as e:
+            log("labels FAIL", src.get("name"), repr(e)[:120])
+
+
+def _bq_label_queries():
+    """از فهرست آدرس‌های صرافی (data/labels/*.json با chain=ethereum و category=exchange) کوئری ساعتی ورودی/خروجی/جریان خالص می‌سازد."""
+    ld = os.path.join(DATA_DIR, "labels")
+    addrs = set()
+    if os.path.isdir(ld):
+        for fn in os.listdir(ld):
+            if fn.endswith(".json"):
+                try:
+                    for it in json.load(open(os.path.join(ld, fn), encoding="utf-8")):
+                        if it.get("chain") == "ethereum" and it.get("category") == "exchange" and str(it.get("address", "")).startswith("0x"):
+                            addrs.add(it["address"].lower())
+                except Exception:
+                    pass
+    if not addrs:
+        return []
+    addrs = sorted(addrs)[:5000]
+    qs = []
+    for nm, tok, dec in (("usdt", "0xdac17f958d2ee523a2206206994597c13d831ec7", 6), ("usdc", "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48", 6), ("dai", "0x6b175474e89094c44da98b954eedeac495271d0f", 18)):
+        qs.append({"name": "eth_exchange_flow_%s" % nm, "label": "1h", "step_ms": 3600000, "start_days": 30, "max_gb": 200, "array_params": {"addrs": addrs},
+                   "sql": ("SELECT UNIX_MILLIS(TIMESTAMP_TRUNC(block_timestamp, HOUR)) AS t, "
+                           "SUM(IF(to_address IN UNNEST(@addrs) AND from_address NOT IN UNNEST(@addrs), SAFE_CAST(value AS NUMERIC), 0)) / %d AS inflow, "
+                           "SUM(IF(from_address IN UNNEST(@addrs) AND to_address NOT IN UNNEST(@addrs), SAFE_CAST(value AS NUMERIC), 0)) / %d AS outflow "
+                           "FROM `bigquery-public-data.crypto_ethereum.token_transfers` WHERE block_timestamp >= TIMESTAMP_MILLIS(@since) "
+                           "AND block_timestamp < TIMESTAMP_TRUNC(TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 48 HOUR), HOUR) AND token_address = '%s' "
+                           "AND (to_address IN UNNEST(@addrs) OR from_address IN UNNEST(@addrs)) GROUP BY t ORDER BY t") % (10 ** dec, 10 ** dec, tok)})
+    return qs
+
+
 def _bq_discover(client, bq):
     """
     همهٔ دیتاست‌های crypto_* و goog_blockchain_* در bigquery-public-data را پیدا می‌کند، «تازگی» هر جدول را (metadata رایگان) در
@@ -2283,7 +2366,7 @@ def _bq_discover(client, bq):
             age_d = (now - t.modified).days if t.modified else None
             cat.setdefault(did, {})[t.table_id] = {"rows": t.num_rows, "gb": round((t.num_bytes or 0) / 1e9, 2),
                                                   "modified": t.modified.isoformat() if t.modified else None, "age_days": age_d,
-                                                  "has_block_timestamp": "block_timestamp" in cols, "partition_field": part}
+                                                  "has_block_timestamp": "block_timestamp" in cols, "partition_field": part, "columns": cols[:60]}
             if "block_timestamp" in cols and part == "block_timestamp" and age_d is not None and age_d <= 400:
                 for label, unit, step, sd in (("day", "DAY", 86400000, 365), ("1h", "HOUR", 3600000, 30)):
                     qs.append({"name": "%s__%s" % (did, t.table_id), "label": label, "step_ms": step, "start_days": sd, "max_gb": float(os.environ.get("BQ_DISCOVER_MAX_GB", "30")),
@@ -2342,6 +2425,7 @@ def _bq_run_queries(client, bq):
     if os.path.exists(path):
         with open(path, encoding="utf-8") as f:
             queries = json.load(f)
+    queries += _bq_label_queries()
     try:
         queries += _bq_discover(client, bq)
     except Exception as e:
@@ -2359,7 +2443,10 @@ def _bq_run_queries(client, bq):
             since = lt + step if lt else int((time.time() - 86400 * float(q.get("start_days", 365))) * 1000) // step * step
             if since + step > time.time() * 1000:
                 continue   # هنوز دورهٔ کاملی نگذشته
-            cfg = bq.QueryJobConfig(query_parameters=[bq.ScalarQueryParameter("since", "INT64", since)],
+            qparams = [bq.ScalarQueryParameter("since", "INT64", since)]
+            for pn, pv in (q.get("array_params") or {}).items():
+                qparams.append(bq.ArrayQueryParameter(pn, "STRING", pv))
+            cfg = bq.QueryJobConfig(query_parameters=qparams,
                                     maximum_bytes_billed=int(float(q.get("max_gb", os.environ.get("BQ_MAX_GB", "50"))) * 1e9))
             job = client.query(q["sql"], job_config=cfg)
             rows = [dict(r) for r in job.result()]
@@ -4688,7 +4775,7 @@ def run_fast(_argv=None):
 
 def run_daily(_argv=None):
     """روزانه: تایم‌فریم ۱۵ دقیقه تا ۲ ساعت Coinalyze (همهٔ ارزها) + منبع‌های روزانه."""
-    _run_list((coinalyze_mid, vision, fill_gaps_vision, coinmetrics, coingecko, blockchain_info, unlock_infer, kote, fred, cryptoquant, defillama, mempool, ccdata,
+    _run_list((coinalyze_mid, vision, fill_gaps_vision, coinmetrics, coingecko, blockchain_info, labels, unlock_infer, kote, fred, cryptoquant, defillama, mempool, ccdata,
                bigquery, snowflake, _web_if_configured, report))
 
 
@@ -4711,7 +4798,7 @@ MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision
          "mempool": mempool, "defillama": defillama, "probe-count": probe_count, "tvdemo": tvdemo,
          "okx": okx, "webhtml": webhtml, "webocr": webocr, "mempool-extra": mempool_extra,
          "bybit": bybit, "snowflake": snowflake, "coinalyze-exchanges": coinalyze_exchanges,
-         "watchdog": watchdog, "standby": standby, "blockchair": blockchair, "blockchain-info": blockchain_info, "coingecko": coingecko, "unlock-infer": unlock_infer, "fill-gaps": fill_gaps_vision, "gate": gate, "spot": spot, "gap-sweep": gap_sweep, "ws-collect": ws_collect, "wsa": run_ws, "wsb": run_ws, "wstest": lambda _a=None: ws_collect(["3"]), "vision-bulk": vision_bulk, "bulk-download": bulk_download,
+         "watchdog": watchdog, "labels": labels, "standby": standby, "blockchair": blockchair, "blockchain-info": blockchain_info, "coingecko": coingecko, "unlock-infer": unlock_infer, "fill-gaps": fill_gaps_vision, "gate": gate, "spot": spot, "gap-sweep": gap_sweep, "ws-collect": ws_collect, "wsa": run_ws, "wsb": run_ws, "wstest": lambda _a=None: ws_collect(["3"]), "vision-bulk": vision_bulk, "bulk-download": bulk_download,
          "coinalyze-fast": coinalyze_fast, "coinalyze-mid": coinalyze_mid, "coinalyze-slow": coinalyze_slow,
          "fast": run_fast, "slow": run_slow,
          "daily": run_daily, "all": run_all}
