@@ -1,0 +1,9 @@
+[
+  {
+    "name": "etherscan_labels_community",
+    "url": "https://raw.githubusercontent.com/brianleect/etherscan-labels/main/data/etherscan/combined/combinedAllLabels.json",
+    "format": "json",
+    "chain": "ethereum",
+    "category": "auto"
+  }
+]
