@@ -1,600 +1,600 @@
-20:10:43 coinalyze funding-rate-history 1000000MOGUSDT_PERP.A 5min +303
-20:10:47 coinalyze predicted-funding-rate-history 1000000MOGUSDT_PERP.A 1min +1518
-20:10:49 coinalyze predicted-funding-rate-history 1000000MOGUSDT_PERP.A 5min +303
-20:10:52 coinalyze liquidation-history 1000000MOGUSDT_PERP.A 1min +7
-20:10:54 coinalyze liquidation-history 1000000MOGUSDT_PERP.A 5min +6
-20:10:59 coinalyze long-short-ratio-history 1000000MOGUSDT_PERP.A 5min +276
-20:11:04 coinalyze ohlcv-history 1000000MOGUSDT_PERP.A 1min +1455
-20:11:06 coinalyze ohlcv-history 1000000MOGUSDT_PERP.A 5min +303
-20:11:10 coinalyze open-interest-history 1000BONKUSDC_PERP.A 1min +1435
-20:11:12 coinalyze open-interest-history 1000BONKUSDC_PERP.A 5min +303
-20:11:16 coinalyze funding-rate-history 1000BONKUSDC_PERP.A 1min +1518
-20:11:18 coinalyze funding-rate-history 1000BONKUSDC_PERP.A 5min +303
-20:11:22 coinalyze predicted-funding-rate-history 1000BONKUSDC_PERP.A 1min +1518
-20:11:24 coinalyze predicted-funding-rate-history 1000BONKUSDC_PERP.A 5min +303
-20:11:28 coinalyze liquidation-history 1000BONKUSDC_PERP.A 1min +4
-20:11:30 coinalyze liquidation-history 1000BONKUSDC_PERP.A 5min +4
-20:11:35 coinalyze long-short-ratio-history 1000BONKUSDC_PERP.A 5min +275
-20:11:39 coinalyze ohlcv-history 1000BONKUSDC_PERP.A 1min +1437
-20:11:41 coinalyze ohlcv-history 1000BONKUSDC_PERP.A 5min +303
-20:11:45 coinalyze open-interest-history 1000CATUSDT_PERP.A 1min +1446
-20:11:47 coinalyze open-interest-history 1000CATUSDT_PERP.A 5min +303
-20:11:51 coinalyze funding-rate-history 1000CATUSDT_PERP.A 1min +1518
-20:11:53 coinalyze funding-rate-history 1000CATUSDT_PERP.A 5min +303
-20:11:57 coinalyze predicted-funding-rate-history 1000CATUSDT_PERP.A 1min +1518
-20:11:59 coinalyze predicted-funding-rate-history 1000CATUSDT_PERP.A 5min +303
-20:12:03 coinalyze liquidation-history 1000CATUSDT_PERP.A 1min +3
-20:12:05 coinalyze liquidation-history 1000CATUSDT_PERP.A 5min +3
-20:12:10 coinalyze long-short-ratio-history 1000CATUSDT_PERP.A 5min +275
-20:12:14 coinalyze ohlcv-history 1000CATUSDT_PERP.A 1min +1448
-20:12:16 coinalyze ohlcv-history 1000CATUSDT_PERP.A 5min +303
-20:12:21 coinalyze open-interest-history 1000CHEEMSUSDT_PERP.A 1min +1518
-20:12:23 coinalyze open-interest-history 1000CHEEMSUSDT_PERP.A 5min +303
-20:12:27 coinalyze funding-rate-history 1000CHEEMSUSDT_PERP.A 1min +1518
-20:12:29 coinalyze funding-rate-history 1000CHEEMSUSDT_PERP.A 5min +303
-20:12:33 coinalyze predicted-funding-rate-history 1000CHEEMSUSDT_PERP.A 1min +1518
-20:12:35 coinalyze predicted-funding-rate-history 1000CHEEMSUSDT_PERP.A 5min +303
-20:12:38 coinalyze liquidation-history 1000CHEEMSUSDT_PERP.A 1min +65
-20:12:40 coinalyze liquidation-history 1000CHEEMSUSDT_PERP.A 5min +54
-20:12:46 coinalyze long-short-ratio-history 1000CHEEMSUSDT_PERP.A 5min +275
-20:12:50 coinalyze ohlcv-history 1000CHEEMSUSDT_PERP.A 1min +1518
-20:12:52 coinalyze ohlcv-history 1000CHEEMSUSDT_PERP.A 5min +303
-20:12:56 coinalyze open-interest-history 1000LUNCUSDT_PERP.A 1min +1515
-20:12:58 coinalyze open-interest-history 1000LUNCUSDT_PERP.A 5min +303
-20:13:02 coinalyze funding-rate-history 1000LUNCUSDT_PERP.A 1min +1518
-20:13:04 coinalyze funding-rate-history 1000LUNCUSDT_PERP.A 5min +303
-20:13:08 coinalyze predicted-funding-rate-history 1000LUNCUSDT_PERP.A 1min +1518
-20:13:10 coinalyze predicted-funding-rate-history 1000LUNCUSDT_PERP.A 5min +303
-20:13:14 coinalyze liquidation-history 1000LUNCUSDT_PERP.A 1min +22
-20:13:16 coinalyze liquidation-history 1000LUNCUSDT_PERP.A 5min +17
-20:13:21 coinalyze long-short-ratio-history 1000LUNCUSDT_PERP.A 5min +277
-20:13:25 coinalyze ohlcv-history 1000LUNCUSDT_PERP.A 1min +1515
-20:13:27 coinalyze ohlcv-history 1000LUNCUSDT_PERP.A 5min +303
-20:13:32 coinalyze open-interest-history 1000PEPEUSDC_PERP.A 1min +1518
-20:13:34 coinalyze open-interest-history 1000PEPEUSDC_PERP.A 5min +303
-20:13:38 coinalyze funding-rate-history 1000PEPEUSDC_PERP.A 1min +1518
-20:13:40 coinalyze funding-rate-history 1000PEPEUSDC_PERP.A 5min +303
-20:13:44 coinalyze predicted-funding-rate-history 1000PEPEUSDC_PERP.A 1min +1518
-20:13:46 coinalyze predicted-funding-rate-history 1000PEPEUSDC_PERP.A 5min +303
-20:13:49 coinalyze liquidation-history 1000PEPEUSDC_PERP.A 1min +33
-20:13:51 coinalyze liquidation-history 1000PEPEUSDC_PERP.A 5min +29
-20:13:57 coinalyze long-short-ratio-history 1000PEPEUSDC_PERP.A 5min +275
-20:14:01 coinalyze ohlcv-history 1000PEPEUSDC_PERP.A 1min +1518
-20:14:03 coinalyze ohlcv-history 1000PEPEUSDC_PERP.A 5min +303
-20:14:07 coinalyze open-interest-history 1000RATSUSDT_PERP.A 1min +1512
-20:14:09 coinalyze open-interest-history 1000RATSUSDT_PERP.A 5min +303
-20:14:13 coinalyze funding-rate-history 1000RATSUSDT_PERP.A 1min +1518
-20:14:15 coinalyze funding-rate-history 1000RATSUSDT_PERP.A 5min +303
-20:14:19 coinalyze predicted-funding-rate-history 1000RATSUSDT_PERP.A 1min +1518
-20:14:21 coinalyze predicted-funding-rate-history 1000RATSUSDT_PERP.A 5min +303
-20:14:25 coinalyze liquidation-history 1000RATSUSDT_PERP.A 1min +16
-20:14:27 coinalyze liquidation-history 1000RATSUSDT_PERP.A 5min +15
-20:14:32 coinalyze long-short-ratio-history 1000RATSUSDT_PERP.A 5min +275
-20:14:36 coinalyze ohlcv-history 1000RATSUSDT_PERP.A 1min +1512
-20:14:38 coinalyze ohlcv-history 1000RATSUSDT_PERP.A 5min +303
-20:14:42 coinalyze open-interest-history 1000SATSUSDT_PERP.A 1min +1405
-20:14:44 coinalyze open-interest-history 1000SATSUSDT_PERP.A 5min +303
-20:14:49 coinalyze funding-rate-history 1000SATSUSDT_PERP.A 1min +1518
-20:14:51 coinalyze funding-rate-history 1000SATSUSDT_PERP.A 5min +303
-20:14:55 coinalyze predicted-funding-rate-history 1000SATSUSDT_PERP.A 1min +1518
-20:14:57 coinalyze predicted-funding-rate-history 1000SATSUSDT_PERP.A 5min +303
-20:15:00 coinalyze liquidation-history 1000SATSUSDT_PERP.A 1min +12
-20:15:02 coinalyze liquidation-history 1000SATSUSDT_PERP.A 5min +10
-20:15:07 coinalyze long-short-ratio-history 1000SATSUSDT_PERP.A 5min +275
-20:15:12 coinalyze ohlcv-history 1000SATSUSDT_PERP.A 1min +1406
-20:15:14 coinalyze ohlcv-history 1000SATSUSDT_PERP.A 5min +303
-20:15:18 coinalyze open-interest-history 1000SHIBUSDC_PERP.A 1min +1491
-20:15:20 coinalyze open-interest-history 1000SHIBUSDC_PERP.A 5min +303
-20:15:24 coinalyze funding-rate-history 1000SHIBUSDC_PERP.A 1min +1518
-20:15:26 coinalyze funding-rate-history 1000SHIBUSDC_PERP.A 5min +303
-20:15:30 coinalyze predicted-funding-rate-history 1000SHIBUSDC_PERP.A 1min +1518
-20:15:32 coinalyze predicted-funding-rate-history 1000SHIBUSDC_PERP.A 5min +303
-20:15:36 coinalyze liquidation-history 1000SHIBUSDC_PERP.A 1min +8
-20:15:37 coinalyze liquidation-history 1000SHIBUSDC_PERP.A 5min +7
-20:15:43 coinalyze long-short-ratio-history 1000SHIBUSDC_PERP.A 5min +278
-20:15:47 coinalyze ohlcv-history 1000SHIBUSDC_PERP.A 1min +1492
-20:15:49 coinalyze ohlcv-history 1000SHIBUSDC_PERP.A 5min +303
-20:15:53 coinalyze open-interest-history 1000XECUSDT_PERP.A 1min +1515
-20:15:55 coinalyze open-interest-history 1000XECUSDT_PERP.A 5min +303
-20:15:59 coinalyze funding-rate-history 1000XECUSDT_PERP.A 1min +1518
-20:16:01 coinalyze funding-rate-history 1000XECUSDT_PERP.A 5min +303
-20:16:06 coinalyze predicted-funding-rate-history 1000XECUSDT_PERP.A 1min +1518
-20:16:08 coinalyze predicted-funding-rate-history 1000XECUSDT_PERP.A 5min +303
-20:16:11 coinalyze liquidation-history 1000XECUSDT_PERP.A 1min +11
-20:16:13 coinalyze liquidation-history 1000XECUSDT_PERP.A 5min +11
-20:16:19 coinalyze long-short-ratio-history 1000XECUSDT_PERP.A 5min +277
-20:16:23 coinalyze ohlcv-history 1000XECUSDT_PERP.A 1min +1515
-20:16:25 coinalyze ohlcv-history 1000XECUSDT_PERP.A 5min +303
-20:16:29 coinalyze open-interest-history 1INCHUSDT_PERP.A 1min +1494
-20:16:31 coinalyze open-interest-history 1INCHUSDT_PERP.A 5min +303
-20:16:35 coinalyze funding-rate-history 1INCHUSDT_PERP.A 1min +1518
-20:16:37 coinalyze funding-rate-history 1INCHUSDT_PERP.A 5min +303
-20:16:41 coinalyze predicted-funding-rate-history 1INCHUSDT_PERP.A 1min +1518
-20:16:43 coinalyze predicted-funding-rate-history 1INCHUSDT_PERP.A 5min +303
-20:16:47 coinalyze liquidation-history 1INCHUSDT_PERP.A 1min +5
-20:16:49 coinalyze liquidation-history 1INCHUSDT_PERP.A 5min +5
-20:16:54 coinalyze long-short-ratio-history 1INCHUSDT_PERP.A 5min +277
-20:16:58 coinalyze ohlcv-history 1INCHUSDT_PERP.A 1min +1496
-20:17:01 coinalyze ohlcv-history 1INCHUSDT_PERP.A 5min +303
-20:17:05 coinalyze open-interest-history 1MBABYDOGEUSDT_PERP.A 1min +1444
-20:17:07 coinalyze open-interest-history 1MBABYDOGEUSDT_PERP.A 5min +303
-20:17:11 coinalyze funding-rate-history 1MBABYDOGEUSDT_PERP.A 1min +1518
-20:17:13 coinalyze funding-rate-history 1MBABYDOGEUSDT_PERP.A 5min +303
-20:17:17 coinalyze predicted-funding-rate-history 1MBABYDOGEUSDT_PERP.A 1min +1518
-20:17:19 coinalyze predicted-funding-rate-history 1MBABYDOGEUSDT_PERP.A 5min +303
-20:17:22 coinalyze liquidation-history 1MBABYDOGEUSDT_PERP.A 1min +10
-20:17:24 coinalyze liquidation-history 1MBABYDOGEUSDT_PERP.A 5min +9
-20:17:30 coinalyze long-short-ratio-history 1MBABYDOGEUSDT_PERP.A 5min +275
-20:17:34 coinalyze ohlcv-history 1MBABYDOGEUSDT_PERP.A 1min +1446
-20:17:36 coinalyze ohlcv-history 1MBABYDOGEUSDT_PERP.A 5min +303
-20:17:39 coinalyze open-interest-history 2ZUSDT_PERP.A 1min +1445
-20:17:41 coinalyze open-interest-history 2ZUSDT_PERP.A 5min +303
-20:17:45 coinalyze funding-rate-history 2ZUSDT_PERP.A 1min +1518
-20:17:48 coinalyze funding-rate-history 2ZUSDT_PERP.A 5min +303
-20:17:52 coinalyze predicted-funding-rate-history 2ZUSDT_PERP.A 1min +1518
-20:17:54 coinalyze predicted-funding-rate-history 2ZUSDT_PERP.A 5min +303
-20:17:58 coinalyze liquidation-history 2ZUSDT_PERP.A 1min +5
-20:17:59 coinalyze liquidation-history 2ZUSDT_PERP.A 5min +5
-20:18:05 coinalyze long-short-ratio-history 2ZUSDT_PERP.A 5min +276
-20:18:09 coinalyze ohlcv-history 2ZUSDT_PERP.A 1min +1446
-20:18:11 coinalyze ohlcv-history 2ZUSDT_PERP.A 5min +303
-20:18:15 coinalyze open-interest-history 4USDT_PERP.A 1min +1500
-20:18:17 coinalyze open-interest-history 4USDT_PERP.A 5min +303
-20:18:21 coinalyze funding-rate-history 4USDT_PERP.A 1min +1518
-20:18:23 coinalyze funding-rate-history 4USDT_PERP.A 5min +303
-20:18:27 coinalyze predicted-funding-rate-history 4USDT_PERP.A 1min +1518
-20:18:29 coinalyze predicted-funding-rate-history 4USDT_PERP.A 5min +303
-20:18:33 coinalyze liquidation-history 4USDT_PERP.A 1min +5
-20:18:35 coinalyze liquidation-history 4USDT_PERP.A 5min +5
-20:18:40 coinalyze long-short-ratio-history 4USDT_PERP.A 5min +277
-20:18:44 coinalyze ohlcv-history 4USDT_PERP.A 1min +1501
-20:18:46 coinalyze ohlcv-history 4USDT_PERP.A 5min +303
-20:18:50 coinalyze open-interest-history AAOIUSDT_PERP.A 1min +1518
-20:18:52 coinalyze open-interest-history AAOIUSDT_PERP.A 5min +303
-20:18:56 coinalyze funding-rate-history AAOIUSDT_PERP.A 1min +1518
-20:18:58 coinalyze funding-rate-history AAOIUSDT_PERP.A 5min +303
-20:19:02 coinalyze predicted-funding-rate-history AAOIUSDT_PERP.A 1min +1518
-20:19:04 coinalyze predicted-funding-rate-history AAOIUSDT_PERP.A 5min +303
-20:19:08 coinalyze liquidation-history AAOIUSDT_PERP.A 1min +7
-20:19:10 coinalyze liquidation-history AAOIUSDT_PERP.A 5min +7
-20:19:15 coinalyze long-short-ratio-history AAOIUSDT_PERP.A 5min +276
-20:19:19 coinalyze ohlcv-history AAOIUSDT_PERP.A 1min +1518
-20:19:21 coinalyze ohlcv-history AAOIUSDT_PERP.A 5min +303
-20:19:26 coinalyze open-interest-history AAPLUSDT_PERP.A 1min +1518
-20:19:28 coinalyze open-interest-history AAPLUSDT_PERP.A 5min +303
-20:19:32 coinalyze funding-rate-history AAPLUSDT_PERP.A 1min +1518
-20:19:33 coinalyze funding-rate-history AAPLUSDT_PERP.A 5min +303
-20:19:37 coinalyze predicted-funding-rate-history AAPLUSDT_PERP.A 1min +1518
-20:19:39 coinalyze predicted-funding-rate-history AAPLUSDT_PERP.A 5min +303
-20:19:43 coinalyze liquidation-history AAPLUSDT_PERP.A 1min +15
-20:19:45 coinalyze liquidation-history AAPLUSDT_PERP.A 5min +15
-20:19:50 coinalyze long-short-ratio-history AAPLUSDT_PERP.A 5min +274
-20:19:54 coinalyze ohlcv-history AAPLUSDT_PERP.A 1min +1518
-20:19:56 coinalyze ohlcv-history AAPLUSDT_PERP.A 5min +303
-20:20:00 coinalyze open-interest-history AAVEUSDC_PERP.A 1min +1518
-20:20:02 coinalyze open-interest-history AAVEUSDC_PERP.A 5min +303
-20:20:06 coinalyze funding-rate-history AAVEUSDC_PERP.A 1min +1518
-20:20:08 coinalyze funding-rate-history AAVEUSDC_PERP.A 5min +303
-20:20:12 coinalyze predicted-funding-rate-history AAVEUSDC_PERP.A 1min +1518
-20:20:14 coinalyze predicted-funding-rate-history AAVEUSDC_PERP.A 5min +303
-20:20:18 coinalyze liquidation-history AAVEUSDC_PERP.A 1min +8
-20:20:20 coinalyze liquidation-history AAVEUSDC_PERP.A 5min +8
-20:20:25 coinalyze long-short-ratio-history AAVEUSDC_PERP.A 5min +277
-20:20:29 coinalyze ohlcv-history AAVEUSDC_PERP.A 1min +1518
-20:20:31 coinalyze ohlcv-history AAVEUSDC_PERP.A 5min +303
-20:20:35 coinalyze open-interest-history ABBVUSDT_PERP.A 1min +308
-20:20:37 coinalyze open-interest-history ABBVUSDT_PERP.A 5min +158
-20:20:41 coinalyze funding-rate-history ABBVUSDT_PERP.A 1min +1518
-20:20:43 coinalyze funding-rate-history ABBVUSDT_PERP.A 5min +303
-20:20:47 coinalyze predicted-funding-rate-history ABBVUSDT_PERP.A 1min +1518
-20:20:49 coinalyze predicted-funding-rate-history ABBVUSDT_PERP.A 5min +303
-20:20:55 coinalyze liquidation-history ABBVUSDT_PERP.A 1min +1
-20:20:57 coinalyze liquidation-history ABBVUSDT_PERP.A 5min +1
-20:21:02 coinalyze long-short-ratio-history ABBVUSDT_PERP.A 5min +154
-20:21:06 coinalyze ohlcv-history ABBVUSDT_PERP.A 1min +310
-20:21:08 coinalyze ohlcv-history ABBVUSDT_PERP.A 5min +159
-20:21:12 coinalyze open-interest-history ACEUSDT_PERP.A 1min +1518
-20:21:14 coinalyze open-interest-history ACEUSDT_PERP.A 5min +303
-20:21:18 coinalyze funding-rate-history ACEUSDT_PERP.A 1min +1518
-20:21:20 coinalyze funding-rate-history ACEUSDT_PERP.A 5min +303
-20:21:24 coinalyze predicted-funding-rate-history ACEUSDT_PERP.A 1min +1518
-20:21:26 coinalyze predicted-funding-rate-history ACEUSDT_PERP.A 5min +303
-20:21:30 coinalyze liquidation-history ACEUSDT_PERP.A 1min +16
-20:21:32 coinalyze liquidation-history ACEUSDT_PERP.A 5min +16
-20:21:37 coinalyze long-short-ratio-history ACEUSDT_PERP.A 5min +275
-20:21:41 coinalyze ohlcv-history ACEUSDT_PERP.A 1min +1518
-20:21:43 coinalyze ohlcv-history ACEUSDT_PERP.A 5min +303
-20:21:48 coinalyze open-interest-history ACHUSDT_PERP.A 1min +1479
-20:21:50 coinalyze open-interest-history ACHUSDT_PERP.A 5min +303
-20:21:54 coinalyze funding-rate-history ACHUSDT_PERP.A 1min +1518
-20:21:56 coinalyze funding-rate-history ACHUSDT_PERP.A 5min +303
-20:22:00 coinalyze predicted-funding-rate-history ACHUSDT_PERP.A 1min +1518
-20:22:02 coinalyze predicted-funding-rate-history ACHUSDT_PERP.A 5min +303
-20:22:05 coinalyze liquidation-history ACHUSDT_PERP.A 1min +3
-20:22:07 coinalyze liquidation-history ACHUSDT_PERP.A 5min +3
-20:22:13 coinalyze long-short-ratio-history ACHUSDT_PERP.A 5min +278
-20:22:17 coinalyze ohlcv-history ACHUSDT_PERP.A 1min +1480
-20:22:19 coinalyze ohlcv-history ACHUSDT_PERP.A 5min +303
-20:22:23 coinalyze open-interest-history ACNUSDT_PERP.A 1min +553
-20:22:25 coinalyze open-interest-history ACNUSDT_PERP.A 5min +223
-20:22:29 coinalyze funding-rate-history ACNUSDT_PERP.A 1min +1518
-20:22:31 coinalyze funding-rate-history ACNUSDT_PERP.A 5min +303
-20:22:35 coinalyze predicted-funding-rate-history ACNUSDT_PERP.A 1min +1518
-20:22:37 coinalyze predicted-funding-rate-history ACNUSDT_PERP.A 5min +303
-20:22:40 coinalyze liquidation-history ACNUSDT_PERP.A 1min +2
-20:22:42 coinalyze liquidation-history ACNUSDT_PERP.A 5min +2
-20:22:47 coinalyze long-short-ratio-history ACNUSDT_PERP.A 5min +204
-20:22:51 coinalyze ohlcv-history ACNUSDT_PERP.A 1min +556
-20:22:53 coinalyze ohlcv-history ACNUSDT_PERP.A 5min +224
-20:22:58 coinalyze open-interest-history ACTUSDT_PERP.A 1min +1517
-20:23:00 coinalyze open-interest-history ACTUSDT_PERP.A 5min +303
-20:23:04 coinalyze funding-rate-history ACTUSDT_PERP.A 1min +1518
-20:23:06 coinalyze funding-rate-history ACTUSDT_PERP.A 5min +303
-20:23:10 coinalyze predicted-funding-rate-history ACTUSDT_PERP.A 1min +1518
-20:23:12 coinalyze predicted-funding-rate-history ACTUSDT_PERP.A 5min +303
-20:23:15 coinalyze liquidation-history ACTUSDT_PERP.A 1min +42
-20:23:17 coinalyze liquidation-history ACTUSDT_PERP.A 5min +31
-20:23:23 coinalyze long-short-ratio-history ACTUSDT_PERP.A 5min +277
-20:23:27 coinalyze ohlcv-history ACTUSDT_PERP.A 1min +1517
-20:23:29 coinalyze ohlcv-history ACTUSDT_PERP.A 5min +303
-20:23:33 coinalyze open-interest-history ACUUSDT_PERP.A 1min +1439
-20:23:35 coinalyze open-interest-history ACUUSDT_PERP.A 5min +303
-20:23:39 coinalyze funding-rate-history ACUUSDT_PERP.A 1min +1518
-20:23:41 coinalyze funding-rate-history ACUUSDT_PERP.A 5min +303
-20:23:45 coinalyze predicted-funding-rate-history ACUUSDT_PERP.A 1min +1518
-20:23:47 coinalyze predicted-funding-rate-history ACUUSDT_PERP.A 5min +303
-20:23:51 coinalyze liquidation-history ACUUSDT_PERP.A 1min +2
-20:23:53 coinalyze liquidation-history ACUUSDT_PERP.A 5min +2
-20:23:58 coinalyze long-short-ratio-history ACUUSDT_PERP.A 5min +278
-20:24:02 coinalyze ohlcv-history ACUUSDT_PERP.A 1min +1439
-20:24:04 coinalyze ohlcv-history ACUUSDT_PERP.A 5min +303
-20:24:04 coinalyze done, new rows: 453768
-20:24:04 Binance مستقیم بلاک است (HTTP 451)؛ تلاش با پروکسی...
-20:24:53 proxy pool: 26/400 usable
-20:25:33 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=5m&limit=500&startTime=1796930100001&endTime=1797020644707 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='62.201.217.194', port=8080) at 0x737a5ea0dbe0>, 'Connection to 62.201.217.194 timed out. (connect timeout=40)')))
-20:26:23 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=5m&limit=500&startTime=1796930100001&endTime=1797020644707 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='202.4.127.89', port=81) at 0x737a5ea1fef0>, 'Connection to 202.4.127.89 timed out. (connect timeout=40)')))
-20:27:23 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=5m&limit=500&startTime=1796930100001&endTime=1797020644707 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='45.240.232.61', port=8080) at 0x737a5e2a9010>, 'Connection to 45.240.232.61 timed out. (connect timeout=40)')))
-20:28:43 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=5m&limit=500&startTime=1796930100001&endTime=1797020644707 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='175.107.30.110', port=8080) at 0x737a5e2ab950>, 'Connection to 175.107.30.110 timed out. (connect timeout=40)')))
-20:29:46 binance globalLongShortAccountRatio BTCUSDT 5m +301
-20:30:26 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=15m&limit=500&startTime=1796970600001&endTime=1797020644707 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='161.22.33.125', port=999) at 0x737a5e2aa720>, 'Connection to 161.22.33.125 timed out. (connect timeout=40)')))
-20:31:11 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=15m&limit=500&startTime=1796970600001&endTime=1797020644707 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='103.145.34.133', port=1111) at 0x737a5e2a9760>, 'Connection to 103.145.34.133 timed out. (connect timeout=40)')))
-20:32:01 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=15m&limit=500&startTime=1796970600001&endTime=1797020644707 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='102.0.21.136', port=8080) at 0x737a5e2a9460>, 'Connection to 102.0.21.136 timed out. (connect timeout=40)')))
-20:32:29 binance globalLongShortAccountRatio BTCUSDT 15m +55
-20:32:34 binance globalLongShortAccountRatio BTCUSDT 30m +27
-20:32:36 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1h&limit=500&startTime=1796968800001&endTime=1797020644707 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))
-20:33:21 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1h&limit=500&startTime=1796968800001&endTime=1797020644707 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='162.4.219.145', port=8080) at 0x737a5e2c1190>, 'Connection to 162.4.219.145 timed out. (connect timeout=40)')))
-20:34:11 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1h&limit=500&startTime=1796968800001&endTime=1797020644707 (Caused by ProxyError('Unable to connect to proxy', ConnectTimeoutError(<HTTPSConnection(host='202.73.27.116', port=1080) at 0x737a5e9e3740>, 'Connection to 202.73.27.116 timed out. (connect timeout=40)')))
-20:34:31 BLOCKED: HTTP 451 from https://fapi.binance.com/futures/data/globalLongShortAccountRatio (احتمالاً IP آمریکا/محدودیت منطقه‌ای)
-20:34:31 راه‌حل: اجرای این مرحله روی VPS/کامپیوتر خودتان یا self-hosted runner، یا استفاده از حالت vision/coinalyze
-20:34:32 okx coins: 30
-20:34:32 okx long-short-account-ratio BTC 5m +301
-20:34:33 okx open-interest-volume BTC 5m +301
-20:34:33 okx taker-volume BTC 5m +72
-20:34:34 okx long-short-account-ratio BTC 1H +25
-20:34:35 okx open-interest-volume BTC 1H +25
-20:34:35 okx taker-volume BTC 1H +25
-20:34:36 okx long-short-account-ratio BTC 1D +1
-20:34:36 okx open-interest-volume BTC 1D +1
-20:34:37 okx taker-volume BTC 1D +1
-20:34:37 okx funding BTC +3
-20:34:38 okx liquidation BTC +98
-20:34:39 okx long-short-account-ratio ETH 5m +301
-20:34:39 okx open-interest-volume ETH 5m +301
-20:34:40 okx taker-volume ETH 5m +72
-20:34:40 okx long-short-account-ratio ETH 1H +25
-20:34:41 okx open-interest-volume ETH 1H +25
-20:34:42 okx taker-volume ETH 1H +25
-20:34:42 okx long-short-account-ratio ETH 1D +1
-20:34:43 okx open-interest-volume ETH 1D +1
-20:34:43 okx taker-volume ETH 1D +1
-20:34:44 okx funding ETH +3
-20:34:45 okx liquidation ETH +96
-20:34:45 okx long-short-account-ratio SOL 5m +301
-20:34:46 okx open-interest-volume SOL 5m +301
-20:34:46 okx taker-volume SOL 5m +72
-20:34:47 okx long-short-account-ratio SOL 1H +25
-20:34:48 okx open-interest-volume SOL 1H +25
-20:34:48 okx taker-volume SOL 1H +25
-20:34:49 okx long-short-account-ratio SOL 1D +1
-20:34:49 okx open-interest-volume SOL 1D +1
-20:34:50 okx taker-volume SOL 1D +1
-20:34:51 okx funding SOL +3
-20:34:51 okx liquidation SOL +100
-20:34:52 okx long-short-account-ratio BNB 5m +301
-20:34:52 okx open-interest-volume BNB 5m +301
-20:34:53 okx taker-volume BNB 5m +72
-20:34:54 okx long-short-account-ratio BNB 1H +25
-20:34:54 okx open-interest-volume BNB 1H +25
-20:34:55 okx taker-volume BNB 1H +25
-20:34:55 okx long-short-account-ratio BNB 1D +1
-20:34:56 okx open-interest-volume BNB 1D +1
-20:34:57 okx taker-volume BNB 1D +1
-20:34:57 okx funding BNB +3
-20:34:58 okx liquidation BNB +42
-20:34:58 okx long-short-account-ratio XRP 5m +301
-20:34:59 okx open-interest-volume XRP 5m +301
-20:35:00 okx taker-volume XRP 5m +72
-20:35:00 okx long-short-account-ratio XRP 1H +25
-20:35:01 okx open-interest-volume XRP 1H +25
-20:35:01 okx taker-volume XRP 1H +25
-20:35:02 okx long-short-account-ratio XRP 1D +1
-20:35:03 okx open-interest-volume XRP 1D +1
-20:35:03 okx taker-volume XRP 1D +1
-20:35:04 okx funding XRP +3
-20:35:04 okx liquidation XRP +98
-20:35:05 okx long-short-account-ratio DOGE 5m +301
-20:35:06 okx open-interest-volume DOGE 5m +301
-20:35:06 okx taker-volume DOGE 5m +72
-20:35:07 okx long-short-account-ratio DOGE 1H +25
-20:35:07 okx open-interest-volume DOGE 1H +25
-20:35:08 okx taker-volume DOGE 1H +25
-20:35:09 okx long-short-account-ratio DOGE 1D +1
-20:35:09 okx open-interest-volume DOGE 1D +1
-20:35:10 okx taker-volume DOGE 1D +1
-20:35:10 okx funding DOGE +3
-20:35:11 okx liquidation DOGE +95
-20:35:12 okx long-short-account-ratio ADA 5m +301
-20:35:12 okx open-interest-volume ADA 5m +301
-20:35:13 okx taker-volume ADA 5m +72
-20:35:13 okx long-short-account-ratio ADA 1H +25
-20:35:14 okx open-interest-volume ADA 1H +25
-20:35:15 okx taker-volume ADA 1H +25
-20:35:15 okx long-short-account-ratio ADA 1D +1
-20:35:16 okx open-interest-volume ADA 1D +1
-20:35:16 okx taker-volume ADA 1D +1
-20:35:17 okx funding ADA +3
-20:35:17 okx liquidation ADA +36
-20:35:18 okx long-short-account-ratio AVAX 5m +301
-20:35:19 okx open-interest-volume AVAX 5m +301
-20:35:19 okx taker-volume AVAX 5m +72
-20:35:20 okx long-short-account-ratio AVAX 1H +25
-20:35:20 okx open-interest-volume AVAX 1H +25
-20:35:21 okx taker-volume AVAX 1H +25
-20:35:22 okx long-short-account-ratio AVAX 1D +1
-20:35:22 okx open-interest-volume AVAX 1D +1
-20:35:23 okx taker-volume AVAX 1D +1
-20:35:23 okx funding AVAX +3
-20:35:24 okx liquidation AVAX +13
-20:35:25 okx long-short-account-ratio LINK 5m +301
-20:35:25 okx open-interest-volume LINK 5m +301
-20:35:26 okx taker-volume LINK 5m +72
-20:35:26 okx long-short-account-ratio LINK 1H +25
-20:35:27 okx open-interest-volume LINK 1H +25
-20:35:28 okx taker-volume LINK 1H +25
-20:35:28 okx long-short-account-ratio LINK 1D +1
-20:35:29 okx open-interest-volume LINK 1D +1
-20:35:29 okx taker-volume LINK 1D +1
-20:35:30 okx funding LINK +3
-20:35:31 okx liquidation LINK +37
-20:35:31 okx long-short-account-ratio TRX 5m +301
-20:35:32 okx open-interest-volume TRX 5m +301
-20:35:32 okx taker-volume TRX 5m +72
-20:35:33 okx long-short-account-ratio TRX 1H +25
-20:35:34 okx open-interest-volume TRX 1H +25
-20:35:34 okx taker-volume TRX 1H +25
-20:35:35 okx long-short-account-ratio TRX 1D +1
-20:35:35 okx open-interest-volume TRX 1D +1
-20:35:36 okx taker-volume TRX 1D +1
-20:35:37 okx funding TRX +3
-20:35:37 okx liquidation TRX +4
-20:35:38 okx long-short-account-ratio DOT 5m +302
-20:35:38 okx open-interest-volume DOT 5m +301
-20:35:39 okx taker-volume DOT 5m +72
-20:35:40 okx long-short-account-ratio DOT 1H +25
-20:35:40 okx open-interest-volume DOT 1H +25
-20:35:41 okx taker-volume DOT 1H +25
-20:35:41 okx long-short-account-ratio DOT 1D +1
-20:35:42 okx open-interest-volume DOT 1D +1
-20:35:43 okx taker-volume DOT 1D +1
-20:35:43 okx funding DOT +3
-20:35:44 okx liquidation DOT +19
-20:35:44 okx long-short-account-ratio LTC 5m +302
-20:35:45 okx open-interest-volume LTC 5m +301
-20:35:46 okx taker-volume LTC 5m +72
-20:35:46 okx long-short-account-ratio LTC 1H +25
-20:35:47 okx open-interest-volume LTC 1H +25
-20:35:47 okx taker-volume LTC 1H +25
-20:35:48 okx long-short-account-ratio LTC 1D +1
-20:35:49 okx open-interest-volume LTC 1D +1
-20:35:49 okx taker-volume LTC 1D +1
-20:35:50 okx funding LTC +3
-20:35:50 okx liquidation LTC +99
-20:35:51 okx long-short-account-ratio BCH 5m +302
-20:35:52 okx open-interest-volume BCH 5m +301
-20:35:52 okx taker-volume BCH 5m +72
-20:35:53 okx long-short-account-ratio BCH 1H +25
-20:35:53 okx open-interest-volume BCH 1H +25
-20:35:54 okx taker-volume BCH 1H +25
-20:35:55 okx long-short-account-ratio BCH 1D +1
-20:35:55 okx open-interest-volume BCH 1D +1
-20:35:56 okx taker-volume BCH 1D +1
-20:35:56 okx funding BCH +3
-20:35:57 okx liquidation BCH +73
-20:35:58 okx long-short-account-ratio SUI 5m +302
-20:35:58 okx open-interest-volume SUI 5m +301
-20:35:59 okx taker-volume SUI 5m +72
-20:35:59 okx long-short-account-ratio SUI 1H +25
-20:36:00 okx open-interest-volume SUI 1H +25
-20:36:01 okx taker-volume SUI 1H +25
-20:36:01 okx long-short-account-ratio SUI 1D +1
-20:36:02 okx open-interest-volume SUI 1D +1
-20:36:02 okx taker-volume SUI 1D +1
-20:36:03 okx funding SUI +3
-20:36:03 okx liquidation SUI +62
-20:36:04 okx long-short-account-ratio NEAR 5m +302
-20:36:05 okx open-interest-volume NEAR 5m +301
-20:36:05 okx taker-volume NEAR 5m +72
-20:36:06 okx long-short-account-ratio NEAR 1H +25
-20:36:06 okx open-interest-volume NEAR 1H +25
-20:36:07 okx taker-volume NEAR 1H +25
-20:36:08 okx long-short-account-ratio NEAR 1D +1
-20:36:08 okx open-interest-volume NEAR 1D +1
-20:36:09 okx taker-volume NEAR 1D +1
-20:36:09 okx funding NEAR +3
-20:36:10 okx liquidation NEAR +99
-20:36:11 okx long-short-account-ratio APT 5m +302
-20:36:11 okx open-interest-volume APT 5m +301
-20:36:12 okx taker-volume APT 5m +72
-20:36:12 okx long-short-account-ratio APT 1H +25
-20:36:13 okx open-interest-volume APT 1H +25
-20:36:14 okx taker-volume APT 1H +25
-20:36:14 okx long-short-account-ratio APT 1D +1
-20:36:15 okx open-interest-volume APT 1D +1
-20:36:15 okx taker-volume APT 1D +1
-20:36:16 okx funding APT +3
-20:36:17 okx liquidation APT +16
-20:36:17 okx long-short-account-ratio ARB 5m +302
-20:36:18 okx open-interest-volume ARB 5m +301
-20:36:18 okx taker-volume ARB 5m +72
-20:36:19 okx long-short-account-ratio ARB 1H +25
-20:36:20 okx open-interest-volume ARB 1H +25
-20:36:20 okx taker-volume ARB 1H +25
-20:36:21 okx long-short-account-ratio ARB 1D +1
-20:36:21 okx open-interest-volume ARB 1D +1
-20:36:22 okx taker-volume ARB 1D +1
-20:36:23 okx funding ARB +3
-20:36:23 okx liquidation ARB +46
-20:36:24 okx long-short-account-ratio OP 5m +302
-20:36:24 okx open-interest-volume OP 5m +301
-20:36:25 okx taker-volume OP 5m +72
-20:36:26 okx long-short-account-ratio OP 1H +25
-20:36:26 okx open-interest-volume OP 1H +25
-20:36:27 okx taker-volume OP 1H +25
-20:36:27 okx long-short-account-ratio OP 1D +1
-20:36:28 okx open-interest-volume OP 1D +1
-20:36:29 okx taker-volume OP 1D +1
-20:36:29 okx funding OP +3
-20:36:30 okx liquidation OP +21
-20:36:30 okx long-short-account-ratio SHIB 5m +302
-20:36:31 okx open-interest-volume SHIB 5m +301
-20:36:32 okx taker-volume SHIB 5m +72
-20:36:32 okx long-short-account-ratio SHIB 1H +25
-20:36:33 okx open-interest-volume SHIB 1H +25
-20:36:34 okx taker-volume SHIB 1H +25
-20:36:34 okx long-short-account-ratio SHIB 1D +1
-20:36:35 okx open-interest-volume SHIB 1D +1
-20:36:35 okx taker-volume SHIB 1D +1
-20:36:36 okx funding SHIB +3
-20:36:37 okx liquidation SHIB +46
-20:36:37 okx long-short-account-ratio PEPE 5m +302
-20:36:38 okx open-interest-volume PEPE 5m +301
-20:36:38 okx taker-volume PEPE 5m +72
-20:36:39 okx long-short-account-ratio PEPE 1H +25
-20:36:39 okx open-interest-volume PEPE 1H +25
-20:36:40 okx taker-volume PEPE 1H +25
-20:36:41 okx long-short-account-ratio PEPE 1D +1
-20:36:41 okx open-interest-volume PEPE 1D +1
-20:36:42 okx taker-volume PEPE 1D +1
-20:36:42 okx funding PEPE +3
-20:36:43 okx liquidation PEPE +100
-20:36:44 okx long-short-account-ratio UNI 5m +302
-20:36:44 okx open-interest-volume UNI 5m +301
-20:36:45 okx taker-volume UNI 5m +72
-20:36:45 okx long-short-account-ratio UNI 1H +25
-20:36:46 okx open-interest-volume UNI 1H +25
-20:36:47 okx taker-volume UNI 1H +25
-20:36:47 okx long-short-account-ratio UNI 1D +1
-20:36:48 okx open-interest-volume UNI 1D +1
-20:36:48 okx taker-volume UNI 1D +1
-20:36:49 okx funding UNI +3
-20:36:50 okx liquidation UNI +65
-20:36:50 okx long-short-account-ratio ATOM 5m +302
-20:36:51 okx open-interest-volume ATOM 5m +303
-20:36:51 okx taker-volume ATOM 5m +72
-20:36:52 okx long-short-account-ratio ATOM 1H +25
-20:36:53 okx open-interest-volume ATOM 1H +25
-20:36:53 okx taker-volume ATOM 1H +25
-20:36:54 okx long-short-account-ratio ATOM 1D +1
-20:36:54 okx open-interest-volume ATOM 1D +1
-20:36:55 okx taker-volume ATOM 1D +1
-20:36:56 okx funding ATOM +3
-20:36:56 okx liquidation ATOM +7
-20:36:57 okx long-short-account-ratio FIL 5m +302
-20:36:57 okx open-interest-volume FIL 5m +302
-20:36:58 okx taker-volume FIL 5m +72
-20:36:59 okx long-short-account-ratio FIL 1H +25
-20:36:59 okx open-interest-volume FIL 1H +25
-20:37:00 okx taker-volume FIL 1H +25
-20:37:00 okx long-short-account-ratio FIL 1D +1
-20:37:01 okx open-interest-volume FIL 1D +1
-20:37:02 okx taker-volume FIL 1D +1
-20:37:02 okx funding FIL +3
-20:37:03 okx liquidation FIL +99
-20:37:03 okx long-short-account-ratio ETC 5m +302
-20:37:04 okx open-interest-volume ETC 5m +302
-20:37:05 okx taker-volume ETC 5m +72
-20:37:05 okx long-short-account-ratio ETC 1H +25
-20:37:06 okx open-interest-volume ETC 1H +25
-20:37:06 okx taker-volume ETC 1H +25
-20:37:07 okx long-short-account-ratio ETC 1D +1
-20:37:08 okx open-interest-volume ETC 1D +1
-20:37:08 okx taker-volume ETC 1D +1
-20:37:09 okx funding ETC +3
-20:37:10 okx liquidation ETC +9
-20:37:10 okx long-short-account-ratio INJ 5m +302
-20:37:11 okx open-interest-volume INJ 5m +302
-20:37:11 okx taker-volume INJ 5m +72
-20:37:12 okx long-short-account-ratio INJ 1H +25
-20:37:13 okx open-interest-volume INJ 1H +25
-20:37:13 okx taker-volume INJ 1H +25
-20:37:14 okx long-short-account-ratio INJ 1D +1
-20:37:14 okx open-interest-volume INJ 1D +1
-20:37:15 okx taker-volume INJ 1D +1
-20:37:16 okx funding INJ +3
-20:37:16 okx liquidation INJ +22
-20:37:17 okx long-short-account-ratio AAVE 5m +302
-20:37:17 okx open-interest-volume AAVE 5m +302
-20:37:18 okx taker-volume AAVE 5m +72
-20:37:19 okx long-short-account-ratio AAVE 1H +25
-20:37:19 okx open-interest-volume AAVE 1H +25
-20:37:20 okx taker-volume AAVE 1H +25
-20:37:20 okx long-short-account-ratio AAVE 1D +1
-20:37:21 okx open-interest-volume AAVE 1D +1
-20:37:22 okx taker-volume AAVE 1D +1
-20:37:22 okx funding AAVE +3
-20:37:23 okx liquidation AAVE +38
-20:37:23 okx long-short-account-ratio HBAR 5m +302
-20:37:24 okx open-interest-volume HBAR 5m +302
-20:37:25 okx taker-volume HBAR 5m +72
-20:37:25 okx long-short-account-ratio HBAR 1H +25
-20:37:26 okx open-interest-volume HBAR 1H +25
-20:37:26 okx taker-volume HBAR 1H +25
-20:37:27 okx long-short-account-ratio HBAR 1D +1
-20:37:28 okx open-interest-volume HBAR 1D +1
-20:37:28 okx taker-volume HBAR 1D +1
-20:37:29 okx funding HBAR +3
-20:37:29 okx liquidation HBAR +11
-20:37:30 okx long-short-account-ratio ICP 5m +301
-20:37:31 okx open-interest-volume ICP 5m +302
-20:37:31 okx taker-volume ICP 5m +72
-20:37:32 okx long-short-account-ratio ICP 1H +25
-20:37:32 okx open-interest-volume ICP 1H +25
-20:37:33 okx taker-volume ICP 1H +25
-20:37:34 okx long-short-account-ratio ICP 1D +1
-20:37:34 okx open-interest-volume ICP 1D +1
-20:37:35 okx taker-volume ICP 1D +1
-20:37:35 okx funding ICP +3
-20:37:36 okx liquidation ICP +21
-20:37:37 okx long-short-account-ratio TIA 5m +302
-20:37:37 okx open-interest-volume TIA 5m +302
-20:37:38 okx taker-volume TIA 5m +72
-20:37:38 okx long-short-account-ratio TIA 1H +25
-20:37:39 okx open-interest-volume TIA 1H +25
-20:37:40 okx taker-volume TIA 1H +25
-20:37:40 okx long-short-account-ratio TIA 1D +1
-20:37:41 okx open-interest-volume TIA 1D +1
-20:37:41 okx taker-volume TIA 1D +1
-20:37:42 okx funding TIA +7
-20:37:43 okx liquidation TIA +19
-20:37:43 okx long-short-account-ratio SEI 5m +301
-20:37:44 okx open-interest-volume SEI 5m +302
-20:37:44 okx taker-volume SEI 5m +72
-20:37:45 okx long-short-account-ratio SEI 1H +25
-20:37:46 okx open-interest-volume SEI 1H +25
-20:37:46 okx taker-volume SEI 1H +25
-20:37:47 okx long-short-account-ratio SEI 1D +1
-20:37:47 okx open-interest-volume SEI 1D +1
-20:37:48 okx taker-volume SEI 1D +1
-20:37:49 okx funding SEI +7
-20:37:49 okx liquidation SEI +3
-20:37:49 BLOCKED (bybit): HTTP 403 from https://api.bybit.com/v5/market/open-interest (احتمالاً IP آمریکا/محدودیت منطقه‌ای)
+20:03:46 gate GIGADEV_USDT 30m +45
+20:03:47 gate GIGADEV_USDT 1h +23
+20:03:48 gate GIGADEV_USDT 4h +6
+20:03:49 gate GIGADEV_USDT 1d +1
+20:03:50 gate GIGGLE_USDT 5m +100
+20:03:51 gate GIGGLE_USDT 15m +89
+20:03:52 gate GIGGLE_USDT 30m +45
+20:03:53 gate GIGGLE_USDT 1h +23
+20:03:54 gate GIGGLE_USDT 4h +6
+20:03:55 gate GIGGLE_USDT 1d +1
+20:03:56 gate GILD_USDT 5m +100
+20:03:58 gate GILD_USDT 15m +89
+20:03:59 gate GILD_USDT 30m +45
+20:04:00 gate GILD_USDT 1h +23
+20:04:00 gate GILD_USDT 4h +6
+20:04:01 gate GILD_USDT 1d +1
+20:04:03 gate GLD_USDT 5m +100
+20:04:04 gate GLD_USDT 15m +89
+20:04:05 gate GLD_USDT 30m +45
+20:04:06 gate GLD_USDT 1h +23
+20:04:07 gate GLD_USDT 4h +6
+20:04:08 gate GLD_USDT 1d +1
+20:04:09 gate GLM_USDT 5m +100
+20:04:10 gate GLM_USDT 15m +89
+20:04:11 gate GLM_USDT 30m +45
+20:04:12 gate GLM_USDT 1h +23
+20:04:13 gate GLM_USDT 4h +6
+20:04:14 gate GLM_USDT 1d +1
+20:04:15 gate GLW_USDT 5m +100
+20:04:17 gate GLW_USDT 15m +89
+20:04:18 gate GLW_USDT 30m +45
+20:04:19 gate GLW_USDT 1h +23
+20:04:20 gate GLW_USDT 4h +6
+20:04:21 gate GLW_USDT 1d +1
+20:04:22 gate GLXY_USDT 5m +100
+20:04:23 gate GLXY_USDT 15m +89
+20:04:24 gate GLXY_USDT 30m +45
+20:04:25 gate GLXY_USDT 1h +23
+20:04:26 gate GLXY_USDT 4h +6
+20:04:27 gate GLXY_USDT 1d +1
+20:04:28 gate GME_USDT 5m +100
+20:04:29 gate GME_USDT 15m +89
+20:04:30 gate GME_USDT 30m +45
+20:04:31 gate GME_USDT 1h +23
+20:04:32 gate GME_USDT 4h +6
+20:04:33 gate GME_USDT 1d +1
+20:04:34 gate GMT_USDT 5m +100
+20:04:36 gate GMT_USDT 15m +89
+20:04:37 gate GMT_USDT 30m +45
+20:04:38 gate GMT_USDT 1h +23
+20:04:39 gate GMT_USDT 4h +6
+20:04:40 gate GMT_USDT 1d +1
+20:04:41 gate GMX_USDT 5m +100
+20:04:42 gate GMX_USDT 15m +89
+20:04:43 gate GMX_USDT 30m +45
+20:04:44 gate GMX_USDT 1h +23
+20:04:45 gate GMX_USDT 4h +6
+20:04:46 gate GMX_USDT 1d +1
+20:04:47 gate GNRC_USDT 5m +100
+20:04:48 gate GNRC_USDT 15m +89
+20:04:50 gate GNRC_USDT 30m +45
+20:04:50 gate GNRC_USDT 1h +23
+20:04:51 gate GNRC_USDT 4h +6
+20:04:52 gate GNRC_USDT 1d +1
+20:04:53 gate GOAT_USDT 5m +100
+20:04:55 gate GOAT_USDT 15m +89
+20:04:56 gate GOAT_USDT 30m +45
+20:04:57 gate GOAT_USDT 1h +23
+20:04:58 gate GOAT_USDT 4h +6
+20:04:59 gate GOAT_USDT 1d +1
+20:05:00 gate GOOGL_USDT 5m +100
+20:05:01 gate GOOGL_USDT 15m +89
+20:05:02 gate GOOGL_USDT 30m +45
+20:05:03 gate GOOGL_USDT 1h +23
+20:05:04 gate GOOGL_USDT 4h +6
+20:05:05 gate GOOGL_USDT 1d +1
+20:05:06 gate GPRO_USDT 5m +100
+20:05:07 gate GPRO_USDT 15m +89
+20:05:09 gate GPRO_USDT 30m +45
+20:05:09 gate GPRO_USDT 1h +23
+20:05:10 gate GPRO_USDT 4h +6
+20:05:11 gate GPRO_USDT 1d +1
+20:05:12 gate GPS_USDT 5m +100
+20:05:14 gate GPS_USDT 15m +89
+20:05:15 gate GPS_USDT 30m +45
+20:05:16 gate GPS_USDT 1h +23
+20:05:17 gate GPS_USDT 4h +6
+20:05:18 gate GPS_USDT 1d +1
+20:05:19 gate GRAL_USDT 5m +100
+20:05:20 gate GRAL_USDT 15m +89
+20:05:21 gate GRAL_USDT 30m +45
+20:05:22 gate GRAL_USDT 1h +23
+20:05:23 gate GRAL_USDT 4h +6
+20:05:24 gate GRAL_USDT 1d +1
+20:05:25 gate GRAM_USDT 5m +100
+20:05:26 gate GRAM_USDT 15m +89
+20:05:27 gate GRAM_USDT 30m +45
+20:05:29 gate GRAM_USDT 1h +23
+20:05:29 gate GRAM_USDT 4h +6
+20:05:30 gate GRAM_USDT 1d +1
+20:05:32 gate GRASS_USDT 5m +100
+20:05:33 gate GRASS_USDT 15m +89
+20:05:34 gate GRASS_USDT 30m +45
+20:05:35 gate GRASS_USDT 1h +23
+20:05:36 gate GRASS_USDT 4h +6
+20:05:37 gate GRASS_USDT 1d +1
+20:05:38 gate GRIFFAIN_USDT 5m +100
+20:05:39 gate GRIFFAIN_USDT 15m +89
+20:05:40 gate GRIFFAIN_USDT 30m +45
+20:05:41 gate GRIFFAIN_USDT 1h +23
+20:05:42 gate GRIFFAIN_USDT 4h +6
+20:05:43 gate GRIFFAIN_USDT 1d +1
+20:05:44 gate GRT_USDT 5m +100
+20:05:46 gate GRT_USDT 15m +89
+20:05:47 gate GRT_USDT 30m +45
+20:05:48 gate GRT_USDT 1h +23
+20:05:49 gate GRT_USDT 4h +6
+20:05:50 gate GRT_USDT 1d +1
+20:05:51 gate GRVT_USDT 5m +100
+20:05:52 gate GRVT_USDT 15m +89
+20:05:53 gate GRVT_USDT 30m +45
+20:05:54 gate GRVT_USDT 1h +23
+20:05:55 gate GRVT_USDT 4h +6
+20:05:56 gate GRVT_USDT 1d +1
+20:05:57 gate GS_USDT 5m +100
+20:05:58 gate GS_USDT 15m +89
+20:06:00 gate GS_USDT 30m +45
+20:06:01 gate GS_USDT 1h +23
+20:06:02 gate GS_USDT 4h +6
+20:06:02 gate GS_USDT 1d +1
+20:06:04 gate GTLB_USDT 5m +100
+20:06:05 gate GTLB_USDT 15m +89
+20:06:06 gate GTLB_USDT 30m +45
+20:06:07 gate GTLB_USDT 1h +23
+20:06:08 gate GTLB_USDT 4h +6
+20:06:09 gate GTLB_USDT 1d +1
+20:06:10 gate GT_USDT 5m +100
+20:06:11 gate GT_USDT 15m +89
+20:06:12 gate GT_USDT 30m +45
+20:06:13 gate GT_USDT 1h +23
+20:06:14 gate GT_USDT 4h +6
+20:06:15 gate GT_USDT 1d +1
+20:06:16 gate GUN_USDT 5m +100
+20:06:18 gate GUN_USDT 15m +89
+20:06:19 gate GUN_USDT 30m +45
+20:06:20 gate GUN_USDT 1h +23
+20:06:21 gate GUN_USDT 4h +6
+20:06:22 gate GUN_USDT 1d +1
+20:06:23 gate GVZ_USDT 5m +100
+20:06:24 gate GVZ_USDT 15m +89
+20:06:25 gate GVZ_USDT 30m +45
+20:06:26 gate GVZ_USDT 1h +23
+20:06:27 gate GVZ_USDT 4h +6
+20:06:28 gate GVZ_USDT 1d +1
+20:06:29 gate GWEI_USDT 5m +100
+20:06:30 gate GWEI_USDT 15m +89
+20:06:32 gate GWEI_USDT 30m +45
+20:06:33 gate GWEI_USDT 1h +23
+20:06:34 gate GWEI_USDT 4h +6
+20:06:34 gate GWEI_USDT 1d +1
+20:06:36 gate G_USDT 5m +100
+20:06:37 gate G_USDT 15m +89
+20:06:38 gate G_USDT 30m +45
+20:06:39 gate G_USDT 1h +23
+20:06:40 gate G_USDT 4h +6
+20:06:41 gate G_USDT 1d +1
+20:06:42 gate H100_USDT 5m +100
+20:06:43 gate H100_USDT 15m +88
+20:06:44 gate H100_USDT 30m +44
+20:06:45 gate H100_USDT 1h +22
+20:06:46 gate H100_USDT 4h +6
+20:06:47 gate H100_USDT 1d +1
+20:06:48 gate HAEDAL_USDT 5m +100
+20:06:49 gate HAEDAL_USDT 15m +88
+20:06:51 gate HAEDAL_USDT 30m +44
+20:06:52 gate HAEDAL_USDT 1h +22
+20:06:52 gate HAEDAL_USDT 4h +6
+20:06:53 gate HAEDAL_USDT 1d +1
+20:06:55 gate HANA_USDT 5m +100
+20:06:56 gate HANA_USDT 15m +88
+20:06:57 gate HANA_USDT 30m +44
+20:06:58 gate HANA_USDT 1h +22
+20:06:59 gate HANA_USDT 4h +6
+20:07:00 gate HANA_USDT 1d +1
+20:07:01 gate HANMI_USDT 5m +100
+20:07:02 gate HANMI_USDT 15m +88
+20:07:03 gate HANMI_USDT 30m +44
+20:07:04 gate HANMI_USDT 1h +22
+20:07:05 gate HANMI_USDT 4h +6
+20:07:06 gate HANMI_USDT 1d +1
+20:07:07 gate HBAR_USDT 5m +100
+20:07:09 gate HBAR_USDT 15m +88
+20:07:10 gate HBAR_USDT 30m +44
+20:07:11 gate HBAR_USDT 1h +22
+20:07:12 gate HBAR_USDT 4h +6
+20:07:13 gate HBAR_USDT 1d +1
+20:07:14 gate HD_USDT 5m +100
+20:07:15 gate HD_USDT 15m +88
+20:07:17 gate HD_USDT 30m +44
+20:07:17 gate HD_USDT 1h +22
+20:07:18 gate HD_USDT 4h +6
+20:07:19 gate HD_USDT 1d +1
+20:07:21 gate HEI_USDT 5m +100
+20:07:22 gate HEI_USDT 15m +88
+20:07:23 gate HEI_USDT 30m +44
+20:07:24 gate HEI_USDT 1h +22
+20:07:25 gate HEI_USDT 4h +6
+20:07:26 gate HEI_USDT 1d +1
+20:07:27 gate HEMI_USDT 5m +100
+20:07:28 gate HEMI_USDT 15m +88
+20:07:29 gate HEMI_USDT 30m +44
+20:07:30 gate HEMI_USDT 1h +22
+20:07:31 gate HEMI_USDT 4h +6
+20:07:32 gate HEMI_USDT 1d +1
+20:07:33 gate HENGRUI_USDT 5m +100
+20:07:35 gate HENGRUI_USDT 15m +88
+20:07:36 gate HENGRUI_USDT 30m +44
+20:07:37 gate HENGRUI_USDT 1h +22
+20:07:38 gate HENGRUI_USDT 4h +6
+20:07:38 gate HENGRUI_USDT 1d +1
+20:07:40 gate HHGRACE_USDT 5m +100
+20:07:41 gate HHGRACE_USDT 15m +88
+20:07:42 gate HHGRACE_USDT 30m +44
+20:07:43 gate HHGRACE_USDT 1h +22
+20:07:44 gate HHGRACE_USDT 4h +6
+20:07:45 gate HHGRACE_USDT 1d +1
+20:07:46 gate HIMS_USDT 5m +100
+20:07:47 gate HIMS_USDT 15m +88
+20:07:49 gate HIMS_USDT 30m +44
+20:07:50 gate HIMS_USDT 1h +22
+20:07:50 gate HIMS_USDT 4h +6
+20:07:51 gate HIMS_USDT 1d +1
+20:07:53 gate HIVE_USDT 5m +100
+20:07:54 gate HIVE_USDT 15m +88
+20:07:55 gate HIVE_USDT 30m +44
+20:07:56 gate HIVE_USDT 1h +22
+20:07:57 gate HIVE_USDT 4h +6
+20:07:58 gate HIVE_USDT 1d +1
+20:07:59 gate HK50_USDT 5m +100
+20:08:00 gate HK50_USDT 15m +88
+20:08:01 gate HK50_USDT 30m +44
+20:08:02 gate HK50_USDT 1h +22
+20:08:03 gate HK50_USDT 4h +6
+20:08:04 gate HK50_USDT 1d +1
+20:08:05 gate HLT_USDT 5m +100
+20:08:06 gate HLT_USDT 15m +88
+20:08:08 gate HLT_USDT 30m +44
+20:08:08 gate HLT_USDT 1h +22
+20:08:09 gate HLT_USDT 4h +6
+20:08:10 gate HLT_USDT 1d +1
+20:08:11 gate HMSTR_USDT 5m +100
+20:08:13 gate HMSTR_USDT 15m +88
+20:08:14 gate HMSTR_USDT 30m +44
+20:08:15 gate HMSTR_USDT 1h +22
+20:08:16 gate HMSTR_USDT 4h +6
+20:08:17 gate HMSTR_USDT 1d +1
+20:08:18 gate HNT_USDT 5m +100
+20:08:19 gate HNT_USDT 15m +88
+20:08:20 gate HNT_USDT 30m +44
+20:08:21 gate HNT_USDT 1h +22
+20:08:22 gate HNT_USDT 4h +6
+20:08:23 gate HNT_USDT 1d +1
+20:08:24 gate HOLO_USDT 5m +100
+20:08:26 gate HOLO_USDT 15m +88
+20:08:27 gate HOLO_USDT 30m +44
+20:08:28 gate HOLO_USDT 1h +22
+20:08:29 gate HOLO_USDT 4h +6
+20:08:30 gate HOLO_USDT 1d +1
+20:08:31 gate HOME_USDT 5m +100
+20:08:32 gate HOME_USDT 15m +88
+20:08:33 gate HOME_USDT 30m +44
+20:08:34 gate HOME_USDT 1h +22
+20:08:35 gate HOME_USDT 4h +6
+20:08:36 gate HOME_USDT 1d +1
+20:08:37 gate HOOD_USDT 5m +100
+20:08:38 gate HOOD_USDT 15m +88
+20:08:39 gate HOOD_USDT 30m +44
+20:08:41 gate HOOD_USDT 1h +22
+20:08:41 gate HOOD_USDT 4h +6
+20:08:42 gate HOOD_USDT 1d +1
+20:08:44 gate HPE_USDT 5m +100
+20:08:45 gate HPE_USDT 15m +88
+20:08:46 gate HPE_USDT 30m +44
+20:08:47 gate HPE_USDT 1h +22
+20:08:48 gate HPE_USDT 4h +6
+20:08:49 gate HPE_USDT 1d +1
+20:08:50 gate HPSP_USDT 5m +100
+20:08:51 gate HPSP_USDT 15m +88
+20:08:52 gate HPSP_USDT 30m +44
+20:08:53 gate HPSP_USDT 1h +22
+20:08:54 gate HPSP_USDT 4h +6
+20:08:55 gate HPSP_USDT 1d +1
+20:08:56 gate HSBC_USDT 5m +100
+20:08:57 gate HSBC_USDT 15m +88
+20:08:58 gate HSBC_USDT 30m +44
+20:08:59 gate HSBC_USDT 1h +22
+20:09:00 gate HSBC_USDT 4h +6
+20:09:01 gate HSBC_USDT 1d +1
+20:09:02 gate HSCHKD_USDT 5m +100
+20:09:04 gate HSCHKD_USDT 15m +88
+20:09:05 gate HSCHKD_USDT 30m +44
+20:09:06 gate HSCHKD_USDT 1h +22
+20:09:06 gate HSCHKD_USDT 4h +6
+20:09:07 gate HSCHKD_USDT 1d +1
+20:09:09 gate HTGD_USDT 5m +100
+20:09:10 gate HTGD_USDT 15m +88
+20:09:11 gate HTGD_USDT 30m +44
+20:09:12 gate HTGD_USDT 1h +22
+20:09:13 gate HTGD_USDT 4h +6
+20:09:14 gate HTGD_USDT 1d +1
+20:09:15 gate HUAGONGTECH_USDT 5m +100
+20:09:16 gate HUAGONGTECH_USDT 15m +88
+20:09:17 gate HUAGONGTECH_USDT 30m +44
+20:09:18 gate HUAGONGTECH_USDT 1h +22
+20:09:19 gate HUAGONGTECH_USDT 4h +6
+20:09:20 gate HUAGONGTECH_USDT 1d +1
+20:09:21 gate HUMA_USDT 5m +100
+20:09:22 gate HUMA_USDT 15m +88
+20:09:24 gate HUMA_USDT 30m +44
+20:09:25 gate HUMA_USDT 1h +22
+20:09:25 gate HUMA_USDT 4h +6
+20:09:26 gate HUMA_USDT 1d +1
+20:09:28 gate HUT_USDT 5m +100
+20:09:29 gate HUT_USDT 15m +88
+20:09:30 gate HUT_USDT 30m +44
+20:09:31 gate HUT_USDT 1h +22
+20:09:32 gate HUT_USDT 4h +6
+20:09:33 gate HUT_USDT 1d +1
+20:09:34 gate HYGON_USDT 5m +100
+20:09:35 gate HYGON_USDT 15m +88
+20:09:36 gate HYGON_USDT 30m +44
+20:09:37 gate HYGON_USDT 1h +22
+20:09:38 gate HYGON_USDT 4h +6
+20:09:39 gate HYGON_USDT 1d +1
+20:09:40 gate HYPER_USDT 5m +100
+20:09:41 gate HYPER_USDT 15m +88
+20:09:43 gate HYPER_USDT 30m +44
+20:09:44 gate HYPER_USDT 1h +22
+20:09:45 gate HYPER_USDT 4h +6
+20:09:45 gate HYPER_USDT 1d +1
+20:09:47 gate HYPE_USDT 5m +100
+20:09:48 gate HYPE_USDT 15m +88
+20:09:49 gate HYPE_USDT 30m +44
+20:09:50 gate HYPE_USDT 1h +22
+20:09:51 gate HYPE_USDT 4h +6
+20:09:52 gate HYPE_USDT 1d +1
+20:09:53 gate HYUNDAI_USDT 5m +100
+20:09:54 gate HYUNDAI_USDT 15m +88
+20:09:55 gate HYUNDAI_USDT 30m +44
+20:09:56 gate HYUNDAI_USDT 1h +22
+20:09:57 gate HYUNDAI_USDT 4h +6
+20:09:58 gate HYUNDAI_USDT 1d +1
+20:09:59 gate H_USDT 5m +100
+20:10:01 gate H_USDT 15m +88
+20:10:02 gate H_USDT 30m +44
+20:10:03 gate H_USDT 1h +22
+20:10:04 gate H_USDT 4h +6
+20:10:05 gate H_USDT 1d +1
+20:10:06 gate IAU_USDT 5m +100
+20:10:07 gate IAU_USDT 15m +88
+20:10:08 gate IAU_USDT 30m +44
+20:10:09 gate IAU_USDT 1h +22
+20:10:10 gate IAU_USDT 4h +6
+20:10:11 gate IAU_USDT 1d +1
+20:10:12 gate IBB_USDT 5m +100
+20:10:13 gate IBB_USDT 15m +88
+20:10:14 gate IBB_USDT 30m +44
+20:10:15 gate IBB_USDT 1h +22
+20:10:16 gate IBB_USDT 4h +6
+20:10:17 gate IBB_USDT 1d +1
+20:10:17 checkpoint: ok
+20:10:18 gate IBIT_USDT 5m +100
+20:10:20 gate IBIT_USDT 15m +88
+20:10:21 gate IBIT_USDT 30m +44
+20:10:22 gate IBIT_USDT 1h +22
+20:10:22 gate IBIT_USDT 4h +6
+20:10:23 gate IBIT_USDT 1d +1
+20:10:25 gate IBKR_USDT 5m +100
+20:10:26 gate IBKR_USDT 15m +88
+20:10:27 gate IBKR_USDT 30m +44
+20:10:28 gate IBKR_USDT 1h +22
+20:10:29 gate IBKR_USDT 4h +6
+20:10:30 gate IBKR_USDT 1d +1
+20:10:31 gate IBM_USDT 5m +100
+20:10:32 gate IBM_USDT 15m +88
+20:10:33 gate IBM_USDT 30m +44
+20:10:34 gate IBM_USDT 1h +22
+20:10:35 gate IBM_USDT 4h +6
+20:10:36 gate IBM_USDT 1d +1
+20:10:37 gate ICNT_USDT 5m +100
+20:10:38 gate ICNT_USDT 15m +88
+20:10:39 gate ICNT_USDT 30m +44
+20:10:40 gate ICNT_USDT 1h +22
+20:10:41 gate ICNT_USDT 4h +6
+20:10:42 gate ICNT_USDT 1d +1
+20:10:43 gate ICP_USDT 5m +100
+20:10:45 gate ICP_USDT 15m +88
+20:10:46 gate ICP_USDT 30m +44
+20:10:47 gate ICP_USDT 1h +22
+20:10:48 gate ICP_USDT 4h +6
+20:10:49 gate ICP_USDT 1d +1
+20:10:50 gate IDOL_USDT 5m +100
+20:10:51 gate IDOL_USDT 15m +88
+20:10:52 gate IDOL_USDT 30m +44
+20:10:53 gate IDOL_USDT 1h +22
+20:10:54 gate IDOL_USDT 4h +6
+20:10:55 gate IDOL_USDT 1d +1
+20:10:56 gate ID_USDT 5m +100
+20:10:58 gate ID_USDT 15m +88
+20:10:59 gate ID_USDT 30m +44
+20:11:00 gate ID_USDT 1h +22
+20:11:01 gate ID_USDT 4h +6
+20:11:02 gate ID_USDT 1d +1
+20:11:03 gate IEFA_USDT 5m +100
+20:11:04 gate IEFA_USDT 15m +88
+20:11:05 gate IEFA_USDT 30m +44
+20:11:06 gate IEFA_USDT 1h +22
+20:11:07 gate IEFA_USDT 4h +6
+20:11:08 gate IEFA_USDT 1d +1
+20:11:09 gate IEIT_USDT 5m +100
+20:11:10 gate IEIT_USDT 15m +88
+20:11:11 gate IEIT_USDT 30m +44
+20:11:12 gate IEIT_USDT 1h +22
+20:11:13 gate IEIT_USDT 4h +6
+20:11:14 gate IEIT_USDT 1d +1
+20:11:15 gate IGV_USDT 5m +100
+20:11:17 gate IGV_USDT 15m +88
+20:11:18 gate IGV_USDT 30m +44
+20:11:19 gate IGV_USDT 1h +22
+20:11:20 gate IGV_USDT 4h +6
+20:11:20 gate IGV_USDT 1d +1
+20:11:22 gate ILMN_USDT 5m +100
+20:11:23 gate ILMN_USDT 15m +88
+20:11:24 gate ILMN_USDT 30m +44
+20:11:25 gate ILMN_USDT 1h +22
+20:11:26 gate ILMN_USDT 4h +6
+20:11:27 gate ILMN_USDT 1d +1
+20:11:28 gate ILUVATAR_USDT 5m +100
+20:11:29 gate ILUVATAR_USDT 15m +88
+20:11:30 gate ILUVATAR_USDT 30m +44
+20:11:31 gate ILUVATAR_USDT 1h +22
+20:11:32 gate ILUVATAR_USDT 4h +6
+20:11:33 gate ILUVATAR_USDT 1d +1
+20:11:34 gate ILV_USDT 5m +100
+20:11:35 gate ILV_USDT 15m +88
+20:11:37 gate ILV_USDT 30m +44
+20:11:38 gate ILV_USDT 1h +22
+20:11:39 gate ILV_USDT 4h +6
+20:11:39 gate ILV_USDT 1d +1
+20:11:41 gate IMX_USDT 5m +100
+20:11:42 gate IMX_USDT 15m +88
+20:11:43 gate IMX_USDT 30m +44
+20:11:44 gate IMX_USDT 1h +22
+20:11:45 gate IMX_USDT 4h +6
+20:11:46 gate IMX_USDT 1d +1
+20:11:47 gate INFQ_USDT 5m +100
+20:11:48 gate INFQ_USDT 15m +88
+20:11:49 gate INFQ_USDT 30m +44
+20:11:50 gate INFQ_USDT 1h +22
+20:11:51 gate INFQ_USDT 4h +6
+20:11:52 gate INFQ_USDT 1d +1
+20:11:53 gate INIT_USDT 5m +100
+20:11:55 gate INIT_USDT 15m +88
+20:11:56 gate INIT_USDT 30m +44
+20:11:57 gate INIT_USDT 1h +22
+20:11:58 gate INIT_USDT 4h +6
+20:11:59 gate INIT_USDT 1d +1
+20:12:00 gate INJ_USDT 5m +100
+20:12:01 gate INJ_USDT 15m +88
+20:12:02 gate INJ_USDT 30m +44
+20:12:03 gate INJ_USDT 1h +22
+20:12:04 gate INJ_USDT 4h +6
+20:12:05 gate INJ_USDT 1d +1
+20:12:06 gate INTC_USDT 5m +100
+20:12:07 gate INTC_USDT 15m +88
+20:12:08 gate INTC_USDT 30m +44
+20:12:09 gate INTC_USDT 1h +22
+20:12:10 gate INTC_USDT 4h +6
+20:12:11 gate INTC_USDT 1d +1
+20:12:13 gate INTU_USDT 5m +100
+20:12:14 gate INTU_USDT 15m +88
+20:12:15 gate INTU_USDT 30m +44
+20:12:16 gate INTU_USDT 1h +22
+20:12:17 gate INTU_USDT 4h +6
+20:12:18 gate INTU_USDT 1d +1
+20:12:19 gate INTW_USDT 5m +100
+20:12:20 gate INTW_USDT 15m +88
+20:12:21 gate INTW_USDT 30m +44
+20:12:22 gate INTW_USDT 1h +22
+20:12:23 gate INTW_USDT 4h +6
+20:12:24 gate INTW_USDT 1d +1
+20:12:25 gate INX_USDT 5m +100
+20:12:26 gate INX_USDT 15m +88
+20:12:28 gate INX_USDT 30m +44
+20:12:29 gate INX_USDT 1h +22
+20:12:30 gate INX_USDT 4h +6
+20:12:30 gate INX_USDT 1d +1
+20:12:32 gate IN_USDT 5m +100
+20:12:33 gate IN_USDT 15m +88
+20:12:34 gate IN_USDT 30m +44
+20:12:35 gate IN_USDT 1h +22
+20:12:36 gate IN_USDT 4h +6
+20:12:37 gate IN_USDT 1d +1
+20:12:38 gate IONQ_USDT 5m +100
+20:12:39 gate IONQ_USDT 15m +88
+20:12:40 gate IONQ_USDT 30m +44
+20:12:41 gate IONQ_USDT 1h +22
+20:12:42 gate IONQ_USDT 4h +6
+20:12:43 gate IONQ_USDT 1d +1
+20:12:44 gate IOST_USDT 5m +100
+20:12:46 gate IOST_USDT 15m +88
+20:12:47 gate IOST_USDT 30m +44
+20:12:48 gate IOST_USDT 1h +22
+20:12:49 gate IOST_USDT 4h +6
+20:12:50 gate IOST_USDT 1d +1
+20:12:51 gate IOTA_USDT 5m +100
+20:12:52 gate IOTA_USDT 15m +88
+20:12:53 gate IOTA_USDT 30m +44
+20:12:54 gate IOTA_USDT 1h +22
+20:12:55 gate IOTA_USDT 4h +6
+20:12:56 gate IOTA_USDT 1d +1
+20:12:57 gate IOTX_USDT 5m +100
+20:12:59 gate IOTX_USDT 15m +88
+20:13:00 gate IOTX_USDT 30m +44
+20:13:01 gate IOTX_USDT 1h +22
+20:13:02 gate IOTX_USDT 4h +6
+20:13:03 gate IOTX_USDT 1d +1
+20:13:04 gate IO_USDT 5m +100
+20:13:05 gate IO_USDT 15m +88
+20:13:06 gate IO_USDT 30m +44
+20:13:07 gate IO_USDT 1h +22
+20:13:08 gate IO_USDT 4h +6
+20:13:09 gate IO_USDT 1d +1
+20:13:10 gate IREN_USDT 5m +100
+20:13:11 gate IREN_USDT 15m +88
+20:13:13 gate IREN_USDT 30m +44
+20:13:14 gate IREN_USDT 1h +22
+20:13:14 gate IREN_USDT 4h +6
+20:13:15 gate IREN_USDT 1d +1
+20:13:17 gate IRYS_USDT 5m +100
+20:13:18 gate IRYS_USDT 15m +88
+20:13:19 gate IRYS_USDT 30m +44
+20:13:20 gate IRYS_USDT 1h +22
+20:13:21 gate IRYS_USDT 4h +6
+20:13:22 gate IRYS_USDT 1d +1
+20:13:23 gate ISRG_USDT 5m +100
+20:13:24 gate ISRG_USDT 15m +88
+20:13:25 gate ISRG_USDT 30m +44
+20:13:26 gate ISRG_USDT 1h +22
+20:13:27 gate ISRG_USDT 4h +6
+20:13:28 gate ISRG_USDT 1d +1
+20:13:29 gate ITUB_USDT 5m +100
+20:13:31 gate ITUB_USDT 15m +88
+20:13:32 gate ITUB_USDT 30m +44
+20:13:33 gate ITUB_USDT 1h +22
+20:13:33 gate ITUB_USDT 4h +6
+20:13:34 gate ITUB_USDT 1d +1
+20:13:36 gate IVV_USDT 5m +100
+20:13:37 gate IVV_USDT 15m +88
+20:13:38 gate IVV_USDT 30m +44
+20:13:39 gate IVV_USDT 1h +22
+20:13:40 gate IVV_USDT 4h +6
+20:13:41 gate IVV_USDT 1d +1
+20:13:42 gate IWM_USDT 5m +100
+20:13:43 gate IWM_USDT 15m +88
+20:13:44 gate IWM_USDT 30m +44
+20:13:45 gate IWM_USDT 1h +22
+20:13:46 gate IWM_USDT 4h +6
+20:13:47 gate IWM_USDT 1d +1
+20:13:48 gate JASMY_USDT 5m +100
+20:13:49 gate JASMY_USDT 15m +88
+20:13:50 gate JASMY_USDT 30m +44
+20:13:51 gate JASMY_USDT 1h +22
+20:13:52 gate JASMY_USDT 4h +6
+20:13:53 gate JASMY_USDT 1d +1
+20:13:54 gate JCI_USDT 5m +100
+20:13:56 gate JCI_USDT 15m +88
+20:13:57 gate JCI_USDT 30m +44
+20:13:58 gate JCI_USDT 1h +22
+20:13:59 gate JCI_USDT 4h +6
+20:13:59 gate JCI_USDT 1d +1
+20:14:01 gate JCT_USDT 5m +100
+20:14:02 gate JCT_USDT 15m +88
+20:14:03 gate JCT_USDT 30m +44
+20:14:04 gate JCT_USDT 1h +22
+20:14:05 gate JCT_USDT 4h +6
+20:14:06 gate JCT_USDT 1d +1
+20:14:07 gate JD_USDT 5m +100
+20:14:08 gate JD_USDT 15m +88
+20:14:09 gate JD_USDT 30m +44
+20:14:10 gate JD_USDT 1h +22
+20:14:11 gate JD_USDT 4h +6
+20:14:12 gate JD_USDT 1d +1
+20:14:13 gate JELLYJELLY_USDT 5m +100
+20:14:15 gate JELLYJELLY_USDT 15m +88
+20:14:16 gate JELLYJELLY_USDT 30m +44
+20:14:17 gate JELLYJELLY_USDT 1h +22
+20:14:18 gate JELLYJELLY_USDT 4h +6
+20:14:19 gate JELLYJELLY_USDT 1d +1
+20:14:19 gate: زمان تمام شد؛ اجرای بعدی ادامه می‌دهد
