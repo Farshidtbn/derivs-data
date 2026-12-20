@@ -2263,6 +2263,11 @@ GROUP BY t ORDER BY t
 """
 
 
+EXCHANGE_NAMES = ["binance", "coinbase", "kraken", "kucoin", "okx", "okex", "bitfinex", "bitstamp", "huobi", "htx", "gate-io", "gate", "bybit", "crypto-com", "cryptocom",
+                  "gemini", "bittrex", "poloniex", "mexc", "ftx", "bitget", "upbit", "bithumb", "coincheck", "liquid", "bitmex", "deribit", "whitebit", "lbank",
+                  "bitmart", "bingx", "phemex", "probit", "hitbtc", "bitpanda", "bitso", "coinone", "korbit", "zb", "bkex", "digifinex", "ascendex"]
+
+
 def labels(_argv=None):
     """
     برچسب آدرس‌ها (صرافی/نهنگ/...) از منابع مجازی که خودتان در labels_sources.json می‌گذارید (فقط منابع رایگان و قانونی: فهرست‌های رسمی Proof-of-Reserves
@@ -2291,15 +2296,23 @@ def labels(_argv=None):
                 if src.get("items_key"):
                     j = j[src["items_key"]]
                 if isinstance(j, dict):
-                    items = [{src.get("address_field", "address"): k, src.get("label_field", "label"): v} for k, v in j.items()]
+                    items = [dict(v, **{src.get("address_field", "address"): k}) if isinstance(v, dict) else {src.get("address_field", "address"): k, src.get("label_field", "label"): v} for k, v in j.items()]
                 else:
                     items = j
+            ex_names = set(x.lower() for x in (src.get("exchange_names") or EXCHANGE_NAMES))
             out = []
             for it in items:
                 a_ = str(it.get(src.get("address_field", "address"), "")).strip()
-                if a_:
-                    out.append({"address": a_.lower() if src.get("chain", "ethereum") == "ethereum" else a_, "label": str(it.get(src.get("label_field", "label"), src["name"]))[:80],
-                                "chain": src.get("chain", "ethereum"), "category": src.get("category", "exchange")})
+                if not a_:
+                    continue
+                labs_ = [str(x).lower() for x in (it.get("labels") or [])] if isinstance(it.get("labels"), list) else []
+                name_ = str(it.get(src.get("label_field", "label")) or it.get("name") or (labs_[0] if labs_ else src["name"]))
+                cat = src.get("category") or "other"
+                if cat == "auto":
+                    low = name_.lower()
+                    cat = "exchange" if (any(l in ex_names for l in labs_) or any(low.startswith(n) for n in ex_names)) else (labs_[0] if labs_ else "other")
+                out.append({"address": a_.lower() if src.get("chain", "ethereum") == "ethereum" else a_, "label": name_[:80],
+                            "chain": src.get("chain", "ethereum"), "category": cat})
             with open(os.path.join(DATA_DIR, "labels", src["name"] + ".json"), "w", encoding="utf-8") as f:
                 json.dump(out, f, separators=(",", ":"))
             gap_ok("labels:%s" % src["name"])
