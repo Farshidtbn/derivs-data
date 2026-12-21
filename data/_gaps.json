@@ -42,35 +42,35 @@
   "source": "blockchain_info"
  },
  "blockchair:bitcoin-sv": {
-  "attempts": 262,
+  "attempts": 261,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
   "last_seen": "2026-12-21 01:40",
   "source": "blockchair"
  },
  "blockchair:polkadot": {
-  "attempts": 262,
+  "attempts": 260,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
   "last_seen": "2026-12-21 01:41",
   "source": "blockchair"
  },
  "blockchair:solana": {
-  "attempts": 262,
+  "attempts": 260,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
   "last_seen": "2026-12-21 01:41",
   "source": "blockchair"
  },
  "blockchair:tezos": {
-  "attempts": 262,
+  "attempts": 261,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
   "last_seen": "2026-12-21 01:40",
   "source": "blockchair"
  },
  "blockchair:tron": {
-  "attempts": 262,
+  "attempts": 260,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
   "last_seen": "2026-12-21 01:41",
@@ -81,6 +81,20 @@
   "detail": "HTTP 403 from https://api.bybit.com/v5/market/open-interest (احتمالاً IP آمریکا/محدودیت منطقه‌ای)",
   "first_seen": "2026-12-10 19:30",
   "last_seen": "2026-12-20 18:44",
+  "source": "bybit"
+ },
+ "bybit:oi:BTCUSDT:15min": {
+  "attempts": 1,
+  "detail": "code 403 None",
+  "first_seen": "2026-12-21 01:39",
+  "last_seen": "2026-12-21 01:39",
+  "source": "bybit"
+ },
+ "bybit:oi:BTCUSDT:5min": {
+  "attempts": 1,
+  "detail": "code 403 None",
+  "first_seen": "2026-12-21 01:38",
+  "last_seen": "2026-12-21 01:38",
   "source": "bybit"
  },
  "defillama:overview:derivatives": {
