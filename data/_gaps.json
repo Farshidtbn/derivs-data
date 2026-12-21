@@ -45,35 +45,35 @@
   "attempts": 296,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-21 07:40",
+  "last_seen": "2026-12-21 08:00",
   "source": "blockchair"
  },
  "blockchair:polkadot": {
-  "attempts": 296,
+  "attempts": 294,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-21 07:41",
+  "last_seen": "2026-12-21 07:51",
   "source": "blockchair"
  },
  "blockchair:solana": {
-  "attempts": 296,
+  "attempts": 294,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-21 07:41",
+  "last_seen": "2026-12-21 07:51",
   "source": "blockchair"
  },
  "blockchair:tezos": {
-  "attempts": 296,
+  "attempts": 295,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-21 07:40",
+  "last_seen": "2026-12-21 07:50",
   "source": "blockchair"
  },
  "blockchair:tron": {
-  "attempts": 296,
+  "attempts": 294,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-21 07:41",
+  "last_seen": "2026-12-21 07:51",
   "source": "blockchair"
  },
  "bybit:blocked": {
