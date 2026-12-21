@@ -14,24 +14,24 @@
   "source": "bgeometrics"
  },
  "bigquery:crypto_solana_mainnet_us__Instructions": {
-  "attempts": 10,
-  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 137093971968 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000",
+  "attempts": 12,
+  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 136500477952 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000",
   "first_seen": "2026-12-17 05:37",
-  "last_seen": "2026-12-20 17:53",
+  "last_seen": "2026-12-20 23:10",
   "source": "bigquery"
  },
  "bigquery:crypto_solana_mainnet_us__Transactions": {
-  "attempts": 10,
+  "attempts": 12,
   "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 33735835648 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000.",
   "first_seen": "2026-12-17 05:37",
-  "last_seen": "2026-12-20 17:53",
+  "last_seen": "2026-12-20 23:10",
   "source": "bigquery"
  },
  "bigquery:eth_dai_transfers": {
-  "attempts": 4,
+  "attempts": 5,
   "detail": "BadRequest('Integer Overflow; reason: invalidQuery, location: query, message: Integer Overflow')",
   "first_seen": "2026-12-19 08:28",
-  "last_seen": "2026-12-20 17:53",
+  "last_seen": "2026-12-20 23:09",
   "source": "bigquery"
  },
  "blockchain_info:market-cap": {
@@ -83,20 +83,6 @@
   "last_seen": "2026-12-20 18:44",
   "source": "bybit"
  },
- "bybit:oi:BTCUSDT:15min": {
-  "attempts": 1,
-  "detail": "code 403 None",
-  "first_seen": "2026-12-21 01:39",
-  "last_seen": "2026-12-21 01:39",
-  "source": "bybit"
- },
- "bybit:oi:BTCUSDT:5min": {
-  "attempts": 1,
-  "detail": "code 403 None",
-  "first_seen": "2026-12-21 01:38",
-  "last_seen": "2026-12-21 01:38",
-  "source": "bybit"
- },
  "defillama:overview:derivatives": {
   "attempts": 1,
   "detail": "HTTP 402",
@@ -133,10 +119,10 @@
   "source": "defillama"
  },
  "defillama:tvl_XO": {
-  "attempts": 4,
+  "attempts": 5,
   "detail": "HTTP 404",
   "first_seen": "2026-12-14 06:28",
-  "last_seen": "2026-12-19 22:14",
+  "last_seen": "2026-12-21 01:30",
   "source": "defillama"
  }
 }
