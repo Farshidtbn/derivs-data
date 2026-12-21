@@ -34,6 +34,13 @@
   "last_seen": "2026-12-20 23:09",
   "source": "bigquery"
  },
+ "binance:blocked": {
+  "attempts": 1,
+  "detail": "HTTP 451 from https://fapi.binance.com/futures/data/globalLongShortAccountRatio (احتمالاً IP آمریکا/محدودیت منطقه‌ای)",
+  "first_seen": "2026-12-21 13:41",
+  "last_seen": "2026-12-21 13:41",
+  "source": "binance"
+ },
  "binance:takerlongshortRatio:REDUSDT:1d": {
   "attempts": 1,
   "detail": "HTTP 599",
@@ -49,38 +56,38 @@
   "source": "blockchain_info"
  },
  "blockchair:bitcoin-sv": {
-  "attempts": 327,
+  "attempts": 332,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-21 13:30",
+  "last_seen": "2026-12-21 14:20",
   "source": "blockchair"
  },
  "blockchair:polkadot": {
-  "attempts": 326,
+  "attempts": 331,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-21 13:31",
+  "last_seen": "2026-12-21 14:21",
   "source": "blockchair"
  },
  "blockchair:solana": {
-  "attempts": 326,
+  "attempts": 331,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-21 13:31",
+  "last_seen": "2026-12-21 14:21",
   "source": "blockchair"
  },
  "blockchair:tezos": {
-  "attempts": 327,
+  "attempts": 332,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-21 13:30",
+  "last_seen": "2026-12-21 14:20",
   "source": "blockchair"
  },
  "blockchair:tron": {
-  "attempts": 326,
+  "attempts": 331,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-21 13:31",
+  "last_seen": "2026-12-21 14:21",
   "source": "blockchair"
  },
  "bybit:blocked": {
