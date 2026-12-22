@@ -458,3 +458,13 @@
 {"t":1797739200000.0,"tx_count":21786.0,"coinbase_tx":6.0,"fees":6644731.0,"input_value":5055139023130.0,"output_value":5057014023130.0,"bytes":11143678.0}
 {"t":1797742800000.0,"tx_count":31735.0,"coinbase_tx":8.0,"fees":6086381.0,"input_value":2192422448970.0,"output_value":2194922448970.0,"bytes":12575960.0}
 {"t":1797746400000.0,"tx_count":29476.0,"coinbase_tx":7.0,"fees":5856291.0,"input_value":2528730569786.0,"output_value":2530918069786.0,"bytes":12359606.0}
+{"t":1797750000000.0,"tx_count":48309.0,"coinbase_tx":8.0,"fees":7207435.0,"input_value":3277252171632.0,"output_value":3279752171632.0,"bytes":13386780.0}
+{"t":1797753600000.0,"tx_count":14195.0,"coinbase_tx":3.0,"fees":3787753.0,"input_value":1162142566572.0,"output_value":1163080066572.0,"bytes":5756113.0}
+{"t":1797757200000.0,"tx_count":13980.0,"coinbase_tx":3.0,"fees":4506877.0,"input_value":1266747711433.0,"output_value":1267685211433.0,"bytes":5151798.0}
+{"t":1797760800000.0,"tx_count":31698.0,"coinbase_tx":6.0,"fees":9837336.0,"input_value":2382263186121.0,"output_value":2384138186121.0,"bytes":9949646.0}
+{"t":1797764400000.0,"tx_count":53364.0,"coinbase_tx":8.0,"fees":7669584.0,"input_value":2944796991951.0,"output_value":2947296991951.0,"bytes":13014076.0}
+{"t":1797768000000.0,"tx_count":38011.0,"coinbase_tx":7.0,"fees":8236174.0,"input_value":5880273809114.0,"output_value":5882461309114.0,"bytes":11723270.0}
+{"t":1797771600000.0,"tx_count":26706.0,"coinbase_tx":6.0,"fees":7566997.0,"input_value":2817597481288.0,"output_value":2819472481288.0,"bytes":8155418.0}
+{"t":1797775200000.0,"tx_count":37690.0,"coinbase_tx":7.0,"fees":9303953.0,"input_value":5938847068290.0,"output_value":5941034568290.0,"bytes":11211150.0}
+{"t":1797778800000.0,"tx_count":41847.0,"coinbase_tx":7.0,"fees":9180283.0,"input_value":2082686613071.0,"output_value":2084874113071.0,"bytes":11664263.0}
+{"t":1797782400000.0,"tx_count":31072.0,"coinbase_tx":7.0,"fees":9433459.0,"input_value":2875411319378.0,"output_value":2877598819378.0,"bytes":14331841.0}
