@@ -1,8 +1,8 @@
-12:58:21 bgeometrics realized_loss_lth +12
-13:06:07 bgeometrics realized_profit_sth +12
-13:13:53 bgeometrics realized_loss_sth +12
-13:21:40 bgeometrics nrpl-btc +11
-13:29:26 bgeometrics nrpl-usd +11
-13:37:12 bgeometrics cdd +12
-13:44:57 bgeometrics cdd-90dma +12
-13:44:57 bgeometrics finished, requests: 7
+22:26:38 bgeometrics nvts +11
+22:34:24 bgeometrics hashprice +11
+22:42:10 bgeometrics hashribbons +11
+22:49:56 FAIL bgeometrics difficulty-BTC 404 {"timestamp":"2026-12-22T22:49:56.411+00:00","status":404,"error":"Not Found","path":"/v1/difficulty-BTC"}
+22:57:42 bgeometrics btc-issued +11
+23:05:28 bgeometrics iss-cont-pct-ann +11
+23:13:14 bgeometrics utxo-count +11
+23:13:14 bgeometrics finished, requests: 7
