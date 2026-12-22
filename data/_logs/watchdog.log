@@ -1,208 +1,84 @@
-09:32:55 watchdog: 48111 دیتاست پایش شد، 19114 فوری (≥0.35)، 15015 خطرناک (≥0.80)
-09:33:06 watchdog coinalyze funding-rate GUAUSDT_PERP.A 1min u=5.09 +0
-09:33:18 watchdog coinalyze ohlcv CVCUSDT_PERP.A 1min u=5.09 +2029
-09:33:30 watchdog coinalyze ohlcv CVXUSDT_PERP.A 1min u=5.09 +1967
-09:33:41 watchdog coinalyze ohlcv CXMTUSDT_PERP.A 1min u=5.09 +2029
-09:33:53 watchdog coinalyze ohlcv CYBERUSDT_PERP.A 1min u=5.09 +2038
-09:34:04 watchdog coinalyze ohlcv CYPHUSDT_PERP.A 1min u=5.09 +1988
-09:34:15 watchdog coinalyze ohlcv CYSUSDT_PERP.A 1min u=5.09 +2037
-09:34:27 watchdog coinalyze ohlcv DAMDUSDT_PERP.A 1min u=5.09 +1965
-09:34:38 watchdog coinalyze ohlcv DASHUSDT_PERP.A 1min u=5.09 +2037
-09:34:50 watchdog coinalyze ohlcv DATAIPUSDC_PERP.A 1min u=5.09 +1838
-09:35:01 watchdog coinalyze ohlcv DATAIPUSDT_PERP.A 1min u=5.09 +2039
-09:35:12 watchdog coinalyze ohlcv DDOGUSDT_PERP.A 1min u=5.09 +1758
-09:35:24 watchdog coinalyze ohlcv DEEPUSDT_PERP.A 1min u=5.09 +2025
-09:35:35 watchdog coinalyze ohlcv DELLUSDT_PERP.A 1min u=5.09 +2033
-09:35:47 watchdog coinalyze ohlcv DEXEUSDT_PERP.A 1min u=5.09 +2003
-09:35:58 watchdog coinalyze ohlcv DIAUSDT_PERP.A 1min u=5.09 +2004
-09:36:09 watchdog coinalyze ohlcv DJTUSDT_PERP.A 1min u=5.09 +1898
-09:36:21 watchdog coinalyze ohlcv DODOXUSDT_PERP.A 1min u=5.09 +2036
-09:36:32 watchdog coinalyze ohlcv DOGEUSDC_PERP.A 1min u=5.09 +2037
-09:36:43 watchdog coinalyze ohlcv DOGEUSD_PERP.A 1min u=5.09 +2035
-09:36:55 watchdog coinalyze ohlcv DOGSUSDT_PERP.A 1min u=5.09 +2032
-09:37:06 watchdog coinalyze ohlcv DOLOUSDT_PERP.A 1min u=5.09 +2029
-09:37:18 watchdog coinalyze ohlcv DOODUSDT_PERP.A 1min u=5.09 +2032
-09:37:29 watchdog coinalyze ohlcv DOSUSDT_PERP.A 1min u=5.09 +2037
-09:37:41 watchdog coinalyze ohlcv DOTUSD_PERP.A 1min u=5.09 +1608
-09:37:52 watchdog coinalyze ohlcv DRAMUSDT_PERP.A 1min u=5.09 +2039
-09:38:03 watchdog coinalyze ohlcv DRIFTUSDT_PERP.A 1min u=5.09 +2038
-09:38:15 watchdog coinalyze ohlcv DUSKUSDT_PERP.A 1min u=5.09 +2034
-09:38:26 watchdog coinalyze ohlcv DYDXUSDT_PERP.A 1min u=5.09 +2039
-09:38:38 watchdog coinalyze ohlcv DYMUSDT_PERP.A 1min u=5.09 +2037
-09:38:49 watchdog coinalyze ohlcv EDENUSDT_PERP.A 1min u=5.09 +2038
-09:39:00 watchdog coinalyze ohlcv EDGEUSDT_PERP.A 1min u=5.09 +2037
-09:39:12 watchdog coinalyze ohlcv EDUUSDT_PERP.A 1min u=5.09 +2023
-09:39:23 watchdog coinalyze ohlcv EGLDUSDT_PERP.A 1min u=5.09 +2036
-09:39:35 watchdog coinalyze ohlcv EIGENUSDT_PERP.A 1min u=5.09 +2037
-09:39:46 watchdog coinalyze ohlcv ELSAUSDT_PERP.A 1min u=5.09 +2036
-09:39:57 watchdog coinalyze ohlcv ENAUSDC_PERP.A 1min u=5.09 +2039
-09:40:09 watchdog coinalyze ohlcv ENJUSDT_PERP.A 1min u=5.09 +1999
-09:40:20 watchdog coinalyze ohlcv ENSOUSDT_PERP.A 1min u=5.09 +2037
-09:40:32 watchdog coinalyze ohlcv ENSUSDT_PERP.A 1min u=5.09 +2039
-09:40:43 watchdog coinalyze ohlcv ERAUSDT_PERP.A 1min u=5.09 +2038
-09:40:54 watchdog coinalyze ohlcv ESPORTSUSDT_PERP.A 1min u=5.09 +2038
-09:41:05 watchdog coinalyze ohlcv ESPUSDT_PERP.A 1min u=5.09 +2037
-09:41:17 watchdog coinalyze ohlcv ETHBTC_PERP.A 1min u=5.09 +1946
-09:41:28 watchdog coinalyze ohlcv ETHFIUSDC_PERP.A 1min u=5.09 +2019
-09:41:40 watchdog coinalyze ohlcv ETHFIUSDT_PERP.A 1min u=5.09 +2037
-09:41:51 watchdog coinalyze ohlcv ETHUSD1_PERP.A 1min u=5.09 +1954
-09:42:03 watchdog coinalyze ohlcv ETHU_PERP.A 1min u=5.09 +1884
-09:42:14 watchdog coinalyze ohlcv ETHWUSDT_PERP.A 1min u=5.09 +2018
-09:42:26 watchdog coinalyze ohlcv EULUSDT_PERP.A 1min u=5.09 +2038
-09:42:37 watchdog coinalyze ohlcv EVAAUSDT_PERP.A 1min u=5.09 +2036
-09:42:49 watchdog coinalyze ohlcv EWJUSDT_PERP.A 1min u=5.09 +1866
-09:43:00 watchdog coinalyze ohlcv EWTUSDT_PERP.A 1min u=5.09 +2003
-09:43:12 watchdog coinalyze ohlcv EWYUSDT_PERP.A 1min u=5.09 +2038
-09:43:23 watchdog coinalyze ohlcv FARTCOINUSDT_PERP.A 1min u=5.09 +2037
-09:43:35 watchdog coinalyze ohlcv FFUSDT_PERP.A 1min u=5.09 +2039
-09:43:46 watchdog coinalyze ohlcv FHEUSDT_PERP.A 1min u=5.09 +2031
-09:43:57 watchdog coinalyze ohlcv FIDAUSDT_PERP.A 1min u=5.09 +2018
-09:44:09 watchdog coinalyze ohlcv FIGHTUSDT_PERP.A 1min u=5.09 +2036
-09:44:20 watchdog coinalyze ohlcv FILUSDC_PERP.A 1min u=5.09 +2038
-09:44:32 watchdog coinalyze ohlcv FILUSD_PERP.A 1min u=5.09 +1711
-09:44:43 watchdog coinalyze ohlcv FLNCUSDT_PERP.A 1min u=5.09 +1946
-09:44:55 watchdog coinalyze ohlcv FLOCKUSDT_PERP.A 1min u=5.09 +2025
-09:45:06 watchdog coinalyze ohlcv FLOWUSDT_PERP.A 1min u=5.09 +2000
-09:45:18 watchdog coinalyze ohlcv FLUIDUSDT_PERP.A 1min u=5.09 +1997
-09:45:29 watchdog coinalyze ohlcv FLUXUSDT_PERP.A 1min u=5.09 +2021
-09:45:41 watchdog coinalyze ohlcv FOGOUSDT_PERP.A 1min u=5.09 +2039
-09:45:52 watchdog coinalyze ohlcv FOLKSUSDT_PERP.A 1min u=5.09 +2039
-09:46:03 watchdog coinalyze ohlcv FORMUSDT_PERP.A 1min u=5.09 +2025
-09:46:15 watchdog coinalyze ohlcv FOXCONNUSDT_PERP.A 1min u=5.09 +1115
-09:46:26 watchdog coinalyze ohlcv FRAXUSDT_PERP.A 1min u=5.09 +2038
-09:46:37 watchdog coinalyze ohlcv FRHCUSDT_PERP.A 1min u=5.09 +1635
-09:46:49 watchdog coinalyze ohlcv FUSDT_PERP.A 1min u=5.09 +2037
-09:47:00 watchdog coinalyze ohlcv FWDIUSDT_PERP.A 1min u=5.09 +1886
-09:47:12 watchdog coinalyze ohlcv GALAUSDT_PERP.A 1min u=5.09 +2038
-09:47:23 watchdog coinalyze ohlcv GASUSDT_PERP.A 1min u=5.09 +1982
-09:47:34 watchdog coinalyze ohlcv GENIUSUSDT_PERP.A 1min u=5.09 +2040
-09:47:46 watchdog coinalyze ohlcv GEVUSDT_PERP.A 1min u=5.09 +1732
-09:47:57 watchdog coinalyze ohlcv GIGADEVUSDT_PERP.A 1min u=5.09 +2026
-09:48:09 watchdog coinalyze ohlcv GIGGLEUSDT_PERP.A 1min u=5.09 +2037
-09:48:20 watchdog coinalyze ohlcv GLMUSDT_PERP.A 1min u=5.09 +1992
-09:48:31 watchdog coinalyze ohlcv GLWUSDT_PERP.A 1min u=5.09 +2028
-09:48:43 watchdog coinalyze ohlcv GMTUSDT_PERP.A 1min u=5.09 +2035
-09:48:54 watchdog coinalyze ohlcv GMXUSDT_PERP.A 1min u=5.09 +2020
-09:49:06 watchdog coinalyze ohlcv GOATUSDT_PERP.A 1min u=5.09 +2008
-09:49:17 watchdog coinalyze ohlcv GOOGLUSDT_PERP.A 1min u=5.09 +2038
-09:49:29 watchdog coinalyze ohlcv GPROUSDT_PERP.A 1min u=5.09 +1728
-09:49:40 watchdog coinalyze ohlcv GPSUSDT_PERP.A 1min u=5.09 +2038
-09:49:51 watchdog coinalyze ohlcv GRAMUSDT_PERP.A 1min u=5.09 +2038
-09:50:03 watchdog coinalyze ohlcv GRASSUSDT_PERP.A 1min u=5.09 +2039
-09:50:14 watchdog coinalyze ohlcv GRIFFAINUSDT_PERP.A 1min u=5.09 +2036
-09:50:26 watchdog coinalyze ohlcv GRTUSDT_PERP.A 1min u=5.09 +2021
-09:50:37 watchdog coinalyze ohlcv GRVTUSDT_PERP.A 1min u=5.09 +2032
-09:50:49 watchdog coinalyze ohlcv GTCUSDT_PERP.A 1min u=5.09 +2037
-09:51:00 watchdog coinalyze ohlcv GTLBUSDT_PERP.A 1min u=5.09 +1726
-09:51:11 watchdog coinalyze ohlcv GUAUSDT_PERP.A 1min u=5.09 +0
-09:51:22 watchdog coinalyze ohlcv GUNUSDT_PERP.A 1min u=5.09 +2031
-09:51:33 watchdog coinalyze ohlcv GUSDT_PERP.A 1min u=5.09 +2032
-09:51:45 watchdog coinalyze ohlcv GWEIUSDT_PERP.A 1min u=5.09 +2039
-09:51:56 watchdog coinalyze ohlcv HAEDALUSDT_PERP.A 1min u=5.09 +2029
-09:52:07 watchdog coinalyze ohlcv HANAUSDT_PERP.A 1min u=5.09 +2038
-09:52:19 watchdog coinalyze ohlcv HANMIUSDT_PERP.A 1min u=5.09 +1816
-09:52:30 watchdog coinalyze ohlcv HBARUSDC_PERP.A 1min u=5.09 +2035
-09:52:41 watchdog coinalyze ohlcv HEMIUSDT_PERP.A 1min u=5.09 +2037
-09:52:53 watchdog coinalyze ohlcv HIMSUSDT_PERP.A 1min u=5.09 +1752
-09:53:04 watchdog coinalyze ohlcv HIVEUSDT_PERP.A 1min u=5.09 +2018
-09:53:16 watchdog coinalyze ohlcv HK0700USDT_PERP.A 1min u=5.09 +1900
-09:53:27 watchdog coinalyze ohlcv HK0992USDT_PERP.A 1min u=5.09 +1797
-09:53:38 watchdog coinalyze ohlcv HK1810USDT_PERP.A 1min u=5.09 +1944
-09:53:50 watchdog coinalyze ohlcv HK1888USDT_PERP.A 1min u=5.09 +1891
-09:54:01 watchdog coinalyze ohlcv HMSTRUSDT_PERP.A 1min u=5.09 +2011
-09:54:13 watchdog coinalyze ohlcv HOLOUSDT_PERP.A 1min u=5.09 +2004
-09:54:24 watchdog coinalyze ohlcv HOMEUSDT_PERP.A 1min u=5.09 +2037
-09:54:36 watchdog coinalyze ohlcv HOODUSDT_PERP.A 1min u=5.09 +2037
-09:54:47 watchdog coinalyze ohlcv HOTUSDT_PERP.A 1min u=5.09 +2033
-09:54:59 watchdog coinalyze ohlcv HUMAUSDT_PERP.A 1min u=5.09 +2038
-09:55:10 watchdog coinalyze ohlcv HUSDT_PERP.A 1min u=5.09 +2038
-09:55:21 watchdog coinalyze ohlcv HYPERUSDT_PERP.A 1min u=5.09 +2038
-09:55:33 watchdog coinalyze ohlcv HYPEUSDC_PERP.A 1min u=5.09 +2039
-09:55:45 watchdog coinalyze ohlcv HYPEUSDT_PERP.A 1min u=5.09 +2039
-09:55:56 watchdog coinalyze ohlcv HYUNDAIUSDT_PERP.A 1min u=5.09 +2031
-09:56:09 watchdog coinalyze ohlcv IBITUSDT_PERP.A 1min u=5.09 +1789
-09:56:20 watchdog coinalyze ohlcv IBMUSDT_PERP.A 1min u=5.09 +1873
-09:56:31 watchdog coinalyze ohlcv ICNTUSDT_PERP.A 1min u=5.09 +2040
-09:56:43 watchdog coinalyze ohlcv IDOLUSDT_PERP.A 1min u=5.09 +2038
-09:56:54 watchdog coinalyze ohlcv IDUSDT_PERP.A 1min u=5.09 +2025
-09:57:06 watchdog coinalyze ohlcv ILVUSDT_PERP.A 1min u=5.09 +2019
-09:57:17 watchdog coinalyze ohlcv IMXUSDT_PERP.A 1min u=5.09 +2023
-09:57:28 watchdog coinalyze ohlcv INITUSDT_PERP.A 1min u=5.09 +2038
-09:57:40 watchdog coinalyze ohlcv INTCUSDT_PERP.A 1min u=5.09 +2037
-09:57:51 watchdog coinalyze ohlcv INTWUSDT_PERP.A 1min u=5.09 +2039
-09:58:03 watchdog coinalyze ohlcv INUSDT_PERP.A 1min u=5.09 +2037
-09:58:14 watchdog coinalyze ohlcv INXUSDT_PERP.A 1min u=5.09 +2038
-09:58:26 watchdog coinalyze ohlcv IONQUSDT_PERP.A 1min u=5.09 +1973
-09:58:37 watchdog coinalyze ohlcv IOSTUSDT_PERP.A 1min u=5.09 +2034
-09:58:49 watchdog coinalyze ohlcv IOTAUSDT_PERP.A 1min u=5.09 +2036
-09:59:02 watchdog coinalyze ohlcv IOTXUSDT_PERP.A 1min u=5.09 +2037
-09:59:16 watchdog coinalyze ohlcv IOUSDT_PERP.A 1min u=5.09 +2037
-09:59:29 watchdog coinalyze ohlcv IRENUSDT_PERP.A 1min u=5.09 +2026
-09:59:48 watchdog coinalyze ohlcv IRYSUSDT_PERP.A 1min u=5.09 +2034
-10:00:00 watchdog coinalyze ohlcv IWMUSDT_PERP.A 1min u=5.09 +1778
-10:00:12 watchdog coinalyze ohlcv JASMYUSDT_PERP.A 1min u=5.09 +2036
-10:00:23 watchdog coinalyze ohlcv JCTUSDT_PERP.A 1min u=5.09 +2036
-10:00:34 watchdog coinalyze ohlcv JELLYJELLYUSDT_PERP.A 1min u=5.09 +2039
-10:00:46 watchdog coinalyze ohlcv JNJUSDT_PERP.A 1min u=5.09 +1712
-10:00:57 watchdog coinalyze ohlcv JOEUSDT_PERP.A 1min u=5.09 +2038
-10:01:09 watchdog coinalyze ohlcv JSTUSDT_PERP.A 1min u=5.09 +2039
-10:01:20 watchdog coinalyze ohlcv JTOUSDT_PERP.A 1min u=5.09 +2038
-10:01:31 watchdog coinalyze ohlcv JUPUSDT_PERP.A 1min u=5.09 +2037
-10:01:43 watchdog coinalyze ohlcv KAIAUSDT_PERP.A 1min u=5.09 +2036
-10:01:54 watchdog coinalyze ohlcv KAITOUSDC_PERP.A 1min u=5.09 +1974
-10:02:06 watchdog coinalyze ohlcv KAITOUSDT_PERP.A 1min u=5.09 +2036
-10:02:17 watchdog coinalyze ohlcv KASUSDT_PERP.A 1min u=5.09 +2034
-10:02:28 watchdog coinalyze ohlcv KATUSDT_PERP.A 1min u=5.09 +2039
-10:02:40 watchdog coinalyze ohlcv KAVAUSDT_PERP.A 1min u=5.09 +2039
-10:02:51 watchdog coinalyze ohlcv KERNELUSDT_PERP.A 1min u=5.09 +2036
-10:03:03 watchdog coinalyze ohlcv KGENUSDT_PERP.A 1min u=5.09 +2033
-10:03:14 watchdog coinalyze ohlcv KITEUSDT_PERP.A 1min u=5.09 +2039
-10:03:25 watchdog coinalyze ohlcv KLACUSDT_PERP.A 1min u=5.09 +1892
-10:03:37 watchdog coinalyze ohlcv KMNOUSDT_PERP.A 1min u=5.09 +2018
-10:03:48 watchdog coinalyze ohlcv KNCUSDT_PERP.A 1min u=5.09 +1981
-10:03:59 watchdog coinalyze ohlcv KOMAUSDT_PERP.A 1min u=5.09 +2038
-10:04:11 watchdog coinalyze ohlcv KORUUSDT_PERP.A 1min u=5.09 +2037
-10:04:22 watchdog coinalyze ohlcv KOUSDT_PERP.A 1min u=5.09 +1720
-10:04:33 watchdog coinalyze ohlcv KSMUSDT_PERP.A 1min u=5.09 +2014
-10:04:45 watchdog coinalyze ohlcv KSTRUSDT_PERP.A 1min u=5.09 +1998
-10:04:56 watchdog coinalyze open-interest APPUSDT_PERP.A 1min u=5.09 +1943
-10:05:07 watchdog coinalyze open-interest APRUSDT_PERP.A 1min u=5.09 +2074
-10:05:19 watchdog coinalyze open-interest ARBUSDC_PERP.A 1min u=5.09 +2074
-10:05:30 watchdog coinalyze open-interest ARCUSDT_PERP.A 1min u=5.09 +2062
-10:05:42 watchdog coinalyze open-interest ARIAUSDT_PERP.A 1min u=5.09 +2074
-10:05:54 watchdog coinalyze open-interest ARKMUSDT_PERP.A 1min u=5.09 +2071
-10:06:05 watchdog coinalyze open-interest ARKUSDT_PERP.A 1min u=5.09 +2074
-10:06:16 watchdog coinalyze open-interest ARMUSDT_PERP.A 1min u=5.09 +2074
-10:06:28 watchdog coinalyze open-interest ARPAUSDT_PERP.A 1min u=5.09 +2062
-10:06:39 watchdog coinalyze open-interest ARTYUSDT_PERP.A 1min u=5.09 +1847
-10:06:51 watchdog coinalyze open-interest ARUSDT_PERP.A 1min u=5.09 +2074
-10:07:02 watchdog coinalyze open-interest ARXUSDT_PERP.A 1min u=5.09 +2074
-10:07:13 watchdog coinalyze open-interest ASMLUSDT_PERP.A 1min u=5.09 +2032
-10:07:25 watchdog coinalyze open-interest ASRUSDT_PERP.A 1min u=5.09 +2046
-10:07:36 watchdog coinalyze open-interest ASTERUSDT_PERP.A 1min u=5.09 +2074
-10:07:48 watchdog coinalyze open-interest ASTRUSDT_PERP.A 1min u=5.09 +2047
-10:08:14 watchdog coinalyze open-interest ASTSUSDT_PERP.A 1min u=5.09 +2074
-10:08:41 watchdog coinalyze open-interest ATHUSDT_PERP.A 1min u=5.09 +2060
-10:09:01 watchdog coinalyze open-interest ATUSDT_PERP.A 1min u=5.09 +2074
-10:09:25 watchdog coinalyze open-interest AUCTIONUSDT_PERP.A 1min u=5.09 +2067
-10:09:42 watchdog coinalyze open-interest AUSDT_PERP.A 1min u=5.09 +2064
-10:09:53 watchdog coinalyze open-interest AVAAIUSDT_PERP.A 1min u=5.09 +2074
-10:10:05 watchdog coinalyze open-interest AVAUSDT_PERP.A 1min u=5.09 +2051
-10:10:16 watchdog coinalyze open-interest AVAXUSDC_PERP.A 1min u=5.09 +2074
-10:10:27 watchdog coinalyze open-interest AVGOUSDT_PERP.A 1min u=5.09 +2074
-10:10:39 watchdog coinalyze open-interest AVNTUSDT_PERP.A 1min u=5.09 +2072
-10:10:50 watchdog coinalyze open-interest AWEUSDT_PERP.A 1min u=5.09 +2046
-10:11:01 watchdog coinalyze open-interest AXSUSDT_PERP.A 1min u=5.09 +2074
-10:11:13 watchdog coinalyze open-interest AXTIUSDT_PERP.A 1min u=5.09 +2074
-10:11:24 watchdog coinalyze open-interest AZTECUSDT_PERP.A 1min u=5.09 +2069
-10:11:35 watchdog coinalyze open-interest B2USDT_PERP.A 1min u=5.09 +2068
-10:11:47 watchdog coinalyze open-interest BABAUSDT_PERP.A 1min u=5.09 +2036
-10:11:58 watchdog coinalyze open-interest BABYUSDT_PERP.A 1min u=5.09 +2074
-10:12:10 watchdog coinalyze open-interest BANANAS31USDT_PERP.A 1min u=5.09 +2042
-10:12:21 watchdog coinalyze open-interest BANANAUSDT_PERP.A 1min u=5.09 +2049
-10:12:23 rate limited, sleeping 3 s
-10:12:30 rate limited, sleeping 56 s
-10:13:26 rate limited, sleeping 0 s
-10:13:35 rate limited, sleeping 55 s
-10:14:30 rate limited, sleeping 0 s
-10:14:39 watchdog coinalyze open-interest BANDUSDT_PERP.A 1min u=5.09 +2028
+17:14:20 watchdog: 49120 دیتاست پایش شد، 22089 فوری (≥0.35)، 15502 خطرناک (≥0.80)
+17:14:20 rate limited, sleeping 25 s
+17:14:45 rate limited, sleeping 0 s
+17:14:51 rate limited, sleeping 59 s
+17:15:50 rate limited, sleeping 0 s
+17:15:57 rate limited, sleeping 57 s
+17:16:54 rate limited, sleeping 0 s
+17:17:01 rate limited, sleeping 58 s
+17:17:59 rate limited, sleeping 0 s
+17:18:04 rate limited, sleeping 54 s
+17:18:58 rate limited, sleeping 0 s
+17:19:03 rate limited, sleeping 55 s
+17:19:59 rate limited, sleeping 0 s
+17:20:05 rate limited, sleeping 57 s
+17:21:03 rate limited, sleeping 0 s
+17:21:10 rate limited, sleeping 58 s
+17:22:08 rate limited, sleeping 0 s
+17:22:13 rate limited, sleeping 54 s
+17:23:07 rate limited, sleeping 0 s
+17:23:12 rate limited, sleeping 55 s
+17:24:07 rate limited, sleeping 0 s
+17:24:14 rate limited, sleeping 58 s
+17:25:12 rate limited, sleeping 0 s
+17:25:18 rate limited, sleeping 59 s
+17:26:17 rate limited, sleeping 0 s
+17:26:22 rate limited, sleeping 59 s
+17:27:21 rate limited, sleeping 0 s
+17:27:26 rate limited, sleeping 59 s
+17:28:25 rate limited, sleeping 0 s
+17:28:30 rate limited, sleeping 55 s
+17:29:26 rate limited, sleeping 0 s
+17:29:32 FAIL funding-rate-history GUAUSDT_PERP.A 1min 429 {"message":"Too Many Requests. See the \"Retry-After\" header."}
+17:29:32 watchdog coinalyze funding-rate GUAUSDT_PERP.A 1min u=5.40 +0
+17:29:32 rate limited, sleeping 53 s
+17:30:26 rate limited, sleeping 0 s
+17:30:32 rate limited, sleeping 58 s
+17:31:31 rate limited, sleeping 0 s
+17:31:36 rate limited, sleeping 59 s
+17:32:35 rate limited, sleeping 0 s
+17:32:42 rate limited, sleeping 58 s
+17:33:40 rate limited, sleeping 0 s
+17:33:47 rate limited, sleeping 58 s
+17:34:49 rate limited, sleeping 55 s
+17:35:44 rate limited, sleeping 0 s
+17:35:52 watchdog coinalyze ohlcv CVCUSDT_PERP.A 1min u=5.40 +2480
+17:35:52 rate limited, sleeping 57 s
+17:36:49 rate limited, sleeping 0 s
+17:36:54 rate limited, sleeping 55 s
+17:37:49 rate limited, sleeping 0 s
+17:37:54 rate limited, sleeping 55 s
+17:38:50 rate limited, sleeping 0 s
+17:38:55 rate limited, sleeping 59 s
+17:39:54 rate limited, sleeping 0 s
+17:40:01 rate limited, sleeping 58 s
+17:40:59 rate limited, sleeping 0 s
+17:41:04 rate limited, sleeping 59 s
+17:42:03 rate limited, sleeping 0 s
+17:42:10 rate limited, sleeping 58 s
+17:43:08 rate limited, sleeping 0 s
+17:43:13 rate limited, sleeping 59 s
+17:44:13 rate limited, sleeping 0 s
+17:44:18 rate limited, sleeping 59 s
+17:45:17 rate limited, sleeping 0 s
+17:45:24 rate limited, sleeping 57 s
+17:46:21 rate limited, sleeping 0 s
+17:46:28 rate limited, sleeping 58 s
+17:47:30 watchdog coinalyze ohlcv CVXUSDT_PERP.A 1min u=5.40 +2379
+17:47:30 rate limited, sleeping 55 s
+17:48:25 rate limited, sleeping 0 s
+17:48:32 rate limited, sleeping 58 s
+17:49:31 rate limited, sleeping 0 s
+17:49:36 rate limited, sleeping 55 s
+17:50:34 rate limited, sleeping 56 s
+17:51:30 rate limited, sleeping 0 s
+17:51:40 rate limited, sleeping 55 s
+17:52:35 rate limited, sleeping 0 s
+17:52:42 watchdog coinalyze ohlcv CXMTUSDT_PERP.A 1min u=5.40 +2475
+17:52:44 rate limited, sleeping 56 s
+17:53:40 rate limited, sleeping 0 s
+17:53:49 rate limited, sleeping 55 s
+17:54:44 rate limited, sleeping 0 s
+17:54:53 rate limited, sleeping 51 s
+17:55:44 rate limited, sleeping 0 s
+17:55:51 watchdog coinalyze ohlcv CYBERUSDT_PERP.A 1min u=5.40 +2498
