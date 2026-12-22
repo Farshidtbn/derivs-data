@@ -1,17 +1,17 @@
 {
  "chains": 426,
- "chains_tvl": 427,
- "stablecoin_chain": 212,
- "stablecoin_asset": 1653,
- "protocols_listed": 9320,
- "protocol_tvl": 4090,
- "overview_dexs": 1,
- "overview_fees": 1,
- "overview_options": 1,
- "overview_open-interest": 1,
+ "chains_tvl": 0,
+ "stablecoin_chain": 0,
+ "stablecoin_asset": 0,
+ "protocols_listed": 9322,
+ "protocol_tvl": 16662,
+ "overview_dexs": 0,
+ "overview_fees": 0,
+ "overview_options": 0,
+ "overview_open-interest": 0,
  "yield_pools": 3000,
  "errors": [
   "tvl_XO: HTTP 404"
  ],
- "utc": "2026-12-22 03:29"
+ "utc": "2026-12-22 11:56"
 }

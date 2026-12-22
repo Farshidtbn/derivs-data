@@ -451,3 +451,10 @@
 {"t":1797710400000.0,"tx_count":49364.0,"coinbase_tx":8.0,"fees":7049164.0,"input_value":1798572627615.0,"output_value":1801072627615.0,"bytes":13148475.0}
 {"t":1797714000000.0,"tx_count":14007.0,"coinbase_tx":4.0,"fees":10993744.0,"input_value":2762991503526.0,"output_value":2764241503526.0,"bytes":6609194.0}
 {"t":1797717600000.0,"tx_count":29044.0,"coinbase_tx":6.0,"fees":11547500.0,"input_value":3323460176475.0,"output_value":3325335176475.0,"bytes":10060470.0}
+{"t":1797721200000.0,"tx_count":27579.0,"coinbase_tx":6.0,"fees":7258588.0,"input_value":1921658074463.0,"output_value":1923533074463.0,"bytes":12048273.0}
+{"t":1797724800000.0,"tx_count":6438.0,"coinbase_tx":2.0,"fees":5583830.0,"input_value":1440749380403.0,"output_value":1441374380403.0,"bytes":3580025.0}
+{"t":1797732000000.0,"tx_count":16876.0,"coinbase_tx":7.0,"fees":16132713.0,"input_value":3676212975838.0,"output_value":3678400475838.0,"bytes":15074671.0}
+{"t":1797735600000.0,"tx_count":19766.0,"coinbase_tx":5.0,"fees":7307347.0,"input_value":2996667456716.0,"output_value":2998229956716.0,"bytes":10887246.0}
+{"t":1797739200000.0,"tx_count":21786.0,"coinbase_tx":6.0,"fees":6644731.0,"input_value":5055139023130.0,"output_value":5057014023130.0,"bytes":11143678.0}
+{"t":1797742800000.0,"tx_count":31735.0,"coinbase_tx":8.0,"fees":6086381.0,"input_value":2192422448970.0,"output_value":2194922448970.0,"bytes":12575960.0}
+{"t":1797746400000.0,"tx_count":29476.0,"coinbase_tx":7.0,"fees":5856291.0,"input_value":2528730569786.0,"output_value":2530918069786.0,"bytes":12359606.0}

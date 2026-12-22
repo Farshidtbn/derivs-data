@@ -14,24 +14,24 @@
   "source": "bgeometrics"
  },
  "bigquery:crypto_solana_mainnet_us__Instructions": {
-  "attempts": 14,
-  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 142634647552 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000",
+  "attempts": 16,
+  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 142424932352 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000",
   "first_seen": "2026-12-17 05:37",
-  "last_seen": "2026-12-21 23:21",
+  "last_seen": "2026-12-22 07:25",
   "source": "bigquery"
  },
  "bigquery:crypto_solana_mainnet_us__Transactions": {
-  "attempts": 14,
-  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 34397487104 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000.",
+  "attempts": 16,
+  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 34278998016 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000.",
   "first_seen": "2026-12-17 05:37",
-  "last_seen": "2026-12-21 23:21",
+  "last_seen": "2026-12-22 07:25",
   "source": "bigquery"
  },
  "bigquery:eth_dai_transfers": {
-  "attempts": 6,
+  "attempts": 7,
   "detail": "BadRequest('Integer Overflow; reason: invalidQuery, location: query, message: Integer Overflow')",
   "first_seen": "2026-12-19 08:28",
-  "last_seen": "2026-12-21 23:21",
+  "last_seen": "2026-12-22 07:25",
   "source": "bigquery"
  },
  "blockchain_info:market-cap": {
@@ -119,10 +119,10 @@
   "source": "defillama"
  },
  "defillama:tvl_XO": {
-  "attempts": 6,
+  "attempts": 7,
   "detail": "HTTP 404",
   "first_seen": "2026-12-14 06:28",
-  "last_seen": "2026-12-22 01:52",
+  "last_seen": "2026-12-22 10:01",
   "source": "defillama"
  }
 }
