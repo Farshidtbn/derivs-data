@@ -1,84 +1,86 @@
-17:14:20 watchdog: 49120 دیتاست پایش شد، 22089 فوری (≥0.35)، 15502 خطرناک (≥0.80)
-17:14:20 rate limited, sleeping 25 s
-17:14:45 rate limited, sleeping 0 s
-17:14:51 rate limited, sleeping 59 s
-17:15:50 rate limited, sleeping 0 s
-17:15:57 rate limited, sleeping 57 s
-17:16:54 rate limited, sleeping 0 s
-17:17:01 rate limited, sleeping 58 s
-17:17:59 rate limited, sleeping 0 s
-17:18:04 rate limited, sleeping 54 s
-17:18:58 rate limited, sleeping 0 s
-17:19:03 rate limited, sleeping 55 s
-17:19:59 rate limited, sleeping 0 s
-17:20:05 rate limited, sleeping 57 s
-17:21:03 rate limited, sleeping 0 s
-17:21:10 rate limited, sleeping 58 s
-17:22:08 rate limited, sleeping 0 s
-17:22:13 rate limited, sleeping 54 s
-17:23:07 rate limited, sleeping 0 s
-17:23:12 rate limited, sleeping 55 s
-17:24:07 rate limited, sleeping 0 s
-17:24:14 rate limited, sleeping 58 s
-17:25:12 rate limited, sleeping 0 s
-17:25:18 rate limited, sleeping 59 s
-17:26:17 rate limited, sleeping 0 s
-17:26:22 rate limited, sleeping 59 s
-17:27:21 rate limited, sleeping 0 s
-17:27:26 rate limited, sleeping 59 s
-17:28:25 rate limited, sleeping 0 s
-17:28:30 rate limited, sleeping 55 s
-17:29:26 rate limited, sleeping 0 s
-17:29:32 FAIL funding-rate-history GUAUSDT_PERP.A 1min 429 {"message":"Too Many Requests. See the \"Retry-After\" header."}
-17:29:32 watchdog coinalyze funding-rate GUAUSDT_PERP.A 1min u=5.40 +0
-17:29:32 rate limited, sleeping 53 s
-17:30:26 rate limited, sleeping 0 s
-17:30:32 rate limited, sleeping 58 s
-17:31:31 rate limited, sleeping 0 s
-17:31:36 rate limited, sleeping 59 s
-17:32:35 rate limited, sleeping 0 s
-17:32:42 rate limited, sleeping 58 s
-17:33:40 rate limited, sleeping 0 s
-17:33:47 rate limited, sleeping 58 s
-17:34:49 rate limited, sleeping 55 s
-17:35:44 rate limited, sleeping 0 s
-17:35:52 watchdog coinalyze ohlcv CVCUSDT_PERP.A 1min u=5.40 +2480
-17:35:52 rate limited, sleeping 57 s
-17:36:49 rate limited, sleeping 0 s
-17:36:54 rate limited, sleeping 55 s
-17:37:49 rate limited, sleeping 0 s
-17:37:54 rate limited, sleeping 55 s
-17:38:50 rate limited, sleeping 0 s
-17:38:55 rate limited, sleeping 59 s
-17:39:54 rate limited, sleeping 0 s
-17:40:01 rate limited, sleeping 58 s
-17:40:59 rate limited, sleeping 0 s
-17:41:04 rate limited, sleeping 59 s
-17:42:03 rate limited, sleeping 0 s
-17:42:10 rate limited, sleeping 58 s
-17:43:08 rate limited, sleeping 0 s
-17:43:13 rate limited, sleeping 59 s
-17:44:13 rate limited, sleeping 0 s
-17:44:18 rate limited, sleeping 59 s
-17:45:17 rate limited, sleeping 0 s
-17:45:24 rate limited, sleeping 57 s
-17:46:21 rate limited, sleeping 0 s
-17:46:28 rate limited, sleeping 58 s
-17:47:30 watchdog coinalyze ohlcv CVXUSDT_PERP.A 1min u=5.40 +2379
-17:47:30 rate limited, sleeping 55 s
-17:48:25 rate limited, sleeping 0 s
-17:48:32 rate limited, sleeping 58 s
-17:49:31 rate limited, sleeping 0 s
-17:49:36 rate limited, sleeping 55 s
-17:50:34 rate limited, sleeping 56 s
-17:51:30 rate limited, sleeping 0 s
-17:51:40 rate limited, sleeping 55 s
-17:52:35 rate limited, sleeping 0 s
-17:52:42 watchdog coinalyze ohlcv CXMTUSDT_PERP.A 1min u=5.40 +2475
-17:52:44 rate limited, sleeping 56 s
-17:53:40 rate limited, sleeping 0 s
-17:53:49 rate limited, sleeping 55 s
-17:54:44 rate limited, sleeping 0 s
-17:54:53 rate limited, sleeping 51 s
-17:55:44 rate limited, sleeping 0 s
-17:55:51 watchdog coinalyze ohlcv CYBERUSDT_PERP.A 1min u=5.40 +2498
+22:27:02 watchdog: 49914 دیتاست پایش شد، 23825 فوری (≥0.35)، 16350 خطرناک (≥0.80)
+22:27:02 rate limited, sleeping 19 s
+22:27:21 rate limited, sleeping 0 s
+22:27:30 rate limited, sleeping 56 s
+22:28:26 rate limited, sleeping 0 s
+22:28:33 rate limited, sleeping 57 s
+22:29:30 rate limited, sleeping 0 s
+22:29:37 rate limited, sleeping 57 s
+22:30:34 rate limited, sleeping 0 s
+22:30:43 watchdog coinalyze funding-rate GUAUSDT_PERP.A 1min u=5.60 +0
+22:30:43 rate limited, sleeping 56 s
+22:31:39 rate limited, sleeping 0 s
+22:31:48 rate limited, sleeping 56 s
+22:32:44 rate limited, sleeping 0 s
+22:32:49 rate limited, sleeping 55 s
+22:33:52 watchdog coinalyze ohlcv DDOGUSDT_PERP.A 1min u=5.60 +2165
+22:33:52 rate limited, sleeping 52 s
+22:34:54 rate limited, sleeping 50 s
+22:35:44 rate limited, sleeping 0 s
+22:35:51 watchdog coinalyze ohlcv DEEPUSDT_PERP.A 1min u=5.60 +2756
+22:35:55 rate limited, sleeping 54 s
+22:36:49 rate limited, sleeping 0 s
+22:36:56 rate limited, sleeping 57 s
+22:37:53 rate limited, sleeping 0 s
+22:38:02 rate limited, sleeping 55 s
+22:38:57 rate limited, sleeping 0 s
+22:39:04 watchdog coinalyze ohlcv DELLUSDT_PERP.A 1min u=5.60 +2800
+22:39:06 rate limited, sleeping 56 s
+22:40:02 rate limited, sleeping 0 s
+22:40:11 rate limited, sleeping 56 s
+22:41:07 rate limited, sleeping 0 s
+22:41:16 rate limited, sleeping 55 s
+22:42:11 rate limited, sleeping 0 s
+22:42:18 watchdog coinalyze ohlcv DEXEUSDT_PERP.A 1min u=5.60 +2724
+22:42:20 rate limited, sleeping 55 s
+22:43:16 rate limited, sleeping 0 s
+22:43:24 rate limited, sleeping 56 s
+22:44:20 rate limited, sleeping 0 s
+22:44:26 rate limited, sleeping 55 s
+22:45:21 rate limited, sleeping 0 s
+22:45:28 rate limited, sleeping 57 s
+22:46:25 rate limited, sleeping 0 s
+22:46:32 rate limited, sleeping 57 s
+22:47:29 rate limited, sleeping 0 s
+22:47:36 watchdog coinalyze ohlcv DIAUSDT_PERP.A 1min u=5.60 +2742
+22:47:38 rate limited, sleeping 56 s
+22:48:42 rate limited, sleeping 52 s
+22:49:34 rate limited, sleeping 0 s
+22:49:41 watchdog coinalyze ohlcv DJTUSDT_PERP.A 1min u=5.60 +2548
+22:49:43 rate limited, sleeping 55 s
+22:50:38 rate limited, sleeping 0 s
+22:50:47 rate limited, sleeping 56 s
+22:51:43 rate limited, sleeping 0 s
+22:51:50 rate limited, sleeping 57 s
+22:52:48 rate limited, sleeping 0 s
+22:52:53 rate limited, sleeping 55 s
+22:53:48 rate limited, sleeping 0 s
+22:53:55 rate limited, sleeping 57 s
+22:54:52 rate limited, sleeping 0 s
+22:54:59 watchdog coinalyze ohlcv DODOXUSDT_PERP.A 1min u=5.60 +2811
+22:54:59 rate limited, sleeping 57 s
+22:55:57 rate limited, sleeping 0 s
+22:56:04 rate limited, sleeping 58 s
+22:57:02 rate limited, sleeping 0 s
+22:57:09 rate limited, sleeping 58 s
+22:58:07 rate limited, sleeping 0 s
+22:58:14 rate limited, sleeping 58 s
+22:59:16 rate limited, sleeping 56 s
+23:00:14 watchdog coinalyze ohlcv DOGEUSDC_PERP.A 1min u=5.60 +2812
+23:00:19 rate limited, sleeping 52 s
+23:01:11 rate limited, sleeping 0 s
+23:01:21 rate limited, sleeping 55 s
+23:02:16 rate limited, sleeping 0 s
+23:02:23 watchdog coinalyze ohlcv DOGEUSD_PERP.A 1min u=5.60 +2804
+23:02:25 rate limited, sleeping 56 s
+23:03:28 rate limited, sleeping 52 s
+23:04:21 rate limited, sleeping 0 s
+23:04:28 watchdog coinalyze ohlcv DOGSUSDT_PERP.A 1min u=5.60 +2799
+23:04:30 rate limited, sleeping 56 s
+23:05:29 rate limited, sleeping 56 s
+23:06:25 rate limited, sleeping 0 s
+23:06:31 rate limited, sleeping 55 s
+23:07:26 rate limited, sleeping 0 s
+23:07:33 rate limited, sleeping 57 s
+23:08:30 rate limited, sleeping 0 s
+23:08:39 watchdog coinalyze ohlcv DOLOUSDT_PERP.A 1min u=5.60 +2803
