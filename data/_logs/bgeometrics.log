@@ -1,8 +1,8 @@
-12:40:14 bgeometrics nvts +1
-12:48:00 bgeometrics hashprice +1
-12:55:46 bgeometrics hashribbons +1
-13:03:32 FAIL bgeometrics difficulty-BTC 404 {"timestamp":"2026-12-23T13:03:32.024+00:00","status":404,"error":"Not Found","path":"/v1/difficulty-BTC"}
-13:11:18 bgeometrics btc-issued +1
-13:19:03 bgeometrics iss-cont-pct-ann +1
-13:26:49 bgeometrics utxo-count +1
-13:26:49 bgeometrics finished, requests: 7
+22:10:00 bgeometrics utxos-in-profit-count +0
+22:17:46 bgeometrics utxos-in-profit-pct +0
+22:25:31 bgeometrics utxos-in-loss-count +0
+22:33:17 bgeometrics utxos-in-loss-pct +0
+22:41:03 bgeometrics balance-addr-1-BTC +0
+22:48:49 bgeometrics balance-addr-10-1-BTC +0
+22:56:35 bgeometrics balance-addr-100-10-BTC +0
+22:56:35 bgeometrics finished, requests: 7
