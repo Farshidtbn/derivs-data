@@ -1,8 +1,8 @@
 {
- "bg_cursor": 51,
+ "bg_cursor": 44,
  "cz_cursor:fast": 0,
  "cz_cursor:fast:1min": 360,
- "cz_cursor:fast:5min": 2260,
+ "cz_cursor:fast:5min": 2540,
  "cz_cursor:mid": 160,
  "cz_cursor:mid:15min": 1860,
  "cz_cursor:slow:12hour": 80,
