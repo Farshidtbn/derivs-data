@@ -1,8 +1,13 @@
-12:47:42 bgeometrics coins-addr-10K-1K-BTC +12
-12:55:28 bgeometrics coins-addr-10K-BTC +10
-13:03:14 bgeometrics bitcoin-dominance +10
-13:11:00 bgeometrics stablecoin-supply +10
-13:18:46 bgeometrics etf-btc-total +6
-13:26:32 bgeometrics etf-flow-btc +0
-13:34:18 bgeometrics technical-indicators +10
-13:34:18 bgeometrics finished, requests: 7
+22:19:06 FAIL bgeometrics delta-cap 500 {"status":500,"code":"INTERNAL_ERROR","message":"An unexpected error occurred. Please try again later."}
+22:26:51 rate limited, sleeping 60 s
+22:27:52 rate limited, sleeping 60 s
+22:28:52 rate limited, sleeping 60 s
+22:29:53 rate limited, sleeping 60 s
+22:30:53 rate limited, sleeping 60 s
+22:31:54 rate limited, sleeping 60 s
+22:32:54 rate limited, sleeping 60 s
+22:33:55 rate limited, sleeping 60 s
+22:34:55 rate limited, sleeping 60 s
+22:35:56 rate limited, sleeping 60 s
+22:36:56 BGeometrics: سقف ساعتی/روزانه پر شد؛ بقیه در اجرای بعدی
+22:36:56 bgeometrics finished, requests: 1
