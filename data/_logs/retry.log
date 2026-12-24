@@ -1,395 +1,55 @@
-10:10:23 retry: 18 حفرهٔ باز، منبع‌ها: bgeometrics, bigquery, blockchain_info, blockchair, bybit, defillama
-10:10:24 bgeometrics coins-addr-10K-1K-BTC +0
-10:18:09 bgeometrics coins-addr-10K-BTC +10
-10:25:55 bgeometrics bitcoin-dominance +10
-10:33:41 bgeometrics stablecoin-supply +10
-10:41:27 bgeometrics etf-btc-total +6
-10:49:13 bgeometrics etf-flow-btc +0
-10:56:59 bgeometrics technical-indicators +10
-10:56:59 bgeometrics finished, requests: 7
-10:57:00 bq usage unavailable: Forbidden("Access Denied: Table genial-theory-517213-a6:region-us.INFORMATION_SCHEMA.JOBS_BY_PROJECT: User does not have the required permissions ('bigquery.job
-10:57:54 bigquery discover: 29 دیتاست، 14 کوئری خودکار
-10:57:55 bigquery bitcoin_tx +7
-10:57:56 bigquery bitcoin_tx +0
-10:57:57 bigquery bitcoin_cash_tx +0
-10:57:58 bigquery bitcoin_cash_tx +0
-10:57:58 bigquery dash_tx +0
-10:57:59 bigquery dash_tx +0
-10:58:00 bigquery dogecoin_tx +0
-10:58:00 bigquery dogecoin_tx +0
-10:58:01 bigquery litecoin_tx +0
-10:58:02 bigquery litecoin_tx +0
-10:58:02 bigquery zcash_tx +0
-10:58:03 bigquery zcash_tx +0
-10:58:04 bigquery ethereum_tx +8
-10:58:05 bigquery ethereum_tx +0
-10:58:06 bigquery ethereum_classic_tx +0
-10:58:07 bigquery ethereum_classic_tx +0
-10:58:07 bigquery eth_usdt_transfers +8
-10:58:08 bigquery eth_usdc_transfers +8
-10:58:09 FAIL bigquery eth_dai_transfers BadRequest('Integer Overflow; reason: invalidQuery, location: query, message: Integer Overflow')
-10:58:10 bigquery crypto_solana_mainnet_us__Accounts +0
-10:58:11 bigquery crypto_solana_mainnet_us__Accounts +8
-10:58:37 bigquery crypto_solana_mainnet_us__Block Rewards +0
-10:58:39 bigquery crypto_solana_mainnet_us__Block Rewards +8
-10:58:40 bigquery crypto_solana_mainnet_us__Blocks +0
-10:58:41 bigquery crypto_solana_mainnet_us__Blocks +8
-10:58:43 FAIL bigquery crypto_solana_mainnet_us__Instructions InternalServerError('Query exceeded limit for bytes billed: 30000000000. 2239345197056 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 3000000000
-10:58:44 FAIL bigquery crypto_solana_mainnet_us__Instructions InternalServerError('Query exceeded limit for bytes billed: 30000000000. 141253672960 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000
-10:58:45 FAIL bigquery crypto_solana_mainnet_us__Token Transfers InternalServerError('Query exceeded limit for bytes billed: 30000000000. 275050921984 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000
-10:58:46 bigquery crypto_solana_mainnet_us__Token Transfers +8
-10:58:47 bigquery crypto_solana_mainnet_us__Tokens +0
-10:58:48 bigquery crypto_solana_mainnet_us__Tokens +8
-10:58:52 FAIL bigquery crypto_solana_mainnet_us__Transactions BadRequest('GET https://bigquery.googleapis.com/bigquery/v2/projects/genial-theory-517213-a6/queries/2299c2e9-4739-432f-9a11-99ac958ab7f0?maxResults=0&location=us-central1&prettyPrint=false: Query exc
-10:58:53 FAIL bigquery crypto_solana_mainnet_us__Transactions InternalServerError('Query exceeded limit for bytes billed: 30000000000. 34407972864 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000.
-10:58:58 bigquery +8
-10:58:59 rate limited, sleeping 36 s
-11:01:56 proxy pool: 22/1500 usable
-11:02:03 bybit oi PYPLUSDT 5min +102
-11:02:19 bybit oi PYPLUSDT 15min +34
-11:02:59 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:03:42 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:03:43 bybit oi PYPLUSDT 30min +17
-11:04:25 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:05:07 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:05:09 bybit oi PYPLUSDT 1h +9
-11:05:52 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:05:56 bybit oi PYPLUSDT 4h +2
-11:05:59 network error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-11:06:03 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:06:43 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:06:54 bybit ls PYPLUSDT 5min +102
-11:07:00 bybit ls PYPLUSDT 15min +34
-11:07:04 bybit ls PYPLUSDT 30min +17
-11:07:05 bybit ls PYPLUSDT 1h +9
-11:08:02 bybit ls PYPLUSDT 4h +2
-11:08:04 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/fundi
-11:08:45 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/fundi
-11:08:47 bybit funding PYPLUSDT +1
-11:08:51 bybit oi PYTHUSDT 5min +102
-11:08:53 bybit oi PYTHUSDT 15min +34
-11:09:10 bybit oi PYTHUSDT 30min +17
-11:09:12 bybit oi PYTHUSDT 1h +9
-11:09:16 bybit oi PYTHUSDT 4h +2
-11:09:58 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:10:17 network error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-11:10:57 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:11:03 bybit ls PYTHUSDT 5min +102
-11:11:06 bybit ls PYTHUSDT 15min +33
-11:11:07 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:11:11 bybit ls PYTHUSDT 30min +17
-11:11:13 bybit ls PYTHUSDT 1h +9
-11:11:26 bybit ls PYTHUSDT 4h +2
-11:11:37 bybit funding PYTHUSDT +2
-11:12:17 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:12:20 bybit oi QCOMUSDT 5min +101
-11:12:25 bybit oi QCOMUSDT 15min +33
-11:12:27 bybit oi QCOMUSDT 30min +17
-11:12:31 bybit oi QCOMUSDT 1h +9
-11:12:45 bybit oi QCOMUSDT 4h +2
-11:12:54 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:12:57 bybit ls QCOMUSDT 5min +100
-11:12:58 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:12:59 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:13:02 bybit ls QCOMUSDT 15min +33
-11:13:18 bybit ls QCOMUSDT 30min +17
-11:13:21 bybit ls QCOMUSDT 1h +9
-11:13:22 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:15:43 proxy pool: 24/1500 usable
-11:15:43 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:15:47 bybit ls QCOMUSDT 4h +2
-11:16:06 bybit funding QCOMUSDT +1
-11:16:47 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:16:57 bybit oi QNTUSDT 5min +101
-11:17:03 bybit oi QNTUSDT 15min +34
-11:17:04 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:17:44 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:17:51 bybit oi QNTUSDT 30min +17
-11:18:31 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:19:17 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Read timed out. (read timeout=40)
-11:19:26 bybit oi QNTUSDT 1h +9
-11:19:29 bybit oi QNTUSDT 4h +2
-11:20:09 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:20:17 network error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-11:20:28 bybit ls QNTUSDT 5min +101
-11:21:08 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:21:48 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:21:50 bybit ls QNTUSDT 15min +34
-11:21:54 bybit ls QNTUSDT 30min +17
-11:22:34 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:22:37 bybit ls QNTUSDT 1h +9
-11:22:37 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:22:42 bybit ls QNTUSDT 4h +2
-11:22:52 bybit funding QNTUSDT +1
-11:23:32 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:24:12 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:24:52 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:24:54 bybit oi QNTXUSDT 5min +101
-11:24:54 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:25:36 bybit oi QNTXUSDT 15min +34
-11:25:51 bybit oi QNTXUSDT 30min +17
-11:26:06 bybit oi QNTXUSDT 1h +9
-11:26:09 bybit oi QNTXUSDT 4h +2
-11:26:09 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:26:49 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:27:13 bybit ls QNTXUSDT 5min +101
-11:27:14 bybit ls QNTXUSDT 15min +33
-11:27:18 bybit ls QNTXUSDT 30min +16
-11:27:47 bybit ls QNTXUSDT 1h +8
-11:28:27 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:28:29 bybit ls QNTXUSDT 4h +2
-11:28:37 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/fundi
-11:29:17 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/fundi
-11:29:21 bybit funding QNTXUSDT +1
-11:29:24 bybit oi QQQUSDT 5min +100
-11:29:28 bybit oi QQQUSDT 15min +33
-11:29:35 bybit oi QQQUSDT 30min +16
-11:29:36 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:30:16 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:30:28 bybit oi QQQUSDT 1h +8
-11:30:30 bybit oi QQQUSDT 4h +2
-11:30:44 bybit ls QQQUSDT 5min +101
-11:30:54 bybit ls QQQUSDT 15min +34
-11:31:34 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:31:38 bybit ls QQQUSDT 30min +17
-11:31:42 bybit ls QQQUSDT 1h +8
-11:31:56 bybit ls QQQUSDT 4h +2
-11:32:53 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Read timed out. (read timeout=40)
-11:33:21 bybit funding QQQUSDT +1
-11:33:23 bybit oi QTUMUSDT 5min +100
-11:33:24 bybit oi QTUMUSDT 15min +34
-11:33:28 bybit oi QTUMUSDT 30min +17
-11:33:34 bybit oi QTUMUSDT 1h +8
-11:33:46 bybit oi QTUMUSDT 4h +2
-11:34:29 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:35:10 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:35:10 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:35:11 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:35:12 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:35:19 bybit ls QTUMUSDT 5min +100
-11:35:22 bybit ls QTUMUSDT 15min +33
-11:35:23 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:35:23 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:35:24 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:35:28 bybit ls QTUMUSDT 30min +17
-11:35:28 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:35:30 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:35:30 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:35:31 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:35:32 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:35:34 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:35:35 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:35:36 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:35:37 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:35:37 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:36:18 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:36:58 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:37:38 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:37:41 bybit ls QTUMUSDT 1h +8
-11:38:02 bybit ls QTUMUSDT 4h +2
-11:38:02 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:38:03 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:38:07 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/fundi
-11:38:14 bybit funding QTUMUSDT +1
-11:38:15 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:38:17 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:38:30 bybit oi QUSDT 5min +99
-11:38:32 bybit oi QUSDT 15min +32
-11:38:35 bybit oi QUSDT 30min +16
-11:38:43 bybit oi QUSDT 1h +7
-11:38:52 bybit oi QUSDT 4h +1
-11:38:56 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:38:57 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:39:00 bybit ls QUSDT 5min +87
-11:39:04 bybit ls QUSDT 15min +29
-11:39:05 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:39:07 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:39:22 bybit ls QUSDT 30min +15
-11:39:30 bybit ls QUSDT 1h +7
-11:39:32 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:39:33 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:40:11 bybit ls QUSDT 4h +1
-11:40:51 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:41:32 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:41:37 network error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-11:41:48 bybit funding QUSDT +1
-11:41:49 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:41:53 bybit oi RAMUSDT 5min +88
-11:41:53 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:42:34 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:44:55 proxy pool: 13/1500 usable
-11:44:58 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:45:38 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:46:19 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:46:33 bybit oi RAMUSDT 15min +29
-11:46:41 bybit oi RAMUSDT 30min +14
-11:46:57 bybit oi RAMUSDT 1h +7
-11:47:04 bybit oi RAMUSDT 4h +1
-11:47:21 bybit ls RAMUSDT 5min +81
-11:48:01 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:48:41 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:48:46 bybit ls RAMUSDT 15min +27
-11:48:54 bybit ls RAMUSDT 30min +13
-11:49:34 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:50:14 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:50:29 bybit ls RAMUSDT 1h +6
-11:50:31 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:51:11 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:51:51 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-11:51:55 bybit ls RAMUSDT 4h +1
-11:52:00 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/fundi
-11:52:01 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/fundi
-11:52:05 bybit funding RAMUSDT +1
-11:53:03 network error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-11:53:04 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:53:41 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:54:22 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:54:35 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:55:32 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:56:12 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:58:12 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:58:53 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-11:59:36 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:00:16 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:00:56 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:01:59 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:02:01 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:02:44 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:02:53 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:02:54 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:03:34 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:04:31 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:05:41 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:05:55 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:06:27 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:07:07 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:08:27 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:08:57 bybit oi RAREUSDT 5min +8000
-12:09:37 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:09:58 network error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-12:10:40 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:11:43 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:12:31 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:14:10 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:16:53 proxy pool: 9/1500 usable
-12:18:06 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:19:49 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:21:11 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:21:22 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:21:26 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:21:31 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:21:44 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:21:45 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:21:46 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:22:01 bybit oi RAREUSDT 15min +8000
-12:23:10 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:23:11 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:23:20 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:23:21 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:24:01 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:24:41 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:25:34 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:25:49 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:25:59 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:26:02 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:26:17 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:26:57 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:27:05 network error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-12:27:20 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:28:31 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:29:23 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:29:41 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:29:45 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:29:47 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:29:51 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:29:54 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:30:09 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:30:53 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:31:33 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:31:34 network error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-12:32:17 network error: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-12:32:24 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:32:34 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:32:59 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:33:17 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:34:01 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:34:05 bybit oi RAREUSDT 30min +8000
-12:34:45 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:35:20 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:36:35 network error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-12:38:57 proxy pool: 17/1500 usable
-12:40:15 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:40:28 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:40:55 network error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-12:40:56 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:41:11 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:41:27 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:42:07 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:42:49 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:42:54 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:43:47 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:43:55 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:44:03 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:44:05 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:44:06 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:44:15 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:44:15 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:45:00 network error: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-12:45:06 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:45:07 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:45:21 bybit oi RAREUSDT 1h +8000
-12:45:25 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:45:39 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:46:20 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:47:03 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:47:49 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:48:00 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:48:13 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:48:14 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:48:54 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:49:35 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:49:36 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:50:16 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:51:28 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:51:42 network error: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-12:51:53 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:51:54 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:51:57 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:51:58 network error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-12:51:59 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:52:55 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:53:49 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:53:57 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:54:32 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:55:12 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:55:30 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:55:57 bybit oi RAREUSDT 4h +6739
-12:56:04 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:56:45 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:56:48 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:56:52 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:57:15 network error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-12:57:59 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:58:43 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/open-
-12:59:12 bybit oi RAREUSDT 1d +1123
-12:59:21 bybit ls RAREUSDT 5min +500
-13:00:01 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-13:00:08 network error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-13:00:19 bybit ls RAREUSDT 15min +500
-13:00:20 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/accou
-13:00:28 bybit ls RAREUSDT 30min +500
-13:00:31 bybit ls RAREUSDT 1h +500
-13:00:37 bybit ls RAREUSDT 4h +500
-13:00:45 bybit ls RAREUSDT 1d +500
-13:01:14 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/fundi
-13:02:51 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/fundi
-13:03:32 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/fundi
-13:04:12 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/fundi
-13:05:25 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Read timed out. (read timeout=40)
-13:06:05 network error: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/market/fundi
-13:06:08 network error: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-13:06:40 bybit funding RAREUSDT +3000
-13:06:40 bybit: زمان تمام شد؛ اجرای بعدی از جای دیگری ادامه می‌دهد
-15:06:41 defillama: زمان تمام شد؛ اجرای بعدی از جای دیگری ادامه می‌دهد
-15:06:48 defillama diag: {'chains': 426, 'chains_tvl': 0, 'stablecoin_chain': 0, 'stablecoin_asset': 11, 'protocols_listed': 9342, 'protocol_tvl': 5092, 'overview_dexs': 0, 'overview_fees': 0, 'overview_options': 0, 'overview_open-interest': 0, 'yield_pools': 3000, 'errors': ['tvl_XO: HTTP 404'], 'utc': '2026-12-24 15:06'}
-15:07:35 spot state loaded: 196 keys
+18:41:18 retry: 18 حفرهٔ باز، منبع‌ها: bgeometrics, bigquery, blockchain_info, blockchair, bybit, defillama
+18:41:19 bgeometrics btc-price +0
+18:49:05 bgeometrics delta-price-usd +9
+18:56:51 bgeometrics delta-price-pct +9
+19:04:37 bgeometrics true-market-mean +9
+19:12:23 bgeometrics cap-real-usd +9
+19:20:09 bgeometrics realized-price-delta +9
+19:29:11 rate limited, sleeping 60 s
+19:30:12 rate limited, sleeping 60 s
+19:31:13 rate limited, sleeping 60 s
+19:32:13 rate limited, sleeping 60 s
+19:33:14 rate limited, sleeping 60 s
+19:34:14 rate limited, sleeping 60 s
+19:35:14 BGeometrics: سقف ساعتی/روزانه پر شد؛ بقیه در اجرای بعدی
+19:35:14 bgeometrics finished, requests: 6
+19:35:15 bq usage unavailable: Forbidden("Access Denied: Table genial-theory-517213-a6:region-us.INFORMATION_SCHEMA.JOBS_BY_PROJECT: User does not have the required permissions ('bigquery.job
+19:36:26 bigquery discover: 29 دیتاست، 14 کوئری خودکار
+19:36:28 bigquery bitcoin_tx +9
+19:36:29 bigquery bitcoin_tx +0
+19:36:29 bigquery bitcoin_cash_tx +0
+19:36:30 bigquery bitcoin_cash_tx +0
+19:36:31 bigquery dash_tx +0
+19:36:32 bigquery dash_tx +0
+19:36:32 bigquery dogecoin_tx +0
+19:36:33 bigquery dogecoin_tx +0
+19:36:34 bigquery litecoin_tx +0
+19:36:34 bigquery litecoin_tx +0
+19:36:35 bigquery zcash_tx +0
+19:36:36 bigquery zcash_tx +0
+19:36:37 bigquery ethereum_tx +9
+19:36:38 bigquery ethereum_tx +0
+19:36:39 bigquery ethereum_classic_tx +0
+19:36:40 bigquery ethereum_classic_tx +0
+19:36:41 bigquery eth_usdt_transfers +9
+19:36:43 bigquery eth_usdc_transfers +9
+19:36:43 FAIL bigquery eth_dai_transfers BadRequest('Integer Overflow; reason: invalidQuery, location: query, message: Integer Overflow')
+19:36:45 bigquery crypto_solana_mainnet_us__Accounts +0
+19:36:46 bigquery crypto_solana_mainnet_us__Accounts +9
+19:36:47 bigquery crypto_solana_mainnet_us__Block Rewards +0
+19:36:49 bigquery crypto_solana_mainnet_us__Block Rewards +9
+19:36:50 bigquery crypto_solana_mainnet_us__Blocks +0
+19:36:51 bigquery crypto_solana_mainnet_us__Blocks +9
+19:36:53 FAIL bigquery crypto_solana_mainnet_us__Instructions InternalServerError('Query exceeded limit for bytes billed: 30000000000. 2239345197056 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 3000000000
+19:36:54 FAIL bigquery crypto_solana_mainnet_us__Instructions InternalServerError('Query exceeded limit for bytes billed: 30000000000. 140891914240 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000
+19:36:54 FAIL bigquery crypto_solana_mainnet_us__Token Transfers InternalServerError('Query exceeded limit for bytes billed: 30000000000. 275050921984 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000
+19:36:56 bigquery crypto_solana_mainnet_us__Token Transfers +9
+19:36:57 bigquery crypto_solana_mainnet_us__Tokens +0
+19:36:58 bigquery crypto_solana_mainnet_us__Tokens +9
+19:37:01 FAIL bigquery crypto_solana_mainnet_us__Transactions BadRequest('GET https://bigquery.googleapis.com/bigquery/v2/projects/genial-theory-517213-a6/queries/e87a901c-ed6f-43d2-91f2-0f95c58bae80?maxResults=0&location=us-central1&prettyPrint=false: Query exc
+19:37:02 FAIL bigquery crypto_solana_mainnet_us__Transactions InternalServerError('Query exceeded limit for bytes billed: 30000000000. 34407972864 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000.
+19:37:06 bigquery +9
+19:37:06 future-markets failed 401 {"message":"Invalid/Missing API key"}
+21:37:07 defillama: زمان تمام شد؛ اجرای بعدی از جای دیگری ادامه می‌دهد
+21:37:12 defillama diag: {'chains': 426, 'chains_tvl': 0, 'stablecoin_chain': 0, 'stablecoin_asset': 0, 'protocols_listed': 9352, 'protocol_tvl': 3451, 'overview_dexs': 0, 'overview_fees': 0, 'overview_options': 0, 'overview_open-interest': 0, 'yield_pools': 3000, 'errors': ['tvl_XO: HTTP 404'], 'utc': '2026-12-24 21:37'}
+21:38:04 spot state loaded: 196 keys
