@@ -1,11 +1,11 @@
 {
- "utc": "2026-12-23 21:24",
+ "utc": "2026-12-24 02:29",
  "datasets": {
   "crypto_aptos_mainnet_us": {
    "blocks": {
     "rows": 1270147927,
     "gb": 254.91,
-    "modified": "2026-12-23T02:00:20.238000+00:00",
+    "modified": "2026-12-24T02:00:22.786000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": null,
@@ -23,7 +23,7 @@
    "changes": {
     "rows": 76031569050,
     "gb": 21491.15,
-    "modified": "2026-12-23T02:00:52.513000+00:00",
+    "modified": "2026-12-24T02:00:31.413000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": null,
@@ -44,7 +44,7 @@
    "events": {
     "rows": 25177584217,
     "gb": 10422.46,
-    "modified": "2026-12-23T02:00:52.007000+00:00",
+    "modified": "2026-12-24T02:00:24.805000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": null,
@@ -67,7 +67,7 @@
    "modules": {
     "rows": 140883,
     "gb": 0.78,
-    "modified": "2026-12-23T02:00:18.633000+00:00",
+    "modified": "2026-12-24T02:00:18.922000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": null,
@@ -89,7 +89,7 @@
    "resources": {
     "rows": 64353936943,
     "gb": 49823.5,
-    "modified": "2026-12-23T02:01:02.743000+00:00",
+    "modified": "2026-12-24T02:00:25.376000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": null,
@@ -113,7 +113,7 @@
    "signatures": {
     "rows": 7665697641,
     "gb": 3123.02,
-    "modified": "2026-12-23T02:00:36.704000+00:00",
+    "modified": "2026-12-24T02:00:22.491000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": null,
@@ -136,7 +136,7 @@
    "table_items": {
     "rows": 11699536093,
     "gb": 26601.66,
-    "modified": "2026-12-23T02:00:41.502000+00:00",
+    "modified": "2026-12-24T02:00:25.573000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": null,
@@ -159,7 +159,7 @@
    "transactions": {
     "rows": 8605746848,
     "gb": 9162.81,
-    "modified": "2026-12-23T02:00:47.418000+00:00",
+    "modified": "2026-12-24T02:00:19.503000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": null,
@@ -194,9 +194,9 @@
   },
   "crypto_aptos_testnet_us": {
    "blocks": {
-    "rows": 67459915,
-    "gb": 12.68,
-    "modified": "2026-12-23T21:05:19.657000+00:00",
+    "rows": 67646366,
+    "gb": 12.72,
+    "modified": "2026-12-24T02:05:14.496000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": null,
@@ -212,9 +212,9 @@
     ]
    },
    "changes": {
-    "rows": 10552186996,
-    "gb": 2992.53,
-    "modified": "2026-12-23T21:05:22.431000+00:00",
+    "rows": 10572660308,
+    "gb": 2998.33,
+    "modified": "2026-12-24T02:05:18.500000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": null,
@@ -233,9 +233,9 @@
     ]
    },
    "events": {
-    "rows": 2516695584,
-    "gb": 1249.99,
-    "modified": "2026-12-23T21:05:22.988000+00:00",
+    "rows": 2521777598,
+    "gb": 1252.5,
+    "modified": "2026-12-24T02:05:16.784000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": null,
@@ -256,9 +256,9 @@
     ]
    },
    "modules": {
-    "rows": 7194,
-    "gb": 0.06,
-    "modified": "2026-12-23T20:05:14.461000+00:00",
+    "rows": 7224,
+    "gb": 0.07,
+    "modified": "2026-12-24T02:05:11.357000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": null,
@@ -278,9 +278,9 @@
     ]
    },
    "resources": {
-    "rows": 8973536955,
-    "gb": 5810.49,
-    "modified": "2026-12-23T21:05:20.295000+00:00",
+    "rows": 8991008029,
+    "gb": 5821.36,
+    "modified": "2026-12-24T02:05:21.367000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": null,
@@ -302,9 +302,9 @@
     ]
    },
    "signatures": {
-    "rows": 1448550346,
-    "gb": 594.03,
-    "modified": "2026-12-23T21:05:13.519000+00:00",
+    "rows": 1450907807,
+    "gb": 594.99,
+    "modified": "2026-12-24T02:05:14.743000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": null,
@@ -325,9 +325,9 @@
     ]
    },
    "table_items": {
-    "rows": 1578640127,
-    "gb": 8616.77,
-    "modified": "2026-12-23T21:05:19.028000+00:00",
+    "rows": 1581641413,
+    "gb": 8631.96,
+    "modified": "2026-12-24T02:05:19.162000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": null,
@@ -348,9 +348,9 @@
     ]
    },
    "transactions": {
-    "rows": 997452345,
-    "gb": 1279.71,
-    "modified": "2026-12-23T21:05:21.920000+00:00",
+    "rows": 999411979,
+    "gb": 1282.07,
+    "modified": "2026-12-24T02:05:18.126000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": null,
@@ -1589,9 +1589,9 @@
   },
   "crypto_multiversx_mainnet_eu": {
    "accounts": {
-    "rows": 9313431,
+    "rows": 9313972,
     "gb": 1.86,
-    "modified": "2026-12-23T17:38:11.170000+00:00",
+    "modified": "2026-12-24T02:11:20.445000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -1616,9 +1616,9 @@
     ]
    },
    "accountsesdt": {
-    "rows": 12343573,
+    "rows": 12343667,
     "gb": 6.11,
-    "modified": "2026-12-23T17:38:11.316000+00:00",
+    "modified": "2026-12-24T02:11:20.456000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -1642,9 +1642,9 @@
     ]
    },
    "accountsesdthistory": {
-    "rows": 464751890,
+    "rows": 464757666,
     "gb": 104.83,
-    "modified": "2026-12-23T20:51:38.964000+00:00",
+    "modified": "2026-12-24T01:54:36.540000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -1663,9 +1663,9 @@
     ]
    },
    "accountshistory": {
-    "rows": 410098616,
+    "rows": 410120379,
     "gb": 74.19,
-    "modified": "2026-12-23T20:51:39.063000+00:00",
+    "modified": "2026-12-24T01:54:36.487000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -1681,9 +1681,9 @@
     ]
    },
    "blocks": {
-    "rows": 185031799,
-    "gb": 490.46,
-    "modified": "2026-12-23T20:51:39.139000+00:00",
+    "rows": 185152780,
+    "gb": 490.64,
+    "modified": "2026-12-24T01:54:36.637000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -1734,9 +1734,9 @@
     ]
    },
    "delegators": {
-    "rows": 121047,
+    "rows": 121057,
     "gb": 0.03,
-    "modified": "2026-12-23T17:38:11.404000+00:00",
+    "modified": "2026-12-24T02:11:20.660000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -1754,7 +1754,7 @@
    "epochinfo": {
     "rows": 2334,
     "gb": 0.0,
-    "modified": "2026-12-23T17:38:11.449000+00:00",
+    "modified": "2026-12-24T02:11:20.638000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -1765,9 +1765,9 @@
     ]
    },
    "events": {
-    "rows": 1120700764,
-    "gb": 608.48,
-    "modified": "2026-12-23T20:51:43.314000+00:00",
+    "rows": 1120718921,
+    "gb": 608.49,
+    "modified": "2026-12-24T01:54:40.605000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -1790,9 +1790,9 @@
     ]
    },
    "executionresults": {
-    "rows": 56520204,
-    "gb": 28.12,
-    "modified": "2026-12-23T20:51:42.362000+00:00",
+    "rows": 56641185,
+    "gb": 28.18,
+    "modified": "2026-12-24T01:54:40.031000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": "timestamp",
@@ -1820,9 +1820,9 @@
     ]
    },
    "miniblocks": {
-    "rows": 180094772,
+    "rows": 180113944,
     "gb": 47.98,
-    "modified": "2026-12-23T20:51:38.940000+00:00",
+    "modified": "2026-12-24T01:54:36.542000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -1841,9 +1841,9 @@
     ]
    },
    "operations": {
-    "rows": 644970820,
-    "gb": 493.45,
-    "modified": "2026-12-23T20:51:39.213000+00:00",
+    "rows": 644989115,
+    "gb": 493.47,
+    "modified": "2026-12-24T01:54:36.887000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -1907,9 +1907,9 @@
     ]
    },
    "receipts": {
-    "rows": 2250737,
+    "rows": 2250750,
     "gb": 0.52,
-    "modified": "2026-12-23T20:51:38.810000+00:00",
+    "modified": "2026-12-24T01:54:36.607000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -1924,9 +1924,9 @@
     ]
    },
    "rounds": {
-    "rows": 188599354,
-    "gb": 253.33,
-    "modified": "2026-12-23T20:51:42.128000+00:00",
+    "rows": 188720514,
+    "gb": 253.34,
+    "modified": "2026-12-24T01:54:40.152000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -1942,9 +1942,9 @@
     ]
    },
    "scdeploys": {
-    "rows": 12821,
+    "rows": 12822,
     "gb": 0.01,
-    "modified": "2026-12-23T17:38:11.523000+00:00",
+    "modified": "2026-12-24T02:11:20.890000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -1962,9 +1962,9 @@
     ]
    },
    "tokens": {
-    "rows": 3246138,
+    "rows": 3246118,
     "gb": 2.43,
-    "modified": "2026-12-23T17:38:11.804000+00:00",
+    "modified": "2026-12-24T02:11:20.920000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -1994,7 +1994,7 @@
    "validators": {
     "rows": 9336,
     "gb": 0.72,
-    "modified": "2026-12-23T17:38:11.717000+00:00",
+    "modified": "2026-12-24T02:11:21.024000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -2136,9 +2136,9 @@
   },
   "crypto_near_mainnet_us": {
    "account_changes": {
-    "rows": 36738713066,
-    "gb": 8921.64,
-    "modified": "2026-12-23T21:05:08.959000+00:00",
+    "rows": 36739396918,
+    "gb": 8921.81,
+    "modified": "2026-12-24T02:05:07.797000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": "block_date",
@@ -2182,9 +2182,9 @@
     ]
    },
    "blocks": {
-    "rows": 220174445,
-    "gb": 35.89,
-    "modified": "2026-12-23T21:05:14.884000+00:00",
+    "rows": 220205873,
+    "gb": 35.9,
+    "modified": "2026-12-24T02:05:14.314000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": "block_date",
@@ -2201,9 +2201,9 @@
     ]
    },
    "chunks": {
-    "rows": 1247227422,
-    "gb": 335.41,
-    "modified": "2026-12-23T21:05:24.322000+00:00",
+    "rows": 1247541590,
+    "gb": 335.49,
+    "modified": "2026-12-24T02:05:26.927000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": "block_date",
@@ -2222,9 +2222,9 @@
     ]
    },
    "circulating_supply": {
-    "rows": 1453,
+    "rows": 1454,
     "gb": 0.0,
-    "modified": "2026-12-23T00:04:32.882000+00:00",
+    "modified": "2026-12-24T00:04:39.991000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -2238,9 +2238,9 @@
     ]
    },
    "execution_outcomes": {
-    "rows": 22870393298,
-    "gb": 10714.54,
-    "modified": "2026-12-23T21:05:40.688000+00:00",
+    "rows": 22870973646,
+    "gb": 10714.9,
+    "modified": "2026-12-24T02:05:37.556000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": "block_date",
@@ -2287,9 +2287,9 @@
     ]
    },
    "ft_events": {
-    "rows": 13779711971,
-    "gb": 4729.11,
-    "modified": "2026-12-23T21:05:46.210000+00:00",
+    "rows": 13779837277,
+    "gb": 4729.16,
+    "modified": "2026-12-24T02:05:43.512000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": "block_date",
@@ -2339,9 +2339,9 @@
     ]
    },
    "ft_events_contracts_by_account_recent": {
-    "rows": 2443235,
+    "rows": 2458679,
     "gb": 0.11,
-    "modified": "2026-12-23T21:12:51.908000+00:00",
+    "modified": "2026-12-24T02:12:53.913000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": "block_date",
@@ -2352,9 +2352,9 @@
     ]
    },
    "nft_events": {
-    "rows": 60690576,
+    "rows": 60690581,
     "gb": 26.11,
-    "modified": "2026-12-23T20:05:58.669000+00:00",
+    "modified": "2026-12-24T01:05:50.196000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": "block_date",
@@ -2406,9 +2406,9 @@
     ]
    },
    "nft_events_contracts_by_account_recent": {
-    "rows": 3341,
+    "rows": 3346,
     "gb": 0.0,
-    "modified": "2026-12-23T20:11:09.284000+00:00",
+    "modified": "2026-12-24T01:11:42.421000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": "block_date",
@@ -2420,9 +2420,9 @@
     ]
    },
    "receipt_actions": {
-    "rows": 23490947019,
-    "gb": 14277.25,
-    "modified": "2026-12-23T21:06:09.271000+00:00",
+    "rows": 23491536527,
+    "gb": 14277.81,
+    "modified": "2026-12-24T02:06:00.691000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": "block_date",
@@ -2447,9 +2447,9 @@
     ]
    },
    "receipt_details": {
-    "rows": 24630204782,
-    "gb": 21886.48,
-    "modified": "2026-12-23T21:06:38.299000+00:00",
+    "rows": 24630861321,
+    "gb": 21887.35,
+    "modified": "2026-12-24T02:06:15.096000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": "block_date",
@@ -2471,9 +2471,9 @@
     ]
    },
    "receipt_origin_transaction": {
-    "rows": 24651032043,
-    "gb": 3132.56,
-    "modified": "2026-12-23T21:06:48.355000+00:00",
+    "rows": 24651688582,
+    "gb": 3132.65,
+    "modified": "2026-12-24T02:06:25.699000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": "block_date",
@@ -2488,9 +2488,9 @@
     ]
    },
    "transaction_actions": {
-    "rows": 6061113685,
-    "gb": 5326.04,
-    "modified": "2026-12-23T21:07:06.426000+00:00",
+    "rows": 6061228409,
+    "gb": 5326.23,
+    "modified": "2026-12-24T02:06:38.318000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": "block_date",
@@ -2511,9 +2511,9 @@
     ]
    },
    "transactions": {
-    "rows": 5513651029,
-    "gb": 2592.61,
-    "modified": "2026-12-23T21:07:12.393000+00:00",
+    "rows": 5513757784,
+    "gb": 2592.66,
+    "modified": "2026-12-24T02:06:49.204000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": "block_date",
@@ -2725,9 +2725,9 @@
   },
   "crypto_solana_mainnet_us": {
    "Accounts": {
-    "rows": 178904716,
-    "gb": 152.91,
-    "modified": "2026-12-23T21:25:28.405000+00:00",
+    "rows": 178934170,
+    "gb": 152.93,
+    "modified": "2026-12-24T02:30:10.674000+00:00",
     "age_days": -1,
     "has_block_timestamp": true,
     "partition_field": "block_timestamp",
@@ -2764,10 +2764,10 @@
     ]
    },
    "Block Rewards": {
-    "rows": 84240743058,
-    "gb": 12297.17,
-    "modified": "2026-12-23T21:24:56.751000+00:00",
-    "age_days": 0,
+    "rows": 84240827741,
+    "gb": 12297.19,
+    "modified": "2026-12-24T02:30:09.189000+00:00",
+    "age_days": -1,
     "has_block_timestamp": true,
     "partition_field": "block_timestamp",
     "columns": [
@@ -2782,9 +2782,9 @@
     ]
    },
    "Blocks": {
-    "rows": 463046736,
-    "gb": 82.73,
-    "modified": "2026-12-23T21:25:31.371000+00:00",
+    "rows": 463131182,
+    "gb": 82.75,
+    "modified": "2026-12-24T02:29:58.222000+00:00",
     "age_days": -1,
     "has_block_timestamp": true,
     "partition_field": "block_timestamp",
@@ -2800,10 +2800,10 @@
     ]
    },
    "Instructions": {
-    "rows": 1246637167458,
-    "gb": 1019629.19,
-    "modified": "2026-12-23T21:24:39.550000+00:00",
-    "age_days": 0,
+    "rows": 1246765068004,
+    "gb": 1019716.77,
+    "modified": "2026-12-24T02:30:10.164000+00:00",
+    "age_days": -1,
     "has_block_timestamp": true,
     "partition_field": "block_timestamp",
     "columns": [
@@ -2823,10 +2823,10 @@
     ]
    },
    "Token Transfers": {
-    "rows": 159480867071,
-    "gb": 47835.07,
-    "modified": "2026-12-23T21:25:03.655000+00:00",
-    "age_days": -1,
+    "rows": 159499251719,
+    "gb": 47839.91,
+    "modified": "2026-12-24T02:29:40.407000+00:00",
+    "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": "block_timestamp",
     "columns": [
@@ -2848,9 +2848,9 @@
     ]
    },
    "Tokens": {
-    "rows": 23039010,
+    "rows": 23039083,
     "gb": 10.98,
-    "modified": "2026-12-23T21:20:55.019000+00:00",
+    "modified": "2026-12-24T02:27:25.931000+00:00",
     "age_days": 0,
     "has_block_timestamp": true,
     "partition_field": "block_timestamp",
@@ -2873,9 +2873,9 @@
     ]
    },
    "Transactions": {
-    "rows": 597697274945,
-    "gb": 1043213.17,
-    "modified": "2026-12-23T21:25:17.474000+00:00",
+    "rows": 597731898095,
+    "gb": 1043369.3,
+    "modified": "2026-12-24T02:30:20.434000+00:00",
     "age_days": -1,
     "has_block_timestamp": true,
     "partition_field": "block_timestamp",
@@ -2901,7 +2901,7 @@
     "rows": 26,
     "gb": 0.0,
     "modified": "2025-04-25T21:36:20.225000+00:00",
-    "age_days": 606,
+    "age_days": 607,
     "has_block_timestamp": false,
     "partition_field": null,
     "columns": [
@@ -2913,10 +2913,10 @@
   },
   "crypto_sui_mainnet_us": {
    "CHECKPOINT": {
-    "rows": 359216719,
-    "gb": 123.17,
-    "modified": "2026-12-23T21:15:09.010000+00:00",
-    "age_days": 0,
+    "rows": 359294223,
+    "gb": 123.2,
+    "modified": "2026-12-24T02:30:08.094000+00:00",
+    "age_days": -1,
     "has_block_timestamp": false,
     "partition_field": null,
     "columns": [
@@ -2940,10 +2940,10 @@
     ]
    },
    "EVENT": {
-    "rows": 12298231423,
-    "gb": 8914.14,
-    "modified": "2026-12-23T21:15:18.375000+00:00",
-    "age_days": 0,
+    "rows": 12307124975,
+    "gb": 8920.55,
+    "modified": "2026-12-24T02:30:19.137000+00:00",
+    "age_days": -1,
     "has_block_timestamp": false,
     "partition_field": null,
     "columns": [
@@ -2962,10 +2962,10 @@
     ]
    },
    "MOVE_CALL": {
-    "rows": 17400951619,
-    "gb": 2891.78,
-    "modified": "2026-12-23T21:15:10.939000+00:00",
-    "age_days": 0,
+    "rows": 17407746655,
+    "gb": 2892.96,
+    "modified": "2026-12-24T02:30:11.524000+00:00",
+    "age_days": -1,
     "has_block_timestamp": false,
     "partition_field": null,
     "columns": [
@@ -2983,7 +2983,7 @@
     "rows": 11886053193,
     "gb": 1943.64,
     "modified": "2026-03-31T22:20:25.627000+00:00",
-    "age_days": 266,
+    "age_days": 267,
     "has_block_timestamp": false,
     "partition_field": null,
     "columns": [
@@ -2997,9 +2997,9 @@
     ]
    },
    "MOVE_PACKAGE": {
-    "rows": 315321,
+    "rows": 315324,
     "gb": 0.07,
-    "modified": "2026-12-23T21:00:17.642000+00:00",
+    "modified": "2026-12-24T01:45:08.113000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -3016,9 +3016,9 @@
     ]
    },
    "OBJECT": {
-    "rows": 38922291843,
-    "gb": 69569.21,
-    "modified": "2026-12-23T21:15:47.155000+00:00",
+    "rows": 38934035276,
+    "gb": 69590.63,
+    "modified": "2026-12-24T02:15:37.499000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -3047,9 +3047,9 @@
     ]
    },
    "TRANSACTION": {
-    "rows": 7189224232,
-    "gb": 47685.8,
-    "modified": "2026-12-23T21:15:49.872000+00:00",
+    "rows": 7191863589,
+    "gb": 47701.38,
+    "modified": "2026-12-24T02:15:42.214000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -3103,10 +3103,10 @@
     ]
    },
    "TRANSACTION_OBJECT": {
-    "rows": 79511736052,
-    "gb": 12509.42,
-    "modified": "2026-12-23T21:15:18.565000+00:00",
-    "age_days": 0,
+    "rows": 79543762416,
+    "gb": 12514.4,
+    "modified": "2026-12-24T02:30:18.872000+00:00",
+    "age_days": -1,
     "has_block_timestamp": false,
     "partition_field": null,
     "columns": [
@@ -3121,10 +3121,10 @@
     ]
    },
    "ausd_token_objects": {
-    "rows": 2658353526,
-    "gb": 562.78,
-    "modified": "2026-12-23T21:05:48.111000+00:00",
-    "age_days": 0,
+    "rows": 2658508731,
+    "gb": 562.81,
+    "modified": "2026-12-24T02:30:21+00:00",
+    "age_days": -1,
     "has_block_timestamp": false,
     "partition_field": null,
     "columns": [
@@ -3152,10 +3152,10 @@
     ]
    },
    "fdusd_token_objects": {
-    "rows": 2655826248,
-    "gb": 561.01,
-    "modified": "2026-12-23T21:05:48.093000+00:00",
-    "age_days": 0,
+    "rows": 2655981451,
+    "gb": 561.04,
+    "modified": "2026-12-24T02:30:20.849000+00:00",
+    "age_days": -1,
     "has_block_timestamp": false,
     "partition_field": null,
     "columns": [
@@ -3183,10 +3183,10 @@
     ]
    },
    "pool_objects": {
-    "rows": 2720317089,
-    "gb": 3262.35,
-    "modified": "2026-12-23T21:06:06.726000+00:00",
-    "age_days": 0,
+    "rows": 2720820525,
+    "gb": 3262.98,
+    "modified": "2026-12-24T02:30:21.164000+00:00",
+    "age_days": -1,
     "has_block_timestamp": false,
     "partition_field": null,
     "columns": [
@@ -3214,10 +3214,10 @@
     ]
    },
    "sui_token_objects": {
-    "rows": 9209257267,
-    "gb": 2799.41,
-    "modified": "2026-12-23T21:05:48.102000+00:00",
-    "age_days": 0,
+    "rows": 9209645067,
+    "gb": 2799.52,
+    "modified": "2026-12-24T02:30:22.032000+00:00",
+    "age_days": -1,
     "has_block_timestamp": false,
     "partition_field": null,
     "columns": [
@@ -3237,10 +3237,10 @@
     ]
    },
    "sui_token_objects_prev": {
-    "rows": 6554992409,
-    "gb": 3343.86,
-    "modified": "2026-12-23T21:16:34.648000+00:00",
-    "age_days": 0,
+    "rows": 6555225007,
+    "gb": 3343.98,
+    "modified": "2026-12-24T02:30:23.885000+00:00",
+    "age_days": -1,
     "has_block_timestamp": false,
     "partition_field": null,
     "columns": [
@@ -3268,10 +3268,10 @@
     ]
    },
    "suilend_main_pool_objects": {
-    "rows": 8851411,
-    "gb": 3042.16,
-    "modified": "2026-12-23T21:16:50.098000+00:00",
-    "age_days": 0,
+    "rows": 8851862,
+    "gb": 3042.39,
+    "modified": "2026-12-24T02:30:17.726000+00:00",
+    "age_days": -1,
     "has_block_timestamp": false,
     "partition_field": null,
     "columns": [
@@ -3299,9 +3299,9 @@
     ]
    },
    "transaction_values_view": {
-    "rows": 245122846,
+    "rows": 245140874,
     "gb": 17.15,
-    "modified": "2026-12-23T21:05:48.088000+00:00",
+    "modified": "2026-12-24T02:05:37.741000+00:00",
     "age_days": 0,
     "has_block_timestamp": false,
     "partition_field": null,
@@ -3312,10 +3312,10 @@
     ]
    },
    "treasury_cap_objects": {
-    "rows": 3248832,
+    "rows": 3249344,
     "gb": 2.13,
-    "modified": "2026-12-23T21:05:48.086000+00:00",
-    "age_days": 0,
+    "modified": "2026-12-24T02:30:21.548000+00:00",
+    "age_days": -1,
     "has_block_timestamp": false,
     "partition_field": null,
     "columns": [
@@ -3343,10 +3343,10 @@
     ]
    },
    "usdc_token_objects": {
-    "rows": 2853218949,
-    "gb": 699.69,
-    "modified": "2026-12-23T21:05:48.098000+00:00",
-    "age_days": 0,
+    "rows": 2853391503,
+    "gb": 699.74,
+    "modified": "2026-12-24T02:30:19.504000+00:00",
+    "age_days": -1,
     "has_block_timestamp": false,
     "partition_field": null,
     "columns": [
@@ -3374,10 +3374,10 @@
     ]
    },
    "usdt_token_objects": {
-    "rows": 2666812161,
-    "gb": 568.69,
-    "modified": "2026-12-23T21:05:48.098000+00:00",
-    "age_days": 0,
+    "rows": 2666967368,
+    "gb": 568.73,
+    "modified": "2026-12-24T02:30:18.964000+00:00",
+    "age_days": -1,
     "has_block_timestamp": false,
     "partition_field": null,
     "columns": [
@@ -3405,10 +3405,10 @@
     ]
    },
    "usdy_token_objects": {
-    "rows": 2655266734,
-    "gb": 560.6,
-    "modified": "2026-12-23T21:05:48.099000+00:00",
-    "age_days": 0,
+    "rows": 2655421970,
+    "gb": 560.64,
+    "modified": "2026-12-24T02:30:16.428000+00:00",
+    "age_days": -1,
     "has_block_timestamp": false,
     "partition_field": null,
     "columns": [
@@ -4372,7 +4372,7 @@
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-01T00:41:56.310000+00:00",
-    "age_days": 144,
+    "age_days": 145,
     "has_block_timestamp": true,
     "partition_field": null,
     "columns": [
@@ -4436,7 +4436,7 @@
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-01T02:10:55.059000+00:00",
-    "age_days": 144,
+    "age_days": 145,
     "has_block_timestamp": true,
     "partition_field": null,
     "columns": [
@@ -4890,7 +4890,7 @@
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-20T21:36:31.114000+00:00",
-    "age_days": 124,
+    "age_days": 125,
     "has_block_timestamp": true,
     "partition_field": null,
     "columns": [
@@ -4920,7 +4920,7 @@
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-20T21:35:59.717000+00:00",
-    "age_days": 124,
+    "age_days": 125,
     "has_block_timestamp": true,
     "partition_field": null,
     "columns": [
@@ -4942,7 +4942,7 @@
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-20T21:36:07.830000+00:00",
-    "age_days": 124,
+    "age_days": 125,
     "has_block_timestamp": true,
     "partition_field": null,
     "columns": [
@@ -4962,7 +4962,7 @@
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-20T21:36:15.839000+00:00",
-    "age_days": 124,
+    "age_days": 125,
     "has_block_timestamp": true,
     "partition_field": null,
     "columns": [
@@ -4984,7 +4984,7 @@
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-20T21:36:35.766000+00:00",
-    "age_days": 124,
+    "age_days": 125,
     "has_block_timestamp": true,
     "partition_field": null,
     "columns": [
@@ -5138,7 +5138,7 @@
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-21T22:13:41.266000+00:00",
-    "age_days": 123,
+    "age_days": 124,
     "has_block_timestamp": true,
     "partition_field": null,
     "columns": [
@@ -5168,7 +5168,7 @@
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-21T22:13:12.246000+00:00",
-    "age_days": 123,
+    "age_days": 124,
     "has_block_timestamp": true,
     "partition_field": null,
     "columns": [
@@ -5190,7 +5190,7 @@
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-21T22:13:17.989000+00:00",
-    "age_days": 123,
+    "age_days": 124,
     "has_block_timestamp": true,
     "partition_field": null,
     "columns": [
@@ -5210,7 +5210,7 @@
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-21T22:13:23.915000+00:00",
-    "age_days": 123,
+    "age_days": 124,
     "has_block_timestamp": true,
     "partition_field": null,
     "columns": [
@@ -5232,7 +5232,7 @@
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-21T22:13:44.932000+00:00",
-    "age_days": 123,
+    "age_days": 124,
     "has_block_timestamp": true,
     "partition_field": null,
     "columns": [
@@ -5260,7 +5260,7 @@
     "rows": 0,
     "gb": 0.0,
     "modified": "2026-08-21T22:13:48.496000+00:00",
-    "age_days": 123,
+    "age_days": 124,
     "has_block_timestamp": true,
     "partition_field": null,
     "columns": [
