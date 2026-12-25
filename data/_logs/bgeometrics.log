@@ -1,8 +1,8 @@
-12:35:42 bgeometrics btc-liquidations-1d +5
-12:43:28 bgeometrics fear-greed +5
-12:51:14 bgeometrics btc-ohlc +5
-12:59:00 bgeometrics mvrv +5
-13:06:46 bgeometrics mvrv-zscore +5
-13:14:31 bgeometrics sth-mvrv +5
-13:22:17 bgeometrics lth-mvrv +5
-13:22:17 bgeometrics finished, requests: 7
+22:11:36 bgeometrics sopr +4
+22:19:22 bgeometrics sth-sopr +4
+22:27:08 bgeometrics lth-sopr +4
+22:34:54 bgeometrics asopr +4
+22:42:40 bgeometrics nupl +4
+22:50:26 bgeometrics nupl-sth +4
+22:58:12 bgeometrics nupl-lth +4
+22:58:12 bgeometrics finished, requests: 7
