@@ -2769,3 +2769,14 @@
 {"bkLoss":"0","bkPx":"49572.5","ccy":"","posSide":"short","side":"buy","sz":"2.9","time":1798217923172,"ts":"1798217923172","t":1798217923172,"instId":"BTC-USDT-SWAP"}
 {"bkLoss":"0","bkPx":"49572.5","ccy":"","posSide":"short","side":"buy","sz":"0.71","time":1798217923173,"ts":"1798217923173","t":1798217923173,"instId":"BTC-USDT-SWAP"}
 {"bkLoss":"0","bkPx":"49572.5","ccy":"","posSide":"short","side":"buy","sz":"0.9","time":1798217923181,"ts":"1798217923181","t":1798217923181,"instId":"BTC-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"49372.3","ccy":"","posSide":"long","side":"sell","sz":"6.75","time":1798221099260,"ts":"1798221099260","t":1798221099260,"instId":"BTC-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"49271.8","ccy":"","posSide":"long","side":"sell","sz":"0.13","time":1798221310526,"ts":"1798221310526","t":1798221310526,"instId":"BTC-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"49271.8","ccy":"","posSide":"long","side":"sell","sz":"0.41","time":1798221310542,"ts":"1798221310542","t":1798221310542,"instId":"BTC-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"49271.8","ccy":"","posSide":"long","side":"sell","sz":"1.16","time":1798221310554,"ts":"1798221310554","t":1798221310554,"instId":"BTC-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"49267.8","ccy":"","posSide":"long","side":"sell","sz":"2.13","time":1798221310752,"ts":"1798221310752","t":1798221310752,"instId":"BTC-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"49259","ccy":"","posSide":"long","side":"sell","sz":"0.78","time":1798221316630,"ts":"1798221316630","t":1798221316630,"instId":"BTC-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"49259","ccy":"","posSide":"long","side":"sell","sz":"0.76","time":1798221316641,"ts":"1798221316641","t":1798221316641,"instId":"BTC-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"49259","ccy":"","posSide":"long","side":"sell","sz":"2.66","time":1798221316642,"ts":"1798221316642","t":1798221316642,"instId":"BTC-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"49259","ccy":"","posSide":"long","side":"sell","sz":"36.08","time":1798221316644,"ts":"1798221316644","t":1798221316644,"instId":"BTC-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"49259","ccy":"","posSide":"long","side":"sell","sz":"0.15","time":1798221316647,"ts":"1798221316647","t":1798221316647,"instId":"BTC-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"49509.1","ccy":"","posSide":"short","side":"buy","sz":"31.01","time":1798223122605,"ts":"1798223122605","t":1798223122605,"instId":"BTC-USDT-SWAP"}
