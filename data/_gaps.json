@@ -42,38 +42,38 @@
   "source": "blockchain_info"
  },
  "blockchair:bitcoin-sv": {
-  "attempts": 730,
+  "attempts": 735,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-24 23:20",
+  "last_seen": "2026-12-25 00:10",
   "source": "blockchair"
  },
  "blockchair:polkadot": {
-  "attempts": 729,
+  "attempts": 734,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-24 23:21",
+  "last_seen": "2026-12-25 00:11",
   "source": "blockchair"
  },
  "blockchair:solana": {
-  "attempts": 729,
+  "attempts": 734,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-24 23:21",
+  "last_seen": "2026-12-25 00:11",
   "source": "blockchair"
  },
  "blockchair:tezos": {
-  "attempts": 730,
+  "attempts": 735,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-24 23:20",
+  "last_seen": "2026-12-25 00:10",
   "source": "blockchair"
  },
  "blockchair:tron": {
-  "attempts": 729,
+  "attempts": 734,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-24 23:21",
+  "last_seen": "2026-12-25 00:11",
   "source": "blockchair"
  },
  "bybit:blocked": {
@@ -3227,10 +3227,10 @@
   "source": "coinalyze"
  },
  "coinalyze:funding-rate-history:GUAUSDT_PERP.A:1min": {
-  "attempts": 2,
+  "attempts": 3,
   "detail": "HTTP 401 {\"message\":\"Invalid/Missing API key\"}",
   "first_seen": "2026-12-24 19:15",
-  "last_seen": "2026-12-24 21:25",
+  "last_seen": "2026-12-25 00:15",
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:123.T:1min": {
@@ -6699,10 +6699,10 @@
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:GUAUSDT_PERP.A:1min": {
-  "attempts": 2,
+  "attempts": 3,
   "detail": "HTTP 401 {\"message\":\"Invalid/Missing API key\"}",
   "first_seen": "2026-12-24 19:15",
-  "last_seen": "2026-12-24 21:25",
+  "last_seen": "2026-12-25 00:15",
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:HHGRACE_USDT.Y:1min": {
