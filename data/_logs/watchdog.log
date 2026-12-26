@@ -1,600 +1,600 @@
-21:23:01 FAIL ohlcv-history ACNSTOCKUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:23:01 watchdog coinalyze ohlcv ACNSTOCKUSDT_PERP.4 1min u=6.42 +0
-21:23:03 FAIL ohlcv-history ADBEUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:23:03 watchdog coinalyze ohlcv ADBEUSDT_PERP.4 1min u=6.42 +0
-21:23:05 FAIL ohlcv-history AEONUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:23:05 watchdog coinalyze ohlcv AEONUSDT.S 1min u=6.42 +0
-21:23:06 FAIL ohlcv-history AIUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:23:06 watchdog coinalyze ohlcv AIUSDT.S 1min u=6.42 +0
-21:23:08 FAIL ohlcv-history AKEUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:23:08 watchdog coinalyze ohlcv AKEUSDT_PERP.4 1min u=6.42 +0
-21:23:10 FAIL ohlcv-history ALLO_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:23:10 watchdog coinalyze ohlcv ALLO_USDT.Y 1min u=6.42 +0
-21:23:12 FAIL ohlcv-history AMATUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:23:12 watchdog coinalyze ohlcv AMATUSDT_PERP.4 1min u=6.42 +0
-21:23:14 FAIL ohlcv-history AMZN.X 1min 401 {"message":"Invalid/Missing API key"}
-21:23:14 watchdog coinalyze ohlcv AMZN.X 1min u=6.42 +0
-21:23:16 FAIL ohlcv-history AMZNUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:23:16 watchdog coinalyze ohlcv AMZNUSDT_PERP.3 1min u=6.42 +0
-21:23:17 FAIL ohlcv-history AMZNXUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:23:17 watchdog coinalyze ohlcv AMZNXUSDT_PERP.4 1min u=6.42 +0
-21:23:19 FAIL ohlcv-history AMZN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:23:19 watchdog coinalyze ohlcv AMZN_USDT.Y 1min u=6.42 +0
-21:23:21 FAIL ohlcv-history AMZUUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:23:21 watchdog coinalyze ohlcv AMZUUSDT_PERP.4 1min u=6.42 +0
-21:23:23 FAIL ohlcv-history APE.H 1min 401 {"message":"Invalid/Missing API key"}
-21:23:23 watchdog coinalyze ohlcv APE.H 1min u=6.42 +0
-21:23:25 FAIL ohlcv-history APE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:23:25 watchdog coinalyze ohlcv APE_USDT.Y 1min u=6.42 +0
-21:23:26 FAIL ohlcv-history APPUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:23:26 watchdog coinalyze ohlcv APPUSDT_PERP.4 1min u=6.42 +0
-21:23:28 FAIL ohlcv-history APTUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:23:28 watchdog coinalyze ohlcv APTUSDT_PERP.4 1min u=6.42 +0
-21:23:30 FAIL ohlcv-history ARCUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:23:30 watchdog coinalyze ohlcv ARCUSDT.6 1min u=6.42 +0
-21:23:32 FAIL ohlcv-history ARIA_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:23:32 watchdog coinalyze ohlcv ARIA_USDT.Y 1min u=6.42 +0
-21:23:34 FAIL ohlcv-history ARMUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:23:34 watchdog coinalyze ohlcv ARMUSDT_PERP.4 1min u=6.42 +0
-21:23:36 FAIL ohlcv-history ASMLUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:23:36 watchdog coinalyze ohlcv ASMLUSDT_PERP.4 1min u=6.42 +0
-21:23:37 FAIL ohlcv-history ASTER.H 1min 401 {"message":"Invalid/Missing API key"}
-21:23:37 watchdog coinalyze ohlcv ASTER.H 1min u=6.42 +0
-21:23:39 FAIL ohlcv-history ASTSUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:23:39 watchdog coinalyze ohlcv ASTSUSDT_PERP.4 1min u=6.42 +0
-21:23:41 FAIL ohlcv-history ATH_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:23:41 watchdog coinalyze ohlcv ATH_USDT.Y 1min u=6.42 +0
-21:23:43 FAIL open-interest-history ADBEUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:23:43 watchdog coinalyze open-interest ADBEUSDT_PERP.4 1min u=6.42 +0
-21:23:45 FAIL open-interest-history AKEUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:23:45 watchdog coinalyze open-interest AKEUSDT_PERP.4 1min u=6.42 +0
-21:23:46 FAIL open-interest-history AMATUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:23:46 watchdog coinalyze open-interest AMATUSDT_PERP.4 1min u=6.42 +0
-21:23:48 FAIL open-interest-history AMZNUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:23:48 watchdog coinalyze open-interest AMZNUSDT_PERP.3 1min u=6.42 +0
-21:23:50 FAIL open-interest-history AMZNXUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:23:50 watchdog coinalyze open-interest AMZNXUSDT_PERP.4 1min u=6.42 +0
-21:23:52 FAIL open-interest-history AMZUUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:23:52 watchdog coinalyze open-interest AMZUUSDT_PERP.4 1min u=6.42 +0
-21:23:54 FAIL open-interest-history APE.H 1min 401 {"message":"Invalid/Missing API key"}
-21:23:54 watchdog coinalyze open-interest APE.H 1min u=6.42 +0
-21:23:55 FAIL open-interest-history APPUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:23:56 watchdog coinalyze open-interest APPUSDT_PERP.4 1min u=6.42 +0
-21:23:57 FAIL open-interest-history APTUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:23:57 watchdog coinalyze open-interest APTUSDT_PERP.4 1min u=6.42 +0
-21:23:59 FAIL open-interest-history ARCUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:23:59 watchdog coinalyze open-interest ARCUSDT.6 1min u=6.42 +0
-21:24:01 FAIL open-interest-history ARMUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:24:01 watchdog coinalyze open-interest ARMUSDT_PERP.4 1min u=6.42 +0
-21:24:03 FAIL open-interest-history ASMLUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:24:03 watchdog coinalyze open-interest ASMLUSDT_PERP.4 1min u=6.42 +0
-21:24:05 FAIL open-interest-history ASTER.H 1min 401 {"message":"Invalid/Missing API key"}
-21:24:05 watchdog coinalyze open-interest ASTER.H 1min u=6.42 +0
-21:24:06 FAIL open-interest-history ASTSUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:24:06 watchdog coinalyze open-interest ASTSUSDT_PERP.4 1min u=6.42 +0
-21:24:08 FAIL predicted-funding-rate-history AAPU_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:24:08 watchdog coinalyze predicted-funding-rate AAPU_USDT.Y 1min u=6.42 +0
-21:24:10 FAIL predicted-funding-rate-history ABBV_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:24:10 watchdog coinalyze predicted-funding-rate ABBV_USDT.Y 1min u=6.42 +0
-21:24:12 FAIL predicted-funding-rate-history AIA_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:24:12 watchdog coinalyze predicted-funding-rate AIA_USDT.Y 1min u=6.42 +0
-21:24:14 FAIL predicted-funding-rate-history ALICE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:24:14 watchdog coinalyze predicted-funding-rate ALICE_USDT.Y 1min u=6.42 +0
-21:24:15 FAIL predicted-funding-rate-history ALPINE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:24:15 watchdog coinalyze predicted-funding-rate ALPINE_USDT.Y 1min u=6.42 +0
-21:24:17 FAIL predicted-funding-rate-history AMZUUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:24:17 watchdog coinalyze predicted-funding-rate AMZUUSDT.6 1min u=6.42 +0
-21:24:19 FAIL predicted-funding-rate-history APD_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:24:19 watchdog coinalyze predicted-funding-rate APD_USDT.Y 1min u=6.42 +0
-21:24:21 FAIL predicted-funding-rate-history ARKM_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:24:21 watchdog coinalyze predicted-funding-rate ARKM_USDT.Y 1min u=6.42 +0
-21:24:23 FAIL predicted-funding-rate-history ASTSUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:24:23 watchdog coinalyze predicted-funding-rate ASTSUSDT.6 1min u=6.42 +0
-21:24:25 FAIL funding-rate-history 60.O 1min 401 {"message":"Invalid/Missing API key"}
-21:24:25 watchdog coinalyze funding-rate 60.O 1min u=6.42 +0
-21:24:26 FAIL funding-rate-history 60.T 1min 401 {"message":"Invalid/Missing API key"}
-21:24:26 watchdog coinalyze funding-rate 60.T 1min u=6.42 +0
-21:24:28 FAIL funding-rate-history 61.O 1min 401 {"message":"Invalid/Missing API key"}
-21:24:28 watchdog coinalyze funding-rate 61.O 1min u=6.42 +0
-21:24:30 FAIL funding-rate-history 61.T 1min 401 {"message":"Invalid/Missing API key"}
-21:24:30 watchdog coinalyze funding-rate 61.T 1min u=6.42 +0
-21:24:32 FAIL funding-rate-history 62.T 1min 401 {"message":"Invalid/Missing API key"}
-21:24:32 watchdog coinalyze funding-rate 62.T 1min u=6.42 +0
-21:24:34 FAIL funding-rate-history 63.T 1min 401 {"message":"Invalid/Missing API key"}
-21:24:34 watchdog coinalyze funding-rate 63.T 1min u=6.42 +0
-21:24:35 FAIL funding-rate-history 64.O 1min 401 {"message":"Invalid/Missing API key"}
-21:24:35 watchdog coinalyze funding-rate 64.O 1min u=6.42 +0
-21:24:37 FAIL funding-rate-history 64.T 1min 401 {"message":"Invalid/Missing API key"}
-21:24:37 watchdog coinalyze funding-rate 64.T 1min u=6.42 +0
-21:24:39 FAIL funding-rate-history 65.T 1min 401 {"message":"Invalid/Missing API key"}
-21:24:39 watchdog coinalyze funding-rate 65.T 1min u=6.42 +0
-21:24:41 FAIL funding-rate-history 66.T 1min 401 {"message":"Invalid/Missing API key"}
-21:24:41 watchdog coinalyze funding-rate 66.T 1min u=6.42 +0
-21:24:43 FAIL funding-rate-history 67.O 1min 401 {"message":"Invalid/Missing API key"}
-21:24:43 watchdog coinalyze funding-rate 67.O 1min u=6.42 +0
-21:24:45 FAIL funding-rate-history 67.T 1min 401 {"message":"Invalid/Missing API key"}
-21:24:45 watchdog coinalyze funding-rate 67.T 1min u=6.42 +0
-21:24:46 FAIL funding-rate-history 68.O 1min 401 {"message":"Invalid/Missing API key"}
-21:24:46 watchdog coinalyze funding-rate 68.O 1min u=6.42 +0
-21:24:48 FAIL funding-rate-history 68.T 1min 401 {"message":"Invalid/Missing API key"}
-21:24:48 watchdog coinalyze funding-rate 68.T 1min u=6.42 +0
-21:24:50 FAIL funding-rate-history 69.O 1min 401 {"message":"Invalid/Missing API key"}
-21:24:50 watchdog coinalyze funding-rate 69.O 1min u=6.42 +0
-21:24:52 FAIL funding-rate-history 69.T 1min 401 {"message":"Invalid/Missing API key"}
-21:24:52 watchdog coinalyze funding-rate 69.T 1min u=6.42 +0
-21:24:54 FAIL funding-rate-history 7.O 1min 401 {"message":"Invalid/Missing API key"}
-21:24:54 watchdog coinalyze funding-rate 7.O 1min u=6.42 +0
-21:24:55 FAIL funding-rate-history 7.T 1min 401 {"message":"Invalid/Missing API key"}
-21:24:55 watchdog coinalyze funding-rate 7.T 1min u=6.42 +0
-21:24:57 FAIL funding-rate-history 70.O 1min 401 {"message":"Invalid/Missing API key"}
-21:24:57 watchdog coinalyze funding-rate 70.O 1min u=6.42 +0
-21:24:59 FAIL funding-rate-history 71.T 1min 401 {"message":"Invalid/Missing API key"}
-21:24:59 watchdog coinalyze funding-rate 71.T 1min u=6.42 +0
-21:25:01 FAIL funding-rate-history 72.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:01 watchdog coinalyze funding-rate 72.T 1min u=6.42 +0
-21:25:03 FAIL funding-rate-history 73.O 1min 401 {"message":"Invalid/Missing API key"}
-21:25:03 watchdog coinalyze funding-rate 73.O 1min u=6.42 +0
-21:25:05 FAIL funding-rate-history 73.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:05 watchdog coinalyze funding-rate 73.T 1min u=6.42 +0
-21:25:06 FAIL funding-rate-history 74.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:06 watchdog coinalyze funding-rate 74.T 1min u=6.42 +0
-21:25:08 FAIL funding-rate-history 75.O 1min 401 {"message":"Invalid/Missing API key"}
-21:25:08 watchdog coinalyze funding-rate 75.O 1min u=6.42 +0
-21:25:10 FAIL funding-rate-history 76.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:10 watchdog coinalyze funding-rate 76.T 1min u=6.42 +0
-21:25:12 FAIL funding-rate-history 77.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:12 watchdog coinalyze funding-rate 77.T 1min u=6.42 +0
-21:25:14 FAIL funding-rate-history 78.O 1min 401 {"message":"Invalid/Missing API key"}
-21:25:14 watchdog coinalyze funding-rate 78.O 1min u=6.42 +0
-21:25:15 FAIL funding-rate-history 78.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:15 watchdog coinalyze funding-rate 78.T 1min u=6.42 +0
-21:25:17 FAIL funding-rate-history 7829.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:17 watchdog coinalyze funding-rate 7829.T 1min u=6.42 +0
-21:25:19 FAIL funding-rate-history 79.O 1min 401 {"message":"Invalid/Missing API key"}
-21:25:19 watchdog coinalyze funding-rate 79.O 1min u=6.42 +0
-21:25:21 FAIL funding-rate-history 79.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:21 watchdog coinalyze funding-rate 79.T 1min u=6.42 +0
-21:25:23 FAIL funding-rate-history 8.O 1min 401 {"message":"Invalid/Missing API key"}
-21:25:23 watchdog coinalyze funding-rate 8.O 1min u=6.42 +0
-21:25:24 FAIL funding-rate-history 8.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:24 watchdog coinalyze funding-rate 8.T 1min u=6.42 +0
-21:25:26 FAIL funding-rate-history 81.O 1min 401 {"message":"Invalid/Missing API key"}
-21:25:26 watchdog coinalyze funding-rate 81.O 1min u=6.42 +0
-21:25:28 FAIL funding-rate-history 82.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:28 watchdog coinalyze funding-rate 82.T 1min u=6.42 +0
-21:25:30 FAIL funding-rate-history 83.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:30 watchdog coinalyze funding-rate 83.T 1min u=6.42 +0
-21:25:32 FAIL funding-rate-history 84.O 1min 401 {"message":"Invalid/Missing API key"}
-21:25:32 watchdog coinalyze funding-rate 84.O 1min u=6.42 +0
-21:25:34 FAIL funding-rate-history 84.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:34 watchdog coinalyze funding-rate 84.T 1min u=6.42 +0
-21:25:35 FAIL funding-rate-history 85.O 1min 401 {"message":"Invalid/Missing API key"}
-21:25:35 watchdog coinalyze funding-rate 85.O 1min u=6.42 +0
-21:25:37 FAIL funding-rate-history 85.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:37 watchdog coinalyze funding-rate 85.T 1min u=6.42 +0
-21:25:39 FAIL funding-rate-history 86.O 1min 401 {"message":"Invalid/Missing API key"}
-21:25:39 watchdog coinalyze funding-rate 86.O 1min u=6.42 +0
-21:25:41 FAIL funding-rate-history 86.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:41 watchdog coinalyze funding-rate 86.T 1min u=6.42 +0
-21:25:43 FAIL funding-rate-history 87.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:43 watchdog coinalyze funding-rate 87.T 1min u=6.42 +0
-21:25:45 FAIL funding-rate-history 88.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:45 watchdog coinalyze funding-rate 88.T 1min u=6.42 +0
-21:25:46 FAIL funding-rate-history 9.O 1min 401 {"message":"Invalid/Missing API key"}
-21:25:46 watchdog coinalyze funding-rate 9.O 1min u=6.42 +0
-21:25:48 FAIL funding-rate-history 9.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:48 watchdog coinalyze funding-rate 9.T 1min u=6.42 +0
-21:25:50 FAIL funding-rate-history 90.O 1min 401 {"message":"Invalid/Missing API key"}
-21:25:50 watchdog coinalyze funding-rate 90.O 1min u=6.42 +0
-21:25:52 FAIL funding-rate-history 90.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:52 watchdog coinalyze funding-rate 90.T 1min u=6.42 +0
-21:25:54 FAIL funding-rate-history 91.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:54 watchdog coinalyze funding-rate 91.T 1min u=6.42 +0
-21:25:55 FAIL funding-rate-history 92.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:55 watchdog coinalyze funding-rate 92.T 1min u=6.42 +0
-21:25:57 FAIL funding-rate-history 93.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:57 watchdog coinalyze funding-rate 93.T 1min u=6.42 +0
-21:25:59 FAIL funding-rate-history 94.T 1min 401 {"message":"Invalid/Missing API key"}
-21:25:59 watchdog coinalyze funding-rate 94.T 1min u=6.42 +0
-21:26:01 FAIL funding-rate-history 95.T 1min 401 {"message":"Invalid/Missing API key"}
-21:26:01 watchdog coinalyze funding-rate 95.T 1min u=6.42 +0
-21:26:03 FAIL funding-rate-history 96.O 1min 401 {"message":"Invalid/Missing API key"}
-21:26:03 watchdog coinalyze funding-rate 96.O 1min u=6.42 +0
-21:26:05 FAIL funding-rate-history 96.T 1min 401 {"message":"Invalid/Missing API key"}
-21:26:05 watchdog coinalyze funding-rate 96.T 1min u=6.42 +0
-21:26:06 FAIL funding-rate-history 97.O 1min 401 {"message":"Invalid/Missing API key"}
-21:26:06 watchdog coinalyze funding-rate 97.O 1min u=6.42 +0
-21:26:08 FAIL funding-rate-history 97.T 1min 401 {"message":"Invalid/Missing API key"}
-21:26:08 watchdog coinalyze funding-rate 97.T 1min u=6.42 +0
-21:26:10 FAIL funding-rate-history 98.O 1min 401 {"message":"Invalid/Missing API key"}
-21:26:10 watchdog coinalyze funding-rate 98.O 1min u=6.42 +0
-21:26:12 FAIL funding-rate-history 98.T 1min 401 {"message":"Invalid/Missing API key"}
-21:26:12 watchdog coinalyze funding-rate 98.T 1min u=6.42 +0
-21:26:14 FAIL funding-rate-history 99.O 1min 401 {"message":"Invalid/Missing API key"}
-21:26:14 watchdog coinalyze funding-rate 99.O 1min u=6.42 +0
-21:26:16 FAIL funding-rate-history AALUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:26:16 watchdog coinalyze funding-rate AALUSDT.6 1min u=6.42 +0
-21:26:17 FAIL funding-rate-history AALUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:26:17 watchdog coinalyze funding-rate AALUSDT_PERP.4 1min u=6.42 +0
-21:26:19 FAIL funding-rate-history AAOI.X 1min 401 {"message":"Invalid/Missing API key"}
-21:26:19 watchdog coinalyze funding-rate AAOI.X 1min u=6.42 +0
-21:26:21 FAIL funding-rate-history AAOIUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:26:21 watchdog coinalyze funding-rate AAOIUSDT.6 1min u=6.42 +0
-21:26:23 FAIL funding-rate-history AAOIUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:26:23 watchdog coinalyze funding-rate AAOIUSDT.S 1min u=6.42 +0
-21:26:25 FAIL funding-rate-history AAOIUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:26:25 watchdog coinalyze funding-rate AAOIUSDT_PERP.3 1min u=6.42 +0
-21:26:26 FAIL funding-rate-history AAOIUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:26:26 watchdog coinalyze funding-rate AAOIUSDT_PERP.4 1min u=6.42 +0
-21:26:28 FAIL funding-rate-history AAOI_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-21:26:28 watchdog coinalyze funding-rate AAOI_USDC-PERPETUAL.2 1min u=6.42 +0
-21:26:30 FAIL funding-rate-history AAOI_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:26:30 watchdog coinalyze funding-rate AAOI_USDT.Y 1min u=6.42 +0
-21:26:32 FAIL funding-rate-history AAPL.X 1min 401 {"message":"Invalid/Missing API key"}
-21:26:32 watchdog coinalyze funding-rate AAPL.X 1min u=6.42 +0
-21:26:34 FAIL funding-rate-history AAPLUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:26:34 watchdog coinalyze funding-rate AAPLUSDT.6 1min u=6.42 +0
-21:26:35 FAIL funding-rate-history AAPLUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:26:35 watchdog coinalyze funding-rate AAPLUSDT.S 1min u=6.42 +0
-21:26:37 FAIL funding-rate-history AAPLUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:26:37 watchdog coinalyze funding-rate AAPLUSDT_PERP.3 1min u=6.42 +0
-21:26:39 FAIL funding-rate-history AAPLUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:26:39 watchdog coinalyze funding-rate AAPLUSDT_PERP.4 1min u=6.42 +0
-21:26:41 FAIL funding-rate-history AAPL_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-21:26:41 watchdog coinalyze funding-rate AAPL_USDC-PERPETUAL.2 1min u=6.42 +0
-21:26:43 FAIL funding-rate-history AAPL_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:26:43 watchdog coinalyze funding-rate AAPL_USDT.Y 1min u=6.42 +0
-21:26:45 FAIL funding-rate-history AAVE-USD.8 1min 401 {"message":"Invalid/Missing API key"}
-21:26:45 watchdog coinalyze funding-rate AAVE-USD.8 1min u=6.42 +0
-21:26:46 FAIL funding-rate-history AAVE.H 1min 401 {"message":"Invalid/Missing API key"}
-21:26:46 watchdog coinalyze funding-rate AAVE.H 1min u=6.42 +0
-21:26:48 FAIL funding-rate-history AAVEPERP.6 1min 401 {"message":"Invalid/Missing API key"}
-21:26:48 watchdog coinalyze funding-rate AAVEPERP.6 1min u=6.42 +0
-21:26:50 FAIL funding-rate-history AAVEUSD.6 1min 401 {"message":"Invalid/Missing API key"}
-21:26:50 watchdog coinalyze funding-rate AAVEUSD.6 1min u=6.42 +0
-21:26:52 FAIL funding-rate-history AAVEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:26:52 watchdog coinalyze funding-rate AAVEUSDT.6 1min u=6.42 +0
-21:26:54 FAIL funding-rate-history AAVEUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:26:54 watchdog coinalyze funding-rate AAVEUSDT.S 1min u=6.42 +0
-21:26:55 FAIL funding-rate-history AAVEUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:26:55 watchdog coinalyze funding-rate AAVEUSDT_PERP.3 1min u=6.42 +0
-21:26:57 FAIL funding-rate-history AAVEUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:26:57 watchdog coinalyze funding-rate AAVEUSDT_PERP.4 1min u=6.42 +0
-21:26:59 FAIL funding-rate-history AAVEUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
-21:26:59 watchdog coinalyze funding-rate AAVEUSDT_PERP.F 1min u=6.42 +0
-21:27:01 FAIL funding-rate-history AAVE_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-21:27:01 watchdog coinalyze funding-rate AAVE_USDC-PERPETUAL.2 1min u=6.42 +0
-21:27:03 FAIL funding-rate-history AAVE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:27:03 watchdog coinalyze funding-rate AAVE_USDT.Y 1min u=6.42 +0
-21:27:05 FAIL funding-rate-history ABBVUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:27:05 watchdog coinalyze funding-rate ABBVUSDT.6 1min u=6.42 +0
-21:27:06 FAIL funding-rate-history ABBVUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:27:06 watchdog coinalyze funding-rate ABBVUSDT_PERP.3 1min u=6.42 +0
-21:27:08 FAIL funding-rate-history ABBVUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:27:08 watchdog coinalyze funding-rate ABBVUSDT_PERP.4 1min u=6.42 +0
-21:27:10 FAIL funding-rate-history ACCELINK_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:27:10 watchdog coinalyze funding-rate ACCELINK_USDT.Y 1min u=6.42 +0
-21:27:12 FAIL funding-rate-history ACE.H 1min 401 {"message":"Invalid/Missing API key"}
-21:27:12 watchdog coinalyze funding-rate ACE.H 1min u=6.42 +0
-21:27:14 FAIL funding-rate-history ACEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:27:14 watchdog coinalyze funding-rate ACEUSDT.6 1min u=6.42 +0
-21:27:15 FAIL funding-rate-history ACEUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:27:15 watchdog coinalyze funding-rate ACEUSDT.S 1min u=6.42 +0
-21:27:17 FAIL funding-rate-history ACHUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:27:17 watchdog coinalyze funding-rate ACHUSDT.6 1min u=6.42 +0
-21:27:19 FAIL funding-rate-history ACHUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:27:19 watchdog coinalyze funding-rate ACHUSDT_PERP.3 1min u=6.42 +0
-21:27:21 FAIL funding-rate-history ACN.X 1min 401 {"message":"Invalid/Missing API key"}
-21:27:21 watchdog coinalyze funding-rate ACN.X 1min u=6.42 +0
-21:27:23 FAIL funding-rate-history ACNSTOCKUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:27:23 watchdog coinalyze funding-rate ACNSTOCKUSDT_PERP.4 1min u=6.42 +0
-21:27:25 FAIL funding-rate-history ACNUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:27:25 watchdog coinalyze funding-rate ACNUSDT.6 1min u=6.42 +0
-21:27:26 FAIL funding-rate-history ACNUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:27:26 watchdog coinalyze funding-rate ACNUSDT_PERP.3 1min u=6.42 +0
-21:27:28 FAIL funding-rate-history ACN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:27:28 watchdog coinalyze funding-rate ACN_USDT.Y 1min u=6.42 +0
-21:27:30 FAIL funding-rate-history ACTUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:27:30 watchdog coinalyze funding-rate ACTUSDT.6 1min u=6.42 +0
-21:27:32 FAIL funding-rate-history ACTUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:27:32 watchdog coinalyze funding-rate ACTUSDT_PERP.3 1min u=6.42 +0
-21:27:34 FAIL funding-rate-history ACT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:27:34 watchdog coinalyze funding-rate ACT_USDT.Y 1min u=6.42 +0
-21:27:35 FAIL funding-rate-history ACUUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:27:35 watchdog coinalyze funding-rate ACUUSDT.6 1min u=6.42 +0
-21:27:37 FAIL funding-rate-history ACUUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:27:37 watchdog coinalyze funding-rate ACUUSDT.S 1min u=6.42 +0
-21:27:39 FAIL funding-rate-history ACUUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:27:39 watchdog coinalyze funding-rate ACUUSDT_PERP.3 1min u=6.42 +0
-21:27:41 FAIL funding-rate-history ADA-USD.8 1min 401 {"message":"Invalid/Missing API key"}
-21:27:41 watchdog coinalyze funding-rate ADA-USD.8 1min u=6.42 +0
-21:27:43 FAIL funding-rate-history ADA.H 1min 401 {"message":"Invalid/Missing API key"}
-21:27:43 watchdog coinalyze funding-rate ADA.H 1min u=6.42 +0
-21:27:44 FAIL funding-rate-history ADAUSD.6 1min 401 {"message":"Invalid/Missing API key"}
-21:27:44 watchdog coinalyze funding-rate ADAUSD.6 1min u=6.42 +0
-21:27:46 FAIL funding-rate-history ADAUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:27:46 watchdog coinalyze funding-rate ADAUSDT.6 1min u=6.42 +0
-21:27:48 FAIL funding-rate-history ADAUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:27:48 watchdog coinalyze funding-rate ADAUSDT.S 1min u=6.42 +0
-21:27:50 FAIL funding-rate-history ADAUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:27:50 watchdog coinalyze funding-rate ADAUSDT_PERP.3 1min u=6.42 +0
-21:27:52 FAIL funding-rate-history ADAUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:27:52 watchdog coinalyze funding-rate ADAUSDT_PERP.4 1min u=6.42 +0
-21:27:54 FAIL funding-rate-history ADAUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
-21:27:54 watchdog coinalyze funding-rate ADAUSDT_PERP.F 1min u=6.42 +0
-21:27:55 FAIL funding-rate-history ADAUSD_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:27:55 watchdog coinalyze funding-rate ADAUSD_PERP.3 1min u=6.42 +0
-21:27:57 FAIL funding-rate-history ADA_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-21:27:57 watchdog coinalyze funding-rate ADA_USDC-PERPETUAL.2 1min u=6.42 +0
-21:27:59 FAIL funding-rate-history ADA_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:27:59 watchdog coinalyze funding-rate ADA_USDT.Y 1min u=6.42 +0
-21:28:01 FAIL funding-rate-history ADBEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:28:01 watchdog coinalyze funding-rate ADBEUSDT.6 1min u=6.42 +0
-21:28:03 FAIL funding-rate-history ADBEUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:28:03 watchdog coinalyze funding-rate ADBEUSDT.S 1min u=6.42 +0
-21:28:04 FAIL funding-rate-history ADBEUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:28:04 watchdog coinalyze funding-rate ADBEUSDT_PERP.3 1min u=6.42 +0
-21:28:06 FAIL funding-rate-history ADBEUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:28:06 watchdog coinalyze funding-rate ADBEUSDT_PERP.4 1min u=6.42 +0
-21:28:08 FAIL funding-rate-history ADBE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:28:08 watchdog coinalyze funding-rate ADBE_USDT.Y 1min u=6.42 +0
-21:28:10 FAIL funding-rate-history ADI2USDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:28:10 watchdog coinalyze funding-rate ADI2USDT_PERP.4 1min u=6.42 +0
-21:28:12 FAIL funding-rate-history ADIUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:28:12 watchdog coinalyze funding-rate ADIUSDT.6 1min u=6.42 +0
-21:28:14 FAIL funding-rate-history ADIUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:28:14 watchdog coinalyze funding-rate ADIUSDT_PERP.3 1min u=6.42 +0
-21:28:15 FAIL funding-rate-history AEHRUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:28:15 watchdog coinalyze funding-rate AEHRUSDT.6 1min u=6.42 +0
-21:28:17 FAIL funding-rate-history AEHRUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:28:17 watchdog coinalyze funding-rate AEHRUSDT_PERP.3 1min u=6.42 +0
-21:28:19 FAIL funding-rate-history AEHRUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:28:19 watchdog coinalyze funding-rate AEHRUSDT_PERP.4 1min u=6.42 +0
-21:28:21 FAIL funding-rate-history AEONUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:28:21 watchdog coinalyze funding-rate AEONUSDT.6 1min u=6.42 +0
-21:28:23 FAIL funding-rate-history AEONUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:28:23 watchdog coinalyze funding-rate AEONUSDT.S 1min u=6.42 +0
-21:28:24 FAIL funding-rate-history AEONUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:28:24 watchdog coinalyze funding-rate AEONUSDT_PERP.3 1min u=6.42 +0
-21:28:26 FAIL funding-rate-history AEON_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:28:26 watchdog coinalyze funding-rate AEON_USDT.Y 1min u=6.42 +0
-21:28:28 FAIL funding-rate-history AERO.H 1min 401 {"message":"Invalid/Missing API key"}
-21:28:28 watchdog coinalyze funding-rate AERO.H 1min u=6.42 +0
-21:28:30 FAIL funding-rate-history AEROUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:28:30 watchdog coinalyze funding-rate AEROUSDT.6 1min u=6.42 +0
-21:28:32 FAIL funding-rate-history AEROUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:28:32 watchdog coinalyze funding-rate AEROUSDT.S 1min u=6.42 +0
-21:28:33 FAIL funding-rate-history AEROUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:28:33 watchdog coinalyze funding-rate AEROUSDT_PERP.3 1min u=6.42 +0
-21:28:35 FAIL funding-rate-history AERO_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-21:28:35 watchdog coinalyze funding-rate AERO_USDC-PERPETUAL.2 1min u=6.42 +0
-21:28:37 FAIL funding-rate-history AERO_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:28:37 watchdog coinalyze funding-rate AERO_USDT.Y 1min u=6.42 +0
-21:28:39 FAIL funding-rate-history AEVOUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:28:39 watchdog coinalyze funding-rate AEVOUSDT.6 1min u=6.42 +0
-21:28:41 FAIL funding-rate-history AEVOUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:28:41 watchdog coinalyze funding-rate AEVOUSDT.S 1min u=6.42 +0
-21:28:43 FAIL funding-rate-history AEVOUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:28:43 watchdog coinalyze funding-rate AEVOUSDT_PERP.3 1min u=6.42 +0
-21:28:44 FAIL funding-rate-history AGLDUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:28:44 watchdog coinalyze funding-rate AGLDUSDT.6 1min u=6.42 +0
-21:28:46 FAIL funding-rate-history AGLDUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:28:46 watchdog coinalyze funding-rate AGLDUSDT_PERP.3 1min u=6.42 +0
-21:28:48 FAIL funding-rate-history AGPUUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:28:48 watchdog coinalyze funding-rate AGPUUSDT.6 1min u=6.42 +0
-21:28:50 FAIL funding-rate-history AGPUUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:28:50 watchdog coinalyze funding-rate AGPUUSDT.S 1min u=6.42 +0
-21:28:52 FAIL funding-rate-history AGPUUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:28:52 watchdog coinalyze funding-rate AGPUUSDT_PERP.3 1min u=6.42 +0
-21:28:53 FAIL funding-rate-history AGPUUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:28:53 watchdog coinalyze funding-rate AGPUUSDT_PERP.4 1min u=6.42 +0
-21:28:55 FAIL funding-rate-history AGTUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:28:55 watchdog coinalyze funding-rate AGTUSDT.S 1min u=6.42 +0
-21:28:57 FAIL funding-rate-history AGT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:28:57 watchdog coinalyze funding-rate AGT_USDT.Y 1min u=6.42 +0
-21:28:59 FAIL funding-rate-history AIAUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:28:59 watchdog coinalyze funding-rate AIAUSDT.S 1min u=6.42 +0
-21:29:01 FAIL funding-rate-history AIGENSYNUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:29:01 watchdog coinalyze funding-rate AIGENSYNUSDT.6 1min u=6.42 +0
-21:29:03 FAIL funding-rate-history AIGENSYNUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:29:03 watchdog coinalyze funding-rate AIGENSYNUSDT.S 1min u=6.42 +0
-21:29:04 FAIL funding-rate-history AIGENSYNUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:29:04 watchdog coinalyze funding-rate AIGENSYNUSDT_PERP.3 1min u=6.42 +0
-21:29:06 FAIL funding-rate-history AIGENSYN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:29:06 watchdog coinalyze funding-rate AIGENSYN_USDT.Y 1min u=6.42 +0
-21:29:08 FAIL funding-rate-history AINUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:29:08 watchdog coinalyze funding-rate AINUSDT.S 1min u=6.42 +0
-21:29:10 FAIL funding-rate-history AIN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:29:10 watchdog coinalyze funding-rate AIN_USDT.Y 1min u=6.42 +0
-21:29:12 FAIL funding-rate-history AIOTUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:29:12 watchdog coinalyze funding-rate AIOTUSDT.S 1min u=6.42 +0
-21:29:13 FAIL funding-rate-history AIOT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:29:13 watchdog coinalyze funding-rate AIOT_USDT.Y 1min u=6.42 +0
-21:29:15 FAIL funding-rate-history AIOUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:29:15 watchdog coinalyze funding-rate AIOUSDT.6 1min u=6.42 +0
-21:29:17 FAIL funding-rate-history AIOUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:29:17 watchdog coinalyze funding-rate AIOUSDT.S 1min u=6.42 +0
-21:29:19 FAIL funding-rate-history AIOZUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:29:19 watchdog coinalyze funding-rate AIOZUSDT.6 1min u=6.42 +0
-21:29:21 FAIL funding-rate-history AIO_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:29:21 watchdog coinalyze funding-rate AIO_USDT.Y 1min u=6.42 +0
-21:29:22 FAIL funding-rate-history AIUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:29:22 watchdog coinalyze funding-rate AIUSDT.S 1min u=6.42 +0
-21:29:24 FAIL funding-rate-history AIXBT.H 1min 401 {"message":"Invalid/Missing API key"}
-21:29:24 watchdog coinalyze funding-rate AIXBT.H 1min u=6.42 +0
-21:29:26 FAIL funding-rate-history AIXBTUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:29:26 watchdog coinalyze funding-rate AIXBTUSDT.6 1min u=6.42 +0
-21:29:28 FAIL funding-rate-history AIXBTUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:29:28 watchdog coinalyze funding-rate AIXBTUSDT_PERP.3 1min u=6.42 +0
-21:29:30 FAIL funding-rate-history AIXBT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:29:30 watchdog coinalyze funding-rate AIXBT_USDT.Y 1min u=6.42 +0
-21:29:32 FAIL funding-rate-history AKAMUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:29:32 watchdog coinalyze funding-rate AKAMUSDT.6 1min u=6.42 +0
-21:29:33 FAIL funding-rate-history AKAMUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:29:33 watchdog coinalyze funding-rate AKAMUSDT_PERP.4 1min u=6.42 +0
-21:29:35 FAIL funding-rate-history AKAM_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:29:35 watchdog coinalyze funding-rate AKAM_USDT.Y 1min u=6.42 +0
-21:29:37 FAIL funding-rate-history AKEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:29:37 watchdog coinalyze funding-rate AKEUSDT.6 1min u=6.42 +0
-21:29:39 FAIL funding-rate-history AKEUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:29:39 watchdog coinalyze funding-rate AKEUSDT.S 1min u=6.42 +0
-21:29:41 FAIL funding-rate-history AKEUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:29:41 watchdog coinalyze funding-rate AKEUSDT_PERP.3 1min u=6.42 +0
-21:29:43 FAIL funding-rate-history AKEUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:29:43 watchdog coinalyze funding-rate AKEUSDT_PERP.4 1min u=6.42 +0
-21:29:44 FAIL funding-rate-history AKE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:29:44 watchdog coinalyze funding-rate AKE_USDT.Y 1min u=6.42 +0
-21:29:46 FAIL funding-rate-history AKTUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:29:46 watchdog coinalyze funding-rate AKTUSDT.6 1min u=6.42 +0
-21:29:48 FAIL funding-rate-history AKT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:29:48 watchdog coinalyze funding-rate AKT_USDT.Y 1min u=6.42 +0
-21:29:50 FAIL funding-rate-history ALABUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:29:50 watchdog coinalyze funding-rate ALABUSDT.6 1min u=6.42 +0
-21:29:52 FAIL funding-rate-history ALABUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:29:52 watchdog coinalyze funding-rate ALABUSDT_PERP.3 1min u=6.42 +0
-21:29:53 FAIL funding-rate-history ALABUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:29:53 watchdog coinalyze funding-rate ALABUSDT_PERP.4 1min u=6.42 +0
-21:29:55 FAIL funding-rate-history ALCHUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:29:55 watchdog coinalyze funding-rate ALCHUSDT.6 1min u=6.42 +0
-21:29:57 FAIL funding-rate-history ALCHUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:29:57 watchdog coinalyze funding-rate ALCHUSDT.S 1min u=6.42 +0
-21:29:59 FAIL funding-rate-history ALCH_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:29:59 watchdog coinalyze funding-rate ALCH_USDT.Y 1min u=6.42 +0
-21:30:01 FAIL funding-rate-history ALGO-USD.8 1min 401 {"message":"Invalid/Missing API key"}
-21:30:01 watchdog coinalyze funding-rate ALGO-USD.8 1min u=6.42 +0
-21:30:02 FAIL funding-rate-history ALGO.H 1min 401 {"message":"Invalid/Missing API key"}
-21:30:03 watchdog coinalyze funding-rate ALGO.H 1min u=6.42 +0
-21:30:04 FAIL funding-rate-history ALGOUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:30:04 watchdog coinalyze funding-rate ALGOUSDT.6 1min u=6.42 +0
-21:30:06 FAIL funding-rate-history ALGOUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:30:06 watchdog coinalyze funding-rate ALGOUSDT.S 1min u=6.42 +0
-21:30:08 FAIL funding-rate-history ALGOUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:30:08 watchdog coinalyze funding-rate ALGOUSDT_PERP.3 1min u=6.42 +0
-21:30:10 FAIL funding-rate-history ALGOUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:30:10 watchdog coinalyze funding-rate ALGOUSDT_PERP.4 1min u=6.42 +0
-21:30:12 FAIL funding-rate-history ALGO_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-21:30:12 watchdog coinalyze funding-rate ALGO_USDC-PERPETUAL.2 1min u=6.42 +0
-21:30:13 FAIL funding-rate-history ALGO_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:30:13 watchdog coinalyze funding-rate ALGO_USDT.Y 1min u=6.42 +0
-21:30:15 FAIL funding-rate-history ALGUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
-21:30:15 watchdog coinalyze funding-rate ALGUSDT_PERP.F 1min u=6.42 +0
-21:30:17 FAIL funding-rate-history ALICEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:30:17 watchdog coinalyze funding-rate ALICEUSDT.6 1min u=6.42 +0
-21:30:19 FAIL funding-rate-history ALICEUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:30:19 watchdog coinalyze funding-rate ALICEUSDT.S 1min u=6.42 +0
-21:30:21 FAIL funding-rate-history ALLOUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:30:21 watchdog coinalyze funding-rate ALLOUSDT.6 1min u=6.42 +0
-21:30:22 FAIL funding-rate-history ALLOUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:30:22 watchdog coinalyze funding-rate ALLOUSDT.S 1min u=6.42 +0
-21:30:24 FAIL funding-rate-history ALLOUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:30:24 watchdog coinalyze funding-rate ALLOUSDT_PERP.3 1min u=6.42 +0
-21:30:26 FAIL funding-rate-history ALLO_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:30:26 watchdog coinalyze funding-rate ALLO_USDT.Y 1min u=6.42 +0
-21:30:28 FAIL funding-rate-history ALPINEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:30:28 watchdog coinalyze funding-rate ALPINEUSDT.6 1min u=6.42 +0
-21:30:30 FAIL funding-rate-history ALT.H 1min 401 {"message":"Invalid/Missing API key"}
-21:30:30 watchdog coinalyze funding-rate ALT.H 1min u=6.42 +0
-21:30:32 FAIL funding-rate-history ALTUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:30:32 watchdog coinalyze funding-rate ALTUSDT.6 1min u=6.42 +0
-21:30:34 FAIL funding-rate-history ALT_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-21:30:34 watchdog coinalyze funding-rate ALT_USDC-PERPETUAL.2 1min u=6.42 +0
-21:30:35 FAIL funding-rate-history ALT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:30:35 watchdog coinalyze funding-rate ALT_USDT.Y 1min u=6.42 +0
-21:30:37 FAIL funding-rate-history AMAT.X 1min 401 {"message":"Invalid/Missing API key"}
-21:30:37 watchdog coinalyze funding-rate AMAT.X 1min u=6.42 +0
-21:30:39 FAIL funding-rate-history AMATUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:30:39 watchdog coinalyze funding-rate AMATUSDT.6 1min u=6.42 +0
-21:30:41 FAIL funding-rate-history AMATUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:30:41 watchdog coinalyze funding-rate AMATUSDT.S 1min u=6.42 +0
-21:30:43 FAIL funding-rate-history AMATUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:30:43 watchdog coinalyze funding-rate AMATUSDT_PERP.3 1min u=6.42 +0
-21:30:44 FAIL funding-rate-history AMATUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:30:44 watchdog coinalyze funding-rate AMATUSDT_PERP.4 1min u=6.42 +0
-21:30:46 FAIL funding-rate-history AMAT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:30:46 watchdog coinalyze funding-rate AMAT_USDT.Y 1min u=6.42 +0
-21:30:48 FAIL funding-rate-history AMCUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:30:48 watchdog coinalyze funding-rate AMCUSDT.6 1min u=6.42 +0
-21:30:50 FAIL funding-rate-history AMCUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:30:50 watchdog coinalyze funding-rate AMCUSDT_PERP.3 1min u=6.42 +0
-21:30:52 FAIL funding-rate-history AMCUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:30:52 watchdog coinalyze funding-rate AMCUSDT_PERP.4 1min u=6.42 +0
-21:30:53 FAIL funding-rate-history AMD.X 1min 401 {"message":"Invalid/Missing API key"}
-21:30:54 watchdog coinalyze funding-rate AMD.X 1min u=6.42 +0
-21:30:55 FAIL funding-rate-history AMDLUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:30:55 watchdog coinalyze funding-rate AMDLUSDT.6 1min u=6.42 +0
-21:30:57 FAIL funding-rate-history AMDLUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:30:57 watchdog coinalyze funding-rate AMDLUSDT_PERP.3 1min u=6.42 +0
-21:30:59 FAIL funding-rate-history AMDLUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:30:59 watchdog coinalyze funding-rate AMDLUSDT_PERP.4 1min u=6.42 +0
-21:31:01 FAIL funding-rate-history AMDL_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:31:01 watchdog coinalyze funding-rate AMDL_USDT.Y 1min u=6.42 +0
-21:31:03 FAIL funding-rate-history AMDSTOCKUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:31:03 watchdog coinalyze funding-rate AMDSTOCKUSDT.6 1min u=6.42 +0
-21:31:04 FAIL funding-rate-history AMDUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:31:04 watchdog coinalyze funding-rate AMDUSDT.S 1min u=6.42 +0
-21:31:06 FAIL funding-rate-history AMDUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:31:06 watchdog coinalyze funding-rate AMDUSDT_PERP.3 1min u=6.42 +0
-21:31:08 FAIL funding-rate-history AMDUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:31:08 watchdog coinalyze funding-rate AMDUSDT_PERP.4 1min u=6.42 +0
-21:31:10 FAIL funding-rate-history AMD_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-21:31:10 watchdog coinalyze funding-rate AMD_USDC-PERPETUAL.2 1min u=6.42 +0
-21:31:12 FAIL funding-rate-history AMD_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:31:12 watchdog coinalyze funding-rate AMD_USDT.Y 1min u=6.42 +0
-21:31:14 FAIL funding-rate-history AMGNUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:31:14 watchdog coinalyze funding-rate AMGNUSDT.6 1min u=6.42 +0
-21:31:15 FAIL funding-rate-history AMGNUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:31:15 watchdog coinalyze funding-rate AMGNUSDT_PERP.3 1min u=6.42 +0
-21:31:17 FAIL funding-rate-history AMGNUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:31:17 watchdog coinalyze funding-rate AMGNUSDT_PERP.4 1min u=6.42 +0
-21:31:19 FAIL funding-rate-history AMGN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:31:19 watchdog coinalyze funding-rate AMGN_USDT.Y 1min u=6.42 +0
-21:31:21 FAIL funding-rate-history AMZN.X 1min 401 {"message":"Invalid/Missing API key"}
-21:31:21 watchdog coinalyze funding-rate AMZN.X 1min u=6.42 +0
-21:31:23 FAIL funding-rate-history AMZNUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:31:23 watchdog coinalyze funding-rate AMZNUSDT.6 1min u=6.42 +0
-21:31:24 FAIL funding-rate-history AMZNUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:31:24 watchdog coinalyze funding-rate AMZNUSDT.S 1min u=6.42 +0
-21:31:26 FAIL funding-rate-history AMZNUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:31:26 watchdog coinalyze funding-rate AMZNUSDT_PERP.3 1min u=6.42 +0
-21:31:28 FAIL funding-rate-history AMZNXUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:31:28 watchdog coinalyze funding-rate AMZNXUSDT_PERP.4 1min u=6.42 +0
-21:31:30 FAIL funding-rate-history AMZN_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-21:31:30 watchdog coinalyze funding-rate AMZN_USDC-PERPETUAL.2 1min u=6.42 +0
-21:31:32 FAIL funding-rate-history AMZN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:31:32 watchdog coinalyze funding-rate AMZN_USDT.Y 1min u=6.42 +0
-21:31:33 FAIL funding-rate-history AMZUUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:31:33 watchdog coinalyze funding-rate AMZUUSDT.6 1min u=6.42 +0
-21:31:35 FAIL funding-rate-history AMZUUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:31:35 watchdog coinalyze funding-rate AMZUUSDT_PERP.4 1min u=6.42 +0
-21:31:37 FAIL funding-rate-history AMZU_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:31:37 watchdog coinalyze funding-rate AMZU_USDT.Y 1min u=6.42 +0
-21:31:39 FAIL funding-rate-history ANDDUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:31:39 watchdog coinalyze funding-rate ANDDUSDT.6 1min u=6.42 +0
-21:31:41 FAIL funding-rate-history ANDDUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:31:41 watchdog coinalyze funding-rate ANDDUSDT_PERP.3 1min u=6.42 +0
-21:31:43 FAIL funding-rate-history ANDDUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:31:43 watchdog coinalyze funding-rate ANDDUSDT_PERP.4 1min u=6.42 +0
-21:31:44 FAIL funding-rate-history ANDD_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:31:44 watchdog coinalyze funding-rate ANDD_USDT.Y 1min u=6.42 +0
-21:31:46 FAIL funding-rate-history ANETUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:31:46 watchdog coinalyze funding-rate ANETUSDT.6 1min u=6.42 +0
-21:31:48 FAIL funding-rate-history ANETUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-21:31:48 watchdog coinalyze funding-rate ANETUSDT_PERP.4 1min u=6.42 +0
-21:31:50 FAIL funding-rate-history ANET_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:31:50 watchdog coinalyze funding-rate ANET_USDT.Y 1min u=6.42 +0
-21:31:52 FAIL funding-rate-history ANIME.H 1min 401 {"message":"Invalid/Missing API key"}
-21:31:52 watchdog coinalyze funding-rate ANIME.H 1min u=6.42 +0
-21:31:53 FAIL funding-rate-history ANIMEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:31:53 watchdog coinalyze funding-rate ANIMEUSDT.6 1min u=6.42 +0
-21:31:55 FAIL funding-rate-history ANIMEUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:31:55 watchdog coinalyze funding-rate ANIMEUSDT.S 1min u=6.42 +0
-21:31:57 FAIL funding-rate-history ANIMEUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-21:31:57 watchdog coinalyze funding-rate ANIMEUSDT_PERP.3 1min u=6.42 +0
-21:31:59 FAIL funding-rate-history ANIME_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:31:59 watchdog coinalyze funding-rate ANIME_USDT.Y 1min u=6.42 +0
-21:32:01 FAIL funding-rate-history ANKRUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-21:32:01 watchdog coinalyze funding-rate ANKRUSDT.6 1min u=6.42 +0
-21:32:03 FAIL funding-rate-history ANKR_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-21:32:03 watchdog coinalyze funding-rate ANKR_USDT.Y 1min u=6.42 +0
-21:32:04 FAIL funding-rate-history ANSEMUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-21:32:04 watchdog coinalyze funding-rate ANSEMUSDT.S 1min u=6.42 +0
+02:16:19 FAIL funding-rate-history 64.O 1min 401 {"message":"Invalid/Missing API key"}
+02:16:19 watchdog coinalyze funding-rate 64.O 1min u=6.61 +0
+02:16:21 FAIL funding-rate-history 64.T 1min 401 {"message":"Invalid/Missing API key"}
+02:16:21 watchdog coinalyze funding-rate 64.T 1min u=6.61 +0
+02:16:22 FAIL funding-rate-history 65.T 1min 401 {"message":"Invalid/Missing API key"}
+02:16:22 watchdog coinalyze funding-rate 65.T 1min u=6.61 +0
+02:16:24 FAIL funding-rate-history 66.T 1min 401 {"message":"Invalid/Missing API key"}
+02:16:24 watchdog coinalyze funding-rate 66.T 1min u=6.61 +0
+02:16:26 FAIL funding-rate-history 67.O 1min 401 {"message":"Invalid/Missing API key"}
+02:16:26 watchdog coinalyze funding-rate 67.O 1min u=6.61 +0
+02:16:28 FAIL funding-rate-history 67.T 1min 401 {"message":"Invalid/Missing API key"}
+02:16:28 watchdog coinalyze funding-rate 67.T 1min u=6.61 +0
+02:16:29 FAIL funding-rate-history 68.O 1min 401 {"message":"Invalid/Missing API key"}
+02:16:29 watchdog coinalyze funding-rate 68.O 1min u=6.61 +0
+02:16:31 FAIL funding-rate-history 68.T 1min 401 {"message":"Invalid/Missing API key"}
+02:16:31 watchdog coinalyze funding-rate 68.T 1min u=6.61 +0
+02:16:33 FAIL funding-rate-history 69.O 1min 401 {"message":"Invalid/Missing API key"}
+02:16:33 watchdog coinalyze funding-rate 69.O 1min u=6.61 +0
+02:16:35 FAIL funding-rate-history 69.T 1min 401 {"message":"Invalid/Missing API key"}
+02:16:35 watchdog coinalyze funding-rate 69.T 1min u=6.61 +0
+02:16:36 FAIL funding-rate-history 7.O 1min 401 {"message":"Invalid/Missing API key"}
+02:16:36 watchdog coinalyze funding-rate 7.O 1min u=6.61 +0
+02:16:38 FAIL funding-rate-history 7.T 1min 401 {"message":"Invalid/Missing API key"}
+02:16:38 watchdog coinalyze funding-rate 7.T 1min u=6.61 +0
+02:16:40 FAIL funding-rate-history 70.O 1min 401 {"message":"Invalid/Missing API key"}
+02:16:40 watchdog coinalyze funding-rate 70.O 1min u=6.61 +0
+02:16:42 FAIL funding-rate-history 71.T 1min 401 {"message":"Invalid/Missing API key"}
+02:16:42 watchdog coinalyze funding-rate 71.T 1min u=6.61 +0
+02:16:43 FAIL funding-rate-history 72.T 1min 401 {"message":"Invalid/Missing API key"}
+02:16:43 watchdog coinalyze funding-rate 72.T 1min u=6.61 +0
+02:16:45 FAIL funding-rate-history 73.O 1min 401 {"message":"Invalid/Missing API key"}
+02:16:45 watchdog coinalyze funding-rate 73.O 1min u=6.61 +0
+02:16:47 FAIL funding-rate-history 73.T 1min 401 {"message":"Invalid/Missing API key"}
+02:16:47 watchdog coinalyze funding-rate 73.T 1min u=6.61 +0
+02:16:49 FAIL funding-rate-history 74.T 1min 401 {"message":"Invalid/Missing API key"}
+02:16:49 watchdog coinalyze funding-rate 74.T 1min u=6.61 +0
+02:16:50 FAIL funding-rate-history 75.O 1min 401 {"message":"Invalid/Missing API key"}
+02:16:50 watchdog coinalyze funding-rate 75.O 1min u=6.61 +0
+02:16:52 FAIL funding-rate-history 76.T 1min 401 {"message":"Invalid/Missing API key"}
+02:16:52 watchdog coinalyze funding-rate 76.T 1min u=6.61 +0
+02:16:54 FAIL funding-rate-history 77.T 1min 401 {"message":"Invalid/Missing API key"}
+02:16:54 watchdog coinalyze funding-rate 77.T 1min u=6.61 +0
+02:16:56 FAIL funding-rate-history 78.O 1min 401 {"message":"Invalid/Missing API key"}
+02:16:56 watchdog coinalyze funding-rate 78.O 1min u=6.61 +0
+02:16:57 FAIL funding-rate-history 78.T 1min 401 {"message":"Invalid/Missing API key"}
+02:16:57 watchdog coinalyze funding-rate 78.T 1min u=6.61 +0
+02:16:59 FAIL funding-rate-history 7829.T 1min 401 {"message":"Invalid/Missing API key"}
+02:16:59 watchdog coinalyze funding-rate 7829.T 1min u=6.61 +0
+02:17:01 FAIL funding-rate-history 79.O 1min 401 {"message":"Invalid/Missing API key"}
+02:17:01 watchdog coinalyze funding-rate 79.O 1min u=6.61 +0
+02:17:03 FAIL funding-rate-history 79.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:03 watchdog coinalyze funding-rate 79.T 1min u=6.61 +0
+02:17:04 FAIL funding-rate-history 8.O 1min 401 {"message":"Invalid/Missing API key"}
+02:17:04 watchdog coinalyze funding-rate 8.O 1min u=6.61 +0
+02:17:06 FAIL funding-rate-history 8.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:06 watchdog coinalyze funding-rate 8.T 1min u=6.61 +0
+02:17:08 FAIL funding-rate-history 81.O 1min 401 {"message":"Invalid/Missing API key"}
+02:17:08 watchdog coinalyze funding-rate 81.O 1min u=6.61 +0
+02:17:10 FAIL funding-rate-history 82.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:10 watchdog coinalyze funding-rate 82.T 1min u=6.61 +0
+02:17:11 FAIL funding-rate-history 83.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:11 watchdog coinalyze funding-rate 83.T 1min u=6.61 +0
+02:17:13 FAIL funding-rate-history 84.O 1min 401 {"message":"Invalid/Missing API key"}
+02:17:13 watchdog coinalyze funding-rate 84.O 1min u=6.61 +0
+02:17:15 FAIL funding-rate-history 84.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:15 watchdog coinalyze funding-rate 84.T 1min u=6.61 +0
+02:17:17 FAIL funding-rate-history 85.O 1min 401 {"message":"Invalid/Missing API key"}
+02:17:17 watchdog coinalyze funding-rate 85.O 1min u=6.61 +0
+02:17:18 FAIL funding-rate-history 85.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:18 watchdog coinalyze funding-rate 85.T 1min u=6.61 +0
+02:17:20 FAIL funding-rate-history 86.O 1min 401 {"message":"Invalid/Missing API key"}
+02:17:20 watchdog coinalyze funding-rate 86.O 1min u=6.61 +0
+02:17:22 FAIL funding-rate-history 86.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:22 watchdog coinalyze funding-rate 86.T 1min u=6.61 +0
+02:17:24 FAIL funding-rate-history 87.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:24 watchdog coinalyze funding-rate 87.T 1min u=6.61 +0
+02:17:25 FAIL funding-rate-history 88.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:25 watchdog coinalyze funding-rate 88.T 1min u=6.61 +0
+02:17:27 FAIL funding-rate-history 9.O 1min 401 {"message":"Invalid/Missing API key"}
+02:17:27 watchdog coinalyze funding-rate 9.O 1min u=6.61 +0
+02:17:29 FAIL funding-rate-history 9.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:29 watchdog coinalyze funding-rate 9.T 1min u=6.61 +0
+02:17:31 FAIL funding-rate-history 90.O 1min 401 {"message":"Invalid/Missing API key"}
+02:17:31 watchdog coinalyze funding-rate 90.O 1min u=6.61 +0
+02:17:32 FAIL funding-rate-history 90.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:32 watchdog coinalyze funding-rate 90.T 1min u=6.61 +0
+02:17:34 FAIL funding-rate-history 91.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:34 watchdog coinalyze funding-rate 91.T 1min u=6.61 +0
+02:17:36 FAIL funding-rate-history 92.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:36 watchdog coinalyze funding-rate 92.T 1min u=6.61 +0
+02:17:38 FAIL funding-rate-history 93.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:38 watchdog coinalyze funding-rate 93.T 1min u=6.61 +0
+02:17:39 FAIL funding-rate-history 94.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:39 watchdog coinalyze funding-rate 94.T 1min u=6.61 +0
+02:17:41 FAIL funding-rate-history 95.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:41 watchdog coinalyze funding-rate 95.T 1min u=6.61 +0
+02:17:43 FAIL funding-rate-history 96.O 1min 401 {"message":"Invalid/Missing API key"}
+02:17:43 watchdog coinalyze funding-rate 96.O 1min u=6.61 +0
+02:17:45 FAIL funding-rate-history 96.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:45 watchdog coinalyze funding-rate 96.T 1min u=6.61 +0
+02:17:46 FAIL funding-rate-history 97.O 1min 401 {"message":"Invalid/Missing API key"}
+02:17:46 watchdog coinalyze funding-rate 97.O 1min u=6.61 +0
+02:17:48 FAIL funding-rate-history 97.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:48 watchdog coinalyze funding-rate 97.T 1min u=6.61 +0
+02:17:50 FAIL funding-rate-history 98.O 1min 401 {"message":"Invalid/Missing API key"}
+02:17:50 watchdog coinalyze funding-rate 98.O 1min u=6.61 +0
+02:17:52 FAIL funding-rate-history 98.T 1min 401 {"message":"Invalid/Missing API key"}
+02:17:52 watchdog coinalyze funding-rate 98.T 1min u=6.61 +0
+02:17:53 FAIL funding-rate-history 99.O 1min 401 {"message":"Invalid/Missing API key"}
+02:17:53 watchdog coinalyze funding-rate 99.O 1min u=6.61 +0
+02:17:55 FAIL funding-rate-history AALUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:17:55 watchdog coinalyze funding-rate AALUSDT.6 1min u=6.61 +0
+02:17:57 FAIL funding-rate-history AALUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:17:57 watchdog coinalyze funding-rate AALUSDT_PERP.4 1min u=6.61 +0
+02:17:59 FAIL funding-rate-history AAOI.X 1min 401 {"message":"Invalid/Missing API key"}
+02:17:59 watchdog coinalyze funding-rate AAOI.X 1min u=6.61 +0
+02:18:00 FAIL funding-rate-history AAOIUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:18:00 watchdog coinalyze funding-rate AAOIUSDT.6 1min u=6.61 +0
+02:18:02 FAIL funding-rate-history AAOIUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:18:02 watchdog coinalyze funding-rate AAOIUSDT.S 1min u=6.61 +0
+02:18:04 FAIL funding-rate-history AAOIUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:18:04 watchdog coinalyze funding-rate AAOIUSDT_PERP.3 1min u=6.61 +0
+02:18:06 FAIL funding-rate-history AAOIUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:18:06 watchdog coinalyze funding-rate AAOIUSDT_PERP.4 1min u=6.61 +0
+02:18:07 FAIL funding-rate-history AAOI_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
+02:18:07 watchdog coinalyze funding-rate AAOI_USDC-PERPETUAL.2 1min u=6.61 +0
+02:18:09 FAIL funding-rate-history AAOI_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:18:09 watchdog coinalyze funding-rate AAOI_USDT.Y 1min u=6.61 +0
+02:18:11 FAIL funding-rate-history AAPL.X 1min 401 {"message":"Invalid/Missing API key"}
+02:18:11 watchdog coinalyze funding-rate AAPL.X 1min u=6.61 +0
+02:18:13 FAIL funding-rate-history AAPLUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:18:13 watchdog coinalyze funding-rate AAPLUSDT.6 1min u=6.61 +0
+02:18:14 FAIL funding-rate-history AAPLUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:18:14 watchdog coinalyze funding-rate AAPLUSDT.S 1min u=6.61 +0
+02:18:16 FAIL funding-rate-history AAPLUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:18:16 watchdog coinalyze funding-rate AAPLUSDT_PERP.3 1min u=6.61 +0
+02:18:18 FAIL funding-rate-history AAPLUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:18:18 watchdog coinalyze funding-rate AAPLUSDT_PERP.4 1min u=6.61 +0
+02:18:20 FAIL funding-rate-history AAPL_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
+02:18:20 watchdog coinalyze funding-rate AAPL_USDC-PERPETUAL.2 1min u=6.61 +0
+02:18:21 FAIL funding-rate-history AAPL_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:18:21 watchdog coinalyze funding-rate AAPL_USDT.Y 1min u=6.61 +0
+02:18:23 FAIL funding-rate-history AAVE-USD.8 1min 401 {"message":"Invalid/Missing API key"}
+02:18:23 watchdog coinalyze funding-rate AAVE-USD.8 1min u=6.61 +0
+02:18:25 FAIL funding-rate-history AAVE.H 1min 401 {"message":"Invalid/Missing API key"}
+02:18:25 watchdog coinalyze funding-rate AAVE.H 1min u=6.61 +0
+02:18:27 FAIL funding-rate-history AAVEPERP.6 1min 401 {"message":"Invalid/Missing API key"}
+02:18:27 watchdog coinalyze funding-rate AAVEPERP.6 1min u=6.61 +0
+02:18:28 FAIL funding-rate-history AAVEUSD.6 1min 401 {"message":"Invalid/Missing API key"}
+02:18:28 watchdog coinalyze funding-rate AAVEUSD.6 1min u=6.61 +0
+02:18:30 FAIL funding-rate-history AAVEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:18:30 watchdog coinalyze funding-rate AAVEUSDT.6 1min u=6.61 +0
+02:18:32 FAIL funding-rate-history AAVEUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:18:32 watchdog coinalyze funding-rate AAVEUSDT.S 1min u=6.61 +0
+02:18:34 FAIL funding-rate-history AAVEUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:18:34 watchdog coinalyze funding-rate AAVEUSDT_PERP.3 1min u=6.61 +0
+02:18:35 FAIL funding-rate-history AAVEUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:18:35 watchdog coinalyze funding-rate AAVEUSDT_PERP.4 1min u=6.61 +0
+02:18:37 FAIL funding-rate-history AAVEUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
+02:18:37 watchdog coinalyze funding-rate AAVEUSDT_PERP.F 1min u=6.61 +0
+02:18:39 FAIL funding-rate-history AAVE_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
+02:18:39 watchdog coinalyze funding-rate AAVE_USDC-PERPETUAL.2 1min u=6.61 +0
+02:18:41 FAIL funding-rate-history AAVE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:18:41 watchdog coinalyze funding-rate AAVE_USDT.Y 1min u=6.61 +0
+02:18:42 FAIL funding-rate-history ABBVUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:18:42 watchdog coinalyze funding-rate ABBVUSDT.6 1min u=6.61 +0
+02:18:44 FAIL funding-rate-history ABBVUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:18:44 watchdog coinalyze funding-rate ABBVUSDT_PERP.3 1min u=6.61 +0
+02:18:46 FAIL funding-rate-history ABBVUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:18:46 watchdog coinalyze funding-rate ABBVUSDT_PERP.4 1min u=6.61 +0
+02:18:48 FAIL funding-rate-history ACCELINK_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:18:48 watchdog coinalyze funding-rate ACCELINK_USDT.Y 1min u=6.61 +0
+02:18:49 FAIL funding-rate-history ACE.H 1min 401 {"message":"Invalid/Missing API key"}
+02:18:49 watchdog coinalyze funding-rate ACE.H 1min u=6.61 +0
+02:18:51 FAIL funding-rate-history ACEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:18:51 watchdog coinalyze funding-rate ACEUSDT.6 1min u=6.61 +0
+02:18:53 FAIL funding-rate-history ACEUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:18:53 watchdog coinalyze funding-rate ACEUSDT.S 1min u=6.61 +0
+02:18:55 FAIL funding-rate-history ACHUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:18:55 watchdog coinalyze funding-rate ACHUSDT.6 1min u=6.61 +0
+02:18:56 FAIL funding-rate-history ACHUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:18:56 watchdog coinalyze funding-rate ACHUSDT_PERP.3 1min u=6.61 +0
+02:18:58 FAIL funding-rate-history ACN.X 1min 401 {"message":"Invalid/Missing API key"}
+02:18:58 watchdog coinalyze funding-rate ACN.X 1min u=6.61 +0
+02:19:00 FAIL funding-rate-history ACNSTOCKUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:19:00 watchdog coinalyze funding-rate ACNSTOCKUSDT_PERP.4 1min u=6.61 +0
+02:19:02 FAIL funding-rate-history ACNUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:19:02 watchdog coinalyze funding-rate ACNUSDT.6 1min u=6.61 +0
+02:19:03 FAIL funding-rate-history ACNUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:19:03 watchdog coinalyze funding-rate ACNUSDT_PERP.3 1min u=6.61 +0
+02:19:05 FAIL funding-rate-history ACN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:19:05 watchdog coinalyze funding-rate ACN_USDT.Y 1min u=6.61 +0
+02:19:07 FAIL funding-rate-history ACTUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:19:07 watchdog coinalyze funding-rate ACTUSDT.6 1min u=6.61 +0
+02:19:09 FAIL funding-rate-history ACTUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:19:09 watchdog coinalyze funding-rate ACTUSDT_PERP.3 1min u=6.61 +0
+02:19:10 FAIL funding-rate-history ACT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:19:10 watchdog coinalyze funding-rate ACT_USDT.Y 1min u=6.61 +0
+02:19:12 FAIL funding-rate-history ACUUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:19:12 watchdog coinalyze funding-rate ACUUSDT.6 1min u=6.61 +0
+02:19:14 FAIL funding-rate-history ACUUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:19:14 watchdog coinalyze funding-rate ACUUSDT.S 1min u=6.61 +0
+02:19:16 FAIL funding-rate-history ACUUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:19:16 watchdog coinalyze funding-rate ACUUSDT_PERP.3 1min u=6.61 +0
+02:19:17 FAIL funding-rate-history ADA-USD.8 1min 401 {"message":"Invalid/Missing API key"}
+02:19:17 watchdog coinalyze funding-rate ADA-USD.8 1min u=6.61 +0
+02:19:19 FAIL funding-rate-history ADA.H 1min 401 {"message":"Invalid/Missing API key"}
+02:19:19 watchdog coinalyze funding-rate ADA.H 1min u=6.61 +0
+02:19:21 FAIL funding-rate-history ADAUSD.6 1min 401 {"message":"Invalid/Missing API key"}
+02:19:21 watchdog coinalyze funding-rate ADAUSD.6 1min u=6.61 +0
+02:19:23 FAIL funding-rate-history ADAUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:19:23 watchdog coinalyze funding-rate ADAUSDT.6 1min u=6.61 +0
+02:19:24 FAIL funding-rate-history ADAUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:19:24 watchdog coinalyze funding-rate ADAUSDT.S 1min u=6.61 +0
+02:19:26 FAIL funding-rate-history ADAUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:19:26 watchdog coinalyze funding-rate ADAUSDT_PERP.3 1min u=6.61 +0
+02:19:28 FAIL funding-rate-history ADAUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:19:28 watchdog coinalyze funding-rate ADAUSDT_PERP.4 1min u=6.61 +0
+02:19:30 FAIL funding-rate-history ADAUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
+02:19:30 watchdog coinalyze funding-rate ADAUSDT_PERP.F 1min u=6.61 +0
+02:19:31 FAIL funding-rate-history ADAUSD_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:19:31 watchdog coinalyze funding-rate ADAUSD_PERP.3 1min u=6.61 +0
+02:19:33 FAIL funding-rate-history ADA_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
+02:19:33 watchdog coinalyze funding-rate ADA_USDC-PERPETUAL.2 1min u=6.61 +0
+02:19:35 FAIL funding-rate-history ADA_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:19:35 watchdog coinalyze funding-rate ADA_USDT.Y 1min u=6.61 +0
+02:19:37 FAIL funding-rate-history ADBEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:19:37 watchdog coinalyze funding-rate ADBEUSDT.6 1min u=6.61 +0
+02:19:38 FAIL funding-rate-history ADBEUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:19:38 watchdog coinalyze funding-rate ADBEUSDT.S 1min u=6.61 +0
+02:19:40 FAIL funding-rate-history ADBEUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:19:40 watchdog coinalyze funding-rate ADBEUSDT_PERP.3 1min u=6.61 +0
+02:19:42 FAIL funding-rate-history ADBEUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:19:42 watchdog coinalyze funding-rate ADBEUSDT_PERP.4 1min u=6.61 +0
+02:19:44 FAIL funding-rate-history ADBE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:19:44 watchdog coinalyze funding-rate ADBE_USDT.Y 1min u=6.61 +0
+02:19:45 FAIL funding-rate-history ADI2USDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:19:45 watchdog coinalyze funding-rate ADI2USDT_PERP.4 1min u=6.61 +0
+02:19:47 FAIL funding-rate-history ADIUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:19:47 watchdog coinalyze funding-rate ADIUSDT.6 1min u=6.61 +0
+02:19:49 FAIL funding-rate-history ADIUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:19:49 watchdog coinalyze funding-rate ADIUSDT_PERP.3 1min u=6.61 +0
+02:19:51 FAIL funding-rate-history AEHRUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:19:51 watchdog coinalyze funding-rate AEHRUSDT.6 1min u=6.61 +0
+02:19:52 FAIL funding-rate-history AEHRUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:19:52 watchdog coinalyze funding-rate AEHRUSDT_PERP.3 1min u=6.61 +0
+02:19:54 FAIL funding-rate-history AEHRUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:19:54 watchdog coinalyze funding-rate AEHRUSDT_PERP.4 1min u=6.61 +0
+02:19:56 FAIL funding-rate-history AEONUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:19:56 watchdog coinalyze funding-rate AEONUSDT.6 1min u=6.61 +0
+02:19:58 FAIL funding-rate-history AEONUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:19:58 watchdog coinalyze funding-rate AEONUSDT.S 1min u=6.61 +0
+02:19:59 FAIL funding-rate-history AEONUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:19:59 watchdog coinalyze funding-rate AEONUSDT_PERP.3 1min u=6.61 +0
+02:20:01 FAIL funding-rate-history AEON_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:20:01 watchdog coinalyze funding-rate AEON_USDT.Y 1min u=6.61 +0
+02:20:03 FAIL funding-rate-history AERO.H 1min 401 {"message":"Invalid/Missing API key"}
+02:20:03 watchdog coinalyze funding-rate AERO.H 1min u=6.61 +0
+02:20:05 FAIL funding-rate-history AEROUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:20:05 watchdog coinalyze funding-rate AEROUSDT.6 1min u=6.61 +0
+02:20:06 FAIL funding-rate-history AEROUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:20:06 watchdog coinalyze funding-rate AEROUSDT.S 1min u=6.61 +0
+02:20:08 FAIL funding-rate-history AEROUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:20:08 watchdog coinalyze funding-rate AEROUSDT_PERP.3 1min u=6.61 +0
+02:20:10 FAIL funding-rate-history AERO_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
+02:20:10 watchdog coinalyze funding-rate AERO_USDC-PERPETUAL.2 1min u=6.61 +0
+02:20:12 FAIL funding-rate-history AERO_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:20:12 watchdog coinalyze funding-rate AERO_USDT.Y 1min u=6.61 +0
+02:20:13 FAIL funding-rate-history AEVOUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:20:13 watchdog coinalyze funding-rate AEVOUSDT.6 1min u=6.61 +0
+02:20:15 FAIL funding-rate-history AEVOUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:20:15 watchdog coinalyze funding-rate AEVOUSDT.S 1min u=6.61 +0
+02:20:17 FAIL funding-rate-history AEVOUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:20:17 watchdog coinalyze funding-rate AEVOUSDT_PERP.3 1min u=6.61 +0
+02:20:19 FAIL funding-rate-history AGLDUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:20:19 watchdog coinalyze funding-rate AGLDUSDT.6 1min u=6.61 +0
+02:20:20 FAIL funding-rate-history AGLDUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:20:20 watchdog coinalyze funding-rate AGLDUSDT_PERP.3 1min u=6.61 +0
+02:20:22 FAIL funding-rate-history AGPUUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:20:22 watchdog coinalyze funding-rate AGPUUSDT.6 1min u=6.61 +0
+02:20:24 FAIL funding-rate-history AGPUUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:20:24 watchdog coinalyze funding-rate AGPUUSDT.S 1min u=6.61 +0
+02:20:26 FAIL funding-rate-history AGPUUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:20:26 watchdog coinalyze funding-rate AGPUUSDT_PERP.3 1min u=6.61 +0
+02:20:27 FAIL funding-rate-history AGPUUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:20:27 watchdog coinalyze funding-rate AGPUUSDT_PERP.4 1min u=6.61 +0
+02:20:29 FAIL funding-rate-history AGTUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:20:29 watchdog coinalyze funding-rate AGTUSDT.S 1min u=6.61 +0
+02:20:31 FAIL funding-rate-history AGT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:20:31 watchdog coinalyze funding-rate AGT_USDT.Y 1min u=6.61 +0
+02:20:33 FAIL funding-rate-history AIAUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:20:33 watchdog coinalyze funding-rate AIAUSDT.S 1min u=6.61 +0
+02:20:34 FAIL funding-rate-history AIGENSYNUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:20:34 watchdog coinalyze funding-rate AIGENSYNUSDT.6 1min u=6.61 +0
+02:20:36 FAIL funding-rate-history AIGENSYNUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:20:36 watchdog coinalyze funding-rate AIGENSYNUSDT.S 1min u=6.61 +0
+02:20:38 FAIL funding-rate-history AIGENSYNUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:20:38 watchdog coinalyze funding-rate AIGENSYNUSDT_PERP.3 1min u=6.61 +0
+02:20:40 FAIL funding-rate-history AIGENSYN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:20:40 watchdog coinalyze funding-rate AIGENSYN_USDT.Y 1min u=6.61 +0
+02:20:41 FAIL funding-rate-history AINUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:20:41 watchdog coinalyze funding-rate AINUSDT.S 1min u=6.61 +0
+02:20:43 FAIL funding-rate-history AIN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:20:43 watchdog coinalyze funding-rate AIN_USDT.Y 1min u=6.61 +0
+02:20:45 FAIL funding-rate-history AIOTUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:20:45 watchdog coinalyze funding-rate AIOTUSDT.S 1min u=6.61 +0
+02:20:47 FAIL funding-rate-history AIOT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:20:47 watchdog coinalyze funding-rate AIOT_USDT.Y 1min u=6.61 +0
+02:20:48 FAIL funding-rate-history AIOUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:20:48 watchdog coinalyze funding-rate AIOUSDT.6 1min u=6.61 +0
+02:20:50 FAIL funding-rate-history AIOUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:20:50 watchdog coinalyze funding-rate AIOUSDT.S 1min u=6.61 +0
+02:20:52 FAIL funding-rate-history AIOZUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:20:52 watchdog coinalyze funding-rate AIOZUSDT.6 1min u=6.61 +0
+02:20:54 FAIL funding-rate-history AIO_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:20:54 watchdog coinalyze funding-rate AIO_USDT.Y 1min u=6.61 +0
+02:20:55 FAIL funding-rate-history AIUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:20:55 watchdog coinalyze funding-rate AIUSDT.S 1min u=6.61 +0
+02:20:57 FAIL funding-rate-history AIXBT.H 1min 401 {"message":"Invalid/Missing API key"}
+02:20:57 watchdog coinalyze funding-rate AIXBT.H 1min u=6.61 +0
+02:20:59 FAIL funding-rate-history AIXBTUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:20:59 watchdog coinalyze funding-rate AIXBTUSDT.6 1min u=6.61 +0
+02:21:00 FAIL funding-rate-history AIXBTUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:21:01 watchdog coinalyze funding-rate AIXBTUSDT_PERP.3 1min u=6.61 +0
+02:21:02 FAIL funding-rate-history AIXBT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:21:02 watchdog coinalyze funding-rate AIXBT_USDT.Y 1min u=6.61 +0
+02:21:04 FAIL funding-rate-history AKAMUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:21:04 watchdog coinalyze funding-rate AKAMUSDT.6 1min u=6.61 +0
+02:21:06 FAIL funding-rate-history AKAMUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:21:06 watchdog coinalyze funding-rate AKAMUSDT_PERP.4 1min u=6.61 +0
+02:21:07 FAIL funding-rate-history AKAM_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:21:07 watchdog coinalyze funding-rate AKAM_USDT.Y 1min u=6.61 +0
+02:21:09 FAIL funding-rate-history AKEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:21:09 watchdog coinalyze funding-rate AKEUSDT.6 1min u=6.61 +0
+02:21:11 FAIL funding-rate-history AKEUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:21:11 watchdog coinalyze funding-rate AKEUSDT.S 1min u=6.61 +0
+02:21:13 FAIL funding-rate-history AKEUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:21:13 watchdog coinalyze funding-rate AKEUSDT_PERP.3 1min u=6.61 +0
+02:21:14 FAIL funding-rate-history AKEUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:21:14 watchdog coinalyze funding-rate AKEUSDT_PERP.4 1min u=6.61 +0
+02:21:16 FAIL funding-rate-history AKE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:21:16 watchdog coinalyze funding-rate AKE_USDT.Y 1min u=6.61 +0
+02:21:18 FAIL funding-rate-history AKTUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:21:18 watchdog coinalyze funding-rate AKTUSDT.6 1min u=6.61 +0
+02:21:20 FAIL funding-rate-history AKT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:21:20 watchdog coinalyze funding-rate AKT_USDT.Y 1min u=6.61 +0
+02:21:21 FAIL funding-rate-history ALABUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:21:21 watchdog coinalyze funding-rate ALABUSDT.6 1min u=6.61 +0
+02:21:23 FAIL funding-rate-history ALABUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:21:23 watchdog coinalyze funding-rate ALABUSDT_PERP.3 1min u=6.61 +0
+02:21:25 FAIL funding-rate-history ALABUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:21:25 watchdog coinalyze funding-rate ALABUSDT_PERP.4 1min u=6.61 +0
+02:21:27 FAIL funding-rate-history ALCHUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:21:27 watchdog coinalyze funding-rate ALCHUSDT.6 1min u=6.61 +0
+02:21:29 FAIL funding-rate-history ALCHUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:21:29 watchdog coinalyze funding-rate ALCHUSDT.S 1min u=6.61 +0
+02:21:30 FAIL funding-rate-history ALCH_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:21:30 watchdog coinalyze funding-rate ALCH_USDT.Y 1min u=6.61 +0
+02:21:32 FAIL funding-rate-history ALGO-USD.8 1min 401 {"message":"Invalid/Missing API key"}
+02:21:32 watchdog coinalyze funding-rate ALGO-USD.8 1min u=6.61 +0
+02:21:34 FAIL funding-rate-history ALGO.H 1min 401 {"message":"Invalid/Missing API key"}
+02:21:34 watchdog coinalyze funding-rate ALGO.H 1min u=6.61 +0
+02:21:36 FAIL funding-rate-history ALGOUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:21:36 watchdog coinalyze funding-rate ALGOUSDT.6 1min u=6.61 +0
+02:21:37 FAIL funding-rate-history ALGOUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:21:37 watchdog coinalyze funding-rate ALGOUSDT.S 1min u=6.61 +0
+02:21:39 FAIL funding-rate-history ALGOUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:21:39 watchdog coinalyze funding-rate ALGOUSDT_PERP.3 1min u=6.61 +0
+02:21:41 FAIL funding-rate-history ALGOUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:21:41 watchdog coinalyze funding-rate ALGOUSDT_PERP.4 1min u=6.61 +0
+02:21:43 FAIL funding-rate-history ALGO_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
+02:21:43 watchdog coinalyze funding-rate ALGO_USDC-PERPETUAL.2 1min u=6.61 +0
+02:21:44 FAIL funding-rate-history ALGO_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:21:44 watchdog coinalyze funding-rate ALGO_USDT.Y 1min u=6.61 +0
+02:21:46 FAIL funding-rate-history ALGUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
+02:21:46 watchdog coinalyze funding-rate ALGUSDT_PERP.F 1min u=6.61 +0
+02:21:48 FAIL funding-rate-history ALICEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:21:48 watchdog coinalyze funding-rate ALICEUSDT.6 1min u=6.61 +0
+02:21:49 FAIL funding-rate-history ALICEUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:21:50 watchdog coinalyze funding-rate ALICEUSDT.S 1min u=6.61 +0
+02:21:51 FAIL funding-rate-history ALLOUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:21:51 watchdog coinalyze funding-rate ALLOUSDT.6 1min u=6.61 +0
+02:21:53 FAIL funding-rate-history ALLOUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:21:53 watchdog coinalyze funding-rate ALLOUSDT.S 1min u=6.61 +0
+02:21:55 FAIL funding-rate-history ALLOUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:21:55 watchdog coinalyze funding-rate ALLOUSDT_PERP.3 1min u=6.61 +0
+02:21:56 FAIL funding-rate-history ALLO_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:21:56 watchdog coinalyze funding-rate ALLO_USDT.Y 1min u=6.61 +0
+02:21:58 FAIL funding-rate-history ALPINEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:21:58 watchdog coinalyze funding-rate ALPINEUSDT.6 1min u=6.61 +0
+02:22:00 FAIL funding-rate-history ALT.H 1min 401 {"message":"Invalid/Missing API key"}
+02:22:00 watchdog coinalyze funding-rate ALT.H 1min u=6.61 +0
+02:22:02 FAIL funding-rate-history ALTUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:22:02 watchdog coinalyze funding-rate ALTUSDT.6 1min u=6.61 +0
+02:22:03 FAIL funding-rate-history ALT_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
+02:22:03 watchdog coinalyze funding-rate ALT_USDC-PERPETUAL.2 1min u=6.61 +0
+02:22:05 FAIL funding-rate-history ALT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:22:05 watchdog coinalyze funding-rate ALT_USDT.Y 1min u=6.61 +0
+02:22:07 FAIL funding-rate-history AMAT.X 1min 401 {"message":"Invalid/Missing API key"}
+02:22:07 watchdog coinalyze funding-rate AMAT.X 1min u=6.61 +0
+02:22:09 FAIL funding-rate-history AMATUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:22:09 watchdog coinalyze funding-rate AMATUSDT.6 1min u=6.61 +0
+02:22:10 FAIL funding-rate-history AMATUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:22:10 watchdog coinalyze funding-rate AMATUSDT.S 1min u=6.61 +0
+02:22:12 FAIL funding-rate-history AMATUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:22:12 watchdog coinalyze funding-rate AMATUSDT_PERP.3 1min u=6.61 +0
+02:22:14 FAIL funding-rate-history AMATUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:22:14 watchdog coinalyze funding-rate AMATUSDT_PERP.4 1min u=6.61 +0
+02:22:16 FAIL funding-rate-history AMAT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:22:16 watchdog coinalyze funding-rate AMAT_USDT.Y 1min u=6.61 +0
+02:22:17 FAIL funding-rate-history AMCUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:22:17 watchdog coinalyze funding-rate AMCUSDT.6 1min u=6.61 +0
+02:22:19 FAIL funding-rate-history AMCUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:22:19 watchdog coinalyze funding-rate AMCUSDT_PERP.3 1min u=6.61 +0
+02:22:21 FAIL funding-rate-history AMCUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:22:21 watchdog coinalyze funding-rate AMCUSDT_PERP.4 1min u=6.61 +0
+02:22:23 FAIL funding-rate-history AMD.X 1min 401 {"message":"Invalid/Missing API key"}
+02:22:23 watchdog coinalyze funding-rate AMD.X 1min u=6.61 +0
+02:22:24 FAIL funding-rate-history AMDLUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:22:24 watchdog coinalyze funding-rate AMDLUSDT.6 1min u=6.61 +0
+02:22:26 FAIL funding-rate-history AMDLUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:22:26 watchdog coinalyze funding-rate AMDLUSDT_PERP.3 1min u=6.61 +0
+02:22:28 FAIL funding-rate-history AMDLUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:22:28 watchdog coinalyze funding-rate AMDLUSDT_PERP.4 1min u=6.61 +0
+02:22:30 FAIL funding-rate-history AMDL_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:22:30 watchdog coinalyze funding-rate AMDL_USDT.Y 1min u=6.61 +0
+02:22:31 FAIL funding-rate-history AMDSTOCKUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:22:31 watchdog coinalyze funding-rate AMDSTOCKUSDT.6 1min u=6.61 +0
+02:22:33 FAIL funding-rate-history AMDUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:22:33 watchdog coinalyze funding-rate AMDUSDT.S 1min u=6.61 +0
+02:22:35 FAIL funding-rate-history AMDUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:22:35 watchdog coinalyze funding-rate AMDUSDT_PERP.3 1min u=6.61 +0
+02:22:37 FAIL funding-rate-history AMDUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:22:37 watchdog coinalyze funding-rate AMDUSDT_PERP.4 1min u=6.61 +0
+02:22:38 FAIL funding-rate-history AMD_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
+02:22:38 watchdog coinalyze funding-rate AMD_USDC-PERPETUAL.2 1min u=6.61 +0
+02:22:40 FAIL funding-rate-history AMD_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:22:40 watchdog coinalyze funding-rate AMD_USDT.Y 1min u=6.61 +0
+02:22:42 FAIL funding-rate-history AMGNUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:22:42 watchdog coinalyze funding-rate AMGNUSDT.6 1min u=6.61 +0
+02:22:44 FAIL funding-rate-history AMGNUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:22:44 watchdog coinalyze funding-rate AMGNUSDT_PERP.3 1min u=6.61 +0
+02:22:45 FAIL funding-rate-history AMGNUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:22:45 watchdog coinalyze funding-rate AMGNUSDT_PERP.4 1min u=6.61 +0
+02:22:47 FAIL funding-rate-history AMGN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:22:47 watchdog coinalyze funding-rate AMGN_USDT.Y 1min u=6.61 +0
+02:22:49 FAIL funding-rate-history AMZN.X 1min 401 {"message":"Invalid/Missing API key"}
+02:22:49 watchdog coinalyze funding-rate AMZN.X 1min u=6.61 +0
+02:22:51 FAIL funding-rate-history AMZNUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:22:51 watchdog coinalyze funding-rate AMZNUSDT.6 1min u=6.61 +0
+02:22:52 FAIL funding-rate-history AMZNUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:22:52 watchdog coinalyze funding-rate AMZNUSDT.S 1min u=6.61 +0
+02:22:54 FAIL funding-rate-history AMZNUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:22:54 watchdog coinalyze funding-rate AMZNUSDT_PERP.3 1min u=6.61 +0
+02:22:56 FAIL funding-rate-history AMZNXUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:22:56 watchdog coinalyze funding-rate AMZNXUSDT_PERP.4 1min u=6.61 +0
+02:22:58 FAIL funding-rate-history AMZN_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
+02:22:58 watchdog coinalyze funding-rate AMZN_USDC-PERPETUAL.2 1min u=6.61 +0
+02:22:59 FAIL funding-rate-history AMZN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:22:59 watchdog coinalyze funding-rate AMZN_USDT.Y 1min u=6.61 +0
+02:23:01 FAIL funding-rate-history AMZUUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:23:01 watchdog coinalyze funding-rate AMZUUSDT.6 1min u=6.61 +0
+02:23:03 FAIL funding-rate-history AMZUUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:23:03 watchdog coinalyze funding-rate AMZUUSDT_PERP.4 1min u=6.61 +0
+02:23:05 FAIL funding-rate-history AMZU_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:23:05 watchdog coinalyze funding-rate AMZU_USDT.Y 1min u=6.61 +0
+02:23:06 FAIL funding-rate-history ANDDUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:23:06 watchdog coinalyze funding-rate ANDDUSDT.6 1min u=6.61 +0
+02:23:08 FAIL funding-rate-history ANDDUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:23:08 watchdog coinalyze funding-rate ANDDUSDT_PERP.3 1min u=6.61 +0
+02:23:10 FAIL funding-rate-history ANDDUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:23:10 watchdog coinalyze funding-rate ANDDUSDT_PERP.4 1min u=6.61 +0
+02:23:12 FAIL funding-rate-history ANDD_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:23:12 watchdog coinalyze funding-rate ANDD_USDT.Y 1min u=6.61 +0
+02:23:13 FAIL funding-rate-history ANETUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:23:13 watchdog coinalyze funding-rate ANETUSDT.6 1min u=6.61 +0
+02:23:15 FAIL funding-rate-history ANETUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:23:15 watchdog coinalyze funding-rate ANETUSDT_PERP.4 1min u=6.61 +0
+02:23:17 FAIL funding-rate-history ANET_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:23:17 watchdog coinalyze funding-rate ANET_USDT.Y 1min u=6.61 +0
+02:23:19 FAIL funding-rate-history ANIME.H 1min 401 {"message":"Invalid/Missing API key"}
+02:23:19 watchdog coinalyze funding-rate ANIME.H 1min u=6.61 +0
+02:23:20 FAIL funding-rate-history ANIMEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:23:20 watchdog coinalyze funding-rate ANIMEUSDT.6 1min u=6.61 +0
+02:23:22 FAIL funding-rate-history ANIMEUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:23:22 watchdog coinalyze funding-rate ANIMEUSDT.S 1min u=6.61 +0
+02:23:24 FAIL funding-rate-history ANIMEUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:23:24 watchdog coinalyze funding-rate ANIMEUSDT_PERP.3 1min u=6.61 +0
+02:23:26 FAIL funding-rate-history ANIME_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:23:26 watchdog coinalyze funding-rate ANIME_USDT.Y 1min u=6.61 +0
+02:23:27 FAIL funding-rate-history ANKRUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:23:27 watchdog coinalyze funding-rate ANKRUSDT.6 1min u=6.61 +0
+02:23:29 FAIL funding-rate-history ANKR_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:23:29 watchdog coinalyze funding-rate ANKR_USDT.Y 1min u=6.61 +0
+02:23:31 FAIL funding-rate-history ANSEMUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:23:31 watchdog coinalyze funding-rate ANSEMUSDT.S 1min u=6.61 +0
+02:23:33 FAIL funding-rate-history ANT.X 1min 401 {"message":"Invalid/Missing API key"}
+02:23:33 watchdog coinalyze funding-rate ANT.X 1min u=6.61 +0
+02:23:34 FAIL funding-rate-history ANTAUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:23:34 watchdog coinalyze funding-rate ANTAUSDT.6 1min u=6.61 +0
+02:23:36 FAIL funding-rate-history ANTHROPICUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:23:36 watchdog coinalyze funding-rate ANTHROPICUSDT_PERP.3 1min u=6.61 +0
+02:23:38 FAIL funding-rate-history ANTUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:23:38 watchdog coinalyze funding-rate ANTUSDT.6 1min u=6.61 +0
+02:23:40 FAIL funding-rate-history ANTUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:23:40 watchdog coinalyze funding-rate ANTUSDT.S 1min u=6.61 +0
+02:23:41 FAIL funding-rate-history ANTUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:23:41 watchdog coinalyze funding-rate ANTUSDT_PERP.4 1min u=6.61 +0
+02:23:43 FAIL funding-rate-history ANT_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
+02:23:43 watchdog coinalyze funding-rate ANT_USDC-PERPETUAL.2 1min u=6.61 +0
+02:23:45 FAIL funding-rate-history ANT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:23:45 watchdog coinalyze funding-rate ANT_USDT.Y 1min u=6.61 +0
+02:23:47 FAIL funding-rate-history ANUUUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:23:47 watchdog coinalyze funding-rate ANUUUSDT.6 1min u=6.61 +0
+02:23:48 FAIL funding-rate-history ANUUUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:23:48 watchdog coinalyze funding-rate ANUUUSDT_PERP.3 1min u=6.61 +0
+02:23:50 FAIL funding-rate-history ANUUUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:23:50 watchdog coinalyze funding-rate ANUUUSDT_PERP.4 1min u=6.61 +0
+02:23:52 FAIL funding-rate-history ANUU_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:23:52 watchdog coinalyze funding-rate ANUU_USDT.Y 1min u=6.61 +0
+02:23:54 FAIL funding-rate-history APDUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:23:54 watchdog coinalyze funding-rate APDUSDT_PERP.4 1min u=6.61 +0
+02:23:55 FAIL funding-rate-history APE.H 1min 401 {"message":"Invalid/Missing API key"}
+02:23:55 watchdog coinalyze funding-rate APE.H 1min u=6.61 +0
+02:23:57 FAIL funding-rate-history APEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:23:57 watchdog coinalyze funding-rate APEUSDT.6 1min u=6.61 +0
+02:23:59 FAIL funding-rate-history APEUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:23:59 watchdog coinalyze funding-rate APEUSDT.S 1min u=6.61 +0
+02:24:01 FAIL funding-rate-history APEUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:24:01 watchdog coinalyze funding-rate APEUSDT_PERP.3 1min u=6.61 +0
+02:24:02 FAIL funding-rate-history APEUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
+02:24:02 watchdog coinalyze funding-rate APEUSDT_PERP.F 1min u=6.61 +0
+02:24:04 FAIL funding-rate-history APEX.H 1min 401 {"message":"Invalid/Missing API key"}
+02:24:04 watchdog coinalyze funding-rate APEX.H 1min u=6.61 +0
+02:24:06 FAIL funding-rate-history APEXUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:24:06 watchdog coinalyze funding-rate APEXUSDT.6 1min u=6.61 +0
+02:24:08 FAIL funding-rate-history APE_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
+02:24:08 watchdog coinalyze funding-rate APE_USDC-PERPETUAL.2 1min u=6.61 +0
+02:24:09 FAIL funding-rate-history APE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:24:09 watchdog coinalyze funding-rate APE_USDT.Y 1min u=6.61 +0
+02:24:11 FAIL funding-rate-history API3USDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:24:11 watchdog coinalyze funding-rate API3USDT.6 1min u=6.61 +0
+02:24:13 FAIL funding-rate-history API3USDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:24:13 watchdog coinalyze funding-rate API3USDT.S 1min u=6.61 +0
+02:24:15 FAIL funding-rate-history API3USDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:24:15 watchdog coinalyze funding-rate API3USDT_PERP.3 1min u=6.61 +0
+02:24:16 FAIL funding-rate-history API3_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:24:16 watchdog coinalyze funding-rate API3_USDT.Y 1min u=6.61 +0
+02:24:18 FAIL funding-rate-history APLDUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:24:18 watchdog coinalyze funding-rate APLDUSDT.6 1min u=6.61 +0
+02:24:20 FAIL funding-rate-history APLDUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:24:20 watchdog coinalyze funding-rate APLDUSDT_PERP.3 1min u=6.61 +0
+02:24:22 FAIL funding-rate-history APLDUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:24:22 watchdog coinalyze funding-rate APLDUSDT_PERP.4 1min u=6.61 +0
+02:24:23 FAIL funding-rate-history APP.X 1min 401 {"message":"Invalid/Missing API key"}
+02:24:23 watchdog coinalyze funding-rate APP.X 1min u=6.61 +0
+02:24:25 FAIL funding-rate-history APPSTOCKUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:24:25 watchdog coinalyze funding-rate APPSTOCKUSDT.6 1min u=6.61 +0
+02:24:27 FAIL funding-rate-history APPUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:24:27 watchdog coinalyze funding-rate APPUSDT_PERP.3 1min u=6.61 +0
+02:24:29 FAIL funding-rate-history APPUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:24:29 watchdog coinalyze funding-rate APPUSDT_PERP.4 1min u=6.61 +0
+02:24:30 FAIL funding-rate-history APP_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:24:30 watchdog coinalyze funding-rate APP_USDT.Y 1min u=6.61 +0
+02:24:32 FAIL funding-rate-history APRUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:24:32 watchdog coinalyze funding-rate APRUSDT.6 1min u=6.61 +0
+02:24:34 FAIL funding-rate-history APRUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:24:34 watchdog coinalyze funding-rate APRUSDT.S 1min u=6.61 +0
+02:24:36 FAIL funding-rate-history APRUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:24:36 watchdog coinalyze funding-rate APRUSDT_PERP.3 1min u=6.61 +0
+02:24:37 FAIL funding-rate-history APRUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:24:37 watchdog coinalyze funding-rate APRUSDT_PERP.4 1min u=6.61 +0
+02:24:39 FAIL funding-rate-history APR_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:24:39 watchdog coinalyze funding-rate APR_USDT.Y 1min u=6.61 +0
+02:24:41 FAIL funding-rate-history APT.H 1min 401 {"message":"Invalid/Missing API key"}
+02:24:41 watchdog coinalyze funding-rate APT.H 1min u=6.61 +0
+02:24:43 FAIL funding-rate-history APTUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:24:43 watchdog coinalyze funding-rate APTUSDT.6 1min u=6.61 +0
+02:24:44 FAIL funding-rate-history APTUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:24:44 watchdog coinalyze funding-rate APTUSDT.S 1min u=6.61 +0
+02:24:46 FAIL funding-rate-history APTUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
+02:24:46 watchdog coinalyze funding-rate APTUSDT_PERP.3 1min u=6.61 +0
+02:24:48 FAIL funding-rate-history APTUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
+02:24:48 watchdog coinalyze funding-rate APTUSDT_PERP.4 1min u=6.61 +0
+02:24:50 FAIL funding-rate-history APTUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
+02:24:50 watchdog coinalyze funding-rate APTUSDT_PERP.F 1min u=6.61 +0
+02:24:51 FAIL funding-rate-history APT_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
+02:24:51 watchdog coinalyze funding-rate APT_USDC-PERPETUAL.2 1min u=6.61 +0
+02:24:53 FAIL funding-rate-history APT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+02:24:53 watchdog coinalyze funding-rate APT_USDT.Y 1min u=6.61 +0
+02:24:55 FAIL funding-rate-history AR.H 1min 401 {"message":"Invalid/Missing API key"}
+02:24:55 watchdog coinalyze funding-rate AR.H 1min u=6.61 +0
+02:24:57 FAIL funding-rate-history ARB.H 1min 401 {"message":"Invalid/Missing API key"}
+02:24:57 watchdog coinalyze funding-rate ARB.H 1min u=6.61 +0
+02:24:58 FAIL funding-rate-history ARBPERP.6 1min 401 {"message":"Invalid/Missing API key"}
+02:24:58 watchdog coinalyze funding-rate ARBPERP.6 1min u=6.61 +0
+02:25:00 FAIL funding-rate-history ARBUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
+02:25:00 watchdog coinalyze funding-rate ARBUSDT.6 1min u=6.61 +0
+02:25:02 FAIL funding-rate-history ARBUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+02:25:02 watchdog coinalyze funding-rate ARBUSDT.S 1min u=6.61 +0
