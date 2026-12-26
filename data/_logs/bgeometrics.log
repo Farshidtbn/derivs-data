@@ -1,8 +1,8 @@
-22:11:36 bgeometrics sopr +4
-22:19:22 bgeometrics sth-sopr +4
-22:27:08 bgeometrics lth-sopr +4
-22:34:54 bgeometrics asopr +4
-22:42:40 bgeometrics nupl +4
-22:50:26 bgeometrics nupl-sth +4
-22:58:12 bgeometrics nupl-lth +4
-22:58:12 bgeometrics finished, requests: 7
+11:55:43 bgeometrics supply-current +4
+12:03:29 bgeometrics profit-loss +4
+12:11:15 bgeometrics supply-profit +4
+12:19:00 bgeometrics supply-loss +4
+12:26:46 bgeometrics realized-profit +4
+12:34:32 bgeometrics realized-loss +4
+12:42:18 bgeometrics realized_profit_lth +4
+12:42:18 bgeometrics finished, requests: 7
