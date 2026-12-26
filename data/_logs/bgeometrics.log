@@ -1,8 +1,8 @@
-11:55:43 bgeometrics supply-current +4
-12:03:29 bgeometrics profit-loss +4
-12:11:15 bgeometrics supply-profit +4
-12:19:00 bgeometrics supply-loss +4
-12:26:46 bgeometrics realized-profit +4
-12:34:32 bgeometrics realized-loss +4
-12:42:18 bgeometrics realized_profit_lth +4
-12:42:18 bgeometrics finished, requests: 7
+21:05:23 bgeometrics realized_loss_lth +4
+21:13:09 bgeometrics realized_profit_sth +4
+21:20:55 bgeometrics realized_loss_sth +4
+21:28:40 bgeometrics nrpl-btc +4
+21:36:26 bgeometrics nrpl-usd +4
+21:44:12 bgeometrics cdd +4
+21:51:57 bgeometrics cdd-90dma +4
+21:51:57 bgeometrics finished, requests: 7
