@@ -1,8 +1,8 @@
-12:03:15 bgeometrics utxos-in-profit-count +4
-12:11:01 bgeometrics utxos-in-profit-pct +4
-12:18:47 bgeometrics utxos-in-loss-count +4
-12:26:33 bgeometrics utxos-in-loss-pct +4
-12:34:19 bgeometrics balance-addr-1-BTC +4
-12:42:05 bgeometrics balance-addr-10-1-BTC +4
-12:49:51 bgeometrics balance-addr-100-10-BTC +4
-12:49:51 bgeometrics finished, requests: 7
+21:36:22 bgeometrics coins-addr-10K-1K-BTC +0
+21:44:09 bgeometrics coins-addr-10K-BTC +3
+21:51:55 bgeometrics bitcoin-dominance +3
+21:59:41 bgeometrics stablecoin-supply +3
+22:07:27 bgeometrics etf-btc-total +3
+22:15:13 bgeometrics etf-flow-btc +0
+22:23:00 bgeometrics technical-indicators +3
+22:23:00 bgeometrics finished, requests: 7
