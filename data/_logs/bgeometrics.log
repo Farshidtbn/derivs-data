@@ -1,8 +1,8 @@
-21:05:23 bgeometrics realized_loss_lth +4
-21:13:09 bgeometrics realized_profit_sth +4
-21:20:55 bgeometrics realized_loss_sth +4
-21:28:40 bgeometrics nrpl-btc +4
-21:36:26 bgeometrics nrpl-usd +4
-21:44:12 bgeometrics cdd +4
-21:51:57 bgeometrics cdd-90dma +4
-21:51:57 bgeometrics finished, requests: 7
+12:03:15 bgeometrics utxos-in-profit-count +4
+12:11:01 bgeometrics utxos-in-profit-pct +4
+12:18:47 bgeometrics utxos-in-loss-count +4
+12:26:33 bgeometrics utxos-in-loss-pct +4
+12:34:19 bgeometrics balance-addr-1-BTC +4
+12:42:05 bgeometrics balance-addr-10-1-BTC +4
+12:49:51 bgeometrics balance-addr-100-10-BTC +4
+12:49:51 bgeometrics finished, requests: 7
