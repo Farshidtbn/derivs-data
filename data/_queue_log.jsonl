@@ -38,3 +38,4 @@
 {"utc": "2026-12-26 14:13", "queued": 0, "running": 3, "oldest_queued_min": 0, "median_start_delay_min": 0.0, "running_runs": ["queue-monitor#44 schedule", "derivs-data#793 schedule", "derivs-data#785 workflow_dispatch"], "queued_runs": []}
 {"utc": "2026-12-26 18:56", "queued": 0, "running": 4, "oldest_queued_min": 0, "median_start_delay_min": 0.0, "running_runs": ["queue-monitor#45 schedule", "derivs-data#804 schedule", "derivs-data#801 workflow_dispatch", "derivs-data#793 schedule"], "queued_runs": []}
 {"utc": "2026-12-26 22:40", "queued": 0, "running": 3, "oldest_queued_min": 0, "median_start_delay_min": 0.0, "running_runs": ["queue-monitor#46 schedule", "derivs-data#818 workflow_dispatch", "derivs-data#816 schedule"], "queued_runs": []}
+{"utc": "2026-12-27 01:57", "queued": 0, "running": 2, "oldest_queued_min": 0, "median_start_delay_min": 0.0, "running_runs": ["queue-monitor#47 schedule", "derivs-data#818 workflow_dispatch"], "queued_runs": []}
