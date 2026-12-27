@@ -3792,3 +3792,13 @@
 {"bkLoss":"0","bkPx":"1601.6","ccy":"","posSide":"short","side":"buy","sz":"6.47","time":1798382415881,"ts":"1798382415881","t":1798382415881,"instId":"ETH-USDT-SWAP"}
 {"bkLoss":"0","bkPx":"1601.77","ccy":"","posSide":"short","side":"buy","sz":"10.38","time":1798382416251,"ts":"1798382416251","t":1798382416251,"instId":"ETH-USDT-SWAP"}
 {"bkLoss":"0","bkPx":"1601.77","ccy":"","posSide":"short","side":"buy","sz":"0.39","time":1798382416328,"ts":"1798382416328","t":1798382416328,"instId":"ETH-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"1591.51","ccy":"","posSide":"long","side":"sell","sz":"9.79","time":1798384340528,"ts":"1798384340528","t":1798384340528,"instId":"ETH-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"1594.52","ccy":"","posSide":"short","side":"buy","sz":"2.62","time":1798386243450,"ts":"1798386243450","t":1798386243450,"instId":"ETH-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"1595.93","ccy":"","posSide":"short","side":"buy","sz":"1","time":1798386423702,"ts":"1798386423702","t":1798386423702,"instId":"ETH-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"1596.04","ccy":"","posSide":"short","side":"buy","sz":"17.86","time":1798386424534,"ts":"1798386424534","t":1798386424534,"instId":"ETH-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"1599.29","ccy":"","posSide":"short","side":"buy","sz":"0.03","time":1798386774529,"ts":"1798386774529","t":1798386774529,"instId":"ETH-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"1600.57","ccy":"","posSide":"short","side":"buy","sz":"1.87","time":1798387404368,"ts":"1798387404368","t":1798387404368,"instId":"ETH-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"1600.55","ccy":"","posSide":"short","side":"buy","sz":"0.13","time":1798387408777,"ts":"1798387408777","t":1798387408777,"instId":"ETH-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"1601.13","ccy":"","posSide":"short","side":"buy","sz":"8.08","time":1798387428781,"ts":"1798387428781","t":1798387428781,"instId":"ETH-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"1601.38","ccy":"","posSide":"short","side":"buy","sz":"0.84","time":1798387428952,"ts":"1798387428952","t":1798387428952,"instId":"ETH-USDT-SWAP"}
+{"bkLoss":"0","bkPx":"1598.28","ccy":"","posSide":"short","side":"buy","sz":"13.16","time":1798387862847,"ts":"1798387862847","t":1798387862847,"instId":"ETH-USDT-SWAP"}
