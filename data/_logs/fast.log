@@ -1,600 +1,600 @@
-15:58:51 gate LONGSYS_USDT 15m +9
-15:58:51 gate LONGSYS_USDT 30m +4
-15:58:52 gate LONGSYS_USDT 1h +2
-15:58:54 gate LPT_USDT 5m +27
-15:58:55 gate LPT_USDT 15m +9
-15:58:55 gate LPT_USDT 30m +4
-15:58:56 gate LPT_USDT 1h +2
-15:58:58 gate LQD_USDT 5m +27
-15:58:59 gate LQD_USDT 15m +9
-15:58:59 gate LQD_USDT 30m +4
-15:59:00 gate LQD_USDT 1h +2
-15:59:02 gate LQTY_USDT 5m +27
-15:59:03 gate LQTY_USDT 15m +9
-15:59:03 gate LQTY_USDT 30m +4
-15:59:04 gate LQTY_USDT 1h +2
-15:59:06 gate LRCX_USDT 5m +27
-15:59:07 gate LRCX_USDT 15m +9
-15:59:08 gate LRCX_USDT 30m +4
-15:59:08 gate LRCX_USDT 1h +2
-15:59:10 gate LSK_USDT 5m +27
-15:59:11 gate LSK_USDT 15m +9
-15:59:12 gate LSK_USDT 30m +4
-15:59:12 gate LSK_USDT 1h +2
-15:59:15 gate LTC_USDT 5m +27
-15:59:15 gate LTC_USDT 15m +9
-15:59:16 gate LTC_USDT 30m +4
-15:59:17 gate LTC_USDT 1h +2
-15:59:19 gate LULU_USDT 5m +27
-15:59:19 gate LULU_USDT 15m +9
-15:59:20 gate LULU_USDT 30m +4
-15:59:21 gate LULU_USDT 1h +2
-15:59:23 gate LUMIA_USDT 5m +27
-15:59:23 gate LUMIA_USDT 15m +9
-15:59:24 gate LUMIA_USDT 30m +4
-15:59:25 gate LUMIA_USDT 1h +2
-15:59:27 gate LUNA_USDT 5m +27
-15:59:28 gate LUNA_USDT 15m +9
-15:59:28 gate LUNA_USDT 30m +4
-15:59:29 gate LUNA_USDT 1h +2
-15:59:31 gate LUNC_USDT 5m +27
-15:59:32 gate LUNC_USDT 15m +9
-15:59:32 gate LUNC_USDT 30m +4
-15:59:33 gate LUNC_USDT 1h +2
-15:59:35 gate LUNR_USDT 5m +27
-15:59:36 gate LUNR_USDT 15m +9
-15:59:36 gate LUNR_USDT 30m +4
-15:59:37 gate LUNR_USDT 1h +2
-15:59:39 gate LUXSHARE_USDT 5m +27
-15:59:40 gate LUXSHARE_USDT 15m +9
-15:59:40 gate LUXSHARE_USDT 30m +4
-15:59:41 gate LUXSHARE_USDT 1h +2
-15:59:43 gate MAGIC_USDT 5m +27
-15:59:44 gate MAGIC_USDT 15m +9
-15:59:45 gate MAGIC_USDT 30m +4
-15:59:45 gate MAGIC_USDT 1h +2
-15:59:47 gate MAGMA_USDT 5m +27
-15:59:48 gate MAGMA_USDT 15m +9
-15:59:49 gate MAGMA_USDT 30m +4
-15:59:49 gate MAGMA_USDT 1h +2
-15:59:51 gate MAGS_USDT 5m +27
-15:59:52 gate MAGS_USDT 15m +9
-15:59:53 gate MAGS_USDT 30m +4
-15:59:53 gate MAGS_USDT 1h +2
-15:59:56 gate MANA_USDT 5m +27
-15:59:56 gate MANA_USDT 15m +9
-15:59:57 gate MANA_USDT 30m +4
-15:59:57 gate MANA_USDT 1h +2
-16:00:00 gate MANTA_USDT 5m +27
-16:00:00 gate MANTA_USDT 15m +9
-16:00:01 gate MANTA_USDT 30m +4
-16:00:02 gate MANTA_USDT 1h +2
-16:00:04 gate MANTRA_USDT 5m +27
-16:00:04 gate MANTRA_USDT 15m +9
-16:00:05 gate MANTRA_USDT 30m +4
-16:00:06 gate MANTRA_USDT 1h +2
-16:00:08 gate MARA_USDT 5m +27
-16:00:08 gate MARA_USDT 15m +9
-16:00:09 gate MARA_USDT 30m +4
-16:00:10 gate MARA_USDT 1h +2
-16:00:12 gate MARSCOIN_USDT 5m +27
-16:00:13 gate MARSCOIN_USDT 15m +9
-16:00:13 gate MARSCOIN_USDT 30m +4
-16:00:14 gate MARSCOIN_USDT 1h +2
-16:00:16 gate MAR_USDT 5m +27
-16:00:17 gate MAR_USDT 15m +9
-16:00:17 gate MAR_USDT 30m +4
-16:00:18 gate MAR_USDT 1h +2
-16:00:20 gate MASK_USDT 5m +27
-16:00:21 gate MASK_USDT 15m +9
-16:00:21 gate MASK_USDT 30m +4
-16:00:22 gate MASK_USDT 1h +2
-16:00:24 gate MAVIA_USDT 5m +27
-16:00:25 gate MAVIA_USDT 15m +9
-16:00:25 gate MAVIA_USDT 30m +4
-16:00:26 gate MAVIA_USDT 1h +2
-16:00:28 gate MAV_USDT 5m +27
-16:00:29 gate MAV_USDT 15m +9
-16:00:30 gate MAV_USDT 30m +4
-16:00:30 gate MAV_USDT 1h +2
-16:00:32 gate MBABYDOGE_USDT 5m +27
-16:00:33 gate MBABYDOGE_USDT 15m +9
-16:00:34 gate MBABYDOGE_USDT 30m +4
-16:00:34 gate MBABYDOGE_USDT 1h +2
-16:00:37 gate MCD_USDT 5m +27
-16:00:37 gate MCD_USDT 15m +9
-16:00:38 gate MCD_USDT 30m +4
-16:00:38 gate MCD_USDT 1h +2
-16:00:41 gate MCHP_USDT 5m +27
-16:00:41 gate MCHP_USDT 15m +9
-16:00:42 gate MCHP_USDT 30m +4
-16:00:43 gate MCHP_USDT 1h +2
-16:00:45 gate MDB_USDT 5m +27
-16:00:45 gate MDB_USDT 15m +9
-16:00:46 gate MDB_USDT 30m +4
-16:00:47 gate MDB_USDT 1h +2
-16:00:49 gate MDT_USDT 5m +27
-16:00:50 gate MDT_USDT 15m +9
-16:00:50 gate MDT_USDT 30m +4
-16:00:51 gate MDT_USDT 1h +2
-16:00:54 gate MEGA_USDT 5m +27
-16:00:55 gate MEGA_USDT 15m +9
-16:00:55 gate MEGA_USDT 30m +4
-16:00:56 gate MEGA_USDT 1h +2
-16:00:58 gate MEITUAN_USDT 5m +27
-16:00:59 gate MEITUAN_USDT 15m +9
-16:00:59 gate MEITUAN_USDT 30m +4
-16:01:00 gate MEITUAN_USDT 1h +2
-16:01:02 gate MELANIA_USDT 5m +27
-16:01:03 gate MELANIA_USDT 15m +9
-16:01:03 gate MELANIA_USDT 30m +4
-16:01:04 gate MELANIA_USDT 1h +2
-16:01:06 gate MELI_USDT 5m +27
-16:01:07 gate MELI_USDT 15m +9
-16:01:08 gate MELI_USDT 30m +4
-16:01:08 gate MELI_USDT 1h +2
-16:01:10 gate MEME_USDT 5m +27
-16:01:11 gate MEME_USDT 15m +9
-16:01:12 gate MEME_USDT 30m +4
-16:01:12 gate MEME_USDT 1h +2
-16:01:15 gate MERL_USDT 5m +27
-16:01:15 gate MERL_USDT 15m +9
-16:01:16 gate MERL_USDT 30m +4
-16:01:17 gate MERL_USDT 1h +2
-16:01:19 gate META_USDT 5m +27
-16:01:19 gate META_USDT 15m +9
-16:01:20 gate META_USDT 30m +4
-16:01:21 gate META_USDT 1h +2
-16:01:23 gate METIS_USDT 5m +27
-16:01:23 gate METIS_USDT 15m +9
-16:01:24 gate METIS_USDT 30m +4
-16:01:25 gate METIS_USDT 1h +2
-16:01:27 gate METU_USDT 5m +27
-16:01:27 gate METU_USDT 15m +9
-16:01:28 gate METU_USDT 30m +4
-16:01:29 gate METU_USDT 1h +2
-16:01:31 gate MET_USDT 5m +27
-16:01:32 gate MET_USDT 15m +9
-16:01:32 gate MET_USDT 30m +4
-16:01:33 gate MET_USDT 1h +2
-16:01:33 checkpoint: ok
-16:01:35 gate MEW_USDT 5m +27
-16:01:36 gate MEW_USDT 15m +9
-16:01:36 gate MEW_USDT 30m +4
-16:01:37 gate MEW_USDT 1h +2
-16:01:39 gate ME_USDT 5m +27
-16:01:40 gate ME_USDT 15m +9
-16:01:40 gate ME_USDT 30m +4
-16:01:41 gate ME_USDT 1h +2
-16:01:43 gate MIDEA_USDT 5m +27
-16:01:44 gate MIDEA_USDT 15m +9
-16:01:44 gate MIDEA_USDT 30m +4
-16:01:45 gate MIDEA_USDT 1h +2
-16:01:47 gate MINA_USDT 5m +27
-16:01:48 gate MINA_USDT 15m +9
-16:01:49 gate MINA_USDT 30m +4
-16:01:49 gate MINA_USDT 1h +2
-16:01:51 gate MINIMAXHKD_USDT 5m +27
-16:01:52 gate MINIMAXHKD_USDT 15m +9
-16:01:53 gate MINIMAXHKD_USDT 30m +4
-16:01:53 gate MINIMAXHKD_USDT 1h +2
-16:01:55 gate MINIMAX_USDT 5m +27
-16:01:56 gate MINIMAX_USDT 15m +9
-16:01:57 gate MINIMAX_USDT 30m +4
-16:01:57 gate MINIMAX_USDT 1h +2
-16:01:59 gate MIRA_USDT 5m +27
-16:02:00 gate MIRA_USDT 15m +9
-16:02:01 gate MIRA_USDT 30m +4
-16:02:01 gate MIRA_USDT 1h +2
-16:02:04 gate MMT_USDT 5m +27
-16:02:04 gate MMT_USDT 15m +9
-16:02:05 gate MMT_USDT 30m +4
-16:02:06 gate MMT_USDT 1h +2
-16:02:08 gate MNT_USDT 5m +27
-16:02:08 gate MNT_USDT 15m +9
-16:02:09 gate MNT_USDT 30m +4
-16:02:10 gate MNT_USDT 1h +2
-16:02:12 gate MOCA_USDT 5m +28
-16:02:12 gate MOCA_USDT 15m +10
-16:02:13 gate MOCA_USDT 30m +5
-16:02:14 gate MOCA_USDT 1h +3
-16:02:16 gate MOG_USDT 5m +28
-16:02:16 gate MOG_USDT 15m +10
-16:02:17 gate MOG_USDT 30m +5
-16:02:18 gate MOG_USDT 1h +3
-16:02:18 gate MOG_USDT 4h +1
-16:02:20 gate MONTAGE_USDT 5m +28
-16:02:21 gate MONTAGE_USDT 15m +10
-16:02:21 gate MONTAGE_USDT 30m +5
-16:02:22 gate MONTAGE_USDT 1h +3
-16:02:23 gate MONTAGE_USDT 4h +1
-16:02:24 gate MON_USDT 5m +28
-16:02:25 gate MON_USDT 15m +10
-16:02:25 gate MON_USDT 30m +5
-16:02:26 gate MON_USDT 1h +3
-16:02:27 gate MON_USDT 4h +1
-16:02:28 gate MOODENG_USDT 5m +28
-16:02:29 gate MOODENG_USDT 15m +10
-16:02:29 gate MOODENG_USDT 30m +5
-16:02:30 gate MOODENG_USDT 1h +3
-16:02:31 gate MOODENG_USDT 4h +1
-16:02:32 gate MOONSHOT_USDT 5m +28
-16:02:33 gate MOONSHOT_USDT 15m +10
-16:02:33 gate MOONSHOT_USDT 30m +5
-16:02:34 gate MOONSHOT_USDT 1h +3
-16:02:35 gate MOONSHOT_USDT 4h +1
-16:02:36 gate MORPHO_USDT 5m +28
-16:02:37 gate MORPHO_USDT 15m +10
-16:02:38 gate MORPHO_USDT 30m +5
-16:02:38 gate MORPHO_USDT 1h +3
-16:02:39 gate MORPHO_USDT 4h +1
-16:02:40 gate MOUTAI_USDT 5m +28
-16:02:41 gate MOUTAI_USDT 15m +10
-16:02:42 gate MOUTAI_USDT 30m +5
-16:02:42 gate MOUTAI_USDT 1h +3
-16:02:43 gate MOUTAI_USDT 4h +1
-16:02:44 gate MOVE_USDT 5m +28
-16:02:45 gate MOVE_USDT 15m +10
-16:02:46 gate MOVE_USDT 30m +5
-16:02:46 gate MOVE_USDT 1h +3
-16:02:47 gate MOVE_USDT 4h +1
-16:02:48 gate MOVR_USDT 5m +28
-16:02:49 gate MOVR_USDT 15m +10
-16:02:50 gate MOVR_USDT 30m +5
-16:02:50 gate MOVR_USDT 1h +3
-16:02:51 gate MOVR_USDT 4h +1
-16:02:53 gate MO_USDT 5m +28
-16:02:53 gate MO_USDT 15m +10
-16:02:54 gate MO_USDT 30m +5
-16:02:55 gate MO_USDT 1h +3
-16:02:55 gate MO_USDT 4h +1
-16:02:57 gate MPWR_USDT 5m +28
-16:02:57 gate MPWR_USDT 15m +10
-16:02:58 gate MPWR_USDT 30m +5
-16:02:59 gate MPWR_USDT 1h +3
-16:02:59 gate MPWR_USDT 4h +1
-16:03:01 gate MP_USDT 5m +28
-16:03:01 gate MP_USDT 15m +10
-16:03:02 gate MP_USDT 30m +5
-16:03:03 gate MP_USDT 1h +3
-16:03:03 gate MP_USDT 4h +1
-16:03:05 gate MRK_USDT 5m +28
-16:03:05 gate MRK_USDT 15m +10
-16:03:06 gate MRK_USDT 30m +5
-16:03:07 gate MRK_USDT 1h +3
-16:03:07 gate MRK_USDT 4h +1
-16:03:09 gate MRNA_USDT 5m +28
-16:03:10 gate MRNA_USDT 15m +10
-16:03:10 gate MRNA_USDT 30m +5
-16:03:11 gate MRNA_USDT 1h +3
-16:03:12 gate MRNA_USDT 4h +1
-16:03:13 gate MRVL_USDT 5m +28
-16:03:14 gate MRVL_USDT 15m +10
-16:03:14 gate MRVL_USDT 30m +5
-16:03:15 gate MRVL_USDT 1h +3
-16:03:16 gate MRVL_USDT 4h +1
-16:03:17 gate MSCI_USDT 5m +95
-16:03:18 gate MSCI_USDT 15m +10
-16:03:19 gate MSCI_USDT 30m +5
-16:03:19 gate MSCI_USDT 1h +3
-16:03:20 gate MSCI_USDT 4h +1
-16:03:21 gate MSFT_USDT 5m +95
-16:03:22 gate MSFT_USDT 15m +10
-16:03:23 gate MSFT_USDT 30m +5
-16:03:23 gate MSFT_USDT 1h +3
-16:03:24 gate MSFT_USDT 4h +1
-16:03:26 gate MSFU_USDT 5m +95
-16:03:26 gate MSFU_USDT 15m +10
-16:03:27 gate MSFU_USDT 30m +5
-16:03:28 gate MSFU_USDT 1h +3
-16:03:28 gate MSFU_USDT 4h +1
-16:03:30 gate MSTR_USDT 5m +95
-16:03:30 gate MSTR_USDT 15m +10
-16:03:31 gate MSTR_USDT 30m +5
-16:03:32 gate MSTR_USDT 1h +3
-16:03:33 gate MSTR_USDT 4h +1
-16:03:34 gate MSTU_USDT 5m +95
-16:03:35 gate MSTU_USDT 15m +10
-16:03:35 gate MSTU_USDT 30m +5
-16:03:36 gate MSTU_USDT 1h +3
-16:03:37 gate MSTU_USDT 4h +1
-16:03:38 gate MS_USDT 5m +95
-16:03:39 gate MS_USDT 15m +10
-16:03:40 gate MS_USDT 30m +5
-16:03:40 gate MS_USDT 1h +3
-16:03:41 gate MS_USDT 4h +1
-16:03:42 gate MTL_USDT 5m +95
-16:03:43 gate MTL_USDT 15m +9
-16:03:44 gate MTL_USDT 30m +5
-16:03:44 gate MTL_USDT 1h +3
-16:03:45 gate MTL_USDT 4h +1
-16:03:47 gate MUBARAK_USDT 5m +95
-16:03:47 gate MUBARAK_USDT 15m +9
-16:03:48 gate MUBARAK_USDT 30m +5
-16:03:49 gate MUBARAK_USDT 1h +3
-16:03:49 gate MUBARAK_USDT 4h +1
-16:03:51 gate MUFG_USDT 5m +95
-16:03:52 gate MUFG_USDT 15m +9
-16:03:52 gate MUFG_USDT 30m +5
-16:03:53 gate MUFG_USDT 1h +3
-16:03:54 gate MUFG_USDT 4h +1
-16:03:55 gate MUU_USDT 5m +95
-16:03:56 gate MUU_USDT 15m +9
-16:03:56 gate MUU_USDT 30m +5
-16:03:57 gate MUU_USDT 1h +3
-16:03:58 gate MUU_USDT 4h +1
-16:03:59 gate MU_USDT 5m +95
-16:04:00 gate MU_USDT 15m +9
-16:04:01 gate MU_USDT 30m +5
-16:04:01 gate MU_USDT 1h +3
-16:04:02 gate MU_USDT 4h +1
-16:04:03 gate MVLL_USDT 5m +95
-16:04:04 gate MVLL_USDT 15m +9
-16:04:05 gate MVLL_USDT 30m +5
-16:04:05 gate MVLL_USDT 1h +3
-16:04:06 gate MVLL_USDT 4h +1
-16:04:08 gate MXL_USDT 5m +95
-16:04:08 gate MXL_USDT 15m +9
-16:04:09 gate MXL_USDT 30m +5
-16:04:10 gate MXL_USDT 1h +3
-16:04:10 gate MXL_USDT 4h +1
-16:04:12 gate MYX_USDT 5m +95
-16:04:12 gate MYX_USDT 15m +9
-16:04:13 gate MYX_USDT 30m +5
-16:04:14 gate MYX_USDT 1h +3
-16:04:14 gate MYX_USDT 4h +1
-16:04:16 gate M_USDT 5m +95
-16:04:17 gate M_USDT 15m +9
-16:04:17 gate M_USDT 30m +5
-16:04:18 gate M_USDT 1h +3
-16:04:19 gate M_USDT 4h +1
-16:04:20 gate NANYA_USDT 5m +95
-16:04:21 gate NANYA_USDT 15m +9
-16:04:21 gate NANYA_USDT 30m +5
-16:04:22 gate NANYA_USDT 1h +3
-16:04:23 gate NANYA_USDT 4h +1
-16:04:24 gate NAORIS_USDT 5m +95
-16:04:25 gate NAORIS_USDT 15m +9
-16:04:26 gate NAORIS_USDT 30m +5
-16:04:26 gate NAORIS_USDT 1h +3
-16:04:27 gate NAORIS_USDT 4h +1
-16:04:28 gate NAS100_USDT 5m +95
-16:04:29 gate NAS100_USDT 15m +9
-16:04:30 gate NAS100_USDT 30m +5
-16:04:30 gate NAS100_USDT 1h +3
-16:04:31 gate NAS100_USDT 4h +1
-16:04:33 gate NAURA_USDT 5m +95
-16:04:33 gate NAURA_USDT 15m +9
-16:04:34 gate NAURA_USDT 30m +5
-16:04:35 gate NAURA_USDT 1h +3
-16:04:35 gate NAURA_USDT 4h +1
-16:04:37 gate NAVER_USDT 5m +95
-16:04:38 gate NAVER_USDT 15m +9
-16:04:38 gate NAVER_USDT 30m +5
-16:04:39 gate NAVER_USDT 1h +3
-16:04:40 gate NAVER_USDT 4h +1
-16:04:41 gate NBIS_USDT 5m +95
-16:04:42 gate NBIS_USDT 15m +9
-16:04:42 gate NBIS_USDT 30m +5
-16:04:43 gate NBIS_USDT 1h +3
-16:04:44 gate NBIS_USDT 4h +1
-16:04:45 gate NEAR_USDT 5m +95
-16:04:46 gate NEAR_USDT 15m +9
-16:04:47 gate NEAR_USDT 30m +5
-16:04:47 gate NEAR_USDT 1h +3
-16:04:48 gate NEAR_USDT 4h +1
-16:04:49 gate NEE_USDT 5m +95
-16:04:50 gate NEE_USDT 15m +9
-16:04:51 gate NEE_USDT 30m +5
-16:04:51 gate NEE_USDT 1h +3
-16:04:52 gate NEE_USDT 4h +1
-16:04:54 gate NEM_USDT 5m +100
-16:04:54 gate NEM_USDT 15m +9
-16:04:55 gate NEM_USDT 30m +5
-16:04:56 gate NEM_USDT 1h +3
-16:04:56 gate NEM_USDT 4h +1
-16:04:58 gate NEO_USDT 5m +100
-16:04:59 gate NEO_USDT 15m +9
-16:04:59 gate NEO_USDT 30m +5
-16:05:00 gate NEO_USDT 1h +3
-16:05:01 gate NEO_USDT 4h +1
-16:05:02 gate NES_USDT 5m +100
-16:05:03 gate NES_USDT 15m +9
-16:05:03 gate NES_USDT 30m +5
-16:05:04 gate NES_USDT 1h +3
-16:05:05 gate NES_USDT 4h +1
-16:05:06 gate NET_USDT 5m +95
-16:05:07 gate NET_USDT 15m +9
-16:05:08 gate NET_USDT 30m +5
-16:05:08 gate NET_USDT 1h +3
-16:05:09 gate NET_USDT 4h +1
-16:05:11 gate NEURALINK_USDT 5m +95
-16:05:11 gate NEURALINK_USDT 15m +9
-16:05:12 gate NEURALINK_USDT 30m +5
-16:05:13 gate NEURALINK_USDT 1h +3
-16:05:13 gate NEURALINK_USDT 4h +1
-16:05:15 gate NEWT_USDT 5m +95
-16:05:15 gate NEWT_USDT 15m +9
-16:05:16 gate NEWT_USDT 30m +5
-16:05:17 gate NEWT_USDT 1h +3
-16:05:17 gate NEWT_USDT 4h +1
-16:05:19 gate NFLX_USDT 5m +95
-16:05:20 gate NFLX_USDT 15m +9
-16:05:20 gate NFLX_USDT 30m +5
-16:05:21 gate NFLX_USDT 1h +3
-16:05:22 gate NFLX_USDT 4h +1
-16:05:23 gate NG_USDT 5m +95
-16:05:24 gate NG_USDT 15m +9
-16:05:24 gate NG_USDT 30m +5
-16:05:25 gate NG_USDT 1h +3
-16:05:26 gate NG_USDT 4h +1
-16:05:27 gate NIGHT_USDT 5m +95
-16:05:28 gate NIGHT_USDT 15m +9
-16:05:29 gate NIGHT_USDT 30m +5
-16:05:29 gate NIGHT_USDT 1h +3
-16:05:30 gate NIGHT_USDT 4h +1
-16:05:31 gate NIL_USDT 5m +95
-16:05:32 gate NIL_USDT 15m +9
-16:05:33 gate NIL_USDT 30m +5
-16:05:33 gate NIL_USDT 1h +3
-16:05:34 gate NIL_USDT 4h +1
-16:05:36 gate NIO_USDT 5m +95
-16:05:36 gate NIO_USDT 15m +9
-16:05:37 gate NIO_USDT 30m +5
-16:05:38 gate NIO_USDT 1h +3
-16:05:38 gate NIO_USDT 4h +1
-16:05:41 gate NKE_USDT 5m +95
-16:05:42 gate NKE_USDT 15m +9
-16:05:42 gate NKE_USDT 30m +5
-16:05:43 gate NKE_USDT 1h +3
-16:05:44 gate NKE_USDT 4h +1
-16:05:45 gate NMR_USDT 5m +95
-16:05:46 gate NMR_USDT 15m +9
-16:05:46 gate NMR_USDT 30m +5
-16:05:47 gate NMR_USDT 1h +3
-16:05:48 gate NMR_USDT 4h +1
-16:05:49 gate NOC_USDT 5m +95
-16:05:50 gate NOC_USDT 15m +9
-16:05:51 gate NOC_USDT 30m +5
-16:05:51 gate NOC_USDT 1h +3
-16:05:52 gate NOC_USDT 4h +1
-16:05:53 gate NOK_USDT 5m +95
-16:05:54 gate NOK_USDT 15m +9
-16:05:55 gate NOK_USDT 30m +5
-16:05:55 gate NOK_USDT 1h +3
-16:05:56 gate NOK_USDT 4h +1
-16:05:58 gate NOM_USDT 5m +95
-16:05:58 gate NOM_USDT 15m +9
-16:05:59 gate NOM_USDT 30m +5
-16:06:00 gate NOM_USDT 1h +3
-16:06:00 gate NOM_USDT 4h +1
-16:06:02 gate NOT_USDT 5m +95
-16:06:03 gate NOT_USDT 15m +9
-16:06:03 gate NOT_USDT 30m +5
-16:06:04 gate NOT_USDT 1h +3
-16:06:05 gate NOT_USDT 4h +1
-16:06:06 gate NOW_USDT 5m +95
-16:06:07 gate NOW_USDT 15m +9
-16:06:07 gate NOW_USDT 30m +5
-16:06:08 gate NOW_USDT 1h +3
-16:06:09 gate NOW_USDT 4h +1
-16:06:10 gate NU_USDT 5m +95
-16:06:11 gate NU_USDT 15m +9
-16:06:12 gate NU_USDT 30m +5
-16:06:12 gate NU_USDT 1h +3
-16:06:13 gate NU_USDT 4h +1
-16:06:15 gate NVDA_USDT 5m +95
-16:06:15 gate NVDA_USDT 15m +9
-16:06:16 gate NVDA_USDT 30m +5
-16:06:17 gate NVDA_USDT 1h +3
-16:06:17 gate NVDA_USDT 4h +1
-16:06:19 gate NVDL_USDT 5m +95
-16:06:19 gate NVDL_USDT 15m +9
-16:06:20 gate NVDL_USDT 30m +5
-16:06:21 gate NVDL_USDT 1h +3
-16:06:21 gate NVDL_USDT 4h +1
-16:06:23 gate NVD_USDT 5m +95
-16:06:24 gate NVD_USDT 15m +9
-16:06:24 gate NVD_USDT 30m +5
-16:06:25 gate NVD_USDT 1h +3
-16:06:26 gate NVD_USDT 4h +1
-16:06:27 gate NVO_USDT 5m +100
-16:06:28 gate NVO_USDT 15m +9
-16:06:28 gate NVO_USDT 30m +5
-16:06:29 gate NVO_USDT 1h +3
-16:06:30 gate NVO_USDT 4h +1
-16:06:31 gate NXPC_USDT 5m +27
-16:06:32 gate NXPC_USDT 15m +9
-16:06:32 gate NXPC_USDT 30m +5
-16:06:33 gate NXPC_USDT 1h +3
-16:06:34 gate NXPC_USDT 4h +1
-16:06:35 gate NXPI_USDT 5m +27
-16:06:36 gate NXPI_USDT 15m +9
-16:06:37 gate NXPI_USDT 30m +5
-16:06:37 gate NXPI_USDT 1h +3
-16:06:38 gate NXPI_USDT 4h +1
-16:06:40 FAIL funding-rate-history GUAUSDT_PERP.A 1min 401 {"message":"Invalid/Missing API key"}
-16:06:42 FAIL ohlcv-history GUAUSDT_PERP.A 1min 401 {"message":"Invalid/Missing API key"}
-16:09:09 proxy pool: 9/1500 usable
-16:09:51 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v1/klin
-16:10:31 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v1/klin
-16:10:34 ALT +137 binance_fapi_klines GUAUSDT_PERP.A 1min
-16:10:36 FAIL open-interest-history GUAUSDT_PERP.A 1min 401 {"message":"Invalid/Missing API key"}
-16:10:38 FAIL predicted-funding-rate-history GUAUSDT_PERP.A 1min 401 {"message":"Invalid/Missing API key"}
-16:10:40 FAIL ohlcv-history AMKR_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:10:41 FAIL ohlcv-history 131.T 1min 401 {"message":"Invalid/Missing API key"}
-16:10:43 FAIL ohlcv-history 53.T 1min 401 {"message":"Invalid/Missing API key"}
-16:10:45 FAIL ohlcv-history BEIGENE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:10:47 FAIL ohlcv-history BIREN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:10:49 FAIL ohlcv-history BOTZ_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:10:51 FAIL ohlcv-history 144.T 1min 401 {"message":"Invalid/Missing API key"}
-16:10:52 FAIL ohlcv-history 149.T 1min 401 {"message":"Invalid/Missing API key"}
-16:10:54 FAIL ohlcv-history 230.T 1min 401 {"message":"Invalid/Missing API key"}
-16:10:56 FAIL ohlcv-history 182.T 1min 401 {"message":"Invalid/Missing API key"}
-16:10:58 FAIL ohlcv-history AMEC_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:11:00 FAIL ohlcv-history 132.T 1min 401 {"message":"Invalid/Missing API key"}
-16:11:02 FAIL ohlcv-history BUD_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:11:04 FAIL ohlcv-history CARR_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:11:05 FAIL ohlcv-history 183.T 1min 401 {"message":"Invalid/Missing API key"}
-16:11:07 FAIL ohlcv-history 151.T 1min 401 {"message":"Invalid/Missing API key"}
-16:11:09 FAIL ohlcv-history 233.T 1min 401 {"message":"Invalid/Missing API key"}
-16:11:11 FAIL ohlcv-history HOLOUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-16:11:13 FAIL ohlcv-history 130.T 1min 401 {"message":"Invalid/Missing API key"}
-16:11:14 FAIL ohlcv-history 23.T 1min 401 {"message":"Invalid/Missing API key"}
-16:11:16 FAIL ohlcv-history GTLB_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:11:18 FAIL ohlcv-history AGG_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:11:20 FAIL ohlcv-history ITUB_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:11:22 FAIL ohlcv-history 33.T 1min 401 {"message":"Invalid/Missing API key"}
-16:11:24 FAIL ohlcv-history GFS_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:11:25 FAIL ohlcv-history BWXT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:11:27 FAIL ohlcv-history 20.T 1min 401 {"message":"Invalid/Missing API key"}
-16:11:29 FAIL ohlcv-history 218.T 1min 401 {"message":"Invalid/Missing API key"}
-16:11:31 FAIL ohlcv-history CPNG_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:11:33 FAIL ohlcv-history FII_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:11:35 FAIL ohlcv-history 59.O 1min 401 {"message":"Invalid/Missing API key"}
-16:11:36 FAIL ohlcv-history 47.T 1min 401 {"message":"Invalid/Missing API key"}
-16:11:38 FAIL ohlcv-history 52.T 1min 401 {"message":"Invalid/Missing API key"}
-16:11:40 FAIL ohlcv-history CSOPSKHYNIX2LUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-16:11:42 FAIL ohlcv-history 176.T 1min 401 {"message":"Invalid/Missing API key"}
-16:11:44 FAIL ohlcv-history 212.T 1min 401 {"message":"Invalid/Missing API key"}
-16:11:46 FAIL ohlcv-history 26.O 1min 401 {"message":"Invalid/Missing API key"}
-16:11:47 FAIL ohlcv-history 127.T 1min 401 {"message":"Invalid/Missing API key"}
-16:11:49 FAIL ohlcv-history 43.O 1min 401 {"message":"Invalid/Missing API key"}
-16:11:51 FAIL ohlcv-history 20.O 1min 401 {"message":"Invalid/Missing API key"}
-16:11:53 FAIL ohlcv-history 23.O 1min 401 {"message":"Invalid/Missing API key"}
-16:11:55 FAIL ohlcv-history 44.T 1min 401 {"message":"Invalid/Missing API key"}
-16:11:57 FAIL ohlcv-history JCI_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:11:58 FAIL ohlcv-history 36.O 1min 401 {"message":"Invalid/Missing API key"}
-16:12:00 FAIL ohlcv-history 25.O 1min 401 {"message":"Invalid/Missing API key"}
-16:12:02 FAIL ohlcv-history 35.O 1min 401 {"message":"Invalid/Missing API key"}
-16:12:04 FAIL ohlcv-history 4_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:12:06 FAIL ohlcv-history 27.O 1min 401 {"message":"Invalid/Missing API key"}
-16:12:07 FAIL ohlcv-history 196.T 1min 401 {"message":"Invalid/Missing API key"}
-16:12:09 FAIL ohlcv-history 14794.T 1min 401 {"message":"Invalid/Missing API key"}
-16:12:11 FAIL ohlcv-history 14796.T 1min 401 {"message":"Invalid/Missing API key"}
-16:12:13 FAIL ohlcv-history CSX_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:12:15 FAIL ohlcv-history 55.O 1min 401 {"message":"Invalid/Missing API key"}
-16:12:17 FAIL ohlcv-history 47.O 1min 401 {"message":"Invalid/Missing API key"}
-16:12:18 FAIL ohlcv-history 15059.T 1min 401 {"message":"Invalid/Missing API key"}
-16:12:20 FAIL ohlcv-history 217.T 1min 401 {"message":"Invalid/Missing API key"}
-16:12:22 FAIL ohlcv-history 1INCH_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:12:24 FAIL ohlcv-history 203.T 1min 401 {"message":"Invalid/Missing API key"}
-16:12:26 FAIL ohlcv-history 22.O 1min 401 {"message":"Invalid/Missing API key"}
-16:12:28 FAIL ohlcv-history 44.O 1min 401 {"message":"Invalid/Missing API key"}
-16:12:29 FAIL ohlcv-history 52.O 1min 401 {"message":"Invalid/Missing API key"}
-16:12:31 FAIL ohlcv-history 201.T 1min 401 {"message":"Invalid/Missing API key"}
-16:12:33 FAIL ohlcv-history 15796.T 1min 401 {"message":"Invalid/Missing API key"}
-16:12:35 FAIL ohlcv-history 19.T 1min 401 {"message":"Invalid/Missing API key"}
-16:12:37 FAIL ohlcv-history 40.O 1min 401 {"message":"Invalid/Missing API key"}
-16:12:39 FAIL ohlcv-history 45.O 1min 401 {"message":"Invalid/Missing API key"}
-16:12:40 FAIL ohlcv-history 186.T 1min 401 {"message":"Invalid/Missing API key"}
-16:12:42 FAIL ohlcv-history 4USDT.S 1min 401 {"message":"Invalid/Missing API key"}
-16:12:44 FAIL ohlcv-history 18.O 1min 401 {"message":"Invalid/Missing API key"}
-16:12:46 FAIL ohlcv-history 33.O 1min 401 {"message":"Invalid/Missing API key"}
-16:12:48 FAIL ohlcv-history 29.O 1min 401 {"message":"Invalid/Missing API key"}
-16:12:50 FAIL ohlcv-history 40.T 1min 401 {"message":"Invalid/Missing API key"}
-16:12:51 FAIL ohlcv-history AMZU_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-16:12:53 FAIL ohlcv-history 225.T 1min 401 {"message":"Invalid/Missing API key"}
-16:12:55 FAIL ohlcv-history 24.O 1min 401 {"message":"Invalid/Missing API key"}
-16:12:57 FAIL ohlcv-history 15.O 1min 401 {"message":"Invalid/Missing API key"}
-16:12:59 gap-sweep: 80 حفره امتحان شد، 1 با Alt پر شد، 1375 هنوز باز
+21:48:19 gate KITE_USDT 1h +2
+21:48:20 gate KITE_USDT 4h +1
+21:48:22 gate KLAC_USDT 5m +32
+21:48:23 gate KLAC_USDT 15m +10
+21:48:24 gate KLAC_USDT 30m +5
+21:48:25 gate KLAC_USDT 1h +2
+21:48:26 gate KLAC_USDT 4h +1
+21:48:28 gate KMB_USDT 5m +33
+21:48:29 gate KMB_USDT 15m +11
+21:48:30 gate KMB_USDT 30m +5
+21:48:31 gate KMB_USDT 1h +2
+21:48:32 gate KMB_USDT 4h +1
+21:48:34 gate KMNO_USDT 5m +33
+21:48:35 gate KMNO_USDT 15m +11
+21:48:35 gate KMNO_USDT 30m +5
+21:48:36 gate KMNO_USDT 1h +2
+21:48:37 gate KMNO_USDT 4h +1
+21:48:39 gate KNC_USDT 5m +33
+21:48:40 gate KNC_USDT 15m +11
+21:48:41 gate KNC_USDT 30m +5
+21:48:42 gate KNC_USDT 1h +2
+21:48:43 gate KNC_USDT 4h +1
+21:48:45 gate KODEX200_USDT 5m +33
+21:48:46 gate KODEX200_USDT 15m +11
+21:48:47 gate KODEX200_USDT 30m +5
+21:48:48 gate KODEX200_USDT 1h +2
+21:48:49 gate KODEX200_USDT 4h +1
+21:48:51 gate KOMA_USDT 5m +33
+21:48:52 gate KOMA_USDT 15m +11
+21:48:52 gate KOMA_USDT 30m +5
+21:48:53 gate KOMA_USDT 1h +2
+21:48:54 gate KOMA_USDT 4h +1
+21:48:56 gate KORU_USDT 5m +33
+21:48:57 gate KORU_USDT 15m +11
+21:48:58 gate KORU_USDT 30m +5
+21:48:59 gate KORU_USDT 1h +2
+21:49:00 gate KORU_USDT 4h +1
+21:49:02 gate KO_USDT 5m +33
+21:49:03 gate KO_USDT 15m +11
+21:49:04 gate KO_USDT 30m +5
+21:49:05 gate KO_USDT 1h +2
+21:49:06 gate KO_USDT 4h +1
+21:49:08 gate KR200_USDT 5m +33
+21:49:09 gate KR200_USDT 15m +11
+21:49:09 gate KR200_USDT 30m +5
+21:49:10 gate KR200_USDT 1h +2
+21:49:11 gate KR200_USDT 4h +1
+21:49:13 gate KRE_USDT 5m +33
+21:49:14 gate KRE_USDT 15m +11
+21:49:15 gate KRE_USDT 30m +5
+21:49:16 gate KRE_USDT 1h +2
+21:49:17 gate KRE_USDT 4h +1
+21:49:19 gate KSM_USDT 5m +33
+21:49:20 gate KSM_USDT 15m +11
+21:49:21 gate KSM_USDT 30m +5
+21:49:22 gate KSM_USDT 1h +2
+21:49:23 gate KSM_USDT 4h +1
+21:49:24 gate KSTR_USDT 5m +33
+21:49:25 gate KSTR_USDT 15m +11
+21:49:26 gate KSTR_USDT 30m +5
+21:49:27 gate KSTR_USDT 1h +2
+21:49:28 gate KSTR_USDT 4h +1
+21:49:30 gate KUAISHOU_USDT 5m +33
+21:49:31 gate KUAISHOU_USDT 15m +11
+21:49:32 gate KUAISHOU_USDT 30m +5
+21:49:33 gate KUAISHOU_USDT 1h +2
+21:49:34 gate KUAISHOU_USDT 4h +1
+21:49:36 gate KWEB_USDT 5m +33
+21:49:37 gate KWEB_USDT 15m +11
+21:49:38 gate KWEB_USDT 30m +5
+21:49:38 gate KWEB_USDT 1h +2
+21:49:39 gate KWEB_USDT 4h +1
+21:49:41 gate LAB_USDT 5m +33
+21:49:42 gate LAB_USDT 15m +11
+21:49:43 gate LAB_USDT 30m +5
+21:49:44 gate LAB_USDT 1h +2
+21:49:45 gate LAB_USDT 4h +1
+21:49:47 gate LAOPU_USDT 5m +33
+21:49:48 gate LAOPU_USDT 15m +11
+21:49:49 gate LAOPU_USDT 30m +5
+21:49:50 gate LAOPU_USDT 1h +2
+21:49:51 gate LAOPU_USDT 4h +1
+21:49:53 gate LAYER_USDT 5m +33
+21:49:54 gate LAYER_USDT 15m +11
+21:49:55 gate LAYER_USDT 30m +5
+21:49:55 gate LAYER_USDT 1h +2
+21:49:56 gate LAYER_USDT 4h +1
+21:49:58 gate LA_USDT 5m +33
+21:49:59 gate LA_USDT 15m +11
+21:50:00 gate LA_USDT 30m +5
+21:50:01 gate LA_USDT 1h +2
+21:50:02 gate LA_USDT 4h +1
+21:50:04 gate LDO_USDT 5m +33
+21:50:05 gate LDO_USDT 15m +11
+21:50:06 gate LDO_USDT 30m +5
+21:50:07 gate LDO_USDT 1h +2
+21:50:08 gate LDO_USDT 4h +1
+21:50:10 gate LENOVO_USDT 5m +33
+21:50:10 gate LENOVO_USDT 15m +11
+21:50:11 gate LENOVO_USDT 30m +5
+21:50:12 gate LENOVO_USDT 1h +2
+21:50:13 gate LENOVO_USDT 4h +1
+21:50:15 gate LEN_USDT 5m +33
+21:50:16 gate LEN_USDT 15m +11
+21:50:17 gate LEN_USDT 30m +5
+21:50:18 gate LEN_USDT 1h +2
+21:50:19 gate LEN_USDT 4h +1
+21:50:21 gate LETTALL_USDT 5m +33
+21:50:22 gate LETTALL_USDT 15m +11
+21:50:23 gate LETTALL_USDT 30m +5
+21:50:24 gate LETTALL_USDT 1h +2
+21:50:24 gate LETTALL_USDT 4h +1
+21:50:26 gate LGELECTRONICS_USDT 5m +33
+21:50:27 gate LGELECTRONICS_USDT 15m +11
+21:50:28 gate LGELECTRONICS_USDT 30m +5
+21:50:29 gate LGELECTRONICS_USDT 1h +2
+21:50:30 gate LGELECTRONICS_USDT 4h +1
+21:50:32 gate LIGHT_USDT 5m +33
+21:50:33 gate LIGHT_USDT 15m +11
+21:50:34 gate LIGHT_USDT 30m +5
+21:50:35 gate LIGHT_USDT 1h +2
+21:50:36 gate LIGHT_USDT 4h +1
+21:50:38 gate LINEA_USDT 5m +33
+21:50:39 gate LINEA_USDT 15m +11
+21:50:39 gate LINEA_USDT 30m +5
+21:50:40 gate LINEA_USDT 1h +2
+21:50:41 gate LINEA_USDT 4h +1
+21:50:43 gate LINK_USDT 5m +33
+21:50:44 gate LINK_USDT 15m +11
+21:50:45 gate LINK_USDT 30m +5
+21:50:46 gate LINK_USDT 1h +2
+21:50:47 gate LINK_USDT 4h +1
+21:50:49 gate LIN_USDT 5m +33
+21:50:50 gate LIN_USDT 15m +11
+21:50:51 gate LIN_USDT 30m +5
+21:50:52 gate LIN_USDT 1h +2
+21:50:53 gate LIN_USDT 4h +1
+21:50:55 gate LISTA_USDT 5m +33
+21:50:55 gate LISTA_USDT 15m +11
+21:50:56 gate LISTA_USDT 30m +5
+21:50:57 gate LISTA_USDT 1h +2
+21:50:58 gate LISTA_USDT 4h +1
+21:51:00 gate LITE_USDT 5m +33
+21:51:01 gate LITE_USDT 15m +11
+21:51:02 gate LITE_USDT 30m +5
+21:51:03 gate LITE_USDT 1h +2
+21:51:04 gate LITE_USDT 4h +1
+21:51:06 gate LIT_USDT 5m +33
+21:51:07 gate LIT_USDT 15m +11
+21:51:08 gate LIT_USDT 30m +5
+21:51:08 gate LIT_USDT 1h +2
+21:51:09 gate LIT_USDT 4h +1
+21:51:11 gate LI_USDT 5m +33
+21:51:12 gate LI_USDT 15m +11
+21:51:13 gate LI_USDT 30m +5
+21:51:14 gate LI_USDT 1h +2
+21:51:15 gate LI_USDT 4h +1
+21:51:17 gate LLY_USDT 5m +33
+21:51:18 gate LLY_USDT 15m +11
+21:51:19 gate LLY_USDT 30m +5
+21:51:20 gate LLY_USDT 1h +2
+21:51:21 gate LLY_USDT 4h +1
+21:51:23 gate LMT_USDT 5m +32
+21:51:24 gate LMT_USDT 15m +11
+21:51:24 gate LMT_USDT 30m +5
+21:51:25 gate LMT_USDT 1h +2
+21:51:26 gate LMT_USDT 4h +1
+21:51:28 gate LNG_USDT 5m +32
+21:51:29 gate LNG_USDT 15m +11
+21:51:30 gate LNG_USDT 30m +5
+21:51:31 gate LNG_USDT 1h +2
+21:51:32 gate LNG_USDT 4h +1
+21:51:34 gate LONGSYS_USDT 5m +32
+21:51:35 gate LONGSYS_USDT 15m +11
+21:51:36 gate LONGSYS_USDT 30m +5
+21:51:37 gate LONGSYS_USDT 1h +2
+21:51:38 gate LONGSYS_USDT 4h +1
+21:51:40 gate LPT_USDT 5m +32
+21:51:41 gate LPT_USDT 15m +11
+21:51:42 gate LPT_USDT 30m +5
+21:51:42 gate LPT_USDT 1h +2
+21:51:43 gate LPT_USDT 4h +1
+21:51:45 gate LQD_USDT 5m +32
+21:51:46 gate LQD_USDT 15m +11
+21:51:47 gate LQD_USDT 30m +5
+21:51:48 gate LQD_USDT 1h +2
+21:51:49 gate LQD_USDT 4h +1
+21:51:51 gate LQTY_USDT 5m +32
+21:51:52 gate LQTY_USDT 15m +11
+21:51:53 gate LQTY_USDT 30m +5
+21:51:54 gate LQTY_USDT 1h +2
+21:51:55 gate LQTY_USDT 4h +1
+21:51:57 gate LRCX_USDT 5m +32
+21:51:58 gate LRCX_USDT 15m +11
+21:51:58 gate LRCX_USDT 30m +5
+21:51:59 gate LRCX_USDT 1h +2
+21:52:00 gate LRCX_USDT 4h +1
+21:52:02 gate LSK_USDT 5m +33
+21:52:03 gate LSK_USDT 15m +11
+21:52:04 gate LSK_USDT 30m +5
+21:52:05 gate LSK_USDT 1h +2
+21:52:06 gate LSK_USDT 4h +1
+21:52:08 gate LTC_USDT 5m +33
+21:52:09 gate LTC_USDT 15m +11
+21:52:10 gate LTC_USDT 30m +5
+21:52:11 gate LTC_USDT 1h +2
+21:52:12 gate LTC_USDT 4h +1
+21:52:14 gate LULU_USDT 5m +33
+21:52:14 gate LULU_USDT 15m +11
+21:52:15 gate LULU_USDT 30m +5
+21:52:16 gate LULU_USDT 1h +2
+21:52:17 gate LULU_USDT 4h +1
+21:52:19 gate LUMIA_USDT 5m +33
+21:52:20 gate LUMIA_USDT 15m +11
+21:52:21 gate LUMIA_USDT 30m +5
+21:52:22 gate LUMIA_USDT 1h +2
+21:52:23 gate LUMIA_USDT 4h +1
+21:52:25 gate LUNA_USDT 5m +33
+21:52:26 gate LUNA_USDT 15m +11
+21:52:27 gate LUNA_USDT 30m +5
+21:52:28 gate LUNA_USDT 1h +2
+21:52:28 gate LUNA_USDT 4h +1
+21:52:31 gate LUNC_USDT 5m +33
+21:52:31 gate LUNC_USDT 15m +11
+21:52:32 gate LUNC_USDT 30m +5
+21:52:33 gate LUNC_USDT 1h +2
+21:52:34 gate LUNC_USDT 4h +1
+21:52:36 gate LUNR_USDT 5m +33
+21:52:37 gate LUNR_USDT 15m +11
+21:52:38 gate LUNR_USDT 30m +5
+21:52:39 gate LUNR_USDT 1h +2
+21:52:40 gate LUNR_USDT 4h +1
+21:52:42 gate LUXSHARE_USDT 5m +33
+21:52:43 gate LUXSHARE_USDT 15m +11
+21:52:44 gate LUXSHARE_USDT 30m +5
+21:52:45 gate LUXSHARE_USDT 1h +2
+21:52:46 gate LUXSHARE_USDT 4h +1
+21:52:48 gate MAGIC_USDT 5m +33
+21:52:49 gate MAGIC_USDT 15m +11
+21:52:49 gate MAGIC_USDT 30m +5
+21:52:50 gate MAGIC_USDT 1h +2
+21:52:51 gate MAGIC_USDT 4h +1
+21:52:53 gate MAGMA_USDT 5m +33
+21:52:54 gate MAGMA_USDT 15m +11
+21:52:55 gate MAGMA_USDT 30m +5
+21:52:56 gate MAGMA_USDT 1h +2
+21:52:57 gate MAGMA_USDT 4h +1
+21:52:59 gate MAGS_USDT 5m +33
+21:53:00 gate MAGS_USDT 15m +11
+21:53:01 gate MAGS_USDT 30m +5
+21:53:02 gate MAGS_USDT 1h +2
+21:53:03 gate MAGS_USDT 4h +1
+21:53:04 gate MANA_USDT 5m +33
+21:53:05 gate MANA_USDT 15m +11
+21:53:06 gate MANA_USDT 30m +5
+21:53:07 gate MANA_USDT 1h +2
+21:53:08 gate MANA_USDT 4h +1
+21:53:10 gate MANTA_USDT 5m +33
+21:53:11 gate MANTA_USDT 15m +11
+21:53:12 gate MANTA_USDT 30m +5
+21:53:13 gate MANTA_USDT 1h +2
+21:53:14 gate MANTA_USDT 4h +1
+21:53:16 gate MANTRA_USDT 5m +33
+21:53:17 gate MANTRA_USDT 15m +11
+21:53:18 gate MANTRA_USDT 30m +5
+21:53:18 gate MANTRA_USDT 1h +2
+21:53:19 gate MANTRA_USDT 4h +1
+21:53:21 gate MARA_USDT 5m +33
+21:53:22 gate MARA_USDT 15m +11
+21:53:23 gate MARA_USDT 30m +5
+21:53:24 gate MARA_USDT 1h +2
+21:53:25 gate MARA_USDT 4h +1
+21:53:27 gate MARSCOIN_USDT 5m +33
+21:53:28 gate MARSCOIN_USDT 15m +11
+21:53:29 gate MARSCOIN_USDT 30m +5
+21:53:30 gate MARSCOIN_USDT 1h +2
+21:53:31 gate MARSCOIN_USDT 4h +1
+21:53:33 gate MAR_USDT 5m +33
+21:53:33 gate MAR_USDT 15m +11
+21:53:34 gate MAR_USDT 30m +5
+21:53:35 gate MAR_USDT 1h +2
+21:53:36 gate MAR_USDT 4h +1
+21:53:38 gate MASK_USDT 5m +33
+21:53:39 gate MASK_USDT 15m +11
+21:53:40 gate MASK_USDT 30m +5
+21:53:41 gate MASK_USDT 1h +2
+21:53:42 gate MASK_USDT 4h +1
+21:53:44 gate MAVIA_USDT 5m +33
+21:53:45 gate MAVIA_USDT 15m +11
+21:53:46 gate MAVIA_USDT 30m +5
+21:53:47 gate MAVIA_USDT 1h +2
+21:53:48 gate MAVIA_USDT 4h +1
+21:53:50 gate MAV_USDT 5m +33
+21:53:51 gate MAV_USDT 15m +11
+21:53:51 gate MAV_USDT 30m +5
+21:53:52 gate MAV_USDT 1h +2
+21:53:53 gate MAV_USDT 4h +1
+21:53:55 gate MBABYDOGE_USDT 5m +33
+21:53:56 gate MBABYDOGE_USDT 15m +11
+21:53:57 gate MBABYDOGE_USDT 30m +5
+21:53:58 gate MBABYDOGE_USDT 1h +2
+21:53:59 gate MBABYDOGE_USDT 4h +1
+21:54:01 gate MCD_USDT 5m +33
+21:54:02 gate MCD_USDT 15m +11
+21:54:03 gate MCD_USDT 30m +5
+21:54:04 gate MCD_USDT 1h +2
+21:54:05 gate MCD_USDT 4h +1
+21:54:07 gate MCHP_USDT 5m +33
+21:54:07 gate MCHP_USDT 15m +11
+21:54:08 gate MCHP_USDT 30m +5
+21:54:09 gate MCHP_USDT 1h +2
+21:54:10 gate MCHP_USDT 4h +1
+21:54:12 gate MDB_USDT 5m +33
+21:54:13 gate MDB_USDT 15m +11
+21:54:14 gate MDB_USDT 30m +5
+21:54:15 gate MDB_USDT 1h +2
+21:54:16 gate MDB_USDT 4h +1
+21:54:18 gate MDT_USDT 5m +33
+21:54:19 gate MDT_USDT 15m +11
+21:54:20 gate MDT_USDT 30m +5
+21:54:20 gate MDT_USDT 1h +2
+21:54:21 gate MDT_USDT 4h +1
+21:54:23 gate MEGA_USDT 5m +33
+21:54:24 gate MEGA_USDT 15m +11
+21:54:25 gate MEGA_USDT 30m +5
+21:54:26 gate MEGA_USDT 1h +2
+21:54:27 gate MEGA_USDT 4h +1
+21:54:29 gate MEITUAN_USDT 5m +33
+21:54:30 gate MEITUAN_USDT 15m +11
+21:54:31 gate MEITUAN_USDT 30m +5
+21:54:32 gate MEITUAN_USDT 1h +2
+21:54:33 gate MEITUAN_USDT 4h +1
+21:54:35 gate MELANIA_USDT 5m +33
+21:54:35 gate MELANIA_USDT 15m +11
+21:54:36 gate MELANIA_USDT 30m +5
+21:54:37 gate MELANIA_USDT 1h +2
+21:54:38 gate MELANIA_USDT 4h +1
+21:54:40 gate MELI_USDT 5m +33
+21:54:41 gate MELI_USDT 15m +11
+21:54:42 gate MELI_USDT 30m +5
+21:54:43 gate MELI_USDT 1h +2
+21:54:44 gate MELI_USDT 4h +1
+21:54:46 gate MEME_USDT 5m +33
+21:54:47 gate MEME_USDT 15m +11
+21:54:47 gate MEME_USDT 30m +5
+21:54:48 gate MEME_USDT 1h +2
+21:54:49 gate MEME_USDT 4h +1
+21:54:51 gate MERL_USDT 5m +33
+21:54:52 gate MERL_USDT 15m +11
+21:54:53 gate MERL_USDT 30m +5
+21:54:54 gate MERL_USDT 1h +2
+21:54:55 gate MERL_USDT 4h +1
+21:54:57 gate META_USDT 5m +33
+21:54:58 gate META_USDT 15m +11
+21:54:59 gate META_USDT 30m +5
+21:55:00 gate META_USDT 1h +2
+21:55:01 gate META_USDT 4h +1
+21:55:02 gate METIS_USDT 5m +33
+21:55:03 gate METIS_USDT 15m +11
+21:55:04 gate METIS_USDT 30m +5
+21:55:05 gate METIS_USDT 1h +2
+21:55:06 gate METIS_USDT 4h +1
+21:55:08 gate METU_USDT 5m +33
+21:55:09 gate METU_USDT 15m +11
+21:55:10 gate METU_USDT 30m +5
+21:55:11 gate METU_USDT 1h +2
+21:55:12 gate METU_USDT 4h +1
+21:55:14 gate MET_USDT 5m +33
+21:55:15 gate MET_USDT 15m +11
+21:55:16 gate MET_USDT 30m +5
+21:55:16 gate MET_USDT 1h +2
+21:55:17 gate MET_USDT 4h +1
+21:55:19 gate MEW_USDT 5m +33
+21:55:20 gate MEW_USDT 15m +11
+21:55:21 gate MEW_USDT 30m +5
+21:55:22 gate MEW_USDT 1h +2
+21:55:23 gate MEW_USDT 4h +1
+21:55:25 gate ME_USDT 5m +33
+21:55:26 gate ME_USDT 15m +11
+21:55:27 gate ME_USDT 30m +5
+21:55:28 gate ME_USDT 1h +2
+21:55:29 gate ME_USDT 4h +1
+21:55:30 gate MIDEA_USDT 5m +33
+21:55:31 gate MIDEA_USDT 15m +11
+21:55:32 gate MIDEA_USDT 30m +5
+21:55:33 gate MIDEA_USDT 1h +2
+21:55:34 gate MIDEA_USDT 4h +1
+21:55:36 gate MINA_USDT 5m +33
+21:55:37 gate MINA_USDT 15m +11
+21:55:38 gate MINA_USDT 30m +5
+21:55:39 gate MINA_USDT 1h +2
+21:55:40 gate MINA_USDT 4h +1
+21:55:42 gate MINIMAXHKD_USDT 5m +33
+21:55:43 gate MINIMAXHKD_USDT 15m +11
+21:55:44 gate MINIMAXHKD_USDT 30m +5
+21:55:44 gate MINIMAXHKD_USDT 1h +2
+21:55:45 gate MINIMAXHKD_USDT 4h +1
+21:55:47 gate MINIMAX_USDT 5m +33
+21:55:48 gate MINIMAX_USDT 15m +11
+21:55:49 gate MINIMAX_USDT 30m +5
+21:55:50 gate MINIMAX_USDT 1h +2
+21:55:51 gate MINIMAX_USDT 4h +1
+21:55:53 gate MIRA_USDT 5m +33
+21:55:54 gate MIRA_USDT 15m +11
+21:55:55 gate MIRA_USDT 30m +5
+21:55:56 gate MIRA_USDT 1h +2
+21:55:57 gate MIRA_USDT 4h +1
+21:55:59 gate MMT_USDT 5m +33
+21:56:00 gate MMT_USDT 15m +11
+21:56:00 gate MMT_USDT 30m +5
+21:56:01 gate MMT_USDT 1h +2
+21:56:02 gate MMT_USDT 4h +1
+21:56:04 gate MNT_USDT 5m +33
+21:56:05 gate MNT_USDT 15m +11
+21:56:06 gate MNT_USDT 30m +5
+21:56:07 gate MNT_USDT 1h +2
+21:56:08 gate MNT_USDT 4h +1
+21:56:10 gate MOCA_USDT 5m +33
+21:56:11 gate MOCA_USDT 15m +11
+21:56:12 gate MOCA_USDT 30m +5
+21:56:13 gate MOCA_USDT 1h +2
+21:56:13 gate MOCA_USDT 4h +1
+21:56:15 gate MOG_USDT 5m +33
+21:56:16 gate MOG_USDT 15m +11
+21:56:17 gate MOG_USDT 30m +5
+21:56:18 gate MOG_USDT 1h +2
+21:56:19 gate MOG_USDT 4h +1
+21:56:21 gate MONTAGE_USDT 5m +32
+21:56:22 gate MONTAGE_USDT 15m +11
+21:56:23 gate MONTAGE_USDT 30m +5
+21:56:26 gate MONTAGE_USDT 1h +2
+21:56:27 gate MONTAGE_USDT 4h +1
+21:56:29 gate MON_USDT 5m +32
+21:56:30 gate MON_USDT 15m +11
+21:56:31 gate MON_USDT 30m +5
+21:56:32 gate MON_USDT 1h +2
+21:56:33 gate MON_USDT 4h +1
+21:56:35 gate MOODENG_USDT 5m +32
+21:56:36 gate MOODENG_USDT 15m +11
+21:56:37 gate MOODENG_USDT 30m +5
+21:56:37 gate MOODENG_USDT 1h +2
+21:56:38 gate MOODENG_USDT 4h +1
+21:56:40 gate MOONSHOT_USDT 5m +32
+21:56:41 gate MOONSHOT_USDT 15m +11
+21:56:42 gate MOONSHOT_USDT 30m +5
+21:56:43 gate MOONSHOT_USDT 1h +2
+21:56:44 gate MOONSHOT_USDT 4h +1
+21:56:46 gate MORPHO_USDT 5m +32
+21:56:47 gate MORPHO_USDT 15m +11
+21:56:48 gate MORPHO_USDT 30m +5
+21:56:49 gate MORPHO_USDT 1h +2
+21:56:50 gate MORPHO_USDT 4h +1
+21:56:52 gate MOUTAI_USDT 5m +32
+21:56:53 gate MOUTAI_USDT 15m +11
+21:56:54 gate MOUTAI_USDT 30m +5
+21:56:54 gate MOUTAI_USDT 1h +2
+21:56:55 gate MOUTAI_USDT 4h +1
+21:56:57 gate MOVE_USDT 5m +32
+21:56:58 gate MOVE_USDT 15m +11
+21:56:59 gate MOVE_USDT 30m +5
+21:57:00 gate MOVE_USDT 1h +2
+21:57:01 gate MOVE_USDT 4h +1
+21:57:03 gate MOVR_USDT 5m +33
+21:57:04 gate MOVR_USDT 15m +11
+21:57:05 gate MOVR_USDT 30m +5
+21:57:06 gate MOVR_USDT 1h +2
+21:57:06 gate MOVR_USDT 4h +1
+21:57:08 gate MO_USDT 5m +33
+21:57:09 gate MO_USDT 15m +11
+21:57:10 gate MO_USDT 30m +5
+21:57:11 gate MO_USDT 1h +2
+21:57:12 gate MO_USDT 4h +1
+21:57:14 gate MPWR_USDT 5m +33
+21:57:15 gate MPWR_USDT 15m +11
+21:57:16 gate MPWR_USDT 30m +5
+21:57:17 gate MPWR_USDT 1h +2
+21:57:18 gate MPWR_USDT 4h +1
+21:57:20 gate MP_USDT 5m +33
+21:57:21 gate MP_USDT 15m +11
+21:57:22 gate MP_USDT 30m +5
+21:57:22 gate MP_USDT 1h +2
+21:57:23 gate MP_USDT 4h +1
+21:57:25 gate MRK_USDT 5m +33
+21:57:26 gate MRK_USDT 15m +11
+21:57:27 gate MRK_USDT 30m +5
+21:57:28 gate MRK_USDT 1h +2
+21:57:29 gate MRK_USDT 4h +1
+21:57:31 gate MRNA_USDT 5m +33
+21:57:32 gate MRNA_USDT 15m +11
+21:57:33 gate MRNA_USDT 30m +5
+21:57:34 gate MRNA_USDT 1h +2
+21:57:35 gate MRNA_USDT 4h +1
+21:57:37 gate MRVL_USDT 5m +33
+21:57:37 gate MRVL_USDT 15m +11
+21:57:38 gate MRVL_USDT 30m +5
+21:57:39 gate MRVL_USDT 1h +2
+21:57:40 gate MRVL_USDT 4h +1
+21:57:42 gate MSCI_USDT 5m +33
+21:57:43 gate MSCI_USDT 15m +11
+21:57:44 gate MSCI_USDT 30m +5
+21:57:45 gate MSCI_USDT 1h +2
+21:57:46 gate MSCI_USDT 4h +1
+21:57:48 gate MSFT_USDT 5m +33
+21:57:49 gate MSFT_USDT 15m +11
+21:57:50 gate MSFT_USDT 30m +5
+21:57:51 gate MSFT_USDT 1h +2
+21:57:52 gate MSFT_USDT 4h +1
+21:57:54 gate MSFU_USDT 5m +33
+21:57:55 gate MSFU_USDT 15m +11
+21:57:55 gate MSFU_USDT 30m +5
+21:57:56 gate MSFU_USDT 1h +2
+21:57:57 gate MSFU_USDT 4h +1
+21:57:58 gate: زمان تمام شد؛ اجرای بعدی ادامه می‌دهد
+21:58:00 FAIL funding-rate-history GUAUSDT_PERP.A 1min 401 {"message":"Invalid/Missing API key"}
+21:58:02 FAIL ohlcv-history GUAUSDT_PERP.A 1min 401 {"message":"Invalid/Missing API key"}
+22:00:26 proxy pool: 16/1500 usable
+22:00:31 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v1/klin
+22:00:35 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v1/klin
+22:00:37 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v1/klin
+22:01:17 network error: HTTPSConnectionPool(host='fapi.binance.com', port=443): Max retries exceeded with url: /fapi/v1/klin
+22:01:34 ALT +164 binance_fapi_klines GUAUSDT_PERP.A 1min
+22:01:35 FAIL open-interest-history GUAUSDT_PERP.A 1min 401 {"message":"Invalid/Missing API key"}
+22:01:37 FAIL predicted-funding-rate-history GUAUSDT_PERP.A 1min 401 {"message":"Invalid/Missing API key"}
+22:01:39 FAIL ohlcv-history AMKR_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:01:41 FAIL ohlcv-history 131.T 1min 401 {"message":"Invalid/Missing API key"}
+22:01:42 FAIL ohlcv-history 53.T 1min 401 {"message":"Invalid/Missing API key"}
+22:01:44 FAIL ohlcv-history BEIGENE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:01:46 FAIL ohlcv-history BIREN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:01:48 FAIL ohlcv-history BOTZ_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:01:49 FAIL ohlcv-history 144.T 1min 401 {"message":"Invalid/Missing API key"}
+22:01:51 FAIL ohlcv-history 149.T 1min 401 {"message":"Invalid/Missing API key"}
+22:01:53 FAIL ohlcv-history 230.T 1min 401 {"message":"Invalid/Missing API key"}
+22:01:55 FAIL ohlcv-history 182.T 1min 401 {"message":"Invalid/Missing API key"}
+22:01:56 FAIL ohlcv-history AMEC_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:01:58 FAIL ohlcv-history 132.T 1min 401 {"message":"Invalid/Missing API key"}
+22:02:00 FAIL ohlcv-history BUD_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:02:02 FAIL ohlcv-history CARR_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:02:03 FAIL ohlcv-history 183.T 1min 401 {"message":"Invalid/Missing API key"}
+22:02:05 FAIL ohlcv-history 151.T 1min 401 {"message":"Invalid/Missing API key"}
+22:02:07 FAIL ohlcv-history 233.T 1min 401 {"message":"Invalid/Missing API key"}
+22:02:09 FAIL ohlcv-history HOLOUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+22:02:10 FAIL ohlcv-history 130.T 1min 401 {"message":"Invalid/Missing API key"}
+22:02:12 FAIL ohlcv-history 23.T 1min 401 {"message":"Invalid/Missing API key"}
+22:02:14 FAIL ohlcv-history GTLB_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:02:16 FAIL ohlcv-history AGG_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:02:17 FAIL ohlcv-history ITUB_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:02:19 FAIL ohlcv-history 33.T 1min 401 {"message":"Invalid/Missing API key"}
+22:02:21 FAIL ohlcv-history GFS_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:02:23 FAIL ohlcv-history BWXT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:02:24 FAIL ohlcv-history 20.T 1min 401 {"message":"Invalid/Missing API key"}
+22:02:26 FAIL ohlcv-history 218.T 1min 401 {"message":"Invalid/Missing API key"}
+22:02:28 FAIL ohlcv-history CPNG_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:02:30 FAIL ohlcv-history FII_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:02:31 FAIL ohlcv-history 59.O 1min 401 {"message":"Invalid/Missing API key"}
+22:02:33 FAIL ohlcv-history 47.T 1min 401 {"message":"Invalid/Missing API key"}
+22:02:35 FAIL ohlcv-history 52.T 1min 401 {"message":"Invalid/Missing API key"}
+22:02:37 FAIL ohlcv-history CSOPSKHYNIX2LUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
+22:02:39 FAIL ohlcv-history 176.T 1min 401 {"message":"Invalid/Missing API key"}
+22:02:40 FAIL ohlcv-history 212.T 1min 401 {"message":"Invalid/Missing API key"}
+22:02:42 FAIL ohlcv-history 26.O 1min 401 {"message":"Invalid/Missing API key"}
+22:02:44 FAIL ohlcv-history 127.T 1min 401 {"message":"Invalid/Missing API key"}
+22:02:45 FAIL ohlcv-history 43.O 1min 401 {"message":"Invalid/Missing API key"}
+22:02:47 FAIL ohlcv-history 20.O 1min 401 {"message":"Invalid/Missing API key"}
+22:02:49 FAIL ohlcv-history 23.O 1min 401 {"message":"Invalid/Missing API key"}
+22:02:51 FAIL ohlcv-history 44.T 1min 401 {"message":"Invalid/Missing API key"}
+22:02:52 FAIL ohlcv-history JCI_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:02:54 FAIL ohlcv-history 36.O 1min 401 {"message":"Invalid/Missing API key"}
+22:02:56 FAIL ohlcv-history 25.O 1min 401 {"message":"Invalid/Missing API key"}
+22:02:58 FAIL ohlcv-history 35.O 1min 401 {"message":"Invalid/Missing API key"}
+22:02:59 FAIL ohlcv-history 4_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:03:01 FAIL ohlcv-history 27.O 1min 401 {"message":"Invalid/Missing API key"}
+22:03:03 FAIL ohlcv-history 196.T 1min 401 {"message":"Invalid/Missing API key"}
+22:03:05 FAIL ohlcv-history 14794.T 1min 401 {"message":"Invalid/Missing API key"}
+22:03:07 FAIL ohlcv-history 14796.T 1min 401 {"message":"Invalid/Missing API key"}
+22:03:08 FAIL ohlcv-history CSX_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:03:10 FAIL ohlcv-history 55.O 1min 401 {"message":"Invalid/Missing API key"}
+22:03:12 FAIL ohlcv-history 47.O 1min 401 {"message":"Invalid/Missing API key"}
+22:03:14 FAIL ohlcv-history 15059.T 1min 401 {"message":"Invalid/Missing API key"}
+22:03:15 FAIL ohlcv-history 217.T 1min 401 {"message":"Invalid/Missing API key"}
+22:03:17 FAIL ohlcv-history 1INCH_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:03:19 FAIL ohlcv-history 203.T 1min 401 {"message":"Invalid/Missing API key"}
+22:03:21 FAIL ohlcv-history 22.O 1min 401 {"message":"Invalid/Missing API key"}
+22:03:22 FAIL ohlcv-history 44.O 1min 401 {"message":"Invalid/Missing API key"}
+22:03:24 FAIL ohlcv-history 52.O 1min 401 {"message":"Invalid/Missing API key"}
+22:03:26 FAIL ohlcv-history 201.T 1min 401 {"message":"Invalid/Missing API key"}
+22:03:28 FAIL ohlcv-history 15796.T 1min 401 {"message":"Invalid/Missing API key"}
+22:03:29 FAIL ohlcv-history 19.T 1min 401 {"message":"Invalid/Missing API key"}
+22:03:31 FAIL ohlcv-history 40.O 1min 401 {"message":"Invalid/Missing API key"}
+22:03:33 FAIL ohlcv-history 45.O 1min 401 {"message":"Invalid/Missing API key"}
+22:03:35 FAIL ohlcv-history 186.T 1min 401 {"message":"Invalid/Missing API key"}
+22:03:36 FAIL ohlcv-history 4USDT.S 1min 401 {"message":"Invalid/Missing API key"}
+22:03:38 FAIL ohlcv-history 18.O 1min 401 {"message":"Invalid/Missing API key"}
+22:03:40 FAIL ohlcv-history 33.O 1min 401 {"message":"Invalid/Missing API key"}
+22:03:42 FAIL ohlcv-history 29.O 1min 401 {"message":"Invalid/Missing API key"}
+22:03:43 FAIL ohlcv-history 40.T 1min 401 {"message":"Invalid/Missing API key"}
+22:03:45 FAIL ohlcv-history AMZU_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
+22:03:47 FAIL ohlcv-history 225.T 1min 401 {"message":"Invalid/Missing API key"}
+22:03:48 FAIL ohlcv-history 24.O 1min 401 {"message":"Invalid/Missing API key"}
+22:03:50 FAIL ohlcv-history 15.O 1min 401 {"message":"Invalid/Missing API key"}
+22:03:53 gap-sweep: 80 حفره امتحان شد، 1 با Alt پر شد، 1375 هنوز باز
