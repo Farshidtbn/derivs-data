@@ -1,8 +1,8 @@
-21:36:22 bgeometrics coins-addr-10K-1K-BTC +0
-21:44:09 bgeometrics coins-addr-10K-BTC +3
-21:51:55 bgeometrics bitcoin-dominance +3
-21:59:41 bgeometrics stablecoin-supply +3
-22:07:27 bgeometrics etf-btc-total +3
-22:15:13 bgeometrics etf-flow-btc +0
-22:23:00 bgeometrics technical-indicators +3
-22:23:00 bgeometrics finished, requests: 7
+14:49:02 bgeometrics investor-price +3
+14:56:47 bgeometrics investor-cap +3
+15:04:33 bgeometrics thermo-cap +4
+15:12:19 bgeometrics thermo-price +4
+15:20:04 bgeometrics terminal-price +4
+15:27:50 bgeometrics funding-rate +5
+15:35:36 bgeometrics open-interest-futures +4
+15:35:36 bgeometrics finished, requests: 7
