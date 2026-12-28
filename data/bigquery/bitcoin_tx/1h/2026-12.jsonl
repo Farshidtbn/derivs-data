@@ -595,3 +595,13 @@
 {"t":1798239600000.0,"tx_count":22859.0,"coinbase_tx":5.0,"fees":7038926.0,"input_value":1678086263078.0,"output_value":1679648763078.0,"bytes":9195968.0}
 {"t":1798243200000.0,"tx_count":49602.0,"coinbase_tx":8.0,"fees":9202034.0,"input_value":2594833834962.0,"output_value":2597333834962.0,"bytes":12969296.0}
 {"t":1798246800000.0,"tx_count":61104.0,"coinbase_tx":9.0,"fees":7877487.0,"input_value":2265445085937.0,"output_value":2268257585937.0,"bytes":15615995.0}
+{"t":1798250400000.0,"tx_count":7772.0,"coinbase_tx":2.0,"fees":3827682.0,"input_value":1181487983994.0,"output_value":1182112983994.0,"bytes":3159476.0}
+{"t":1798254000000.0,"tx_count":18424.0,"coinbase_tx":5.0,"fees":5727732.0,"input_value":1658799275913.0,"output_value":1660361775913.0,"bytes":7833930.0}
+{"t":1798257600000.0,"tx_count":36940.0,"coinbase_tx":6.0,"fees":5957128.0,"input_value":4015933167576.0,"output_value":4017808167576.0,"bytes":9309438.0}
+{"t":1798261200000.0,"tx_count":46005.0,"coinbase_tx":7.0,"fees":4341366.0,"input_value":1649707441002.0,"output_value":1651894941002.0,"bytes":11344938.0}
+{"t":1798264800000.0,"tx_count":44790.0,"coinbase_tx":8.0,"fees":10148800.0,"input_value":2183736404949.0,"output_value":2186236404949.0,"bytes":12265013.0}
+{"t":1798268400000.0,"tx_count":22853.0,"coinbase_tx":4.0,"fees":5190262.0,"input_value":2716374279165.0,"output_value":2717624279165.0,"bytes":6215269.0}
+{"t":1798272000000.0,"tx_count":39180.0,"coinbase_tx":7.0,"fees":7254725.0,"input_value":4618295633314.0,"output_value":4620483133314.0,"bytes":11397495.0}
+{"t":1798275600000.0,"tx_count":17902.0,"coinbase_tx":4.0,"fees":6029032.0,"input_value":2111654285694.0,"output_value":2112904285694.0,"bytes":6709896.0}
+{"t":1798279200000.0,"tx_count":30674.0,"coinbase_tx":5.0,"fees":8020712.0,"input_value":1301588480721.0,"output_value":1303150980721.0,"bytes":7690732.0}
+{"t":1798282800000.0,"tx_count":35790.0,"coinbase_tx":7.0,"fees":9132496.0,"input_value":2282822041424.0,"output_value":2285009541424.0,"bytes":11478203.0}
