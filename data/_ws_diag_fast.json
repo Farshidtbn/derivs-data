@@ -1,10 +1,10 @@
 {
- "messages": 3456348,
- "mark_arrays": 11599,
- "kline_closed": 265583,
- "liquidations": 7533,
+ "messages": 3643962,
+ "mark_arrays": 11600,
+ "kline_closed": 266220,
+ "liquidations": 12896,
  "reconnects": 0,
  "errors": [],
  "symbols_subscribed": 926,
- "utc": "2026-12-28 05:16:07"
+ "utc": "2026-12-28 10:51:48"
 }
