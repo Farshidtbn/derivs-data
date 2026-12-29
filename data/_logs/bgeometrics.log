@@ -1,8 +1,8 @@
-14:49:02 bgeometrics investor-price +3
-14:56:47 bgeometrics investor-cap +3
-15:04:33 bgeometrics thermo-cap +4
-15:12:19 bgeometrics thermo-price +4
-15:20:04 bgeometrics terminal-price +4
-15:27:50 bgeometrics funding-rate +5
-15:35:36 bgeometrics open-interest-futures +4
-15:35:36 bgeometrics finished, requests: 7
+01:16:28 bgeometrics btc-liquidations-1d +3
+01:24:14 bgeometrics fear-greed +3
+01:32:00 bgeometrics btc-ohlc +3
+01:39:46 bgeometrics mvrv +4
+01:47:32 bgeometrics mvrv-zscore +4
+01:55:17 bgeometrics sth-mvrv +4
+02:03:03 bgeometrics lth-mvrv +4
+02:03:03 bgeometrics finished, requests: 7
