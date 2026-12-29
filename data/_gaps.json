@@ -42,38 +42,38 @@
   "source": "blockchain_info"
  },
  "blockchair:bitcoin-sv": {
-  "attempts": 1304,
+  "attempts": 1306,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-29 07:40",
+  "last_seen": "2026-12-29 08:00",
   "source": "blockchair"
  },
  "blockchair:polkadot": {
-  "attempts": 1302,
+  "attempts": 1304,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-29 07:41",
+  "last_seen": "2026-12-29 08:01",
   "source": "blockchair"
  },
  "blockchair:solana": {
-  "attempts": 1301,
+  "attempts": 1303,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-29 07:41",
+  "last_seen": "2026-12-29 08:01",
   "source": "blockchair"
  },
  "blockchair:tezos": {
-  "attempts": 1303,
+  "attempts": 1305,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-29 07:40",
+  "last_seen": "2026-12-29 08:00",
   "source": "blockchair"
  },
  "blockchair:tron": {
-  "attempts": 1302,
+  "attempts": 1304,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-29 07:41",
+  "last_seen": "2026-12-29 08:01",
   "source": "blockchair"
  },
  "bybit:blocked": {
@@ -3612,10 +3612,10 @@
   "source": "coinalyze"
  },
  "coinalyze:funding-rate-history:GUAUSDT_PERP.A:1min": {
-  "attempts": 40,
+  "attempts": 41,
   "detail": "HTTP 401 {\"message\":\"Invalid/Missing API key\"}",
   "first_seen": "2026-12-24 19:15",
-  "last_seen": "2026-12-29 05:52",
+  "last_seen": "2026-12-29 08:32",
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:123.T:1min": {
@@ -3675,10 +3675,10 @@
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:131.T:1min": {
-  "attempts": 39,
+  "attempts": 40,
   "detail": "HTTP 401 {\"message\":\"Invalid/Missing API key\"}",
   "first_seen": "2026-12-24 19:15",
-  "last_seen": "2026-12-29 05:55",
+  "last_seen": "2026-12-29 08:35",
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:132.T:1min": {
@@ -3745,10 +3745,10 @@
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:144.T:1min": {
-  "attempts": 39,
+  "attempts": 40,
   "detail": "HTTP 401 {\"message\":\"Invalid/Missing API key\"}",
   "first_seen": "2026-12-24 19:15",
-  "last_seen": "2026-12-29 05:55",
+  "last_seen": "2026-12-29 08:35",
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:146.T:1min": {
@@ -3794,10 +3794,10 @@
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:149.T:1min": {
-  "attempts": 39,
+  "attempts": 40,
   "detail": "HTTP 401 {\"message\":\"Invalid/Missing API key\"}",
   "first_seen": "2026-12-24 19:15",
-  "last_seen": "2026-12-29 04:57",
+  "last_seen": "2026-12-29 08:35",
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:15.O:1min": {
@@ -3997,10 +3997,10 @@
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:182.T:1min": {
-  "attempts": 39,
+  "attempts": 40,
   "detail": "HTTP 401 {\"message\":\"Invalid/Missing API key\"}",
   "first_seen": "2026-12-24 19:15",
-  "last_seen": "2026-12-29 04:57",
+  "last_seen": "2026-12-29 08:35",
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:183.T:1min": {
@@ -4326,10 +4326,10 @@
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:230.T:1min": {
-  "attempts": 39,
+  "attempts": 40,
   "detail": "HTTP 401 {\"message\":\"Invalid/Missing API key\"}",
   "first_seen": "2026-12-24 19:15",
-  "last_seen": "2026-12-29 04:57",
+  "last_seen": "2026-12-29 08:35",
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:231.T:1min": {
@@ -4837,10 +4837,10 @@
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:53.T:1min": {
-  "attempts": 39,
+  "attempts": 40,
   "detail": "HTTP 401 {\"message\":\"Invalid/Missing API key\"}",
   "first_seen": "2026-12-24 19:15",
-  "last_seen": "2026-12-29 04:57",
+  "last_seen": "2026-12-29 08:35",
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:54.O:1min": {
@@ -6097,10 +6097,10 @@
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:AMKR_USDT.Y:1min": {
-  "attempts": 39,
+  "attempts": 40,
   "detail": "HTTP 401 {\"message\":\"Invalid/Missing API key\"}",
   "first_seen": "2026-12-24 19:15",
-  "last_seen": "2026-12-29 04:57",
+  "last_seen": "2026-12-29 08:35",
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:AMZN.X:1min": {
@@ -6790,10 +6790,10 @@
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:BEIGENE_USDT.Y:1min": {
-  "attempts": 39,
+  "attempts": 40,
   "detail": "HTTP 401 {\"message\":\"Invalid/Missing API key\"}",
   "first_seen": "2026-12-24 19:15",
-  "last_seen": "2026-12-29 04:57",
+  "last_seen": "2026-12-29 08:35",
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:BEUSDT.S:1min": {
@@ -6804,10 +6804,10 @@
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:BIREN_USDT.Y:1min": {
-  "attempts": 39,
+  "attempts": 40,
   "detail": "HTTP 401 {\"message\":\"Invalid/Missing API key\"}",
   "first_seen": "2026-12-24 19:15",
-  "last_seen": "2026-12-29 04:57",
+  "last_seen": "2026-12-29 08:35",
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:BIWIN_USDT.Y:1min": {
@@ -6839,10 +6839,10 @@
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:BOTZ_USDT.Y:1min": {
-  "attempts": 39,
+  "attempts": 40,
   "detail": "HTTP 401 {\"message\":\"Invalid/Missing API key\"}",
   "first_seen": "2026-12-24 19:15",
-  "last_seen": "2026-12-29 04:57",
+  "last_seen": "2026-12-29 08:35",
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:BRKBUSDT.S:1min": {
@@ -7084,10 +7084,10 @@
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:GUAUSDT_PERP.A:1min": {
-  "attempts": 40,
+  "attempts": 41,
   "detail": "HTTP 401 {\"message\":\"Invalid/Missing API key\"}",
   "first_seen": "2026-12-24 19:15",
-  "last_seen": "2026-12-29 04:57",
+  "last_seen": "2026-12-29 08:32",
   "source": "coinalyze"
  },
  "coinalyze:ohlcv-history:HHGRACE_USDT.Y:1min": {
@@ -8078,10 +8078,10 @@
   "source": "coinalyze"
  },
  "coinalyze:open-interest-history:GUAUSDT_PERP.A:1min": {
-  "attempts": 39,
+  "attempts": 40,
   "detail": "HTTP 401 {\"message\":\"Invalid/Missing API key\"}",
   "first_seen": "2026-12-24 19:15",
-  "last_seen": "2026-12-29 04:57",
+  "last_seen": "2026-12-29 08:35",
   "source": "coinalyze"
  },
  "coinalyze:open-interest-history:PERP_ARB_USDT.W:1min": {
@@ -9702,10 +9702,10 @@
   "source": "coinalyze"
  },
  "coinalyze:predicted-funding-rate-history:GUAUSDT_PERP.A:1min": {
-  "attempts": 39,
+  "attempts": 40,
   "detail": "HTTP 401 {\"message\":\"Invalid/Missing API key\"}",
   "first_seen": "2026-12-24 19:15",
-  "last_seen": "2026-12-29 05:55",
+  "last_seen": "2026-12-29 08:35",
   "source": "coinalyze"
  },
  "defillama:overview:derivatives": {
