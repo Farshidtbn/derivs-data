@@ -1,8 +1,8 @@
-13:56:37 bgeometrics puell-multiple +3
-14:04:23 bgeometrics hashrate +4
-14:12:09 bgeometrics realized-price +3
-14:19:55 bgeometrics sth-realized-price +0
-14:27:41 bgeometrics lth-realized-price +3
-14:35:27 bgeometrics realized-cap +3
-14:43:12 bgeometrics market-cap +3
-14:43:12 bgeometrics finished, requests: 7
+22:51:32 bgeometrics realized_loss_lth +3
+22:59:18 bgeometrics realized_profit_sth +3
+23:07:04 bgeometrics realized_loss_sth +3
+23:14:50 bgeometrics nrpl-btc +3
+23:22:35 bgeometrics nrpl-usd +3
+23:30:21 bgeometrics cdd +3
+23:38:07 bgeometrics cdd-90dma +3
+23:38:07 bgeometrics finished, requests: 7
