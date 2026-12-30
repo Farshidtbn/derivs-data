@@ -1,600 +1,600 @@
-06:30:11 FAIL ohlcv-history ALABUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:30:13 FAIL ohlcv-history ALAB_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:30:15 FAIL ohlcv-history ALB_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:30:17 FAIL ohlcv-history ALCHUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:30:19 FAIL ohlcv-history ALCH_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:30:20 FAIL ohlcv-history ALGO-USD.8 1min 401 {"message":"Invalid/Missing API key"}
-06:30:22 FAIL ohlcv-history ALGOUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:30:24 FAIL ohlcv-history ALGO_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:30:26 FAIL ohlcv-history ALGUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
-06:30:27 FAIL ohlcv-history ALICEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:30:29 FAIL ohlcv-history ALICEUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:30:31 FAIL ohlcv-history ALICE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:30:33 FAIL ohlcv-history ALLOUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:30:34 FAIL ohlcv-history ALLO_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:30:36 FAIL ohlcv-history ALPINEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:30:38 FAIL ohlcv-history ALPINE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:30:40 FAIL ohlcv-history ALT.H 1min 401 {"message":"Invalid/Missing API key"}
-06:30:41 FAIL ohlcv-history ALT_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:30:43 FAIL ohlcv-history AMAT.X 1min 401 {"message":"Invalid/Missing API key"}
-06:30:45 FAIL ohlcv-history AMATUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:30:47 FAIL ohlcv-history AMATUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:30:48 FAIL ohlcv-history AMATUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:30:50 FAIL ohlcv-history AMATUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:30:52 FAIL ohlcv-history AMAT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:30:54 FAIL ohlcv-history AMCUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:30:55 FAIL ohlcv-history AMCUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:30:57 FAIL ohlcv-history AMD.X 1min 401 {"message":"Invalid/Missing API key"}
-06:30:59 FAIL ohlcv-history AMDLUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:31:01 FAIL ohlcv-history AMDLUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:31:03 FAIL ohlcv-history AMDL_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:31:04 FAIL ohlcv-history AMDSTOCKUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:31:06 FAIL ohlcv-history AMDUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:31:08 FAIL ohlcv-history AMD_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:31:10 FAIL ohlcv-history AMEC_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:31:11 FAIL ohlcv-history AMGNUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:31:13 FAIL ohlcv-history AMGNUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:31:15 FAIL ohlcv-history AMGN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:31:17 FAIL ohlcv-history AMKR_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:31:18 FAIL ohlcv-history AMZN.X 1min 401 {"message":"Invalid/Missing API key"}
-06:31:20 FAIL ohlcv-history AMZNUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:31:22 FAIL ohlcv-history AMZNUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:31:24 FAIL ohlcv-history AMZNUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:31:25 FAIL ohlcv-history AMZNXUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:31:27 FAIL ohlcv-history AMZN_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:31:29 FAIL ohlcv-history AMZN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:31:31 FAIL ohlcv-history AMZUUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:31:32 FAIL ohlcv-history AMZUUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:31:34 FAIL ohlcv-history AMZU_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:31:36 FAIL ohlcv-history ANDDUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:31:38 FAIL ohlcv-history ANDD_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:31:39 FAIL ohlcv-history ANETUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:31:41 FAIL ohlcv-history ANET_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:31:43 FAIL ohlcv-history ANIME.H 1min 401 {"message":"Invalid/Missing API key"}
-06:31:45 FAIL ohlcv-history ANIMEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:31:46 FAIL ohlcv-history ANIMEUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:31:48 FAIL ohlcv-history ANIME_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:31:50 FAIL ohlcv-history ANKR_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:31:52 FAIL ohlcv-history ANSEMUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:31:53 FAIL ohlcv-history ANTAUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:31:55 FAIL ohlcv-history ANTA_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:31:57 FAIL ohlcv-history ANT_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:31:59 FAIL ohlcv-history ANUUUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:32:00 FAIL ohlcv-history APD_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:32:02 FAIL ohlcv-history APE.H 1min 401 {"message":"Invalid/Missing API key"}
-06:32:04 FAIL ohlcv-history APEUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:32:06 FAIL ohlcv-history APEUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
-06:32:08 FAIL ohlcv-history APEX.H 1min 401 {"message":"Invalid/Missing API key"}
-06:32:09 FAIL ohlcv-history APEXUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:32:11 FAIL ohlcv-history APE_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:32:13 FAIL ohlcv-history APE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:32:15 FAIL ohlcv-history APH_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:32:16 FAIL ohlcv-history API3_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:32:18 FAIL ohlcv-history APLDUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:32:20 FAIL ohlcv-history APLDUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:32:22 FAIL ohlcv-history APLD_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:32:23 FAIL ohlcv-history APP.X 1min 401 {"message":"Invalid/Missing API key"}
-06:32:25 FAIL ohlcv-history APPSTOCKUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:32:27 FAIL ohlcv-history APPUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:32:29 FAIL ohlcv-history APPUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:32:30 FAIL ohlcv-history APRUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:32:32 FAIL ohlcv-history APTUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:32:34 FAIL ohlcv-history APTUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:32:36 FAIL ohlcv-history APTUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
-06:32:37 FAIL ohlcv-history APT_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:32:39 FAIL ohlcv-history ARBPERP.6 1min 401 {"message":"Invalid/Missing API key"}
-06:32:41 FAIL ohlcv-history ARBUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
-06:32:43 FAIL ohlcv-history ARCUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:32:45 FAIL ohlcv-history ARCUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:32:46 FAIL ohlcv-history ARC_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:32:48 FAIL ohlcv-history ARGUSUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:32:50 FAIL ohlcv-history ARIAUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:32:52 FAIL ohlcv-history ARIA_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:32:53 FAIL ohlcv-history ARKKUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:32:55 FAIL ohlcv-history ARKMUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:32:57 FAIL ohlcv-history ARKM_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:32:59 FAIL ohlcv-history ARKUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:33:00 FAIL ohlcv-history ARM.X 1min 401 {"message":"Invalid/Missing API key"}
-06:33:02 FAIL ohlcv-history ARMUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:33:04 FAIL ohlcv-history ARMUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:33:06 FAIL ohlcv-history ARMUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:33:07 FAIL ohlcv-history ARM_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:33:09 FAIL ohlcv-history ARPAUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:33:11 FAIL ohlcv-history ARPAUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:33:13 FAIL ohlcv-history ARPA_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:33:14 FAIL ohlcv-history ARTYSTOCKUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:33:16 FAIL ohlcv-history ARTY_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:33:18 FAIL ohlcv-history ARUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:33:20 FAIL ohlcv-history AR_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:33:22 FAIL ohlcv-history ASMLUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:33:23 FAIL ohlcv-history ASMLUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:33:25 FAIL ohlcv-history ASMLUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:33:27 FAIL ohlcv-history ASMLUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:33:29 FAIL ohlcv-history ASRUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:33:31 FAIL ohlcv-history ASR_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:33:33 FAIL ohlcv-history ASTER-USD.8 1min 401 {"message":"Invalid/Missing API key"}
-06:33:34 FAIL ohlcv-history ASTER.H 1min 401 {"message":"Invalid/Missing API key"}
-06:33:36 FAIL ohlcv-history ASTERPERP.6 1min 401 {"message":"Invalid/Missing API key"}
-06:33:38 FAIL ohlcv-history ASTER_USDC-PERP.2 1min 401 {"message":"Invalid/Missing API key"}
-06:33:40 FAIL ohlcv-history ASTER_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:33:41 FAIL ohlcv-history ASTRUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:33:43 FAIL ohlcv-history ASTR_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:33:45 FAIL ohlcv-history ASTSUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:33:47 FAIL ohlcv-history ASTSUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:33:49 FAIL ohlcv-history ASTSUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:33:50 FAIL ohlcv-history ASTSUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:33:52 FAIL ohlcv-history ASX_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:33:54 FAIL ohlcv-history ATHUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:33:56 FAIL ohlcv-history ATH_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:33:58 FAIL ohlcv-history ATOM.H 1min 401 {"message":"Invalid/Missing API key"}
-06:33:59 FAIL ohlcv-history AUS200_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:01 FAIL ohlcv-history AVGOUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:34:03 FAIL ohlcv-history AXP_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:05 FAIL ohlcv-history AXSUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
-06:34:06 FAIL ohlcv-history AXTIUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:34:08 FAIL ohlcv-history AZTECUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:34:10 FAIL ohlcv-history BABAUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:34:12 FAIL ohlcv-history BEIGENE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:13 FAIL ohlcv-history BEUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:34:15 FAIL ohlcv-history BIREN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:17 FAIL ohlcv-history BIWIN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:19 FAIL ohlcv-history BKNG_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:20 FAIL ohlcv-history BLSH_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:22 FAIL ohlcv-history BLUEFOCUS_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:24 FAIL ohlcv-history BOTZ_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:26 FAIL ohlcv-history BRKBUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:34:27 FAIL ohlcv-history BTGO_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:29 FAIL ohlcv-history BUD_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:31 FAIL ohlcv-history BWXT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:33 FAIL ohlcv-history CARR_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:34 FAIL ohlcv-history CIFR_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:36 FAIL ohlcv-history CITIC_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:38 FAIL ohlcv-history CMI_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:40 FAIL ohlcv-history COHRUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:34:41 FAIL ohlcv-history COP_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:43 FAIL ohlcv-history CORZ_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:45 FAIL ohlcv-history CPNG_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:47 FAIL ohlcv-history CRMUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:34:49 FAIL ohlcv-history CRWDUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:34:50 FAIL ohlcv-history CSOPSKHYNIX2LUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:34:52 FAIL ohlcv-history CSX_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:54 FAIL ohlcv-history CUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:34:56 FAIL ohlcv-history CVNA_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:57 FAIL ohlcv-history CVS_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:34:59 FAIL ohlcv-history CXMTUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:35:01 FAIL ohlcv-history DDOG_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:03 FAIL ohlcv-history DISUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:35:05 FAIL ohlcv-history EBAY_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:06 FAIL ohlcv-history EEM_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:08 FAIL ohlcv-history EQT_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:10 FAIL ohlcv-history EWTUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:35:12 FAIL ohlcv-history FII_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:13 FAIL ohlcv-history FISV_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:15 FAIL ohlcv-history FOXA_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:17 FAIL ohlcv-history GFS_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:19 FAIL ohlcv-history GGLL_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:20 FAIL ohlcv-history GLD_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:22 FAIL ohlcv-history GLWUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:35:24 FAIL ohlcv-history GTLB_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:26 FAIL ohlcv-history GUAUSDT_PERP.A 1min 401 {"message":"Invalid/Missing API key"}
-06:35:27 FAIL ohlcv-history HHGRACE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:29 FAIL ohlcv-history HOLOUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:35:31 FAIL ohlcv-history HPEUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:35:33 FAIL ohlcv-history HPSP_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:34 FAIL ohlcv-history HSCHKD_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:36 FAIL ohlcv-history HUAGONGTECH_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:38 FAIL ohlcv-history IBB_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:40 FAIL ohlcv-history IGV_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:41 FAIL ohlcv-history ILMN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:43 FAIL ohlcv-history ITUB_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:45 FAIL ohlcv-history IWM_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:47 FAIL ohlcv-history JCI_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:48 FAIL ohlcv-history KMB_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:50 FAIL ohlcv-history LIN_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:52 FAIL ohlcv-history LNG_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:54 FAIL ohlcv-history LONGSYS_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:55 FAIL ohlcv-history MEITUANUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:35:57 FAIL ohlcv-history MOUTAI_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:35:59 FAIL ohlcv-history MVLLUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:36:01 FAIL ohlcv-history NEM_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:36:02 FAIL ohlcv-history NOKUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:36:04 FAIL ohlcv-history NVOUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:36:06 FAIL ohlcv-history PENG_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:36:08 FAIL ohlcv-history PERP_ARB_USDT.W 1min 401 {"message":"Invalid/Missing API key"}
-06:36:09 FAIL ohlcv-history PERP_DOGE_USDT.W 1min 401 {"message":"Invalid/Missing API key"}
-06:36:11 FAIL ohlcv-history PERP_DOT_USDT.W 1min 401 {"message":"Invalid/Missing API key"}
-06:36:13 FAIL ohlcv-history PERP_OP_USDT.W 1min 401 {"message":"Invalid/Missing API key"}
-06:36:15 FAIL ohlcv-history PERP_SUSHI_USDT.W 1min 401 {"message":"Invalid/Missing API key"}
-06:36:17 FAIL ohlcv-history PERP_TIA_USDT.W 1min 401 {"message":"Invalid/Missing API key"}
-06:36:18 FAIL ohlcv-history PERP_VIRTUAL_USDT.W 1min 401 {"message":"Invalid/Missing API key"}
-06:36:20 FAIL ohlcv-history PERP_W_USDT.W 1min 401 {"message":"Invalid/Missing API key"}
-06:36:22 FAIL open-interest-history 1INCHUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:36:24 FAIL open-interest-history 1INCHUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:36:25 FAIL open-interest-history 2Z.H 1min 401 {"message":"Invalid/Missing API key"}
-06:36:27 FAIL open-interest-history 2ZUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:36:29 FAIL open-interest-history 2ZUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:36:31 FAIL open-interest-history 4USDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:36:33 FAIL open-interest-history AALUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:36:34 FAIL open-interest-history AAOIUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:36:36 FAIL open-interest-history AAOIUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:36:38 FAIL open-interest-history AAOI_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:36:40 FAIL open-interest-history AAPL_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:36:41 FAIL open-interest-history AAVE-USD.8 1min 401 {"message":"Invalid/Missing API key"}
-06:36:43 FAIL open-interest-history AAVEPERP.6 1min 401 {"message":"Invalid/Missing API key"}
-06:36:45 FAIL open-interest-history AAVEUSD.6 1min 401 {"message":"Invalid/Missing API key"}
-06:36:47 FAIL open-interest-history AAVEUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
-06:36:48 FAIL open-interest-history AAVE_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:36:50 FAIL open-interest-history ABBVUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:36:52 FAIL open-interest-history ABBVUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:36:54 FAIL open-interest-history ACE.H 1min 401 {"message":"Invalid/Missing API key"}
-06:36:55 FAIL open-interest-history ACHUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:36:57 FAIL open-interest-history ACHUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:36:59 FAIL open-interest-history ACNUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:37:01 FAIL open-interest-history ACNUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:37:02 FAIL open-interest-history ACUUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:37:04 FAIL open-interest-history ADA-USD.8 1min 401 {"message":"Invalid/Missing API key"}
-06:37:06 FAIL open-interest-history ADBEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:37:08 FAIL open-interest-history ADBEUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:37:09 FAIL open-interest-history ADBEUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:37:11 FAIL open-interest-history ADIUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:37:13 FAIL open-interest-history ADIUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:37:15 FAIL open-interest-history AEHRUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:37:17 FAIL open-interest-history AEHRUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:37:18 FAIL open-interest-history AERO_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:37:20 FAIL open-interest-history AEVOUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:37:22 FAIL open-interest-history AGLDUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:37:24 FAIL open-interest-history AGPUUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:37:25 FAIL open-interest-history AGPUUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:37:27 FAIL open-interest-history AIOUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:37:29 FAIL open-interest-history AIOZUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:37:31 FAIL open-interest-history AKAMUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:37:32 FAIL open-interest-history AKEUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:37:34 FAIL open-interest-history AKTUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:37:36 FAIL open-interest-history ALABUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:37:38 FAIL open-interest-history ALABUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:37:39 FAIL open-interest-history ALGO-USD.8 1min 401 {"message":"Invalid/Missing API key"}
-06:37:41 FAIL open-interest-history ALGO_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:37:43 FAIL open-interest-history ALGUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
-06:37:45 FAIL open-interest-history ALICEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:37:46 FAIL open-interest-history ALPINEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:37:48 FAIL open-interest-history ALT.H 1min 401 {"message":"Invalid/Missing API key"}
-06:37:50 FAIL open-interest-history ALT_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:37:52 FAIL open-interest-history AMATUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:37:53 FAIL open-interest-history AMATUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:37:55 FAIL open-interest-history AMATUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:37:57 FAIL open-interest-history AMCUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:37:59 FAIL open-interest-history AMCUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:38:00 FAIL open-interest-history AMDLUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:38:02 FAIL open-interest-history AMDLUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:38:04 FAIL open-interest-history AMDSTOCKUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:38:06 FAIL open-interest-history AMD_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:38:07 FAIL open-interest-history AMGNUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:38:09 FAIL open-interest-history AMGNUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:38:11 FAIL open-interest-history AMZNUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:38:13 FAIL open-interest-history AMZNUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:38:15 FAIL open-interest-history AMZNXUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:38:16 FAIL open-interest-history AMZN_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:38:18 FAIL open-interest-history AMZUUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:38:20 FAIL open-interest-history AMZUUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:38:22 FAIL open-interest-history ANDDUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:38:23 FAIL open-interest-history ANETUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:38:25 FAIL open-interest-history ANIME.H 1min 401 {"message":"Invalid/Missing API key"}
-06:38:27 FAIL open-interest-history ANIMEUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:38:29 FAIL open-interest-history ANT_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:38:30 FAIL open-interest-history ANUUUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:38:32 FAIL open-interest-history APE.H 1min 401 {"message":"Invalid/Missing API key"}
-06:38:34 FAIL open-interest-history APEUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
-06:38:36 FAIL open-interest-history APEX.H 1min 401 {"message":"Invalid/Missing API key"}
-06:38:37 FAIL open-interest-history APEXUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:38:39 FAIL open-interest-history APE_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:38:41 FAIL open-interest-history APLDUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:38:43 FAIL open-interest-history APLDUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:38:45 FAIL open-interest-history APPSTOCKUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:38:46 FAIL open-interest-history APPUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:38:48 FAIL open-interest-history APPUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:38:50 FAIL open-interest-history APTUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:38:52 FAIL open-interest-history APTUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
-06:38:53 FAIL open-interest-history APT_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:38:55 FAIL open-interest-history ARBPERP.6 1min 401 {"message":"Invalid/Missing API key"}
-06:38:57 FAIL open-interest-history ARBUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
-06:38:59 FAIL open-interest-history ARCUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:39:00 FAIL open-interest-history ARKKUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:39:02 FAIL open-interest-history ARMUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:39:04 FAIL open-interest-history ARMUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:39:06 FAIL open-interest-history ARM_USDC-PERPETUAL.2 1min 401 {"message":"Invalid/Missing API key"}
-06:39:07 FAIL open-interest-history ARPAUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:39:09 FAIL open-interest-history ARTYSTOCKUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:39:11 FAIL open-interest-history ASMLUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:39:13 FAIL open-interest-history ASMLUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:39:14 FAIL open-interest-history ASMLUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:39:16 FAIL open-interest-history ASRUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:39:18 FAIL open-interest-history ASTER-USD.8 1min 401 {"message":"Invalid/Missing API key"}
-06:39:20 FAIL open-interest-history ASTER.H 1min 401 {"message":"Invalid/Missing API key"}
-06:39:22 FAIL open-interest-history ASTERPERP.6 1min 401 {"message":"Invalid/Missing API key"}
-06:39:23 FAIL open-interest-history ASTER_USDC-PERP.2 1min 401 {"message":"Invalid/Missing API key"}
-06:39:25 FAIL open-interest-history ASTRUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:39:27 FAIL open-interest-history ASTSUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:39:29 FAIL open-interest-history ASTSUSDT_PERP.3 1min 401 {"message":"Invalid/Missing API key"}
-06:39:30 FAIL open-interest-history ASTSUSDT_PERP.4 1min 401 {"message":"Invalid/Missing API key"}
-06:39:32 FAIL open-interest-history ATOM.H 1min 401 {"message":"Invalid/Missing API key"}
-06:39:34 FAIL open-interest-history AXSUSDT_PERP.F 1min 401 {"message":"Invalid/Missing API key"}
-06:39:36 FAIL open-interest-history GUAUSDT_PERP.A 1min 401 {"message":"Invalid/Missing API key"}
-06:39:37 FAIL open-interest-history PERP_ARB_USDT.W 1min 401 {"message":"Invalid/Missing API key"}
-06:39:39 FAIL open-interest-history PERP_DOGE_USDT.W 1min 401 {"message":"Invalid/Missing API key"}
-06:39:41 FAIL open-interest-history PERP_DOT_USDT.W 1min 401 {"message":"Invalid/Missing API key"}
-06:39:43 FAIL open-interest-history PERP_OP_USDT.W 1min 401 {"message":"Invalid/Missing API key"}
-06:39:44 FAIL open-interest-history PERP_SUSHI_USDT.W 1min 401 {"message":"Invalid/Missing API key"}
-06:39:46 FAIL open-interest-history PERP_TIA_USDT.W 1min 401 {"message":"Invalid/Missing API key"}
-06:39:48 FAIL open-interest-history PERP_VIRTUAL_USDT.W 1min 401 {"message":"Invalid/Missing API key"}
-06:39:50 FAIL open-interest-history PERP_W_USDT.W 1min 401 {"message":"Invalid/Missing API key"}
-06:39:51 FAIL predicted-funding-rate-history 123.T 1min 401 {"message":"Invalid/Missing API key"}
-06:39:53 FAIL predicted-funding-rate-history 126.T 1min 401 {"message":"Invalid/Missing API key"}
-06:39:55 FAIL predicted-funding-rate-history 127.T 1min 401 {"message":"Invalid/Missing API key"}
-06:39:57 FAIL predicted-funding-rate-history 128.T 1min 401 {"message":"Invalid/Missing API key"}
-06:39:58 FAIL predicted-funding-rate-history 129.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:00 FAIL predicted-funding-rate-history 13.O 1min 401 {"message":"Invalid/Missing API key"}
-06:40:02 FAIL predicted-funding-rate-history 13.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:04 FAIL predicted-funding-rate-history 130.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:05 FAIL predicted-funding-rate-history 131.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:07 FAIL predicted-funding-rate-history 132.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:09 FAIL predicted-funding-rate-history 134.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:11 FAIL predicted-funding-rate-history 136.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:12 FAIL predicted-funding-rate-history 137.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:14 FAIL predicted-funding-rate-history 138.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:16 FAIL predicted-funding-rate-history 14.O 1min 401 {"message":"Invalid/Missing API key"}
-06:40:18 FAIL predicted-funding-rate-history 14.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:20 FAIL predicted-funding-rate-history 14072.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:22 FAIL predicted-funding-rate-history 14073.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:23 FAIL predicted-funding-rate-history 144.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:25 FAIL predicted-funding-rate-history 146.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:27 FAIL predicted-funding-rate-history 147.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:29 FAIL predicted-funding-rate-history 14793.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:30 FAIL predicted-funding-rate-history 14794.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:32 FAIL predicted-funding-rate-history 14795.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:34 FAIL predicted-funding-rate-history 14796.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:36 FAIL predicted-funding-rate-history 149.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:37 FAIL predicted-funding-rate-history 15.O 1min 401 {"message":"Invalid/Missing API key"}
-06:40:39 FAIL predicted-funding-rate-history 15.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:41 FAIL predicted-funding-rate-history 15059.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:43 FAIL predicted-funding-rate-history 151.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:44 FAIL predicted-funding-rate-history 153.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:46 FAIL predicted-funding-rate-history 156.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:48 FAIL predicted-funding-rate-history 15796.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:50 FAIL predicted-funding-rate-history 158.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:51 FAIL predicted-funding-rate-history 159.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:53 FAIL predicted-funding-rate-history 16.O 1min 401 {"message":"Invalid/Missing API key"}
-06:40:55 FAIL predicted-funding-rate-history 16.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:57 FAIL predicted-funding-rate-history 163.T 1min 401 {"message":"Invalid/Missing API key"}
-06:40:58 FAIL predicted-funding-rate-history 164.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:00 FAIL predicted-funding-rate-history 165.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:02 FAIL predicted-funding-rate-history 166.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:04 FAIL predicted-funding-rate-history 167.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:06 FAIL predicted-funding-rate-history 168.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:07 FAIL predicted-funding-rate-history 17.O 1min 401 {"message":"Invalid/Missing API key"}
-06:41:09 FAIL predicted-funding-rate-history 17.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:11 FAIL predicted-funding-rate-history 171.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:13 FAIL predicted-funding-rate-history 174.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:14 FAIL predicted-funding-rate-history 175.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:16 FAIL predicted-funding-rate-history 176.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:18 FAIL predicted-funding-rate-history 177.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:20 FAIL predicted-funding-rate-history 178.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:21 FAIL predicted-funding-rate-history 179.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:23 FAIL predicted-funding-rate-history 18.O 1min 401 {"message":"Invalid/Missing API key"}
-06:41:25 FAIL predicted-funding-rate-history 18.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:27 FAIL predicted-funding-rate-history 182.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:28 FAIL predicted-funding-rate-history 183.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:30 FAIL predicted-funding-rate-history 185.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:32 FAIL predicted-funding-rate-history 186.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:34 FAIL predicted-funding-rate-history 187.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:35 FAIL predicted-funding-rate-history 188.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:37 FAIL predicted-funding-rate-history 189.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:39 FAIL predicted-funding-rate-history 19.O 1min 401 {"message":"Invalid/Missing API key"}
-06:41:41 FAIL predicted-funding-rate-history 19.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:42 FAIL predicted-funding-rate-history 190.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:44 FAIL predicted-funding-rate-history 191.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:46 FAIL predicted-funding-rate-history 192.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:48 FAIL predicted-funding-rate-history 194.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:49 FAIL predicted-funding-rate-history 195.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:51 FAIL predicted-funding-rate-history 196.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:53 FAIL predicted-funding-rate-history 197.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:55 FAIL predicted-funding-rate-history 199.T 1min 401 {"message":"Invalid/Missing API key"}
-06:41:57 FAIL predicted-funding-rate-history 1INCHUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:41:58 FAIL predicted-funding-rate-history 1INCH_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:42:00 FAIL predicted-funding-rate-history 2.O 1min 401 {"message":"Invalid/Missing API key"}
-06:42:02 FAIL predicted-funding-rate-history 2.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:04 FAIL predicted-funding-rate-history 20.O 1min 401 {"message":"Invalid/Missing API key"}
-06:42:05 FAIL predicted-funding-rate-history 20.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:07 FAIL predicted-funding-rate-history 201.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:09 FAIL predicted-funding-rate-history 203.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:11 FAIL predicted-funding-rate-history 205.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:12 FAIL predicted-funding-rate-history 206.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:14 FAIL predicted-funding-rate-history 207.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:16 FAIL predicted-funding-rate-history 209.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:18 FAIL predicted-funding-rate-history 21.O 1min 401 {"message":"Invalid/Missing API key"}
-06:42:20 FAIL predicted-funding-rate-history 21.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:21 FAIL predicted-funding-rate-history 210.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:23 FAIL predicted-funding-rate-history 211.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:25 FAIL predicted-funding-rate-history 212.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:27 FAIL predicted-funding-rate-history 214.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:28 FAIL predicted-funding-rate-history 215.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:30 FAIL predicted-funding-rate-history 216.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:32 FAIL predicted-funding-rate-history 217.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:34 FAIL predicted-funding-rate-history 218.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:35 FAIL predicted-funding-rate-history 219.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:37 FAIL predicted-funding-rate-history 22.O 1min 401 {"message":"Invalid/Missing API key"}
-06:42:39 FAIL predicted-funding-rate-history 220.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:41 FAIL predicted-funding-rate-history 221.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:42 FAIL predicted-funding-rate-history 223.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:44 FAIL predicted-funding-rate-history 225.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:46 FAIL predicted-funding-rate-history 226.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:48 FAIL predicted-funding-rate-history 228.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:50 FAIL predicted-funding-rate-history 23.O 1min 401 {"message":"Invalid/Missing API key"}
-06:42:51 FAIL predicted-funding-rate-history 23.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:53 FAIL predicted-funding-rate-history 230.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:55 FAIL predicted-funding-rate-history 231.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:57 FAIL predicted-funding-rate-history 232.T 1min 401 {"message":"Invalid/Missing API key"}
-06:42:58 FAIL predicted-funding-rate-history 233.T 1min 401 {"message":"Invalid/Missing API key"}
-06:43:00 FAIL predicted-funding-rate-history 24.O 1min 401 {"message":"Invalid/Missing API key"}
-06:43:02 FAIL predicted-funding-rate-history 24.T 1min 401 {"message":"Invalid/Missing API key"}
-06:43:04 FAIL predicted-funding-rate-history 25.O 1min 401 {"message":"Invalid/Missing API key"}
-06:43:05 FAIL predicted-funding-rate-history 25.T 1min 401 {"message":"Invalid/Missing API key"}
-06:43:07 FAIL predicted-funding-rate-history 26.O 1min 401 {"message":"Invalid/Missing API key"}
-06:43:09 FAIL predicted-funding-rate-history 26.T 1min 401 {"message":"Invalid/Missing API key"}
-06:43:11 FAIL predicted-funding-rate-history 27.O 1min 401 {"message":"Invalid/Missing API key"}
-06:43:13 FAIL predicted-funding-rate-history 27.T 1min 401 {"message":"Invalid/Missing API key"}
-06:43:14 FAIL predicted-funding-rate-history 28.O 1min 401 {"message":"Invalid/Missing API key"}
-06:43:16 FAIL predicted-funding-rate-history 29.O 1min 401 {"message":"Invalid/Missing API key"}
-06:43:18 FAIL predicted-funding-rate-history 29.T 1min 401 {"message":"Invalid/Missing API key"}
-06:43:20 FAIL predicted-funding-rate-history 2Z.H 1min 401 {"message":"Invalid/Missing API key"}
-06:43:21 FAIL predicted-funding-rate-history 2ZUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:43:23 FAIL predicted-funding-rate-history 2ZUSDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:43:25 FAIL predicted-funding-rate-history 2Z_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:43:27 FAIL predicted-funding-rate-history 3.O 1min 401 {"message":"Invalid/Missing API key"}
-06:43:28 FAIL predicted-funding-rate-history 3.T 1min 401 {"message":"Invalid/Missing API key"}
-06:43:30 FAIL predicted-funding-rate-history 30.T 1min 401 {"message":"Invalid/Missing API key"}
-06:43:32 FAIL predicted-funding-rate-history 31.O 1min 401 {"message":"Invalid/Missing API key"}
-06:43:34 FAIL predicted-funding-rate-history 31.T 1min 401 {"message":"Invalid/Missing API key"}
-06:43:36 FAIL predicted-funding-rate-history 32.O 1min 401 {"message":"Invalid/Missing API key"}
-06:43:37 FAIL predicted-funding-rate-history 32.T 1min 401 {"message":"Invalid/Missing API key"}
-06:43:39 FAIL predicted-funding-rate-history 33.O 1min 401 {"message":"Invalid/Missing API key"}
-06:43:41 FAIL predicted-funding-rate-history 33.T 1min 401 {"message":"Invalid/Missing API key"}
-06:43:43 FAIL predicted-funding-rate-history 34.O 1min 401 {"message":"Invalid/Missing API key"}
-06:43:44 FAIL predicted-funding-rate-history 34.T 1min 401 {"message":"Invalid/Missing API key"}
-06:43:46 FAIL predicted-funding-rate-history 35.O 1min 401 {"message":"Invalid/Missing API key"}
-06:43:48 FAIL predicted-funding-rate-history 35.T 1min 401 {"message":"Invalid/Missing API key"}
-06:43:50 FAIL predicted-funding-rate-history 36.O 1min 401 {"message":"Invalid/Missing API key"}
-06:43:51 FAIL predicted-funding-rate-history 36.T 1min 401 {"message":"Invalid/Missing API key"}
-06:43:53 FAIL predicted-funding-rate-history 37.O 1min 401 {"message":"Invalid/Missing API key"}
-06:43:55 FAIL predicted-funding-rate-history 37.T 1min 401 {"message":"Invalid/Missing API key"}
-06:43:57 FAIL predicted-funding-rate-history 38.T 1min 401 {"message":"Invalid/Missing API key"}
-06:43:58 FAIL predicted-funding-rate-history 39.O 1min 401 {"message":"Invalid/Missing API key"}
-06:44:00 FAIL predicted-funding-rate-history 39.T 1min 401 {"message":"Invalid/Missing API key"}
-06:44:02 FAIL predicted-funding-rate-history 4.T 1min 401 {"message":"Invalid/Missing API key"}
-06:44:04 FAIL predicted-funding-rate-history 40.O 1min 401 {"message":"Invalid/Missing API key"}
-06:44:05 FAIL predicted-funding-rate-history 40.T 1min 401 {"message":"Invalid/Missing API key"}
-06:44:07 FAIL predicted-funding-rate-history 4095.T 1min 401 {"message":"Invalid/Missing API key"}
-06:44:09 FAIL predicted-funding-rate-history 4097.T 1min 401 {"message":"Invalid/Missing API key"}
-06:44:11 FAIL predicted-funding-rate-history 4099.T 1min 401 {"message":"Invalid/Missing API key"}
-06:44:12 FAIL predicted-funding-rate-history 41.O 1min 401 {"message":"Invalid/Missing API key"}
-06:44:14 FAIL predicted-funding-rate-history 41.T 1min 401 {"message":"Invalid/Missing API key"}
-06:44:16 FAIL predicted-funding-rate-history 42.T 1min 401 {"message":"Invalid/Missing API key"}
-06:44:18 FAIL predicted-funding-rate-history 43.O 1min 401 {"message":"Invalid/Missing API key"}
-06:44:20 FAIL predicted-funding-rate-history 43.T 1min 401 {"message":"Invalid/Missing API key"}
-06:44:21 FAIL predicted-funding-rate-history 44.O 1min 401 {"message":"Invalid/Missing API key"}
-06:44:23 FAIL predicted-funding-rate-history 44.T 1min 401 {"message":"Invalid/Missing API key"}
-06:44:25 FAIL predicted-funding-rate-history 45.O 1min 401 {"message":"Invalid/Missing API key"}
-06:44:27 FAIL predicted-funding-rate-history 45.T 1min 401 {"message":"Invalid/Missing API key"}
-06:44:29 FAIL predicted-funding-rate-history 46.O 1min 401 {"message":"Invalid/Missing API key"}
-06:44:30 FAIL predicted-funding-rate-history 46.T 1min 401 {"message":"Invalid/Missing API key"}
-06:44:32 FAIL predicted-funding-rate-history 47.O 1min 401 {"message":"Invalid/Missing API key"}
-06:44:34 FAIL predicted-funding-rate-history 47.T 1min 401 {"message":"Invalid/Missing API key"}
-06:44:36 FAIL predicted-funding-rate-history 48.O 1min 401 {"message":"Invalid/Missing API key"}
-06:44:37 FAIL predicted-funding-rate-history 48.T 1min 401 {"message":"Invalid/Missing API key"}
-06:44:39 FAIL predicted-funding-rate-history 49.O 1min 401 {"message":"Invalid/Missing API key"}
-06:44:41 FAIL predicted-funding-rate-history 49.T 1min 401 {"message":"Invalid/Missing API key"}
-06:44:43 FAIL predicted-funding-rate-history 4USDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:44:44 FAIL predicted-funding-rate-history 4USDT.S 1min 401 {"message":"Invalid/Missing API key"}
-06:44:46 FAIL predicted-funding-rate-history 4_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:44:48 FAIL predicted-funding-rate-history 5.O 1min 401 {"message":"Invalid/Missing API key"}
-06:44:50 FAIL predicted-funding-rate-history 5.T 1min 401 {"message":"Invalid/Missing API key"}
-06:44:51 FAIL predicted-funding-rate-history 50.O 1min 401 {"message":"Invalid/Missing API key"}
-06:44:53 FAIL predicted-funding-rate-history 50.T 1min 401 {"message":"Invalid/Missing API key"}
-06:44:55 FAIL predicted-funding-rate-history 52.O 1min 401 {"message":"Invalid/Missing API key"}
-06:44:57 FAIL predicted-funding-rate-history 52.T 1min 401 {"message":"Invalid/Missing API key"}
-06:44:58 FAIL predicted-funding-rate-history 53.O 1min 401 {"message":"Invalid/Missing API key"}
-06:45:00 FAIL predicted-funding-rate-history 53.T 1min 401 {"message":"Invalid/Missing API key"}
-06:45:02 FAIL predicted-funding-rate-history 54.O 1min 401 {"message":"Invalid/Missing API key"}
-06:45:04 FAIL predicted-funding-rate-history 55.O 1min 401 {"message":"Invalid/Missing API key"}
-06:45:05 FAIL predicted-funding-rate-history 55.T 1min 401 {"message":"Invalid/Missing API key"}
-06:45:07 FAIL predicted-funding-rate-history 56.O 1min 401 {"message":"Invalid/Missing API key"}
-06:45:09 FAIL predicted-funding-rate-history 56.T 1min 401 {"message":"Invalid/Missing API key"}
-06:45:11 FAIL predicted-funding-rate-history 5628.T 1min 401 {"message":"Invalid/Missing API key"}
-06:45:13 FAIL predicted-funding-rate-history 57.O 1min 401 {"message":"Invalid/Missing API key"}
-06:45:14 FAIL predicted-funding-rate-history 58.T 1min 401 {"message":"Invalid/Missing API key"}
-06:45:16 FAIL predicted-funding-rate-history 59.O 1min 401 {"message":"Invalid/Missing API key"}
-06:45:18 FAIL predicted-funding-rate-history 59.T 1min 401 {"message":"Invalid/Missing API key"}
-06:45:20 FAIL predicted-funding-rate-history 6.O 1min 401 {"message":"Invalid/Missing API key"}
-06:45:21 FAIL predicted-funding-rate-history 6.T 1min 401 {"message":"Invalid/Missing API key"}
-06:45:23 FAIL predicted-funding-rate-history AALUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:45:25 FAIL predicted-funding-rate-history AAL_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:45:27 FAIL predicted-funding-rate-history AAPU_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:45:28 FAIL predicted-funding-rate-history ABBVUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:45:30 FAIL predicted-funding-rate-history ABBV_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:45:32 FAIL predicted-funding-rate-history ABNB_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:45:34 FAIL predicted-funding-rate-history ACH_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:45:35 FAIL predicted-funding-rate-history ADI_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:45:37 FAIL predicted-funding-rate-history ADSK_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:45:39 FAIL predicted-funding-rate-history AEHRUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:45:41 FAIL predicted-funding-rate-history AEVO_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:45:42 FAIL predicted-funding-rate-history AGG_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:45:44 FAIL predicted-funding-rate-history AGPU_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:45:46 FAIL predicted-funding-rate-history AIA_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:45:48 FAIL predicted-funding-rate-history AKAMUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:45:49 FAIL predicted-funding-rate-history AKESO_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:45:51 FAIL predicted-funding-rate-history ALAB_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:45:53 FAIL predicted-funding-rate-history ALB_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:45:55 FAIL predicted-funding-rate-history ALICE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:45:56 FAIL predicted-funding-rate-history ALPINE_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:45:58 FAIL predicted-funding-rate-history AMEC_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:46:00 FAIL predicted-funding-rate-history AMKR_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:46:02 FAIL predicted-funding-rate-history AMZUUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:46:03 FAIL predicted-funding-rate-history ANDURIL_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:46:05 FAIL predicted-funding-rate-history ANTA_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:46:07 FAIL predicted-funding-rate-history APD_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:46:09 FAIL predicted-funding-rate-history APH_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:46:10 FAIL predicted-funding-rate-history APLDUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:46:12 FAIL predicted-funding-rate-history APLD_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:46:14 FAIL predicted-funding-rate-history ARKKUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:46:16 FAIL predicted-funding-rate-history ARKM_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:46:18 FAIL predicted-funding-rate-history ARTYSTOCKUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:46:20 FAIL predicted-funding-rate-history ARTY_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:46:21 FAIL predicted-funding-rate-history ASTSUSDT.6 1min 401 {"message":"Invalid/Missing API key"}
-06:46:23 FAIL predicted-funding-rate-history ASX_USDT.Y 1min 401 {"message":"Invalid/Missing API key"}
-06:46:25 FAIL predicted-funding-rate-history GUAUSDT_PERP.A 1min 401 {"message":"Invalid/Missing API key"}
-06:46:26 bgeometrics vdd +4
-06:54:11 bgeometrics vdd-multiple +4
-07:01:57 bgeometrics supply-adjusted-cdd +4
-07:09:43 bgeometrics hodl-waves-supply +0
-07:17:29 bgeometrics realized-cap-hodl-waves +4
-07:25:15 bgeometrics aviv +4
-07:33:00 bgeometrics asol +4
-07:33:00 bgeometrics finished, requests: 7
-07:33:01 bq usage unavailable: Forbidden("Access Denied: Table genial-theory-517213-a6:region-us.INFORMATION_SCHEMA.JOBS_BY_PROJECT: User does not have the required permissions ('bigquery.job
-07:33:49 bigquery discover: 29 دیتاست، 14 کوئری خودکار
-07:33:51 bigquery bitcoin_tx +7
-07:33:52 bigquery bitcoin_tx +0
-07:33:53 bigquery bitcoin_cash_tx +0
-07:33:54 bigquery bitcoin_cash_tx +0
-07:33:55 bigquery dash_tx +0
-07:33:56 bigquery dash_tx +0
-07:33:57 bigquery dogecoin_tx +0
-07:33:58 bigquery dogecoin_tx +0
-07:33:59 bigquery litecoin_tx +0
-07:33:59 bigquery litecoin_tx +0
-07:34:00 bigquery zcash_tx +0
-07:34:01 bigquery zcash_tx +0
-07:34:03 bigquery ethereum_tx +7
-07:34:04 bigquery ethereum_tx +0
-07:34:05 bigquery ethereum_classic_tx +0
-07:34:06 bigquery ethereum_classic_tx +0
-07:34:07 bigquery eth_usdt_transfers +7
-07:34:08 bigquery eth_usdc_transfers +7
-07:34:09 FAIL bigquery eth_dai_transfers BadRequest('Integer Overflow; reason: invalidQuery, location: query, message: Integer Overflow')
-07:34:11 bigquery crypto_solana_mainnet_us__Accounts +0
-07:34:12 bigquery crypto_solana_mainnet_us__Accounts +7
-07:34:13 bigquery crypto_solana_mainnet_us__Block Rewards +0
-07:34:14 bigquery crypto_solana_mainnet_us__Block Rewards +7
-07:34:15 bigquery crypto_solana_mainnet_us__Blocks +0
-07:34:16 bigquery crypto_solana_mainnet_us__Blocks +7
-07:34:20 FAIL bigquery crypto_solana_mainnet_us__Instructions BadRequest('GET https://bigquery.googleapis.com/bigquery/v2/projects/genial-theory-517213-a6/queries/f253f8ce-ce6c-4689-a700-6eec20344292?maxResults=0&location=us-central1&prettyPrint=false: Query exc
-07:34:20 FAIL bigquery crypto_solana_mainnet_us__Instructions InternalServerError('Query exceeded limit for bytes billed: 30000000000. 139860115456 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000
-07:34:21 FAIL bigquery crypto_solana_mainnet_us__Token Transfers InternalServerError('Query exceeded limit for bytes billed: 30000000000. 276186529792 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000
-07:34:22 bigquery crypto_solana_mainnet_us__Token Transfers +7
-07:34:23 bigquery crypto_solana_mainnet_us__Tokens +0
-07:34:24 bigquery crypto_solana_mainnet_us__Tokens +7
-07:34:29 FAIL bigquery crypto_solana_mainnet_us__Transactions BadRequest('GET https://bigquery.googleapis.com/bigquery/v2/projects/genial-theory-517213-a6/queries/8094c35b-7b60-4fd6-8fc1-b2377e9e4f78?maxResults=0&location=us-central1&prettyPrint=false: Query exc
-07:34:29 FAIL bigquery crypto_solana_mainnet_us__Transactions InternalServerError('Query exceeded limit for bytes billed: 30000000000. 34878783488 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000.
-07:34:34 bigquery +7
-07:34:34 future-markets failed 401 {"message":"Invalid/Missing API key"}
-09:34:39 defillama diag: {'chains': 427, 'chains_tvl': 1, 'stablecoin_chain': 212, 'stablecoin_asset': 1255, 'protocols_listed': 9400, 'protocol_tvl': 11049, 'overview_dexs': 0, 'summary_dexs': 13516, 'overview_fees': 0, 'overview_options': 0, 'overview_open-interest': 0, 'yield_pools': 3000, 'errors': ['tvl_XO: HTTP 404'], 'utc': '2026-12-30 09:34'}
-09:35:44 spot state loaded: 196 keys
+18:35:35 okx open-interest-volume EIGEN 1H +7
+18:35:36 okx taker-volume EIGEN 1H +7
+18:35:37 okx long-short-account-ratio EIGEN 1D +1
+18:35:37 okx open-interest-volume EIGEN 1D +1
+18:35:38 okx taker-volume EIGEN 1D +1
+18:35:39 okx funding EIGEN +2
+18:35:40 okx long-short-account-ratio ENJ 5m +80
+18:35:40 okx open-interest-volume ENJ 5m +81
+18:35:41 okx taker-volume ENJ 5m +72
+18:35:42 okx long-short-account-ratio ENJ 1H +7
+18:35:42 okx open-interest-volume ENJ 1H +7
+18:35:43 okx taker-volume ENJ 1H +7
+18:35:44 okx long-short-account-ratio ENJ 1D +1
+18:35:44 okx open-interest-volume ENJ 1D +1
+18:35:45 okx taker-volume ENJ 1D +1
+18:35:45 okx funding ENJ +2
+18:35:47 okx long-short-account-ratio ENS 5m +81
+18:35:47 okx open-interest-volume ENS 5m +80
+18:35:48 okx taker-volume ENS 5m +72
+18:35:49 okx long-short-account-ratio ENS 1H +7
+18:35:49 okx open-interest-volume ENS 1H +7
+18:35:50 okx taker-volume ENS 1H +7
+18:35:50 okx long-short-account-ratio ENS 1D +1
+18:35:51 okx open-interest-volume ENS 1D +1
+18:35:52 okx taker-volume ENS 1D +1
+18:35:52 okx funding ENS +1
+18:35:53 okx liquidation ENS +1
+18:35:54 okx long-short-account-ratio ENSO 5m +82
+18:35:55 okx open-interest-volume ENSO 5m +81
+18:35:55 okx taker-volume ENSO 5m +72
+18:35:56 okx long-short-account-ratio ENSO 1H +7
+18:35:56 okx open-interest-volume ENSO 1H +7
+18:35:57 okx taker-volume ENSO 1H +7
+18:35:58 okx long-short-account-ratio ENSO 1D +1
+18:35:58 okx open-interest-volume ENSO 1D +1
+18:36:00 okx funding ENSO +2
+18:36:00 okx liquidation ENSO +2
+18:36:01 okx long-short-account-ratio EQT 5m +81
+18:36:02 okx open-interest-volume EQT 5m +85
+18:36:02 okx taker-volume EQT 5m +23
+18:36:03 okx long-short-account-ratio EQT 1H +7
+18:36:03 okx open-interest-volume EQT 1H +6
+18:36:04 okx taker-volume EQT 1H +7
+18:36:05 okx long-short-account-ratio EQT 1D +1
+18:36:05 okx open-interest-volume EQT 1D +1
+18:36:06 okx taker-volume EQT 1D +1
+18:36:07 okx funding EQT +1
+18:36:08 okx long-short-account-ratio ESP 5m +81
+18:36:08 okx open-interest-volume ESP 5m +81
+18:36:09 okx taker-volume ESP 5m +72
+18:36:10 okx long-short-account-ratio ESP 1H +7
+18:36:10 okx open-interest-volume ESP 1H +7
+18:36:11 okx taker-volume ESP 1H +7
+18:36:12 okx long-short-account-ratio ESP 1D +1
+18:36:12 okx open-interest-volume ESP 1D +1
+18:36:13 okx taker-volume ESP 1D +1
+18:36:13 okx funding ESP +2
+18:36:15 okx long-short-account-ratio ETHFI 5m +82
+18:36:15 okx open-interest-volume ETHFI 5m +81
+18:36:16 okx taker-volume ETHFI 5m +72
+18:36:17 okx long-short-account-ratio ETHFI 1H +7
+18:36:17 okx open-interest-volume ETHFI 1H +7
+18:36:18 okx taker-volume ETHFI 1H +7
+18:36:18 okx long-short-account-ratio ETHFI 1D +1
+18:36:19 okx open-interest-volume ETHFI 1D +1
+18:36:20 okx taker-volume ETHFI 1D +1
+18:36:20 okx funding ETHFI +2
+18:36:22 okx long-short-account-ratio ETHW 5m +81
+18:36:22 okx open-interest-volume ETHW 5m +81
+18:36:23 okx taker-volume ETHW 5m +72
+18:36:24 okx long-short-account-ratio ETHW 1H +7
+18:36:24 okx open-interest-volume ETHW 1H +7
+18:36:25 okx taker-volume ETHW 1H +7
+18:36:25 okx long-short-account-ratio ETHW 1D +1
+18:36:26 okx open-interest-volume ETHW 1D +1
+18:36:27 okx taker-volume ETHW 1D +1
+18:36:27 okx funding ETHW +2
+18:36:29 okx long-short-account-ratio EWJ 5m +82
+18:36:29 okx open-interest-volume EWJ 5m +78
+18:36:30 okx taker-volume EWJ 5m +43
+18:36:30 okx long-short-account-ratio EWJ 1H +7
+18:36:31 okx open-interest-volume EWJ 1H +7
+18:36:32 okx taker-volume EWJ 1H +7
+18:36:32 okx long-short-account-ratio EWJ 1D +1
+18:36:33 okx open-interest-volume EWJ 1D +1
+18:36:34 okx taker-volume EWJ 1D +1
+18:36:34 okx funding EWJ +1
+18:36:36 okx long-short-account-ratio EWT 5m +81
+18:36:36 okx open-interest-volume EWT 5m +82
+18:36:37 okx taker-volume EWT 5m +55
+18:36:37 okx long-short-account-ratio EWT 1H +7
+18:36:38 okx open-interest-volume EWT 1H +7
+18:36:39 okx taker-volume EWT 1H +7
+18:36:39 okx long-short-account-ratio EWT 1D +1
+18:36:40 okx open-interest-volume EWT 1D +1
+18:36:41 okx taker-volume EWT 1D +1
+18:36:41 okx funding EWT +1
+18:36:43 okx long-short-account-ratio EWY 5m +81
+18:36:43 okx open-interest-volume EWY 5m +79
+18:36:44 okx taker-volume EWY 5m +72
+18:36:44 okx long-short-account-ratio EWY 1H +7
+18:36:45 okx open-interest-volume EWY 1H +7
+18:36:46 okx taker-volume EWY 1H +7
+18:36:46 okx long-short-account-ratio EWY 1D +1
+18:36:47 okx open-interest-volume EWY 1D +1
+18:36:48 okx taker-volume EWY 1D +1
+18:36:48 okx funding EWY +1
+18:36:50 okx long-short-account-ratio EWZ 5m +81
+18:36:51 okx open-interest-volume EWZ 5m +80
+18:36:51 okx taker-volume EWZ 5m +67
+18:36:52 okx long-short-account-ratio EWZ 1H +7
+18:36:52 okx open-interest-volume EWZ 1H +7
+18:36:53 okx taker-volume EWZ 1H +7
+18:36:54 okx long-short-account-ratio EWZ 1D +1
+18:36:54 okx open-interest-volume EWZ 1D +1
+18:36:55 okx taker-volume EWZ 1D +1
+18:36:56 okx funding EWZ +1
+18:36:57 okx long-short-account-ratio EWZS 5m +81
+18:36:58 okx open-interest-volume EWZS 5m +78
+18:36:58 okx taker-volume EWZS 5m +49
+18:36:59 okx long-short-account-ratio EWZS 1H +7
+18:36:59 okx open-interest-volume EWZS 1H +7
+18:37:00 okx taker-volume EWZS 1H +7
+18:37:01 okx long-short-account-ratio EWZS 1D +1
+18:37:01 okx open-interest-volume EWZS 1D +1
+18:37:02 okx taker-volume EWZS 1D +1
+18:37:03 okx funding EWZS +1
+18:37:04 okx long-short-account-ratio F 5m +81
+18:37:04 okx open-interest-volume F 5m +80
+18:37:05 okx taker-volume F 5m +72
+18:37:06 okx long-short-account-ratio F 1H +7
+18:37:06 okx open-interest-volume F 1H +7
+18:37:07 okx taker-volume F 1H +7
+18:37:08 okx long-short-account-ratio F 1D +1
+18:37:08 okx open-interest-volume F 1D +1
+18:37:09 okx taker-volume F 1D +1
+18:37:09 okx funding F +2
+18:37:11 okx long-short-account-ratio FARTCOIN 5m +81
+18:37:11 okx open-interest-volume FARTCOIN 5m +80
+18:37:12 okx taker-volume FARTCOIN 5m +72
+18:37:13 okx long-short-account-ratio FARTCOIN 1H +7
+18:37:13 okx open-interest-volume FARTCOIN 1H +7
+18:37:14 okx taker-volume FARTCOIN 1H +7
+18:37:15 okx long-short-account-ratio FARTCOIN 1D +1
+18:37:16 okx open-interest-volume FARTCOIN 1D +1
+18:37:16 okx taker-volume FARTCOIN 1D +1
+18:37:17 okx funding FARTCOIN +2
+18:37:17 okx liquidation FARTCOIN +5
+18:37:18 okx long-short-account-ratio FLNC 5m +81
+18:37:19 okx open-interest-volume FLNC 5m +73
+18:37:19 okx taker-volume FLNC 5m +68
+18:37:20 okx long-short-account-ratio FLNC 1H +7
+18:37:21 okx open-interest-volume FLNC 1H +7
+18:37:21 okx taker-volume FLNC 1H +7
+18:37:22 okx long-short-account-ratio FLNC 1D +1
+18:37:22 okx open-interest-volume FLNC 1D +1
+18:37:23 okx taker-volume FLNC 1D +1
+18:37:24 okx funding FLNC +1
+18:37:24 okx liquidation FLNC +1
+18:37:25 okx long-short-account-ratio FLOCK 5m +81
+18:37:26 okx open-interest-volume FLOCK 5m +81
+18:37:26 okx taker-volume FLOCK 5m +72
+18:37:27 okx long-short-account-ratio FLOCK 1H +7
+18:37:28 okx open-interest-volume FLOCK 1H +7
+18:37:28 okx taker-volume FLOCK 1H +7
+18:37:29 okx long-short-account-ratio FLOCK 1D +1
+18:37:29 okx open-interest-volume FLOCK 1D +1
+18:37:30 okx taker-volume FLOCK 1D +1
+18:37:31 okx funding FLOCK +2
+18:37:32 okx long-short-account-ratio FLOKI 5m +81
+18:37:33 okx open-interest-volume FLOKI 5m +82
+18:37:33 okx taker-volume FLOKI 5m +72
+18:37:34 okx long-short-account-ratio FLOKI 1H +7
+18:37:35 okx open-interest-volume FLOKI 1H +7
+18:37:35 okx taker-volume FLOKI 1H +7
+18:37:36 okx long-short-account-ratio FLOKI 1D +1
+18:37:36 okx open-interest-volume FLOKI 1D +1
+18:37:37 okx taker-volume FLOKI 1D +1
+18:37:38 okx funding FLOKI +1
+18:37:39 okx long-short-account-ratio FLOW 5m +81
+18:37:40 okx open-interest-volume FLOW 5m +81
+18:37:40 okx taker-volume FLOW 5m +72
+18:37:41 okx long-short-account-ratio FLOW 1H +7
+18:37:41 okx open-interest-volume FLOW 1H +7
+18:37:42 okx taker-volume FLOW 1H +7
+18:37:43 okx long-short-account-ratio FLOW 1D +1
+18:37:43 okx open-interest-volume FLOW 1D +1
+18:37:44 okx taker-volume FLOW 1D +1
+18:37:45 okx funding FLOW +2
+18:37:45 okx liquidation FLOW +1
+18:37:46 okx long-short-account-ratio FLY 5m +81
+18:37:47 okx open-interest-volume FLY 5m +81
+18:37:47 okx taker-volume FLY 5m +38
+18:37:48 okx long-short-account-ratio FLY 1H +7
+18:37:48 okx open-interest-volume FLY 1H +7
+18:37:49 okx taker-volume FLY 1H +7
+18:37:50 okx long-short-account-ratio FLY 1D +1
+18:37:50 okx open-interest-volume FLY 1D +1
+18:37:51 okx taker-volume FLY 1D +1
+18:37:52 okx funding FLY +1
+18:37:53 okx long-short-account-ratio FOGO 5m +81
+18:37:54 okx open-interest-volume FOGO 5m +81
+18:37:54 okx taker-volume FOGO 5m +72
+18:37:55 okx long-short-account-ratio FOGO 1H +7
+18:37:55 okx open-interest-volume FOGO 1H +7
+18:37:56 okx taker-volume FOGO 1H +7
+18:37:57 okx long-short-account-ratio FOGO 1D +1
+18:37:57 okx open-interest-volume FOGO 1D +1
+18:37:58 okx taker-volume FOGO 1D +1
+18:37:59 okx funding FOGO +2
+18:37:59 okx liquidation FOGO +3
+18:38:00 okx long-short-account-ratio FWDI 5m +81
+18:38:01 okx open-interest-volume FWDI 5m +81
+18:38:01 okx taker-volume FWDI 5m +46
+18:38:02 okx long-short-account-ratio FWDI 1H +7
+18:38:03 okx open-interest-volume FWDI 1H +7
+18:38:03 okx taker-volume FWDI 1H +7
+18:38:04 okx long-short-account-ratio FWDI 1D +1
+18:38:04 okx open-interest-volume FWDI 1D +1
+18:38:05 okx taker-volume FWDI 1D +1
+18:38:06 okx funding FWDI +1
+18:38:06 okx liquidation FWDI +1
+18:38:07 okx long-short-account-ratio GALA 5m +81
+18:38:08 okx open-interest-volume GALA 5m +82
+18:38:08 okx taker-volume GALA 5m +72
+18:38:09 okx long-short-account-ratio GALA 1H +7
+18:38:10 okx open-interest-volume GALA 1H +7
+18:38:10 okx taker-volume GALA 1H +7
+18:38:11 okx long-short-account-ratio GALA 1D +1
+18:38:12 okx open-interest-volume GALA 1D +1
+18:38:12 okx taker-volume GALA 1D +1
+18:38:13 okx funding GALA +1
+18:38:13 okx liquidation GALA +3
+18:38:14 okx long-short-account-ratio GAS 5m +80
+18:38:15 okx open-interest-volume GAS 5m +82
+18:38:15 okx taker-volume GAS 5m +72
+18:38:16 okx long-short-account-ratio GAS 1H +7
+18:38:17 okx open-interest-volume GAS 1H +7
+18:38:17 okx taker-volume GAS 1H +7
+18:38:18 okx long-short-account-ratio GAS 1D +1
+18:38:19 okx open-interest-volume GAS 1D +1
+18:38:19 okx taker-volume GAS 1D +1
+18:38:20 okx funding GAS +2
+18:38:21 okx long-short-account-ratio GE 5m +81
+18:38:22 okx open-interest-volume GE 5m +81
+18:38:22 okx taker-volume GE 5m +22
+18:38:23 okx long-short-account-ratio GE 1H +7
+18:38:24 okx open-interest-volume GE 1H +8
+18:38:24 okx taker-volume GE 1H +5
+18:38:25 okx long-short-account-ratio GE 1D +1
+18:38:26 okx open-interest-volume GE 1D +1
+18:38:26 okx taker-volume GE 1D +1
+18:38:27 okx funding GE +1
+18:38:28 okx long-short-account-ratio GEV 5m +81
+18:38:29 okx open-interest-volume GEV 5m +83
+18:38:29 okx taker-volume GEV 5m +32
+18:38:30 okx long-short-account-ratio GEV 1H +7
+18:38:31 okx open-interest-volume GEV 1H +7
+18:38:31 okx taker-volume GEV 1H +7
+18:38:32 okx long-short-account-ratio GEV 1D +1
+18:38:33 okx open-interest-volume GEV 1D +1
+18:38:33 okx taker-volume GEV 1D +1
+18:38:34 okx funding GEV +1
+18:38:35 okx long-short-account-ratio GIGADEV 5m +81
+18:38:36 okx open-interest-volume GIGADEV 5m +81
+18:38:36 okx taker-volume GIGADEV 5m +72
+18:38:37 okx long-short-account-ratio GIGADEV 1H +7
+18:38:38 okx open-interest-volume GIGADEV 1H +7
+18:38:38 okx taker-volume GIGADEV 1H +7
+18:38:39 okx long-short-account-ratio GIGADEV 1D +1
+18:38:40 okx open-interest-volume GIGADEV 1D +1
+18:38:40 okx taker-volume GIGADEV 1D +1
+18:38:41 okx funding GIGADEV +1
+18:38:42 okx liquidation GIGADEV +1
+18:38:42 okx long-short-account-ratio GIGGLE 5m +81
+18:38:43 okx open-interest-volume GIGGLE 5m +83
+18:38:43 okx taker-volume GIGGLE 5m +72
+18:38:44 okx long-short-account-ratio GIGGLE 1H +7
+18:38:45 okx open-interest-volume GIGGLE 1H +7
+18:38:45 okx taker-volume GIGGLE 1H +7
+18:38:46 okx long-short-account-ratio GIGGLE 1D +1
+18:38:47 okx open-interest-volume GIGGLE 1D +1
+18:38:48 okx funding GIGGLE +2
+18:38:49 okx long-short-account-ratio GILD 5m +81
+18:38:50 okx open-interest-volume GILD 5m +81
+18:38:50 okx taker-volume GILD 5m +16
+18:38:51 okx long-short-account-ratio GILD 1H +7
+18:38:52 okx open-interest-volume GILD 1H +7
+18:38:52 okx taker-volume GILD 1H +7
+18:38:53 okx long-short-account-ratio GILD 1D +1
+18:38:54 okx open-interest-volume GILD 1D +1
+18:38:54 okx taker-volume GILD 1D +1
+18:38:55 okx funding GILD +1
+18:38:56 okx long-short-account-ratio GLM 5m +81
+18:38:57 okx open-interest-volume GLM 5m +82
+18:38:57 okx taker-volume GLM 5m +67
+18:38:58 okx long-short-account-ratio GLM 1H +7
+18:38:59 okx open-interest-volume GLM 1H +7
+18:38:59 okx taker-volume GLM 1H +7
+18:39:00 okx long-short-account-ratio GLM 1D +1
+18:39:01 okx open-interest-volume GLM 1D +1
+18:39:01 okx taker-volume GLM 1D +1
+18:39:02 okx funding GLM +2
+18:39:03 okx long-short-account-ratio GLW 5m +81
+18:39:04 okx open-interest-volume GLW 5m +81
+18:39:04 okx taker-volume GLW 5m +72
+18:39:05 okx long-short-account-ratio GLW 1H +7
+18:39:06 okx open-interest-volume GLW 1H +7
+18:39:06 okx taker-volume GLW 1H +7
+18:39:07 okx long-short-account-ratio GLW 1D +1
+18:39:07 okx open-interest-volume GLW 1D +1
+18:39:08 okx taker-volume GLW 1D +1
+18:39:09 okx funding GLW +1
+18:39:10 okx long-short-account-ratio GME 5m +81
+18:39:11 okx open-interest-volume GME 5m +79
+18:39:11 okx taker-volume GME 5m +39
+18:39:12 okx long-short-account-ratio GME 1H +7
+18:39:13 okx open-interest-volume GME 1H +7
+18:39:13 okx taker-volume GME 1H +7
+18:39:14 okx long-short-account-ratio GME 1D +1
+18:39:15 okx open-interest-volume GME 1D +1
+18:39:15 okx taker-volume GME 1D +1
+18:39:16 okx funding GME +1
+18:39:17 okx long-short-account-ratio GMT 5m +81
+18:39:18 okx open-interest-volume GMT 5m +81
+18:39:18 okx taker-volume GMT 5m +72
+18:39:19 okx long-short-account-ratio GMT 1H +7
+18:39:20 okx open-interest-volume GMT 1H +7
+18:39:20 okx taker-volume GMT 1H +7
+18:39:21 okx long-short-account-ratio GMT 1D +1
+18:39:21 okx open-interest-volume GMT 1D +1
+18:39:22 okx taker-volume GMT 1D +1
+18:39:23 okx funding GMT +2
+18:39:24 okx long-short-account-ratio GMX 5m +81
+18:39:25 okx open-interest-volume GMX 5m +79
+18:39:25 okx taker-volume GMX 5m +72
+18:39:26 okx long-short-account-ratio GMX 1H +7
+18:39:27 okx open-interest-volume GMX 1H +7
+18:39:27 okx taker-volume GMX 1H +7
+18:39:28 okx long-short-account-ratio GMX 1D +1
+18:39:28 okx open-interest-volume GMX 1D +1
+18:39:29 okx taker-volume GMX 1D +1
+18:39:30 okx funding GMX +1
+18:39:31 okx long-short-account-ratio GOOGL 5m +81
+18:39:32 okx open-interest-volume GOOGL 5m +81
+18:39:32 okx taker-volume GOOGL 5m +72
+18:39:33 okx long-short-account-ratio GOOGL 1H +7
+18:39:34 okx open-interest-volume GOOGL 1H +7
+18:39:34 okx taker-volume GOOGL 1H +7
+18:39:35 okx long-short-account-ratio GOOGL 1D +1
+18:39:35 okx open-interest-volume GOOGL 1D +1
+18:39:36 okx taker-volume GOOGL 1D +1
+18:39:37 okx funding GOOGL +1
+18:39:37 okx liquidation GOOGL +7
+18:39:38 okx long-short-account-ratio GPRO 5m +81
+18:39:39 okx open-interest-volume GPRO 5m +81
+18:39:39 okx taker-volume GPRO 5m +72
+18:39:40 okx long-short-account-ratio GPRO 1H +7
+18:39:40 okx open-interest-volume GPRO 1H +7
+18:39:41 okx taker-volume GPRO 1H +7
+18:39:42 okx long-short-account-ratio GPRO 1D +1
+18:39:42 okx open-interest-volume GPRO 1D +1
+18:39:43 okx taker-volume GPRO 1D +1
+18:39:44 okx funding GPRO +1
+18:39:44 okx liquidation GPRO +7
+18:39:45 okx long-short-account-ratio GPS 5m +81
+18:39:46 okx open-interest-volume GPS 5m +80
+18:39:46 okx taker-volume GPS 5m +72
+18:39:47 okx long-short-account-ratio GPS 1H +7
+18:39:47 okx open-interest-volume GPS 1H +7
+18:39:48 okx taker-volume GPS 1H +7
+18:39:49 okx long-short-account-ratio GPS 1D +1
+18:39:49 okx open-interest-volume GPS 1D +1
+18:39:50 okx taker-volume GPS 1D +1
+18:39:51 okx funding GPS +2
+18:39:51 okx liquidation GPS +1
+18:39:52 okx long-short-account-ratio GRAM 5m +81
+18:39:52 okx open-interest-volume GRAM 5m +81
+18:39:53 okx taker-volume GRAM 5m +72
+18:39:54 okx long-short-account-ratio GRAM 1H +7
+18:39:54 okx open-interest-volume GRAM 1H +7
+18:39:55 okx taker-volume GRAM 1H +7
+18:39:56 okx long-short-account-ratio GRAM 1D +1
+18:39:56 okx open-interest-volume GRAM 1D +1
+18:39:57 okx taker-volume GRAM 1D +1
+18:39:57 okx funding GRAM +2
+18:39:59 okx long-short-account-ratio GRASS 5m +81
+18:39:59 okx open-interest-volume GRASS 5m +81
+18:40:00 okx taker-volume GRASS 5m +72
+18:40:01 okx long-short-account-ratio GRASS 1H +7
+18:40:01 okx open-interest-volume GRASS 1H +7
+18:40:02 okx taker-volume GRASS 1H +7
+18:40:03 okx long-short-account-ratio GRASS 1D +1
+18:40:03 okx open-interest-volume GRASS 1D +1
+18:40:04 okx taker-volume GRASS 1D +1
+18:40:04 okx funding GRASS +2
+18:40:05 okx liquidation GRASS +6
+18:40:06 okx long-short-account-ratio GRT 5m +81
+18:40:06 okx open-interest-volume GRT 5m +81
+18:40:07 okx taker-volume GRT 5m +72
+18:40:08 okx long-short-account-ratio GRT 1H +7
+18:40:08 okx open-interest-volume GRT 1H +7
+18:40:09 okx taker-volume GRT 1H +7
+18:40:09 okx long-short-account-ratio GRT 1D +1
+18:40:10 okx open-interest-volume GRT 1D +1
+18:40:11 okx taker-volume GRT 1D +1
+18:40:11 okx funding GRT +1
+18:40:13 okx long-short-account-ratio GRVT 5m +81
+18:40:13 okx open-interest-volume GRVT 5m +86
+18:40:14 okx taker-volume GRVT 5m +72
+18:40:15 okx long-short-account-ratio GRVT 1H +7
+18:40:15 okx open-interest-volume GRVT 1H +7
+18:40:16 okx taker-volume GRVT 1H +7
+18:40:16 okx long-short-account-ratio GRVT 1D +1
+18:40:17 okx open-interest-volume GRVT 1D +1
+18:40:18 okx taker-volume GRVT 1D +1
+18:40:18 okx funding GRVT +2
+18:40:20 okx long-short-account-ratio GS 5m +82
+18:40:20 okx open-interest-volume GS 5m +81
+18:40:21 okx taker-volume GS 5m +20
+18:40:22 okx long-short-account-ratio GS 1H +7
+18:40:22 okx open-interest-volume GS 1H +7
+18:40:23 okx taker-volume GS 1H +7
+18:40:24 okx long-short-account-ratio GS 1D +1
+18:40:24 okx open-interest-volume GS 1D +1
+18:40:25 okx taker-volume GS 1D +1
+18:40:25 okx funding GS +1
+18:40:27 okx long-short-account-ratio GTLB 5m +81
+18:40:27 okx open-interest-volume GTLB 5m +82
+18:40:28 okx taker-volume GTLB 5m +43
+18:40:29 okx long-short-account-ratio GTLB 1H +7
+18:40:29 okx open-interest-volume GTLB 1H +7
+18:40:30 okx taker-volume GTLB 1H +7
+18:40:31 okx long-short-account-ratio GTLB 1D +1
+18:40:32 okx open-interest-volume GTLB 1D +1
+18:40:32 okx taker-volume GTLB 1D +1
+18:40:33 okx funding GTLB +1
+18:40:34 okx long-short-account-ratio H 5m +81
+18:40:35 okx open-interest-volume H 5m +81
+18:40:36 okx taker-volume H 5m +72
+18:40:36 okx long-short-account-ratio H 1H +7
+18:40:37 okx open-interest-volume H 1H +7
+18:40:37 okx taker-volume H 1H +7
+18:40:38 okx long-short-account-ratio H 1D +1
+18:40:39 okx open-interest-volume H 1D +1
+18:40:39 okx taker-volume H 1D +1
+18:40:40 okx funding H +2
+18:40:41 okx liquidation H +4
+18:40:41 okx long-short-account-ratio H100 5m +81
+18:40:42 okx open-interest-volume H100 5m +83
+18:40:42 okx taker-volume H100 5m +68
+18:40:43 okx long-short-account-ratio H100 1H +7
+18:40:44 okx open-interest-volume H100 1H +7
+18:40:44 okx taker-volume H100 1H +7
+18:40:46 okx open-interest-volume H100 1D +1
+18:40:46 okx taker-volume H100 1D +1
+18:40:47 okx funding H100 +7
+18:40:48 okx long-short-account-ratio HANMI 5m +82
+18:40:49 okx open-interest-volume HANMI 5m +85
+18:40:49 okx taker-volume HANMI 5m +19
+18:40:50 okx long-short-account-ratio HANMI 1H +7
+18:40:51 okx open-interest-volume HANMI 1H +7
+18:40:51 okx taker-volume HANMI 1H +7
+18:40:52 okx long-short-account-ratio HANMI 1D +1
+18:40:53 okx open-interest-volume HANMI 1D +1
+18:40:53 okx taker-volume HANMI 1D +1
+18:40:54 okx funding HANMI +1
+18:40:55 okx long-short-account-ratio HIMS 5m +81
+18:40:56 okx open-interest-volume HIMS 5m +79
+18:40:56 okx taker-volume HIMS 5m +46
+18:40:57 okx long-short-account-ratio HIMS 1H +7
+18:40:58 okx open-interest-volume HIMS 1H +7
+18:40:58 okx taker-volume HIMS 1H +7
+18:40:59 okx long-short-account-ratio HIMS 1D +1
+18:40:59 okx open-interest-volume HIMS 1D +1
+18:41:00 okx taker-volume HIMS 1D +1
+18:41:01 okx funding HIMS +1
+18:41:02 okx long-short-account-ratio HMSTR 5m +80
+18:41:03 okx open-interest-volume HMSTR 5m +81
+18:41:03 okx taker-volume HMSTR 5m +72
+18:41:04 okx long-short-account-ratio HMSTR 1H +7
+18:41:05 okx open-interest-volume HMSTR 1H +7
+18:41:05 okx taker-volume HMSTR 1H +7
+18:41:06 okx long-short-account-ratio HMSTR 1D +1
+18:41:06 okx open-interest-volume HMSTR 1D +1
+18:41:07 okx taker-volume HMSTR 1D +1
+18:41:08 okx funding HMSTR +2
+18:41:09 okx long-short-account-ratio HOME 5m +81
+18:41:10 okx open-interest-volume HOME 5m +81
+18:41:10 okx taker-volume HOME 5m +72
+18:41:11 okx long-short-account-ratio HOME 1H +7
+18:41:11 okx open-interest-volume HOME 1H +7
+18:41:12 okx taker-volume HOME 1H +7
+18:41:13 okx long-short-account-ratio HOME 1D +1
+18:41:13 okx open-interest-volume HOME 1D +1
+18:41:14 okx taker-volume HOME 1D +1
+18:41:15 okx funding HOME +2
+18:41:15 okx liquidation HOME +97
+18:41:16 okx long-short-account-ratio HOOD 5m +81
+18:41:17 okx open-interest-volume HOOD 5m +77
+18:41:17 okx taker-volume HOOD 5m +72
+18:41:18 okx long-short-account-ratio HOOD 1H +7
+18:41:18 okx open-interest-volume HOOD 1H +7
+18:41:19 okx taker-volume HOOD 1H +7
+18:41:20 okx long-short-account-ratio HOOD 1D +1
+18:41:20 okx open-interest-volume HOOD 1D +1
+18:41:21 okx taker-volume HOOD 1D +1
+18:41:22 okx funding HOOD +1
+18:41:23 okx long-short-account-ratio HPE 5m +82
+18:41:23 okx open-interest-volume HPE 5m +79
+18:41:24 okx taker-volume HPE 5m +46
+18:41:25 okx long-short-account-ratio HPE 1H +7
+18:41:25 okx open-interest-volume HPE 1H +7
+18:41:26 okx taker-volume HPE 1H +7
+18:41:27 okx long-short-account-ratio HPE 1D +1
+18:41:27 okx open-interest-volume HPE 1D +1
+18:41:28 okx taker-volume HPE 1D +1
+18:41:29 okx funding HPE +1
+18:41:30 okx long-short-account-ratio HUMA 5m +81
+18:41:30 okx open-interest-volume HUMA 5m +83
+18:41:31 okx taker-volume HUMA 5m +72
+18:41:32 okx long-short-account-ratio HUMA 1H +7
+18:41:32 okx open-interest-volume HUMA 1H +7
+18:41:33 okx taker-volume HUMA 1H +7
+18:41:34 okx long-short-account-ratio HUMA 1D +1
+18:41:34 okx open-interest-volume HUMA 1D +1
+18:41:35 okx taker-volume HUMA 1D +1
+18:41:35 okx funding HUMA +2
+18:41:37 okx long-short-account-ratio HUT 5m +81
+18:41:37 okx open-interest-volume HUT 5m +82
+18:41:38 okx taker-volume HUT 5m +36
+18:41:39 okx long-short-account-ratio HUT 1H +7
+18:41:39 okx open-interest-volume HUT 1H +7
+18:41:40 okx taker-volume HUT 1H +7
+18:41:41 okx long-short-account-ratio HUT 1D +1
+18:41:41 okx open-interest-volume HUT 1D +1
+18:41:42 okx taker-volume HUT 1D +1
+18:41:43 okx funding HUT +1
+18:41:44 okx long-short-account-ratio HYPE 5m +81
+18:41:44 okx open-interest-volume HYPE 5m +81
+18:41:45 okx taker-volume HYPE 5m +72
+18:41:46 okx long-short-account-ratio HYPE 1H +7
+18:41:46 okx open-interest-volume HYPE 1H +7
+18:41:47 okx taker-volume HYPE 1H +7
+18:41:48 okx long-short-account-ratio HYPE 1D +1
+18:41:48 okx open-interest-volume HYPE 1D +1
+18:41:49 okx taker-volume HYPE 1D +1
+18:41:49 okx funding HYPE +1
+18:41:50 okx liquidation HYPE +20
+18:41:51 okx long-short-account-ratio HYUNDAI 5m +81
+18:41:51 okx open-interest-volume HYUNDAI 5m +81
+18:41:52 okx taker-volume HYUNDAI 5m +44
+18:41:52 okx long-short-account-ratio HYUNDAI 1H +7
+18:41:53 okx open-interest-volume HYUNDAI 1H +7
+18:41:54 okx taker-volume HYUNDAI 1H +7
+18:41:54 okx long-short-account-ratio HYUNDAI 1D +1
+18:41:55 okx open-interest-volume HYUNDAI 1D +1
+18:41:56 okx taker-volume HYUNDAI 1D +1
+18:41:56 okx funding HYUNDAI +1
+18:41:58 okx long-short-account-ratio IBIT 5m +81
+18:41:58 okx open-interest-volume IBIT 5m +88
+18:41:59 okx taker-volume IBIT 5m +25
+18:41:59 okx long-short-account-ratio IBIT 1H +7
+18:42:00 okx open-interest-volume IBIT 1H +7
+18:42:01 okx taker-volume IBIT 1H +7
+18:42:01 okx long-short-account-ratio IBIT 1D +1
+18:42:02 okx open-interest-volume IBIT 1D +1
+18:42:03 okx taker-volume IBIT 1D +1
+18:42:03 okx funding IBIT +1
+18:42:05 okx long-short-account-ratio IBKR 5m +81
+18:42:05 okx open-interest-volume IBKR 5m +82
+18:42:06 okx taker-volume IBKR 5m +24
+18:42:06 okx long-short-account-ratio IBKR 1H +7
+18:42:07 okx open-interest-volume IBKR 1H +7
+18:42:08 okx taker-volume IBKR 1H +7
+18:42:08 okx long-short-account-ratio IBKR 1D +1
+18:42:09 okx open-interest-volume IBKR 1D +1
+18:42:10 okx taker-volume IBKR 1D +1
+18:42:10 okx funding IBKR +1
+18:42:12 okx long-short-account-ratio IBM 5m +81
+18:42:12 okx open-interest-volume IBM 5m +80
+18:42:13 okx taker-volume IBM 5m +65
+18:42:14 okx long-short-account-ratio IBM 1H +7
+18:42:14 okx open-interest-volume IBM 1H +7
+18:42:15 okx taker-volume IBM 1H +7
+18:42:15 okx long-short-account-ratio IBM 1D +1
+18:42:16 okx open-interest-volume IBM 1D +1
+18:42:17 okx taker-volume IBM 1D +1
+18:42:17 okx funding IBM +1
+18:42:19 okx long-short-account-ratio ILMN 5m +95
+18:42:19 okx open-interest-volume ILMN 5m +86
+18:42:20 okx taker-volume ILMN 5m +21
+18:42:20 okx long-short-account-ratio ILMN 1H +8
+18:42:21 okx open-interest-volume ILMN 1H +9
+18:42:22 okx taker-volume ILMN 1H +7
+18:42:22 okx long-short-account-ratio ILMN 1D +1
+18:42:23 okx open-interest-volume ILMN 1D +1
+18:42:24 okx taker-volume ILMN 1D +1
+18:42:24 okx funding ILMN +1
+18:43:31 spot state loaded: 196 keys
