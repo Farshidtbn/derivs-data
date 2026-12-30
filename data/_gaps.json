@@ -7,10 +7,10 @@
   "source": "bgeometrics"
  },
  "bgeometrics:difficulty-BTC": {
-  "attempts": 6,
+  "attempts": 7,
   "detail": "HTTP 404",
   "first_seen": "2026-12-03 19:42",
-  "last_seen": "2026-12-27 06:36",
+  "last_seen": "2026-12-30 13:32",
   "source": "bgeometrics"
  },
  "bigquery:crypto_solana_mainnet_us__Instructions": {
