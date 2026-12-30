@@ -42,38 +42,38 @@
   "source": "blockchain_info"
  },
  "blockchair:bitcoin-sv": {
-  "attempts": 1520,
+  "attempts": 1526,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-30 22:30",
+  "last_seen": "2026-12-30 23:30",
   "source": "blockchair"
  },
  "blockchair:polkadot": {
-  "attempts": 1517,
+  "attempts": 1522,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-30 22:31",
+  "last_seen": "2026-12-30 23:21",
   "source": "blockchair"
  },
  "blockchair:solana": {
-  "attempts": 1516,
+  "attempts": 1521,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-30 22:31",
+  "last_seen": "2026-12-30 23:21",
   "source": "blockchair"
  },
  "blockchair:tezos": {
-  "attempts": 1519,
+  "attempts": 1525,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:27",
-  "last_seen": "2026-12-30 22:30",
+  "last_seen": "2026-12-30 23:30",
   "source": "blockchair"
  },
  "blockchair:tron": {
-  "attempts": 1517,
+  "attempts": 1522,
   "detail": "HTTP 404",
   "first_seen": "2026-12-18 16:28",
-  "last_seen": "2026-12-30 22:31",
+  "last_seen": "2026-12-30 23:21",
   "source": "blockchair"
  },
  "bybit:blocked": {
