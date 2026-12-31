@@ -1,8 +1,14 @@
-22:57:23 bgeometrics balance-addr-1K-100-BTC +3
-23:05:09 bgeometrics balance-addr-10K-1K-BTC +7
-23:12:55 bgeometrics balance-addr-10K-BTC +3
-23:20:41 bgeometrics coins-addr-1-BTC +3
-23:28:27 bgeometrics coins-addr-10-1-BTC +3
-23:36:13 bgeometrics coins-addr-100-10-BTC +3
-23:43:59 bgeometrics coins-addr-1K-100-BTC +3
-23:43:59 bgeometrics finished, requests: 7
+13:28:35 bgeometrics btc-price +3
+13:36:21 bgeometrics delta-price-usd +4
+13:44:07 bgeometrics delta-price-pct +4
+13:51:53 bgeometrics true-market-mean +3
+13:59:39 bgeometrics cap-real-usd +4
+14:07:25 bgeometrics realized-price-delta +3
+14:16:29 rate limited, sleeping 60 s
+14:17:29 rate limited, sleeping 60 s
+14:18:30 rate limited, sleeping 60 s
+14:19:30 rate limited, sleeping 60 s
+14:20:31 rate limited, sleeping 60 s
+14:21:32 rate limited, sleeping 60 s
+14:22:32 BGeometrics: سقف ساعتی/روزانه پر شد؛ بقیه در اجرای بعدی
+14:22:32 bgeometrics finished, requests: 6
