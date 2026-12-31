@@ -2,16 +2,16 @@
  "chains": 427,
  "chains_tvl": 0,
  "stablecoin_chain": 0,
- "stablecoin_asset": 11,
- "protocols_listed": 9400,
- "protocol_tvl": 4511,
+ "stablecoin_asset": 0,
+ "protocols_listed": 9403,
+ "protocol_tvl": 7760,
  "overview_dexs": 0,
- "overview_fees": 0,
+ "overview_fees": 1,
  "overview_options": 0,
  "overview_open-interest": 0,
  "yield_pools": 3000,
  "errors": [
   "tvl_XO: HTTP 404"
  ],
- "utc": "2026-12-30 17:38"
+ "utc": "2026-12-31 00:47"
 }
