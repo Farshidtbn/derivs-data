@@ -1,14 +1,13 @@
-13:28:35 bgeometrics btc-price +3
-13:36:21 bgeometrics delta-price-usd +4
-13:44:07 bgeometrics delta-price-pct +4
-13:51:53 bgeometrics true-market-mean +3
-13:59:39 bgeometrics cap-real-usd +4
-14:07:25 bgeometrics realized-price-delta +3
-14:16:29 rate limited, sleeping 60 s
-14:17:29 rate limited, sleeping 60 s
-14:18:30 rate limited, sleeping 60 s
-14:19:30 rate limited, sleeping 60 s
-14:20:31 rate limited, sleeping 60 s
-14:21:32 rate limited, sleeping 60 s
-14:22:32 BGeometrics: سقف ساعتی/روزانه پر شد؛ بقیه در اجرای بعدی
-14:22:32 bgeometrics finished, requests: 6
+22:58:36 FAIL bgeometrics delta-cap 500 {"status":500,"code":"INTERNAL_ERROR","message":"An unexpected error occurred. Please try again later."}
+23:06:22 rate limited, sleeping 60 s
+23:07:22 rate limited, sleeping 60 s
+23:08:22 rate limited, sleeping 60 s
+23:09:23 rate limited, sleeping 60 s
+23:10:23 rate limited, sleeping 60 s
+23:11:23 rate limited, sleeping 60 s
+23:12:24 rate limited, sleeping 60 s
+23:13:24 rate limited, sleeping 60 s
+23:14:24 rate limited, sleeping 60 s
+23:15:24 rate limited, sleeping 60 s
+23:16:24 BGeometrics: سقف ساعتی/روزانه پر شد؛ بقیه در اجرای بعدی
+23:16:24 bgeometrics finished, requests: 1
