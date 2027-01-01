@@ -702,3 +702,13 @@
 {"t":1798606800000.0,"tx_count":61809.0,"failed_tx":1569.0,"gas_used":9508573134.0,"avg_gas_price_wei":2099328917.3918767,"value_native":45036.05106149085}
 {"t":1798610400000.0,"tx_count":66063.0,"failed_tx":2241.0,"gas_used":9194716132.0,"avg_gas_price_wei":4048754756.508171,"value_native":71484.4467645598}
 {"t":1798614000000.0,"tx_count":69037.0,"failed_tx":1211.0,"gas_used":8613112562.0,"avg_gas_price_wei":1148235637.0683784,"value_native":72674.13338829484}
+{"t":1798617600000.0,"tx_count":73487.0,"failed_tx":1096.0,"gas_used":8952424692.0,"avg_gas_price_wei":1117870762.046183,"value_native":41263.79248783058}
+{"t":1798621200000.0,"tx_count":81829.0,"failed_tx":919.0,"gas_used":8998083532.0,"avg_gas_price_wei":689244788.452662,"value_native":53470.40669350037}
+{"t":1798624800000.0,"tx_count":83338.0,"failed_tx":933.0,"gas_used":8981662571.0,"avg_gas_price_wei":713278616.2870619,"value_native":47155.40772920999}
+{"t":1798628400000.0,"tx_count":77935.0,"failed_tx":746.0,"gas_used":9301950686.0,"avg_gas_price_wei":1115947877.9191444,"value_native":52920.846142894625}
+{"t":1798632000000.0,"tx_count":85039.0,"failed_tx":998.0,"gas_used":8983917632.0,"avg_gas_price_wei":988454038.5265722,"value_native":64371.25890689336}
+{"t":1798635600000.0,"tx_count":82547.0,"failed_tx":1176.0,"gas_used":8984803177.0,"avg_gas_price_wei":926750152.0684074,"value_native":75534.71255383857}
+{"t":1798639200000.0,"tx_count":91468.0,"failed_tx":1150.0,"gas_used":9221302419.0,"avg_gas_price_wei":1253094348.957896,"value_native":53935.25109990449}
+{"t":1798642800000.0,"tx_count":91465.0,"failed_tx":879.0,"gas_used":8921279636.0,"avg_gas_price_wei":1258161586.0199356,"value_native":117873.01024826002}
+{"t":1798646400000.0,"tx_count":91337.0,"failed_tx":1087.0,"gas_used":8988494414.0,"avg_gas_price_wei":1130715964.0950038,"value_native":59471.458112410386}
+{"t":1798650000000.0,"tx_count":90846.0,"failed_tx":1075.0,"gas_used":8998682803.0,"avg_gas_price_wei":812411842.706968,"value_native":98946.0969070809}
