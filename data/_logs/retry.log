@@ -1,600 +1,600 @@
-01:27:55 okx funding CVNA +1
-01:27:56 okx long-short-account-ratio CVX 5m +97
-01:27:57 okx open-interest-volume CVX 5m +96
-01:27:58 okx taker-volume CVX 5m +72
-01:27:58 okx long-short-account-ratio CVX 1H +8
-01:27:59 okx open-interest-volume CVX 1H +8
-01:28:00 okx taker-volume CVX 1H +8
-01:28:03 okx funding CVX +2
-01:28:04 okx long-short-account-ratio CXMT 5m +97
-01:28:05 okx open-interest-volume CXMT 5m +92
-01:28:05 okx taker-volume CXMT 5m +72
-01:28:06 okx long-short-account-ratio CXMT 1H +8
-01:28:07 okx open-interest-volume CXMT 1H +8
-01:28:07 okx taker-volume CXMT 1H +8
-01:28:10 okx funding CXMT +1
-01:28:11 okx long-short-account-ratio CYPH 5m +97
-01:28:12 okx open-interest-volume CYPH 5m +97
-01:28:13 okx taker-volume CYPH 5m +72
-01:28:13 okx long-short-account-ratio CYPH 1H +8
-01:28:14 okx open-interest-volume CYPH 1H +8
-01:28:15 okx taker-volume CYPH 1H +8
-01:28:17 okx funding CYPH +1
-01:28:18 okx liquidation CYPH +4
-01:28:19 okx long-short-account-ratio DAMD 5m +97
-01:28:20 okx open-interest-volume DAMD 5m +89
-01:28:20 okx taker-volume DAMD 5m +61
-01:28:21 okx long-short-account-ratio DAMD 1H +8
-01:28:22 okx open-interest-volume DAMD 1H +8
-01:28:22 okx taker-volume DAMD 1H +8
-01:28:23 okx long-short-account-ratio DAMD 1D +1
-01:28:25 okx funding DAMD +1
-01:28:26 okx long-short-account-ratio DASH 5m +97
-01:28:27 okx open-interest-volume DASH 5m +96
-01:28:28 okx taker-volume DASH 5m +72
-01:28:28 okx long-short-account-ratio DASH 1H +8
-01:28:29 okx open-interest-volume DASH 1H +8
-01:28:30 okx taker-volume DASH 1H +8
-01:28:32 okx funding DASH +2
-01:28:33 okx liquidation DASH +6
-01:28:34 okx long-short-account-ratio DATA 5m +96
-01:28:34 okx open-interest-volume DATA 5m +97
-01:28:35 okx taker-volume DATA 5m +72
-01:28:36 okx long-short-account-ratio DATA 1H +8
-01:28:36 okx open-interest-volume DATA 1H +8
-01:28:37 okx taker-volume DATA 1H +8
-01:28:40 okx funding DATA +2
-01:28:41 okx long-short-account-ratio DDOG 5m +97
-01:28:42 okx open-interest-volume DDOG 5m +97
-01:28:43 okx taker-volume DDOG 5m +37
-01:28:43 okx long-short-account-ratio DDOG 1H +8
-01:28:44 okx open-interest-volume DDOG 1H +8
-01:28:45 okx taker-volume DDOG 1H +8
-01:28:47 okx funding DDOG +1
-01:28:49 okx long-short-account-ratio DELL 5m +97
-01:28:49 okx open-interest-volume DELL 5m +92
-01:28:50 okx taker-volume DELL 5m +72
-01:28:51 okx long-short-account-ratio DELL 1H +8
-01:28:52 okx open-interest-volume DELL 1H +8
-01:28:52 okx taker-volume DELL 1H +8
-01:28:55 okx funding DELL +1
-01:28:56 okx liquidation DELL +1
-01:28:56 okx long-short-account-ratio DGAI 5m +97
-01:28:57 okx open-interest-volume DGAI 5m +97
-01:28:58 okx taker-volume DGAI 5m +72
-01:28:59 okx long-short-account-ratio DGAI 1H +8
-01:28:59 okx open-interest-volume DGAI 1H +8
-01:29:00 okx taker-volume DGAI 1H +8
-01:29:03 okx funding DGAI +2
-01:29:04 okx long-short-account-ratio DIS 5m +97
-01:29:05 okx open-interest-volume DIS 5m +97
-01:29:05 okx taker-volume DIS 5m +25
-01:29:06 okx long-short-account-ratio DIS 1H +8
-01:29:07 okx open-interest-volume DIS 1H +8
-01:29:07 okx taker-volume DIS 1H +8
-01:29:10 okx funding DIS +1
-01:29:12 okx long-short-account-ratio DJT 5m +98
-01:29:12 okx open-interest-volume DJT 5m +98
-01:29:13 okx taker-volume DJT 5m +72
-01:29:14 okx long-short-account-ratio DJT 1H +8
-01:29:14 okx open-interest-volume DJT 1H +8
-01:29:15 okx taker-volume DJT 1H +8
-01:29:18 okx funding DJT +1
-01:29:18 okx liquidation DJT +1
-01:29:19 okx long-short-account-ratio DKNG 5m +97
-01:29:20 okx open-interest-volume DKNG 5m +97
-01:29:20 okx taker-volume DKNG 5m +19
-01:29:21 okx long-short-account-ratio DKNG 1H +8
-01:29:22 okx open-interest-volume DKNG 1H +7
-01:29:22 okx taker-volume DKNG 1H +7
-01:29:25 okx funding DKNG +1
-01:29:27 okx long-short-account-ratio DOOD 5m +97
-01:29:27 okx open-interest-volume DOOD 5m +97
-01:29:28 okx taker-volume DOOD 5m +72
-01:29:29 okx long-short-account-ratio DOOD 1H +8
-01:29:29 okx open-interest-volume DOOD 1H +8
-01:29:30 okx taker-volume DOOD 1H +8
-01:29:33 okx funding DOOD +2
-01:29:34 okx long-short-account-ratio DOS 5m +97
-01:29:35 okx open-interest-volume DOS 5m +97
-01:29:36 okx taker-volume DOS 5m +72
-01:29:36 okx long-short-account-ratio DOS 1H +8
-01:29:37 okx open-interest-volume DOS 1H +8
-01:29:38 okx taker-volume DOS 1H +8
-01:29:40 okx funding DOS +2
-01:29:42 okx long-short-account-ratio DRAM 5m +97
-01:29:42 okx open-interest-volume DRAM 5m +98
-01:29:43 okx taker-volume DRAM 5m +72
-01:29:44 okx long-short-account-ratio DRAM 1H +8
-01:29:44 okx open-interest-volume DRAM 1H +8
-01:29:45 okx taker-volume DRAM 1H +8
-01:29:48 okx funding DRAM +1
-01:29:49 okx long-short-account-ratio DYDX 5m +97
-01:29:50 okx open-interest-volume DYDX 5m +97
-01:29:51 okx taker-volume DYDX 5m +72
-01:29:51 okx long-short-account-ratio DYDX 1H +8
-01:29:52 okx open-interest-volume DYDX 1H +8
-01:29:53 okx taker-volume DYDX 1H +8
-01:29:56 okx funding DYDX +1
-01:29:57 okx long-short-account-ratio EDEN 5m +97
-01:29:58 okx open-interest-volume EDEN 5m +98
-01:29:59 okx taker-volume EDEN 5m +72
-01:29:59 okx long-short-account-ratio EDEN 1H +8
-01:30:00 okx open-interest-volume EDEN 1H +8
-01:30:01 okx taker-volume EDEN 1H +8
-01:30:03 okx funding EDEN +2
-01:30:04 okx liquidation EDEN +1
-01:30:05 okx long-short-account-ratio EDGE 5m +96
-01:30:05 okx open-interest-volume EDGE 5m +97
-01:30:06 okx taker-volume EDGE 5m +72
-01:30:07 okx long-short-account-ratio EDGE 1H +8
-01:30:07 okx open-interest-volume EDGE 1H +8
-01:30:08 okx taker-volume EDGE 1H +8
-01:30:11 okx funding EDGE +2
-01:30:12 okx long-short-account-ratio EGLD 5m +97
-01:30:13 okx open-interest-volume EGLD 5m +98
-01:30:14 okx taker-volume EGLD 5m +72
-01:30:14 okx long-short-account-ratio EGLD 1H +8
-01:30:15 okx open-interest-volume EGLD 1H +8
-01:30:16 okx taker-volume EGLD 1H +8
-01:30:18 okx funding EGLD +2
-01:30:20 okx long-short-account-ratio EIDO 5m +97
-01:30:20 okx open-interest-volume EIDO 5m +96
-01:30:21 okx taker-volume EIDO 5m +9
-01:30:22 okx long-short-account-ratio EIDO 1H +8
-01:30:22 okx open-interest-volume EIDO 1H +8
-01:30:23 okx taker-volume EIDO 1H +7
-01:30:26 okx funding EIDO +1
-01:30:27 okx long-short-account-ratio EIGEN 5m +96
-01:30:28 okx open-interest-volume EIGEN 5m +97
-01:30:29 okx taker-volume EIGEN 5m +72
-01:30:29 okx long-short-account-ratio EIGEN 1H +8
-01:30:30 okx open-interest-volume EIGEN 1H +8
-01:30:31 okx taker-volume EIGEN 1H +8
-01:30:33 okx funding EIGEN +2
-01:30:34 okx liquidation EIGEN +1
-01:30:35 okx long-short-account-ratio ENJ 5m +98
-01:30:36 okx open-interest-volume ENJ 5m +97
-01:30:36 okx taker-volume ENJ 5m +72
-01:30:37 okx long-short-account-ratio ENJ 1H +8
-01:30:38 okx open-interest-volume ENJ 1H +8
-01:30:38 okx taker-volume ENJ 1H +8
-01:30:41 okx funding ENJ +2
-01:30:42 okx liquidation ENJ +77
-01:30:42 okx long-short-account-ratio ENS 5m +98
-01:30:43 okx open-interest-volume ENS 5m +97
-01:30:44 okx taker-volume ENS 5m +72
-01:30:44 okx long-short-account-ratio ENS 1H +8
-01:30:45 okx open-interest-volume ENS 1H +8
-01:30:46 okx taker-volume ENS 1H +8
-01:30:49 okx funding ENS +1
-01:30:50 okx long-short-account-ratio ENSO 5m +97
-01:30:51 okx open-interest-volume ENSO 5m +94
-01:30:51 okx taker-volume ENSO 5m +72
-01:30:52 okx long-short-account-ratio ENSO 1H +8
-01:30:53 okx open-interest-volume ENSO 1H +8
-01:30:53 okx taker-volume ENSO 1H +8
-01:30:55 okx open-interest-volume ENSO 1D +1
-01:30:56 okx funding ENSO +2
-01:30:57 okx liquidation ENSO +1
-01:30:57 okx long-short-account-ratio EQT 5m +96
-01:30:58 okx open-interest-volume EQT 5m +95
-01:30:59 okx taker-volume EQT 5m +3
-01:30:59 okx long-short-account-ratio EQT 1H +8
-01:31:00 okx open-interest-volume EQT 1H +8
-01:31:01 okx taker-volume EQT 1H +3
-01:31:03 okx funding EQT +1
-01:31:05 okx long-short-account-ratio ESP 5m +97
-01:31:06 okx open-interest-volume ESP 5m +97
-01:31:06 okx taker-volume ESP 5m +72
-01:31:07 okx long-short-account-ratio ESP 1H +8
-01:31:08 okx open-interest-volume ESP 1H +8
-01:31:08 okx taker-volume ESP 1H +8
-01:31:11 okx funding ESP +2
-01:31:12 okx long-short-account-ratio ETHFI 5m +96
-01:31:13 okx open-interest-volume ETHFI 5m +97
-01:31:14 okx taker-volume ETHFI 5m +72
-01:31:15 okx long-short-account-ratio ETHFI 1H +8
-01:31:15 okx open-interest-volume ETHFI 1H +8
-01:31:16 okx taker-volume ETHFI 1H +8
-01:31:19 okx funding ETHFI +2
-01:31:20 okx long-short-account-ratio ETHW 5m +97
-01:31:21 okx open-interest-volume ETHW 5m +97
-01:31:21 okx taker-volume ETHW 5m +72
-01:31:22 okx long-short-account-ratio ETHW 1H +8
-01:31:23 okx open-interest-volume ETHW 1H +8
-01:31:23 okx taker-volume ETHW 1H +8
-01:31:26 okx funding ETHW +2
-01:31:28 okx long-short-account-ratio EWJ 5m +96
-01:31:28 okx open-interest-volume EWJ 5m +99
-01:31:29 okx taker-volume EWJ 5m +52
-01:31:30 okx long-short-account-ratio EWJ 1H +8
-01:31:30 okx open-interest-volume EWJ 1H +8
-01:31:31 okx taker-volume EWJ 1H +8
-01:31:34 okx funding EWJ +1
-01:31:35 okx long-short-account-ratio EWT 5m +97
-01:31:36 okx open-interest-volume EWT 5m +100
-01:31:36 okx taker-volume EWT 5m +50
-01:31:37 okx long-short-account-ratio EWT 1H +8
-01:31:38 okx open-interest-volume EWT 1H +8
-01:31:39 okx taker-volume EWT 1H +8
-01:31:41 okx funding EWT +1
-01:31:43 okx long-short-account-ratio EWY 5m +97
-01:31:43 okx open-interest-volume EWY 5m +97
-01:31:44 okx taker-volume EWY 5m +72
-01:31:45 okx long-short-account-ratio EWY 1H +8
-01:31:45 okx open-interest-volume EWY 1H +8
-01:31:46 okx taker-volume EWY 1H +8
-01:31:49 okx funding EWY +1
-01:31:50 okx long-short-account-ratio EWZ 5m +98
-01:31:51 okx open-interest-volume EWZ 5m +94
-01:31:52 okx taker-volume EWZ 5m +47
-01:31:52 okx long-short-account-ratio EWZ 1H +8
-01:31:53 okx open-interest-volume EWZ 1H +8
-01:31:54 okx taker-volume EWZ 1H +8
-01:31:57 okx funding EWZ +1
-01:31:58 okx long-short-account-ratio EWZS 5m +98
-01:31:59 okx open-interest-volume EWZS 5m +98
-01:31:59 okx taker-volume EWZS 5m +20
-01:32:00 okx long-short-account-ratio EWZS 1H +8
-01:32:01 okx open-interest-volume EWZS 1H +8
-01:32:01 okx taker-volume EWZS 1H +8
-01:32:04 okx funding EWZS +1
-01:32:05 okx long-short-account-ratio F 5m +98
-01:32:06 okx open-interest-volume F 5m +98
-01:32:07 okx taker-volume F 5m +72
-01:32:08 okx long-short-account-ratio F 1H +8
-01:32:08 okx open-interest-volume F 1H +8
-01:32:09 okx taker-volume F 1H +8
-01:32:12 okx funding F +2
-01:32:13 okx long-short-account-ratio FARTCOIN 5m +97
-01:32:14 okx open-interest-volume FARTCOIN 5m +96
-01:32:15 okx taker-volume FARTCOIN 5m +72
-01:32:15 okx long-short-account-ratio FARTCOIN 1H +8
-01:32:16 okx open-interest-volume FARTCOIN 1H +8
-01:32:17 okx taker-volume FARTCOIN 1H +8
-01:32:19 okx funding FARTCOIN +2
-01:32:20 okx liquidation FARTCOIN +1
-01:32:21 okx long-short-account-ratio FLNC 5m +97
-01:32:21 okx open-interest-volume FLNC 5m +96
-01:32:22 okx taker-volume FLNC 5m +67
-01:32:23 okx long-short-account-ratio FLNC 1H +8
-01:32:23 okx open-interest-volume FLNC 1H +8
-01:32:24 okx taker-volume FLNC 1H +8
-01:32:27 okx funding FLNC +1
-01:32:28 okx long-short-account-ratio FLOCK 5m +98
-01:32:29 okx open-interest-volume FLOCK 5m +98
-01:32:30 okx taker-volume FLOCK 5m +72
-01:32:30 okx long-short-account-ratio FLOCK 1H +8
-01:32:31 okx open-interest-volume FLOCK 1H +8
-01:32:32 okx taker-volume FLOCK 1H +8
-01:32:34 okx funding FLOCK +2
-01:32:36 okx long-short-account-ratio FLOKI 5m +97
-01:32:36 okx open-interest-volume FLOKI 5m +98
-01:32:37 okx taker-volume FLOKI 5m +72
-01:32:38 okx long-short-account-ratio FLOKI 1H +8
-01:32:38 okx open-interest-volume FLOKI 1H +8
-01:32:39 okx taker-volume FLOKI 1H +8
-01:32:42 okx funding FLOKI +1
-01:32:43 okx long-short-account-ratio FLOW 5m +97
-01:32:44 okx open-interest-volume FLOW 5m +99
-01:32:45 okx taker-volume FLOW 5m +72
-01:32:45 okx long-short-account-ratio FLOW 1H +8
-01:32:46 okx open-interest-volume FLOW 1H +8
-01:32:47 okx taker-volume FLOW 1H +8
-01:32:49 okx funding FLOW +2
-01:32:51 okx long-short-account-ratio FLY 5m +97
-01:32:51 okx open-interest-volume FLY 5m +98
-01:32:52 okx taker-volume FLY 5m +16
-01:32:53 okx long-short-account-ratio FLY 1H +8
-01:32:53 okx open-interest-volume FLY 1H +8
-01:32:54 okx taker-volume FLY 1H +8
-01:32:57 okx funding FLY +1
-01:32:58 okx long-short-account-ratio FOGO 5m +97
-01:32:59 okx open-interest-volume FOGO 5m +97
-01:32:59 okx taker-volume FOGO 5m +72
-01:33:00 okx long-short-account-ratio FOGO 1H +8
-01:33:01 okx open-interest-volume FOGO 1H +8
-01:33:01 okx taker-volume FOGO 1H +8
-01:33:04 okx funding FOGO +2
-01:33:05 okx liquidation FOGO +1
-01:33:06 okx long-short-account-ratio FWDI 5m +97
-01:33:06 okx open-interest-volume FWDI 5m +97
-01:33:07 okx taker-volume FWDI 5m +53
-01:33:08 okx long-short-account-ratio FWDI 1H +8
-01:33:08 okx open-interest-volume FWDI 1H +8
-01:33:09 okx taker-volume FWDI 1H +8
-01:33:12 okx funding FWDI +1
-01:33:13 okx long-short-account-ratio GALA 5m +97
-01:33:14 okx open-interest-volume GALA 5m +97
-01:33:15 okx taker-volume GALA 5m +72
-01:33:15 okx long-short-account-ratio GALA 1H +8
-01:33:16 okx open-interest-volume GALA 1H +8
-01:33:17 okx taker-volume GALA 1H +8
-01:33:19 okx funding GALA +1
-01:33:21 okx long-short-account-ratio GAS 5m +97
-01:33:21 okx open-interest-volume GAS 5m +100
-01:33:22 okx taker-volume GAS 5m +72
-01:33:23 okx long-short-account-ratio GAS 1H +8
-01:33:23 okx open-interest-volume GAS 1H +8
-01:33:24 okx taker-volume GAS 1H +8
-01:33:27 okx funding GAS +2
-01:33:28 okx long-short-account-ratio GE 5m +97
-01:33:29 okx open-interest-volume GE 5m +97
-01:33:29 okx taker-volume GE 5m +22
-01:33:30 okx long-short-account-ratio GE 1H +8
-01:33:31 okx open-interest-volume GE 1H +8
-01:33:31 okx taker-volume GE 1H +8
-01:33:34 okx funding GE +1
-01:33:36 okx long-short-account-ratio GEV 5m +97
-01:33:36 okx open-interest-volume GEV 5m +98
-01:33:37 okx taker-volume GEV 5m +27
-01:33:38 okx long-short-account-ratio GEV 1H +8
-01:33:38 okx open-interest-volume GEV 1H +8
-01:33:39 okx taker-volume GEV 1H +8
-01:33:42 okx funding GEV +1
-01:33:43 okx long-short-account-ratio GIGADEV 5m +97
-01:33:44 okx open-interest-volume GIGADEV 5m +98
-01:33:44 okx taker-volume GIGADEV 5m +72
-01:33:45 okx long-short-account-ratio GIGADEV 1H +8
-01:33:46 okx open-interest-volume GIGADEV 1H +8
-01:33:46 okx taker-volume GIGADEV 1H +8
-01:33:49 okx funding GIGADEV +1
-01:33:50 okx liquidation GIGADEV +2
-01:33:51 okx long-short-account-ratio GIGGLE 5m +97
-01:33:51 okx open-interest-volume GIGGLE 5m +96
-01:33:52 okx taker-volume GIGGLE 5m +72
-01:33:53 okx long-short-account-ratio GIGGLE 1H +8
-01:33:53 okx open-interest-volume GIGGLE 1H +8
-01:33:54 okx taker-volume GIGGLE 1H +8
-01:33:57 okx funding GIGGLE +2
-01:33:58 okx long-short-account-ratio GILD 5m +97
-01:33:59 okx open-interest-volume GILD 5m +97
-01:33:59 okx taker-volume GILD 5m +17
-01:34:00 okx long-short-account-ratio GILD 1H +8
-01:34:01 okx open-interest-volume GILD 1H +8
-01:34:01 okx taker-volume GILD 1H +7
-01:34:04 okx funding GILD +1
-01:34:06 okx long-short-account-ratio GLM 5m +97
-01:34:06 okx open-interest-volume GLM 5m +97
-01:34:07 okx taker-volume GLM 5m +72
-01:34:07 okx long-short-account-ratio GLM 1H +8
-01:34:08 okx open-interest-volume GLM 1H +8
-01:34:09 okx taker-volume GLM 1H +8
-01:34:12 okx funding GLM +2
-01:34:13 okx long-short-account-ratio GLW 5m +97
-01:34:14 okx open-interest-volume GLW 5m +95
-01:34:14 okx taker-volume GLW 5m +72
-01:34:15 okx long-short-account-ratio GLW 1H +8
-01:34:16 okx open-interest-volume GLW 1H +8
-01:34:16 okx taker-volume GLW 1H +8
-01:34:19 okx funding GLW +1
-01:34:21 okx long-short-account-ratio GME 5m +97
-01:34:21 okx open-interest-volume GME 5m +98
-01:34:22 okx taker-volume GME 5m +28
-01:34:23 okx long-short-account-ratio GME 1H +8
-01:34:23 okx open-interest-volume GME 1H +8
-01:34:24 okx taker-volume GME 1H +8
-01:34:27 okx funding GME +1
-01:34:28 okx long-short-account-ratio GMT 5m +97
-01:34:29 okx open-interest-volume GMT 5m +97
-01:34:29 okx taker-volume GMT 5m +72
-01:34:30 okx long-short-account-ratio GMT 1H +8
-01:34:31 okx open-interest-volume GMT 1H +8
-01:34:31 okx taker-volume GMT 1H +8
-01:34:34 okx funding GMT +2
-01:34:35 okx long-short-account-ratio GMX 5m +97
-01:34:36 okx open-interest-volume GMX 5m +97
-01:34:37 okx taker-volume GMX 5m +72
-01:34:37 okx long-short-account-ratio GMX 1H +8
-01:34:38 okx open-interest-volume GMX 1H +8
-01:34:39 okx taker-volume GMX 1H +8
-01:34:42 okx funding GMX +1
-01:34:43 okx long-short-account-ratio GOOGL 5m +97
-01:34:44 okx open-interest-volume GOOGL 5m +96
-01:34:44 okx taker-volume GOOGL 5m +72
-01:34:45 okx long-short-account-ratio GOOGL 1H +8
-01:34:46 okx open-interest-volume GOOGL 1H +8
-01:34:46 okx taker-volume GOOGL 1H +8
-01:34:49 okx funding GOOGL +1
-01:34:50 okx liquidation GOOGL +1
-01:34:50 okx long-short-account-ratio GPRO 5m +97
-01:34:51 okx open-interest-volume GPRO 5m +96
-01:34:52 okx taker-volume GPRO 5m +72
-01:34:52 okx long-short-account-ratio GPRO 1H +8
-01:34:53 okx open-interest-volume GPRO 1H +9
-01:34:54 okx taker-volume GPRO 1H +8
-01:34:57 okx funding GPRO +1
-01:34:57 okx liquidation GPRO +18
-01:34:58 okx long-short-account-ratio GPS 5m +97
-01:34:59 okx open-interest-volume GPS 5m +97
-01:34:59 okx taker-volume GPS 5m +72
-01:35:00 okx long-short-account-ratio GPS 1H +8
-01:35:01 okx open-interest-volume GPS 1H +8
-01:35:01 okx taker-volume GPS 1H +8
-01:35:04 okx funding GPS +2
-01:35:05 okx long-short-account-ratio GRAM 5m +97
-01:35:06 okx open-interest-volume GRAM 5m +97
-01:35:07 okx taker-volume GRAM 5m +72
-01:35:07 okx long-short-account-ratio GRAM 1H +8
-01:35:08 okx open-interest-volume GRAM 1H +8
-01:35:09 okx taker-volume GRAM 1H +8
-01:35:11 okx funding GRAM +2
-01:35:13 okx long-short-account-ratio GRASS 5m +97
-01:35:13 okx open-interest-volume GRASS 5m +97
-01:35:14 okx taker-volume GRASS 5m +72
-01:35:15 okx long-short-account-ratio GRASS 1H +8
-01:35:16 okx open-interest-volume GRASS 1H +8
-01:35:16 okx taker-volume GRASS 1H +8
-01:35:19 okx funding GRASS +2
-01:35:20 okx long-short-account-ratio GRT 5m +97
-01:35:21 okx open-interest-volume GRT 5m +97
-01:35:22 okx taker-volume GRT 5m +72
-01:35:22 okx long-short-account-ratio GRT 1H +8
-01:35:23 okx open-interest-volume GRT 1H +8
-01:35:24 okx taker-volume GRT 1H +8
-01:35:26 okx funding GRT +1
-01:35:28 okx long-short-account-ratio GRVT 5m +97
-01:35:28 okx open-interest-volume GRVT 5m +97
-01:35:29 okx taker-volume GRVT 5m +72
-01:35:30 okx long-short-account-ratio GRVT 1H +8
-01:35:30 okx open-interest-volume GRVT 1H +8
-01:35:31 okx taker-volume GRVT 1H +8
-01:35:34 okx funding GRVT +2
-01:35:35 okx long-short-account-ratio GS 5m +98
-01:35:36 okx open-interest-volume GS 5m +98
-01:35:37 okx taker-volume GS 5m +16
-01:35:37 okx long-short-account-ratio GS 1H +8
-01:35:38 okx open-interest-volume GS 1H +8
-01:35:39 okx taker-volume GS 1H +8
-01:35:41 okx funding GS +1
-01:35:43 okx long-short-account-ratio GTLB 5m +97
-01:35:44 okx open-interest-volume GTLB 5m +97
-01:35:44 okx taker-volume GTLB 5m +27
-01:35:45 okx long-short-account-ratio GTLB 1H +8
-01:35:46 okx open-interest-volume GTLB 1H +8
-01:35:46 okx taker-volume GTLB 1H +8
-01:35:49 okx funding GTLB +1
-01:35:50 okx long-short-account-ratio H 5m +97
-01:35:51 okx open-interest-volume H 5m +97
-01:35:52 okx taker-volume H 5m +72
-01:35:52 okx long-short-account-ratio H 1H +8
-01:35:53 okx open-interest-volume H 1H +8
-01:35:54 okx taker-volume H 1H +8
-01:35:56 okx funding H +2
-01:35:57 okx liquidation H +3
-01:35:58 okx long-short-account-ratio H100 5m +96
-01:35:59 okx open-interest-volume H100 5m +98
-01:35:59 okx taker-volume H100 5m +54
-01:36:00 okx long-short-account-ratio H100 1H +8
-01:36:01 okx open-interest-volume H100 1H +8
-01:36:02 okx taker-volume H100 1H +8
-01:36:04 okx funding H100 +8
-01:36:06 okx long-short-account-ratio HANMI 5m +97
-01:36:06 okx open-interest-volume HANMI 5m +99
-01:36:07 okx taker-volume HANMI 5m +12
-01:36:08 okx long-short-account-ratio HANMI 1H +8
-01:36:08 okx open-interest-volume HANMI 1H +8
-01:36:09 okx taker-volume HANMI 1H +8
-01:36:12 okx funding HANMI +1
-01:36:13 okx long-short-account-ratio HIMS 5m +97
-01:36:14 okx open-interest-volume HIMS 5m +101
-01:36:14 okx taker-volume HIMS 5m +31
-01:36:15 okx long-short-account-ratio HIMS 1H +8
-01:36:16 okx open-interest-volume HIMS 1H +8
-01:36:16 okx taker-volume HIMS 1H +8
-01:36:19 okx funding HIMS +1
-01:36:21 okx long-short-account-ratio HMSTR 5m +97
-01:36:21 okx open-interest-volume HMSTR 5m +97
-01:36:22 okx taker-volume HMSTR 5m +72
-01:36:23 okx long-short-account-ratio HMSTR 1H +8
-01:36:23 okx open-interest-volume HMSTR 1H +8
-01:36:24 okx taker-volume HMSTR 1H +8
-01:36:26 okx taker-volume HMSTR 1D +1
-01:36:27 okx funding HMSTR +2
-01:36:27 okx liquidation HMSTR +2
-01:36:28 okx long-short-account-ratio HOME 5m +98
-01:36:29 okx open-interest-volume HOME 5m +98
-01:36:31 okx taker-volume HOME 5m +72
-01:36:32 okx long-short-account-ratio HOME 1H +8
-01:36:33 okx open-interest-volume HOME 1H +8
-01:36:33 okx taker-volume HOME 1H +8
-01:36:36 okx funding HOME +2
-01:36:37 okx liquidation HOME +100
-01:36:37 okx long-short-account-ratio HOOD 5m +97
-01:36:38 okx open-interest-volume HOOD 5m +98
-01:36:39 okx taker-volume HOOD 5m +72
-01:36:39 okx long-short-account-ratio HOOD 1H +8
-01:36:40 okx open-interest-volume HOOD 1H +8
-01:36:41 okx taker-volume HOOD 1H +8
-01:36:43 okx funding HOOD +1
-01:36:44 okx liquidation HOOD +1
-01:36:45 okx long-short-account-ratio HPE 5m +97
-01:36:45 okx open-interest-volume HPE 5m +96
-01:36:46 okx taker-volume HPE 5m +37
-01:36:47 okx long-short-account-ratio HPE 1H +8
-01:36:48 okx open-interest-volume HPE 1H +8
-01:36:48 okx taker-volume HPE 1H +8
-01:36:51 okx funding HPE +1
-01:36:52 okx liquidation HPE +1
-01:36:52 okx long-short-account-ratio HUMA 5m +97
-01:36:53 okx open-interest-volume HUMA 5m +96
-01:36:54 okx taker-volume HUMA 5m +72
-01:36:54 okx long-short-account-ratio HUMA 1H +8
-01:36:55 okx open-interest-volume HUMA 1H +8
-01:36:56 okx taker-volume HUMA 1H +8
-01:36:58 okx funding HUMA +2
-01:36:59 okx liquidation HUMA +1
-01:37:00 okx long-short-account-ratio HUT 5m +97
-01:37:00 okx open-interest-volume HUT 5m +99
-01:37:01 okx taker-volume HUT 5m +47
-01:37:02 okx long-short-account-ratio HUT 1H +8
-01:37:02 okx open-interest-volume HUT 1H +8
-01:37:03 okx taker-volume HUT 1H +8
-01:37:06 okx funding HUT +1
-01:37:07 okx long-short-account-ratio HYPE 5m +98
-01:37:08 okx open-interest-volume HYPE 5m +97
-01:37:08 okx taker-volume HYPE 5m +72
-01:37:09 okx long-short-account-ratio HYPE 1H +8
-01:37:10 okx open-interest-volume HYPE 1H +8
-01:37:10 okx taker-volume HYPE 1H +8
-01:37:13 okx funding HYPE +1
-01:37:14 okx liquidation HYPE +20
-01:37:14 okx long-short-account-ratio HYUNDAI 5m +98
-01:37:15 okx open-interest-volume HYUNDAI 5m +95
-01:37:16 okx taker-volume HYUNDAI 5m +34
-01:37:16 okx long-short-account-ratio HYUNDAI 1H +8
-01:37:17 okx open-interest-volume HYUNDAI 1H +8
-01:37:18 okx taker-volume HYUNDAI 1H +8
-01:37:20 okx funding HYUNDAI +1
-01:37:22 okx long-short-account-ratio IBIT 5m +97
-01:37:23 okx open-interest-volume IBIT 5m +98
-01:37:23 okx taker-volume IBIT 5m +13
-01:37:24 okx long-short-account-ratio IBIT 1H +8
-01:37:25 okx open-interest-volume IBIT 1H +8
-01:37:25 okx taker-volume IBIT 1H +8
-01:37:28 okx funding IBIT +1
-01:37:29 okx long-short-account-ratio IBKR 5m +96
-01:37:30 okx open-interest-volume IBKR 5m +95
-01:37:31 okx taker-volume IBKR 5m +9
-01:37:31 okx long-short-account-ratio IBKR 1H +8
-01:37:32 okx open-interest-volume IBKR 1H +8
-01:37:33 okx taker-volume IBKR 1H +8
-01:37:35 okx funding IBKR +1
-01:37:37 okx long-short-account-ratio IBM 5m +97
-01:37:37 okx open-interest-volume IBM 5m +96
-01:37:38 okx taker-volume IBM 5m +70
-01:37:39 okx long-short-account-ratio IBM 1H +8
-01:37:39 okx open-interest-volume IBM 1H +8
-01:37:40 okx taker-volume IBM 1H +8
-01:37:43 okx funding IBM +1
-01:37:44 okx long-short-account-ratio ILMN 5m +96
-01:37:45 okx open-interest-volume ILMN 5m +100
-01:37:46 okx taker-volume ILMN 5m +13
-01:37:46 okx long-short-account-ratio ILMN 1H +8
-01:37:47 okx open-interest-volume ILMN 1H +8
-01:37:48 okx taker-volume ILMN 1H +6
-01:37:50 okx funding ILMN +1
-01:37:52 okx long-short-account-ratio IMX 5m +97
-01:37:52 okx open-interest-volume IMX 5m +97
-01:37:53 okx taker-volume IMX 5m +72
-01:37:54 okx long-short-account-ratio IMX 1H +8
-01:37:54 okx open-interest-volume IMX 1H +8
-01:37:55 okx taker-volume IMX 1H +8
-01:37:58 okx funding IMX +2
-01:37:59 okx long-short-account-ratio INFQ 5m +97
-01:38:00 okx open-interest-volume INFQ 5m +98
-01:38:00 okx taker-volume INFQ 5m +40
-01:38:01 okx long-short-account-ratio INFQ 1H +8
-01:38:02 okx open-interest-volume INFQ 1H +8
-01:38:02 okx taker-volume INFQ 1H +8
-01:38:05 okx funding INFQ +1
-01:38:07 okx long-short-account-ratio INTC 5m +78
-01:38:07 okx open-interest-volume INTC 5m +78
-01:38:08 okx taker-volume INTC 5m +72
-01:38:09 okx long-short-account-ratio INTC 1H +6
-01:38:09 okx open-interest-volume INTC 1H +6
-01:38:10 okx taker-volume INTC 1H +6
-01:38:13 okx funding INTC +1
-01:38:13 okx liquidation INTC +1
-01:39:18 spot state loaded: 196 keys
+11:07:45 okx taker-volume CSOPSAMSUNG2L 5m +10
+11:07:46 okx long-short-account-ratio CSOPSAMSUNG2L 1H +7
+11:07:46 okx open-interest-volume CSOPSAMSUNG2L 1H +8
+11:07:47 okx taker-volume CSOPSAMSUNG2L 1H +8
+11:07:50 okx funding CSOPSAMSUNG2L +1
+11:07:51 okx long-short-account-ratio CSOPSKHYNIX2L 5m +89
+11:07:52 okx open-interest-volume CSOPSKHYNIX2L 5m +88
+11:07:53 okx taker-volume CSOPSKHYNIX2L 5m +63
+11:07:53 okx long-short-account-ratio CSOPSKHYNIX2L 1H +8
+11:07:54 okx open-interest-volume CSOPSKHYNIX2L 1H +8
+11:07:55 okx taker-volume CSOPSKHYNIX2L 1H +8
+11:07:57 okx funding CSOPSKHYNIX2L +1
+11:07:59 okx long-short-account-ratio CVNA 5m +89
+11:07:59 okx open-interest-volume CVNA 5m +88
+11:08:00 okx taker-volume CVNA 5m +6
+11:08:01 okx long-short-account-ratio CVNA 1H +8
+11:08:01 okx open-interest-volume CVNA 1H +9
+11:08:02 okx taker-volume CVNA 1H +7
+11:08:05 okx funding CVNA +1
+11:08:06 okx long-short-account-ratio CVX 5m +89
+11:08:07 okx open-interest-volume CVX 5m +90
+11:08:08 okx taker-volume CVX 5m +72
+11:08:08 okx long-short-account-ratio CVX 1H +8
+11:08:09 okx open-interest-volume CVX 1H +8
+11:08:10 okx taker-volume CVX 1H +8
+11:08:12 okx funding CVX +2
+11:08:14 okx long-short-account-ratio CXMT 5m +89
+11:08:14 okx open-interest-volume CXMT 5m +90
+11:08:15 okx taker-volume CXMT 5m +63
+11:08:16 okx long-short-account-ratio CXMT 1H +8
+11:08:16 okx open-interest-volume CXMT 1H +8
+11:08:17 okx taker-volume CXMT 1H +8
+11:08:20 okx funding CXMT +1
+11:08:21 okx long-short-account-ratio CYPH 5m +89
+11:08:22 okx open-interest-volume CYPH 5m +87
+11:08:23 okx taker-volume CYPH 5m +72
+11:08:23 okx long-short-account-ratio CYPH 1H +8
+11:08:24 okx open-interest-volume CYPH 1H +8
+11:08:25 okx taker-volume CYPH 1H +8
+11:08:27 okx funding CYPH +1
+11:08:29 okx long-short-account-ratio DAMD 5m +89
+11:08:29 okx open-interest-volume DAMD 5m +85
+11:08:30 okx taker-volume DAMD 5m +21
+11:08:31 okx long-short-account-ratio DAMD 1H +8
+11:08:32 okx open-interest-volume DAMD 1H +8
+11:08:32 okx taker-volume DAMD 1H +8
+11:08:35 okx funding DAMD +1
+11:08:36 okx long-short-account-ratio DASH 5m +89
+11:08:37 okx open-interest-volume DASH 5m +89
+11:08:38 okx taker-volume DASH 5m +72
+11:08:38 okx long-short-account-ratio DASH 1H +8
+11:08:39 okx open-interest-volume DASH 1H +7
+11:08:40 okx taker-volume DASH 1H +7
+11:08:42 okx funding DASH +2
+11:08:44 okx long-short-account-ratio DATA 5m +89
+11:08:45 okx open-interest-volume DATA 5m +89
+11:08:45 okx taker-volume DATA 5m +72
+11:08:46 okx long-short-account-ratio DATA 1H +8
+11:08:47 okx open-interest-volume DATA 1H +7
+11:08:47 okx taker-volume DATA 1H +8
+11:08:50 okx funding DATA +2
+11:08:51 okx long-short-account-ratio DDOG 5m +89
+11:08:52 okx open-interest-volume DDOG 5m +87
+11:08:53 okx taker-volume DDOG 5m +9
+11:08:53 okx long-short-account-ratio DDOG 1H +8
+11:08:54 okx open-interest-volume DDOG 1H +8
+11:08:55 okx taker-volume DDOG 1H +8
+11:08:57 okx funding DDOG +1
+11:08:59 okx long-short-account-ratio DELL 5m +89
+11:08:59 okx open-interest-volume DELL 5m +89
+11:09:00 okx taker-volume DELL 5m +49
+11:09:01 okx long-short-account-ratio DELL 1H +8
+11:09:02 okx open-interest-volume DELL 1H +8
+11:09:02 okx taker-volume DELL 1H +8
+11:09:05 okx funding DELL +1
+11:09:07 okx long-short-account-ratio DGAI 5m +89
+11:09:07 okx open-interest-volume DGAI 5m +89
+11:09:08 okx taker-volume DGAI 5m +72
+11:09:09 okx long-short-account-ratio DGAI 1H +7
+11:09:09 okx open-interest-volume DGAI 1H +8
+11:09:10 okx taker-volume DGAI 1H +8
+11:09:13 okx funding DGAI +2
+11:09:14 okx long-short-account-ratio DIS 5m +88
+11:09:15 okx open-interest-volume DIS 5m +89
+11:09:15 okx taker-volume DIS 5m +17
+11:09:16 okx long-short-account-ratio DIS 1H +8
+11:09:17 okx open-interest-volume DIS 1H +8
+11:09:18 okx taker-volume DIS 1H +8
+11:09:21 okx funding DIS +1
+11:09:22 okx long-short-account-ratio DJT 5m +89
+11:09:23 okx open-interest-volume DJT 5m +91
+11:09:23 okx taker-volume DJT 5m +38
+11:09:24 okx long-short-account-ratio DJT 1H +8
+11:09:25 okx open-interest-volume DJT 1H +8
+11:09:25 okx taker-volume DJT 1H +8
+11:09:28 okx funding DJT +1
+11:09:29 okx long-short-account-ratio DKNG 5m +89
+11:09:30 okx open-interest-volume DKNG 5m +90
+11:09:31 okx taker-volume DKNG 5m +7
+11:09:32 okx long-short-account-ratio DKNG 1H +8
+11:09:32 okx open-interest-volume DKNG 1H +7
+11:09:33 okx taker-volume DKNG 1H +7
+11:09:36 okx funding DKNG +1
+11:09:37 okx long-short-account-ratio DOOD 5m +89
+11:09:38 okx open-interest-volume DOOD 5m +90
+11:09:38 okx taker-volume DOOD 5m +72
+11:09:39 okx long-short-account-ratio DOOD 1H +8
+11:09:40 okx open-interest-volume DOOD 1H +8
+11:09:40 okx taker-volume DOOD 1H +8
+11:09:43 okx funding DOOD +2
+11:09:45 okx long-short-account-ratio DOS 5m +89
+11:09:45 okx open-interest-volume DOS 5m +92
+11:09:46 okx taker-volume DOS 5m +72
+11:09:47 okx long-short-account-ratio DOS 1H +8
+11:09:47 okx open-interest-volume DOS 1H +8
+11:09:48 okx taker-volume DOS 1H +8
+11:09:51 okx funding DOS +2
+11:09:52 okx long-short-account-ratio DRAM 5m +89
+11:09:53 okx open-interest-volume DRAM 5m +94
+11:09:53 okx taker-volume DRAM 5m +72
+11:09:54 okx long-short-account-ratio DRAM 1H +8
+11:09:55 okx open-interest-volume DRAM 1H +8
+11:09:55 okx taker-volume DRAM 1H +8
+11:09:58 okx funding DRAM +1
+11:10:00 okx long-short-account-ratio DYDX 5m +89
+11:10:00 okx open-interest-volume DYDX 5m +89
+11:10:01 okx taker-volume DYDX 5m +72
+11:10:02 okx long-short-account-ratio DYDX 1H +8
+11:10:02 okx open-interest-volume DYDX 1H +8
+11:10:03 okx taker-volume DYDX 1H +8
+11:10:06 okx funding DYDX +1
+11:10:07 okx long-short-account-ratio EDEN 5m +89
+11:10:08 okx open-interest-volume EDEN 5m +88
+11:10:08 okx taker-volume EDEN 5m +72
+11:10:09 okx long-short-account-ratio EDEN 1H +8
+11:10:10 okx open-interest-volume EDEN 1H +8
+11:10:11 okx taker-volume EDEN 1H +8
+11:10:13 okx funding EDEN +2
+11:10:15 okx long-short-account-ratio EDGE 5m +90
+11:10:15 okx open-interest-volume EDGE 5m +89
+11:10:16 okx taker-volume EDGE 5m +72
+11:10:17 okx long-short-account-ratio EDGE 1H +8
+11:10:17 okx open-interest-volume EDGE 1H +8
+11:10:18 okx taker-volume EDGE 1H +8
+11:10:21 okx funding EDGE +2
+11:10:22 okx long-short-account-ratio EGLD 5m +90
+11:10:23 okx open-interest-volume EGLD 5m +89
+11:10:23 okx taker-volume EGLD 5m +72
+11:10:24 okx long-short-account-ratio EGLD 1H +8
+11:10:25 okx open-interest-volume EGLD 1H +8
+11:10:25 okx taker-volume EGLD 1H +8
+11:10:28 okx funding EGLD +2
+11:10:30 okx long-short-account-ratio EIDO 5m +91
+11:10:30 okx open-interest-volume EIDO 5m +90
+11:10:31 okx taker-volume EIDO 5m +2
+11:10:32 okx long-short-account-ratio EIDO 1H +8
+11:10:32 okx open-interest-volume EIDO 1H +8
+11:10:33 okx taker-volume EIDO 1H +4
+11:10:36 okx funding EIDO +1
+11:10:37 okx long-short-account-ratio EIGEN 5m +91
+11:10:38 okx open-interest-volume EIGEN 5m +89
+11:10:38 okx taker-volume EIGEN 5m +72
+11:10:39 okx long-short-account-ratio EIGEN 1H +8
+11:10:40 okx open-interest-volume EIGEN 1H +8
+11:10:40 okx taker-volume EIGEN 1H +8
+11:10:43 okx funding EIGEN +2
+11:10:45 okx long-short-account-ratio ENJ 5m +90
+11:10:45 okx open-interest-volume ENJ 5m +89
+11:10:46 okx taker-volume ENJ 5m +72
+11:10:47 okx long-short-account-ratio ENJ 1H +8
+11:10:47 okx open-interest-volume ENJ 1H +8
+11:10:48 okx taker-volume ENJ 1H +8
+11:10:51 okx funding ENJ +2
+11:10:51 okx liquidation ENJ +14
+11:10:52 okx long-short-account-ratio ENS 5m +89
+11:10:53 okx open-interest-volume ENS 5m +90
+11:10:53 okx taker-volume ENS 5m +72
+11:10:54 okx long-short-account-ratio ENS 1H +8
+11:10:55 okx open-interest-volume ENS 1H +8
+11:10:55 okx taker-volume ENS 1H +8
+11:10:58 okx funding ENS +1
+11:11:00 okx long-short-account-ratio ENSO 5m +89
+11:11:00 okx open-interest-volume ENSO 5m +89
+11:11:01 okx taker-volume ENSO 5m +72
+11:11:02 okx long-short-account-ratio ENSO 1H +8
+11:11:02 okx open-interest-volume ENSO 1H +9
+11:11:03 okx taker-volume ENSO 1H +8
+11:11:06 okx funding ENSO +2
+11:11:07 okx long-short-account-ratio EQT 5m +90
+11:11:08 okx open-interest-volume EQT 5m +90
+11:11:08 okx taker-volume EQT 5m +3
+11:11:09 okx long-short-account-ratio EQT 1H +8
+11:11:10 okx open-interest-volume EQT 1H +7
+11:11:10 okx taker-volume EQT 1H +2
+11:11:13 okx funding EQT +1
+11:11:15 okx long-short-account-ratio ESP 5m +90
+11:11:15 okx open-interest-volume ESP 5m +89
+11:11:16 okx taker-volume ESP 5m +72
+11:11:17 okx long-short-account-ratio ESP 1H +8
+11:11:17 okx open-interest-volume ESP 1H +8
+11:11:18 okx taker-volume ESP 1H +8
+11:11:21 okx funding ESP +2
+11:11:22 okx long-short-account-ratio ETHFI 5m +90
+11:11:23 okx open-interest-volume ETHFI 5m +90
+11:11:23 okx taker-volume ETHFI 5m +72
+11:11:24 okx long-short-account-ratio ETHFI 1H +8
+11:11:25 okx open-interest-volume ETHFI 1H +7
+11:11:25 okx taker-volume ETHFI 1H +8
+11:11:28 okx funding ETHFI +2
+11:11:29 okx long-short-account-ratio ETHW 5m +89
+11:11:30 okx open-interest-volume ETHW 5m +91
+11:11:31 okx taker-volume ETHW 5m +72
+11:11:31 okx long-short-account-ratio ETHW 1H +8
+11:11:32 okx open-interest-volume ETHW 1H +8
+11:11:33 okx taker-volume ETHW 1H +8
+11:11:35 okx funding ETHW +2
+11:11:37 okx long-short-account-ratio EWJ 5m +90
+11:11:38 okx open-interest-volume EWJ 5m +90
+11:11:38 okx taker-volume EWJ 5m +30
+11:11:39 okx long-short-account-ratio EWJ 1H +8
+11:11:40 okx open-interest-volume EWJ 1H +8
+11:11:40 okx taker-volume EWJ 1H +8
+11:11:43 okx funding EWJ +1
+11:11:44 okx long-short-account-ratio EWT 5m +89
+11:11:45 okx open-interest-volume EWT 5m +87
+11:11:46 okx taker-volume EWT 5m +38
+11:11:46 okx long-short-account-ratio EWT 1H +8
+11:11:47 okx open-interest-volume EWT 1H +8
+11:11:48 okx taker-volume EWT 1H +8
+11:11:50 okx funding EWT +1
+11:11:52 okx long-short-account-ratio EWY 5m +89
+11:11:53 okx open-interest-volume EWY 5m +80
+11:11:53 okx taker-volume EWY 5m +72
+11:11:54 okx long-short-account-ratio EWY 1H +8
+11:11:55 okx open-interest-volume EWY 1H +8
+11:11:55 okx taker-volume EWY 1H +8
+11:11:58 okx funding EWY +1
+11:11:59 okx long-short-account-ratio EWZ 5m +90
+11:12:00 okx open-interest-volume EWZ 5m +91
+11:12:01 okx taker-volume EWZ 5m +7
+11:12:02 okx long-short-account-ratio EWZ 1H +8
+11:12:02 okx open-interest-volume EWZ 1H +8
+11:12:03 okx taker-volume EWZ 1H +8
+11:12:06 okx funding EWZ +1
+11:12:07 okx long-short-account-ratio EWZS 5m +89
+11:12:08 okx open-interest-volume EWZS 5m +89
+11:12:08 okx taker-volume EWZS 5m +6
+11:12:09 okx long-short-account-ratio EWZS 1H +8
+11:12:10 okx open-interest-volume EWZS 1H +7
+11:12:10 okx taker-volume EWZS 1H +5
+11:12:13 okx funding EWZS +1
+11:12:15 okx long-short-account-ratio F 5m +89
+11:12:15 okx open-interest-volume F 5m +90
+11:12:16 okx taker-volume F 5m +72
+11:12:17 okx long-short-account-ratio F 1H +8
+11:12:17 okx open-interest-volume F 1H +8
+11:12:18 okx taker-volume F 1H +8
+11:12:21 okx funding F +2
+11:12:22 okx long-short-account-ratio FARTCOIN 5m +90
+11:12:23 okx open-interest-volume FARTCOIN 5m +90
+11:12:24 okx taker-volume FARTCOIN 5m +72
+11:12:24 okx long-short-account-ratio FARTCOIN 1H +8
+11:12:25 okx open-interest-volume FARTCOIN 1H +8
+11:12:26 okx taker-volume FARTCOIN 1H +8
+11:12:28 okx funding FARTCOIN +2
+11:12:29 okx liquidation FARTCOIN +8
+11:12:30 okx long-short-account-ratio FLNC 5m +89
+11:12:30 okx open-interest-volume FLNC 5m +87
+11:12:31 okx taker-volume FLNC 5m +40
+11:12:32 okx long-short-account-ratio FLNC 1H +8
+11:12:32 okx open-interest-volume FLNC 1H +8
+11:12:33 okx taker-volume FLNC 1H +8
+11:12:36 okx funding FLNC +1
+11:12:37 okx long-short-account-ratio FLOCK 5m +89
+11:12:38 okx open-interest-volume FLOCK 5m +88
+11:12:38 okx taker-volume FLOCK 5m +72
+11:12:39 okx long-short-account-ratio FLOCK 1H +8
+11:12:40 okx open-interest-volume FLOCK 1H +8
+11:12:40 okx taker-volume FLOCK 1H +8
+11:12:43 okx funding FLOCK +2
+11:12:45 okx long-short-account-ratio FLOKI 5m +89
+11:12:45 okx open-interest-volume FLOKI 5m +91
+11:12:46 okx taker-volume FLOKI 5m +72
+11:12:47 okx long-short-account-ratio FLOKI 1H +8
+11:12:47 okx open-interest-volume FLOKI 1H +8
+11:12:48 okx taker-volume FLOKI 1H +8
+11:12:51 okx funding FLOKI +1
+11:12:52 okx long-short-account-ratio FLOW 5m +89
+11:12:53 okx open-interest-volume FLOW 5m +89
+11:12:54 okx taker-volume FLOW 5m +72
+11:12:54 okx long-short-account-ratio FLOW 1H +8
+11:12:55 okx open-interest-volume FLOW 1H +8
+11:12:56 okx taker-volume FLOW 1H +8
+11:12:58 okx funding FLOW +2
+11:13:00 okx long-short-account-ratio FLY 5m +89
+11:13:00 okx open-interest-volume FLY 5m +90
+11:13:01 okx taker-volume FLY 5m +8
+11:13:02 okx long-short-account-ratio FLY 1H +8
+11:13:02 okx open-interest-volume FLY 1H +7
+11:13:03 okx taker-volume FLY 1H +6
+11:13:06 okx funding FLY +1
+11:13:07 okx long-short-account-ratio FOGO 5m +91
+11:13:08 okx open-interest-volume FOGO 5m +89
+11:13:09 okx taker-volume FOGO 5m +72
+11:13:09 okx long-short-account-ratio FOGO 1H +8
+11:13:10 okx open-interest-volume FOGO 1H +8
+11:13:11 okx taker-volume FOGO 1H +8
+11:13:13 okx funding FOGO +2
+11:13:15 okx long-short-account-ratio FWDI 5m +90
+11:13:16 okx open-interest-volume FWDI 5m +88
+11:13:16 okx taker-volume FWDI 5m +29
+11:13:17 okx long-short-account-ratio FWDI 1H +8
+11:13:18 okx open-interest-volume FWDI 1H +8
+11:13:18 okx taker-volume FWDI 1H +8
+11:13:21 okx funding FWDI +1
+11:13:23 okx long-short-account-ratio GALA 5m +89
+11:13:23 okx open-interest-volume GALA 5m +90
+11:13:24 okx taker-volume GALA 5m +72
+11:13:25 okx long-short-account-ratio GALA 1H +8
+11:13:25 okx open-interest-volume GALA 1H +8
+11:13:26 okx taker-volume GALA 1H +8
+11:13:29 okx funding GALA +1
+11:13:30 okx long-short-account-ratio GAS 5m +89
+11:13:31 okx open-interest-volume GAS 5m +92
+11:13:31 okx taker-volume GAS 5m +69
+11:13:32 okx long-short-account-ratio GAS 1H +8
+11:13:33 okx open-interest-volume GAS 1H +8
+11:13:34 okx taker-volume GAS 1H +8
+11:13:36 okx funding GAS +2
+11:13:38 okx long-short-account-ratio GE 5m +90
+11:13:38 okx open-interest-volume GE 5m +89
+11:13:39 okx taker-volume GE 5m +12
+11:13:40 okx long-short-account-ratio GE 1H +8
+11:13:40 okx open-interest-volume GE 1H +8
+11:13:41 okx taker-volume GE 1H +7
+11:13:44 okx funding GE +1
+11:13:45 okx long-short-account-ratio GEV 5m +89
+11:13:46 okx open-interest-volume GEV 5m +91
+11:13:47 okx taker-volume GEV 5m +17
+11:13:47 okx long-short-account-ratio GEV 1H +8
+11:13:48 okx open-interest-volume GEV 1H +8
+11:13:49 okx taker-volume GEV 1H +8
+11:13:51 okx funding GEV +1
+11:13:53 okx long-short-account-ratio GIGADEV 5m +90
+11:13:54 okx open-interest-volume GIGADEV 5m +86
+11:13:54 okx taker-volume GIGADEV 5m +59
+11:13:55 okx long-short-account-ratio GIGADEV 1H +8
+11:13:56 okx open-interest-volume GIGADEV 1H +8
+11:13:56 okx taker-volume GIGADEV 1H +8
+11:13:59 okx funding GIGADEV +1
+11:14:00 okx long-short-account-ratio GIGGLE 5m +89
+11:14:01 okx open-interest-volume GIGGLE 5m +90
+11:14:02 okx taker-volume GIGGLE 5m +72
+11:14:03 okx long-short-account-ratio GIGGLE 1H +8
+11:14:03 okx open-interest-volume GIGGLE 1H +8
+11:14:04 okx taker-volume GIGGLE 1H +8
+11:14:07 okx funding GIGGLE +2
+11:14:08 okx long-short-account-ratio GILD 5m +89
+11:14:09 okx open-interest-volume GILD 5m +88
+11:14:09 okx taker-volume GILD 5m +4
+11:14:10 okx long-short-account-ratio GILD 1H +8
+11:14:11 okx open-interest-volume GILD 1H +8
+11:14:11 okx taker-volume GILD 1H +5
+11:14:14 okx funding GILD +1
+11:14:16 okx long-short-account-ratio GLM 5m +89
+11:14:16 okx open-interest-volume GLM 5m +90
+11:14:17 okx taker-volume GLM 5m +72
+11:14:18 okx long-short-account-ratio GLM 1H +8
+11:14:18 okx open-interest-volume GLM 1H +8
+11:14:19 okx taker-volume GLM 1H +8
+11:14:22 okx funding GLM +2
+11:14:23 okx long-short-account-ratio GLW 5m +90
+11:14:24 okx open-interest-volume GLW 5m +90
+11:14:25 okx taker-volume GLW 5m +33
+11:14:25 okx long-short-account-ratio GLW 1H +8
+11:14:26 okx open-interest-volume GLW 1H +8
+11:14:27 okx taker-volume GLW 1H +8
+11:14:29 okx funding GLW +1
+11:14:31 okx long-short-account-ratio GME 5m +89
+11:14:31 okx open-interest-volume GME 5m +89
+11:14:32 okx taker-volume GME 5m +12
+11:14:33 okx long-short-account-ratio GME 1H +8
+11:14:33 okx open-interest-volume GME 1H +8
+11:14:34 okx taker-volume GME 1H +8
+11:14:37 okx funding GME +1
+11:14:38 okx long-short-account-ratio GMT 5m +89
+11:14:39 okx open-interest-volume GMT 5m +89
+11:14:40 okx taker-volume GMT 5m +72
+11:14:40 okx long-short-account-ratio GMT 1H +8
+11:14:41 okx open-interest-volume GMT 1H +8
+11:14:42 okx taker-volume GMT 1H +8
+11:14:44 okx funding GMT +2
+11:14:46 okx long-short-account-ratio GMX 5m +89
+11:14:47 okx open-interest-volume GMX 5m +90
+11:14:47 okx taker-volume GMX 5m +72
+11:14:48 okx long-short-account-ratio GMX 1H +8
+11:14:49 okx open-interest-volume GMX 1H +8
+11:14:50 okx taker-volume GMX 1H +8
+11:14:52 okx funding GMX +1
+11:14:54 okx long-short-account-ratio GOOGL 5m +89
+11:14:54 okx open-interest-volume GOOGL 5m +89
+11:14:55 okx taker-volume GOOGL 5m +72
+11:14:56 okx long-short-account-ratio GOOGL 1H +8
+11:14:56 okx open-interest-volume GOOGL 1H +8
+11:14:57 okx taker-volume GOOGL 1H +8
+11:15:00 okx funding GOOGL +1
+11:15:01 okx long-short-account-ratio GPRO 5m +89
+11:15:02 okx open-interest-volume GPRO 5m +89
+11:15:03 okx taker-volume GPRO 5m +72
+11:15:03 okx long-short-account-ratio GPRO 1H +8
+11:15:04 okx open-interest-volume GPRO 1H +8
+11:15:05 okx taker-volume GPRO 1H +8
+11:15:07 okx funding GPRO +1
+11:15:09 okx long-short-account-ratio GPS 5m +90
+11:15:10 okx open-interest-volume GPS 5m +89
+11:15:10 okx taker-volume GPS 5m +72
+11:15:11 okx long-short-account-ratio GPS 1H +8
+11:15:12 okx open-interest-volume GPS 1H +8
+11:15:12 okx taker-volume GPS 1H +8
+11:15:15 okx funding GPS +2
+11:15:17 okx long-short-account-ratio GRAM 5m +89
+11:15:17 okx open-interest-volume GRAM 5m +89
+11:15:18 okx taker-volume GRAM 5m +72
+11:15:19 okx long-short-account-ratio GRAM 1H +8
+11:15:19 okx open-interest-volume GRAM 1H +8
+11:15:20 okx taker-volume GRAM 1H +8
+11:15:23 okx funding GRAM +2
+11:15:24 okx liquidation GRAM +1
+11:15:24 okx long-short-account-ratio GRASS 5m +90
+11:15:25 okx open-interest-volume GRASS 5m +89
+11:15:26 okx taker-volume GRASS 5m +72
+11:15:26 okx long-short-account-ratio GRASS 1H +8
+11:15:27 okx open-interest-volume GRASS 1H +8
+11:15:28 okx taker-volume GRASS 1H +8
+11:15:30 okx funding GRASS +2
+11:15:32 okx long-short-account-ratio GRT 5m +90
+11:15:32 okx open-interest-volume GRT 5m +89
+11:15:33 okx taker-volume GRT 5m +72
+11:15:34 okx long-short-account-ratio GRT 1H +8
+11:15:34 okx open-interest-volume GRT 1H +8
+11:15:35 okx taker-volume GRT 1H +8
+11:15:38 okx funding GRT +1
+11:15:39 okx long-short-account-ratio GRVT 5m +90
+11:15:40 okx open-interest-volume GRVT 5m +89
+11:15:40 okx taker-volume GRVT 5m +72
+11:15:41 okx long-short-account-ratio GRVT 1H +8
+11:15:42 okx open-interest-volume GRVT 1H +8
+11:15:43 okx taker-volume GRVT 1H +8
+11:15:45 okx funding GRVT +2
+11:15:47 okx long-short-account-ratio GS 5m +90
+11:15:47 okx open-interest-volume GS 5m +90
+11:15:48 okx taker-volume GS 5m +3
+11:15:49 okx long-short-account-ratio GS 1H +8
+11:15:49 okx open-interest-volume GS 1H +7
+11:15:50 okx taker-volume GS 1H +4
+11:15:53 okx funding GS +1
+11:15:54 okx long-short-account-ratio GTLB 5m +90
+11:15:55 okx open-interest-volume GTLB 5m +89
+11:15:55 okx taker-volume GTLB 5m +7
+11:15:56 okx long-short-account-ratio GTLB 1H +8
+11:15:57 okx open-interest-volume GTLB 1H +7
+11:15:58 okx taker-volume GTLB 1H +7
+11:16:00 okx funding GTLB +1
+11:16:02 okx long-short-account-ratio H 5m +89
+11:16:02 okx open-interest-volume H 5m +90
+11:16:03 okx taker-volume H 5m +72
+11:16:04 okx long-short-account-ratio H 1H +8
+11:16:04 okx open-interest-volume H 1H +8
+11:16:05 okx taker-volume H 1H +8
+11:16:08 okx funding H +2
+11:16:09 okx long-short-account-ratio H100 5m +89
+11:16:10 okx open-interest-volume H100 5m +85
+11:16:11 okx taker-volume H100 5m +56
+11:16:11 okx long-short-account-ratio H100 1H +8
+11:16:12 okx open-interest-volume H100 1H +8
+11:16:13 okx taker-volume H100 1H +8
+11:16:15 okx funding H100 +8
+11:16:17 okx long-short-account-ratio HANMI 5m +90
+11:16:17 okx open-interest-volume HANMI 5m +90
+11:16:18 okx taker-volume HANMI 5m +15
+11:16:19 okx long-short-account-ratio HANMI 1H +8
+11:16:19 okx open-interest-volume HANMI 1H +8
+11:16:20 okx taker-volume HANMI 1H +8
+11:16:23 okx funding HANMI +1
+11:16:24 okx long-short-account-ratio HIMS 5m +89
+11:16:25 okx open-interest-volume HIMS 5m +90
+11:16:26 okx taker-volume HIMS 5m +15
+11:16:26 okx long-short-account-ratio HIMS 1H +8
+11:16:27 okx open-interest-volume HIMS 1H +9
+11:16:28 okx taker-volume HIMS 1H +7
+11:16:30 okx funding HIMS +1
+11:16:32 okx long-short-account-ratio HMSTR 5m +90
+11:16:33 okx open-interest-volume HMSTR 5m +91
+11:16:33 okx taker-volume HMSTR 5m +72
+11:16:34 okx long-short-account-ratio HMSTR 1H +8
+11:16:35 okx open-interest-volume HMSTR 1H +8
+11:16:35 okx taker-volume HMSTR 1H +8
+11:16:38 okx funding HMSTR +2
+11:16:39 okx long-short-account-ratio HOME 5m +89
+11:16:40 okx open-interest-volume HOME 5m +89
+11:16:41 okx taker-volume HOME 5m +72
+11:16:41 okx long-short-account-ratio HOME 1H +8
+11:16:42 okx open-interest-volume HOME 1H +8
+11:16:43 okx taker-volume HOME 1H +8
+11:16:45 okx funding HOME +2
+11:16:46 okx liquidation HOME +94
+11:16:47 okx long-short-account-ratio HOOD 5m +89
+11:16:48 okx open-interest-volume HOOD 5m +89
+11:16:48 okx taker-volume HOOD 5m +72
+11:16:49 okx long-short-account-ratio HOOD 1H +8
+11:16:50 okx open-interest-volume HOOD 1H +8
+11:16:50 okx taker-volume HOOD 1H +8
+11:16:53 okx funding HOOD +1
+11:16:54 okx long-short-account-ratio HPE 5m +89
+11:16:55 okx open-interest-volume HPE 5m +90
+11:16:56 okx taker-volume HPE 5m +8
+11:16:57 okx long-short-account-ratio HPE 1H +8
+11:16:57 okx open-interest-volume HPE 1H +9
+11:16:58 okx taker-volume HPE 1H +7
+11:17:01 okx funding HPE +1
+11:17:02 okx long-short-account-ratio HUMA 5m +89
+11:17:03 okx open-interest-volume HUMA 5m +90
+11:17:03 okx taker-volume HUMA 5m +72
+11:17:04 okx long-short-account-ratio HUMA 1H +8
+11:17:05 okx open-interest-volume HUMA 1H +8
+11:17:05 okx taker-volume HUMA 1H +8
+11:17:08 okx funding HUMA +2
+11:17:09 okx liquidation HUMA +15
+11:17:10 okx long-short-account-ratio HUT 5m +89
+11:17:10 okx open-interest-volume HUT 5m +96
+11:17:11 okx taker-volume HUT 5m +16
+11:17:12 okx long-short-account-ratio HUT 1H +8
+11:17:12 okx open-interest-volume HUT 1H +8
+11:17:13 okx taker-volume HUT 1H +8
+11:17:16 okx funding HUT +1
+11:17:17 okx long-short-account-ratio HYPE 5m +89
+11:17:18 okx open-interest-volume HYPE 5m +90
+11:17:19 okx taker-volume HYPE 5m +72
+11:17:19 okx long-short-account-ratio HYPE 1H +8
+11:17:20 okx open-interest-volume HYPE 1H +8
+11:17:21 okx taker-volume HYPE 1H +8
+11:17:23 okx funding HYPE +1
+11:17:24 okx liquidation HYPE +21
+11:17:25 okx long-short-account-ratio HYUNDAI 5m +89
+11:17:25 okx open-interest-volume HYUNDAI 5m +86
+11:17:26 okx taker-volume HYUNDAI 5m +20
+11:17:27 okx long-short-account-ratio HYUNDAI 1H +8
+11:17:27 okx open-interest-volume HYUNDAI 1H +8
+11:17:28 okx taker-volume HYUNDAI 1H +8
+11:17:31 okx funding HYUNDAI +1
+11:17:32 okx long-short-account-ratio IBIT 5m +90
+11:17:33 okx open-interest-volume IBIT 5m +92
+11:17:34 okx taker-volume IBIT 5m +6
+11:17:34 okx long-short-account-ratio IBIT 1H +8
+11:17:35 okx open-interest-volume IBIT 1H +8
+11:17:36 okx taker-volume IBIT 1H +6
+11:17:38 okx funding IBIT +1
+11:17:40 okx long-short-account-ratio IBKR 5m +90
+11:17:40 okx open-interest-volume IBKR 5m +91
+11:17:41 okx taker-volume IBKR 5m +3
+11:17:42 okx long-short-account-ratio IBKR 1H +8
+11:17:43 okx open-interest-volume IBKR 1H +7
+11:17:43 okx taker-volume IBKR 1H +5
+11:17:46 okx funding IBKR +1
+11:17:47 okx long-short-account-ratio IBM 5m +88
+11:17:48 okx open-interest-volume IBM 5m +90
+11:17:49 okx taker-volume IBM 5m +14
+11:17:50 okx long-short-account-ratio IBM 1H +8
+11:17:50 okx open-interest-volume IBM 1H +8
+11:17:51 okx taker-volume IBM 1H +8
+11:17:54 okx funding IBM +1
+11:17:55 okx long-short-account-ratio ILMN 5m +89
+11:17:56 okx open-interest-volume ILMN 5m +92
+11:17:56 okx taker-volume ILMN 5m +3
+11:17:57 okx long-short-account-ratio ILMN 1H +8
+11:17:58 okx open-interest-volume ILMN 1H +7
+11:17:58 okx taker-volume ILMN 1H +5
+11:18:01 okx funding ILMN +1
+11:18:03 okx long-short-account-ratio IMX 5m +90
+11:18:03 okx open-interest-volume IMX 5m +90
+11:18:04 okx taker-volume IMX 5m +72
+11:18:05 okx long-short-account-ratio IMX 1H +8
+11:18:05 okx open-interest-volume IMX 1H +8
+11:18:06 okx taker-volume IMX 1H +8
+11:18:09 okx funding IMX +2
+11:18:10 okx long-short-account-ratio INFQ 5m +89
+11:18:11 okx open-interest-volume INFQ 5m +89
+11:18:11 okx taker-volume INFQ 5m +16
+11:18:12 okx long-short-account-ratio INFQ 1H +8
+11:18:13 okx open-interest-volume INFQ 1H +8
+11:18:14 okx taker-volume INFQ 1H +8
+11:18:16 okx funding INFQ +1
+11:18:18 okx long-short-account-ratio INTC 5m +89
+11:18:18 okx open-interest-volume INTC 5m +88
+11:18:19 okx taker-volume INTC 5m +72
+11:18:20 okx long-short-account-ratio INTC 1H +8
+11:18:20 okx open-interest-volume INTC 1H +8
+11:18:21 okx taker-volume INTC 1H +8
+11:18:24 okx funding INTC +1
+11:19:34 spot state loaded: 196 keys
